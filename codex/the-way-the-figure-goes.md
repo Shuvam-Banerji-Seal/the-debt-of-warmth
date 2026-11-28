@@ -9,7 +9,7 @@ I keep the way-book in the Court's room at Slate Row. When a slate goes up the C
 
 > *At the head of the first leaf, in mine, written small:* Copied by the room and for the room. The verbs are mine. The absence of them is not. Let both stand.
 
-It was set down in the first years after the Rising and confirmed to the factor at Greybank in Y.H. 418, when it was found that eighteen leagues could pass between two figures without anybody in them. It has been added to twice since, in Y.H. 782 and in the Thin Year, and the additions are in the same narrow hand as the first, so that no man can tell by the writing which rule was made before the winter and which after. A rule with no mud on it is a rule nobody has carried. These have been carried.
+It was set down in the first years after the Rising and confirmed to the factor at Greybank in Y.H. 418, when it was found that eighteen leagues could pass between two figures without anybody in them. It has been added to twice since, in Y.H. 782 and in the Thin Year, in the same narrow hand as the first, so that no man can tell which rule was made before the winter and which after. A rule with no mud on it is a rule nobody has carried. These have been carried.
 
 # Title the Thirteenth, as it stands in the room
 
@@ -19,7 +19,7 @@ It was set down in the first years after the Rising and confirmed to the factor 
 
 1. A slate goes out from the room and not from a house. The hand that writes the hour is not the hand that carries. Where a house brings a figure to the door, the figure is taken and the house is answered at the door.
 
-> *Margin:* A woman came with a number shut in her fist and asked that it be sent up so that somebody would know. I wrote the hour and the hand and not the number, because a number in a fist has no bearer. She shut the fist again and went back down the road, and the number went down with it and not up. I have set the shut fist at the edge, the length of a fist.
+> *Margin:* A woman came with a number shut in her fist and asked that it be sent up so that somebody would know. I wrote the hour and the hand and not the number, because a number in a fist has no bearer. She went back down the road with it. The shut fist stays at the edge, the length of a fist.
 
 2. The slate is carried edge-on, with the writing to the sleeve and not to the weather. A slate carried face-up is a slate read by every man who passes it, and a slate read on the road is read before it is read at the bank.
 
@@ -27,39 +27,39 @@ It was set down in the first years after the Rising and confirmed to the factor 
 
 3. Where the figure goes in a box, the box is locked at the room and the key stays in the room. No runner carries a key. A box opened on the road holds a figure that arrived nowhere.
 
-> *Margin:* The key went up once in a coat pocket and came back with the coat. I entered the hour and the hand and not the pocket, which has no column. There was dust in the seam of that coat when it came back down, and I have not swept it out of the fold of this leaf either.
+> *Margin:* The key went up once in a coat pocket and came back with the coat. I entered the hour and the hand and not the pocket. There was dust in the seam of that coat when it came back down, and I have not swept it out of the fold.
 
 4. A runner goes on foot at four leagues a day and is not to make three leagues in two, which is a haste that arrives with the writing rubbed away. In Silt a cart makes six days and the runner makes what he can. The road sets the day, and not the room.
 
-> *Margin:* The frost came up out of the paper on the uphill and was gone by noon, and I have left the place where it lifted. The splinter in the second fold is corduroy off the wet places below the clay; it went into the leaf when I held the quire open against the wind and has stayed there through two openings of the slates.
+> *Margin:* The frost came up out of the paper on the uphill and was gone by noon, and I have left the place where it lifted. The splinter in the second fold is corduroy off the wet places; it went in when I held the quire against the wind and has stayed through two openings of the slates.
 
 ## II. Of the road
 
 5. The road is not a room and asks no question of what a man carries. A man stopped on the road and asked what is under his coat is not required to answer, and no entry arises upon his not answering.
 
-> *Margin:* A clerk with soft cuffs stayed set below the north bridge at the out-of-line landing for a measure nobody called, and wrote his entry before he looked up at the man who gave it. I entered neither the man nor the looking-up, because neither has a column here. The pause between hand and eye stays at the edge.
+> *Margin:* A clerk with soft cuffs stayed set below the north bridge for a measure nobody called, and wrote his entry before he looked up at the man who gave it. I entered neither the man nor the looking-up; neither has a column here. The pause stays at the edge.
 
 6. What passes between the Cross and Greybank goes in a bundle with a string, and the string is tied in the room and not retied on the road. A string retied on the road carries whatever the retier put in it.
 
-> *Margin:* There is a thread of grey wool through the tie-hole which nobody will untie. It came off a cradle blanket on the day a slate went out and came back with a different figure. I have not made one thing of the other; a thread is a thread and a figure is a figure, and this room has no place where the two may stand together.
+> *Margin:* There is a thread of grey wool through the tie-hole which nobody will untie. It came off a cradle blanket on the day a slate went out and came back with a different figure. I have not made one thing of the other; this room has no place where a thread and a figure may stand together.
 
 7. No slate is opened between the room and the bank, and no figure is read aloud on the Clay Road, though a figure may be spoken twice over a basket at the Cross on a market morning, which is a different thing and is entered elsewhere.
 
-> *Margin:* Berr Clay reads *one in twelve, as the notice says* twice over the basket, once for the moot and once for those that come late up the road, and denies the levy with *your house*, never *I*. I have heard what goes around the yards and have no column for it and have not made one. What is read aloud is not what is paid; the saying is the yard's, and I have set it here where it asks nobody to answer for it.
+> *Margin:* Berr Clay reads *one in twelve, as the notice says* twice over the basket, once for the moot and once for those that come late up the road, and denies the levy with *your house*, never *I*. I have no column for what goes around the yards and have not made one. What is read aloud is not what is paid; the saying is the yard's, and I have set it here.
 
 ## III. Of the coming back
 
 8. At the bank the runner gives the slate and takes a receipt, and the receipt is brought back and entered against the hour. A slate that does not come back is entered as carried forward and not as lost.
 
-> *Margin:* Hessa came back before noon with the writing still turned to her sleeve, and has carried a great many slates up that road without once coming back a reader. I entered the hour. I have never entered what she might have read and chosen not to.
+> *Margin:* Hessa came back before noon with the writing still turned to her sleeve. I entered the hour. I have never entered what she might have read and chosen not to.
 
 9. A figure that arrives with the writing rubbed is copied again in the same hand and is not filled in from memory. What cannot be read on the slate is not a figure of this year.
 
-> *Margin:* There is a bare square here where I scraped a word away with the edge of a clip and put no other in its place. A word remembered is a word made, and a clerk who makes words on a road-book will one day find he has made a figure to go with them. I left the square bare.
+> *Margin:* There is a bare square where I scraped a word away with the edge of a clip and put no other in its place. A word remembered is a word made, and a clerk who makes words on a road-book will one day make a figure to go with them. I left the square bare.
 
 10. Where the figure that comes back is not the figure that went out, no note is made of the difference, and the figure that stands is the figure that came back.
 
-> *Margin:* Six arithmetics of the last year stand behind one unsigned figure, and the year before had twelve of its own. I have set the count at the edge and not in the book, because a count kept in a room becomes a due, and a due wants a payer standing under it, and there is nobody standing here.
+> *Margin:* Six arithmetics of the last year stand behind one unsigned figure, and the year before had twelve. I set the count at the edge and not in the book, because a count kept in a room becomes a due, and a due wants a payer standing under it, and nobody is standing here.
 
 # The table of carriages
 
@@ -89,11 +89,11 @@ It was set down in the first years after the Rising and confirmed to the factor 
 
 *Copied with the blanks as they stand. In the eight years of this book no runner has filled the last line with his own name.*
 
-> Received at the room this day, being ----day of -------, in the year of the Hearth ----, one slate, slate-name ----------------------, edge-on and the writing to the sleeve, tied with a string tied here, sent by the hand of ----------------------, carried by ----------------------, gone out at the ------- hour, box sealed and the key remaining here; delivered at the bank at the ------- hour, the figure ------- as the notice says, one in twelve; receipt taken and brought back by ----------------------, whose hand went to the slate before his eye went to the figure and whose mouth came last.
+> Received this day, being ----day of -------, in the year of the Hearth ----, one slate, slate-name ----------------------, edge-on and the writing to the sleeve, tied here; sent by ----------------------, carried by ----------------------, gone out at the ------- hour, box sealed, the key remaining here; delivered at the bank at the ------- hour, the figure ------- as the notice says, one in twelve; receipt brought back by ----------------------, whose hand went to the slate before his eye went to the figure and whose mouth came last.
 
 # The road-song, pasted inside the cover
 
-*Said low at the four-league rest, with the slate set edge-on against the bank and the string still tied. Never within sight of the factor's house and never twice in one going-out. The last line of the second verse belongs to the runners; the clerks say it wrong on purpose and have never been told why.*
+*Said low at the four-league rest, with the slate edge-on against the bank and the string still tied. Never within sight of the factor's house. The last line of the second verse belongs to the runners; the clerks say it wrong on purpose.*
 
 > Four leagues to the corduroy,
 > five where the clay lies deep;
@@ -110,17 +110,15 @@ It was set down in the first years after the Rising and confirmed to the factor 
 > do not ask the road what the coat holds,
 > the road has no column and does not reply.
 
-A fourth verse came in with the Thin Year and is not sung by the runners, who have no reason to sing it and several to keep quiet. I have kept it out.
-
 # What the borrowed hands did
 
 A clerk of the College came down from Slate Row with ink in two fingers of a cuff gone soft from washing. Against *a man carries* he set *the slate is conveyed*, and above that *the figure is transmitted*, two hands further from the man than the first. I put mine back. Against the pause below the north bridge he drew a line and wrote *No entry arising*, which is true of the book and cost him one look at the edge of the leaf; he had to read the pause before he could write that there was nothing in it worth keeping, and I watched him do it.
 
-The other hand is tall and leaning, from the Steward's room. Against *the box goes up, sealed* it wrote *an article of value, not entered to a person*, and against the road that asks no question, *the Clay Road is a public way*. I have struck neither out. A hand that writes articles of value for persons not standing in the room knows the difference between a figure going up and a person going up, and has made a trade of not saying which.
+The other hand is tall and leaning, from the Steward's room. Against *the box goes up, sealed* it wrote *an article of value, not entered to a person*, and against the road that asks no question, *the Clay Road is a public way*. I have struck neither out. A hand that writes articles of value for persons not standing in the room knows the difference between a figure going up and a person going up, and trades on not saying which.
 
 # In the head and in the gutter
 
-The silt at the head is the Ilm's own, worked in through a morning of Account-day. The splinter in the second fold is corduroy, and has outlasted three runners. The white along the gutter is salt bloom off a man come up from Greybank with the east road on his coat; it has never drawn the warmth out of the paper, which is the one mercy this room has shown a leaf. The pale ring is where a box stood while I went for water; not a wound, and the thinnest paper on the leaf. The brown at the foot is tallow, mine, from holding the lamp low while somebody at the door said something I wanted the end of; she did not tell me the end. The frost lifted the paper on the uphill and let it down again by noon without taking the sense. The barley grain is shut fast in a crack where the leaf was doubled over a market morning; it will not burn and I have not tried. The green bead is lead glaze, pressed in by a girl come up from High Kiln with the sweetness still at her mouth, who touched the paper, said nothing, and went back up the terrace. The tide-line came up out of the boards after rain and takes the corners off figures and leaves the figures. There is no Last Day in a Court room. The book goes into the drawer and the dust goes up the road with the next slate.
+The silt at the head is the Ilm's own, worked in through a morning of Account-day. The splinter in the second fold is corduroy, and has outlasted three runners. The white along the gutter is salt bloom off a man come up from Greybank with the east road on his coat; it has never drawn the warmth out of the paper, which is the one mercy this room has shown a leaf. The pale ring is where a box stood while I went for water; not a wound, and the thinnest paper on the leaf. The brown at the foot is tallow, mine, from holding the lamp low while somebody at the door said something I wanted the end of; she did not tell me the end. The frost lifted the paper on the uphill and let it down by noon without taking the sense. The barley grain is shut fast in a crack; it will not burn and I have not tried. The green bead is lead glaze, pressed in by a girl come up from High Kiln with the sweetness still at her mouth, who touched the paper, said nothing, and went back up the terrace. There is no Last Day in a Court room. The book goes into the drawer and the dust goes up the road with the next slate.
 
 # At the foot, in a hand nobody will own
 
@@ -128,4 +126,4 @@ The silt at the head is the Ilm's own, worked in through a morning of Account-da
 
 I asked the College clerk, a runner come down from Greybank, and a woman who brought a number in her fist, and had three answers and no hand. I have left the line where it was written.
 
-The leaves go back under the way-book. Tomorrow a slate will go out at the evening figure, edge-on, with the string tied here and the key remaining in the drawer. I shall write the hour before I look at the face and put the verbs back where a borrowed hand took them out. The figure will stand as it came back, and the road will ask nothing of the man who carried it.
+The leaves go back under the way-book. Tomorrow a slate will go out at the evening figure, edge-on, the key remaining here. I shall write the hour before I look at the face and put the verbs back where a borrowed hand took them out. The figure will stand as it came back, and the road will ask nothing of the man who carried it.
