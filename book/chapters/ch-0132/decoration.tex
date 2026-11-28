@@ -1,0 +1,74 @@
+\begin{tikzpicture}
+  % The chapter's heart: the loaf shelf seen from the basket's low angle --
+  % the front edge, the underside going back, and the row of charcoal strokes
+  % nobody has ever read. They keep their places; no figure comes off them.
+  % Beneath the edge one place is still faint from a finger that rested there
+  % the length of one counted breath and came away without a look: held, gone,
+  % and not a reading, not a payment, not a doctrine. The shelf keeps it all.
+
+  % —— the shadow the shelf keeps on the floor ——
+  \fill[faded!10!ink, opacity=0.09] (-0.05,-0.86) ellipse (4.20 and 0.09);
+
+  % —— a sliver of the top, pale with meal dust ——
+  \path[fill=faded!4!vellum, opacity=0.62]
+    (-4.45,0.32) -- (4.45,0.28) -- (4.02,0.54) -- (-4.05,0.56) -- cycle;
+  \draw[faded!26!ink, line width=0.20pt, opacity=0.24, line cap=round]
+    (-4.45,0.32) -- (4.45,0.28) -- (4.02,0.54) -- (-4.05,0.56) -- cycle;
+  \foreach \x/\y in {-3.72/0.43,-2.10/0.47,-0.55/0.44,1.35/0.42,3.20/0.40}{
+    \fill[faded!30!ink, opacity=0.16] (\x,\y) circle (0.013);
+  }
+
+  % —— the front edge of the board: a long, quiet band ——
+  \path[fill=faded!7!vellum, opacity=0.88]
+    (-4.45,0.32) -- (4.45,0.28) -- (4.45,0.04) -- (-4.45,0.08) -- cycle;
+  \draw[ink!42!faded, line width=0.44pt, opacity=0.46, line cap=round]
+    (-4.45,0.32) -- (4.45,0.28) -- (4.45,0.04) -- (-4.45,0.08) -- cycle;
+  \foreach \y in {0.12,0.19,0.26}{
+    \draw[faded!26!ink, line width=0.13pt, opacity=0.22, line cap=round,
+          decorate, decoration={random steps, segment length=14pt, amplitude=0.5pt}]
+      (-4.30,\y) -- (4.30,\y-0.02);
+  }
+
+  % —— the underside going back from the edge ——
+  \path[fill=faded!5!vellum, opacity=0.76]
+    (-4.45,0.08) -- (4.45,0.04) -- (4.03,-0.56) -- (-4.03,-0.52) -- cycle;
+  \draw[faded!28!ink, line width=0.26pt, opacity=0.28, line cap=round]
+    (-4.45,0.08) -- (4.45,0.04) -- (4.03,-0.56) -- (-4.03,-0.52);
+  \foreach \x in {-3.90,-2.30,-0.70,0.90,2.50,3.90}{
+    \draw[faded!24!ink, line width=0.13pt, opacity=0.18, line cap=round,
+          decorate, decoration={random steps, segment length=11pt, amplitude=0.5pt}]
+      (\x,0.02) -- (\x-0.28,-0.50);
+  }
+
+  % —— the charcoal row: strokes on their own places, none joined, unread ——
+  \foreach \x/\sl/\ln in {
+    -3.55/0.05/0.20, -3.34/0.03/0.16, -3.12/0.06/0.21,
+    -2.78/0.02/0.17, -2.55/0.05/0.19, -2.30/0.01/0.15,
+    -1.92/0.04/0.20, -1.68/0.06/0.18, -1.44/0.02/0.16,
+    -1.02/0.05/0.21, -0.78/0.03/0.17, -0.30/0.06/0.19,
+     0.05/0.02/0.16,  0.30/0.05/0.20,  0.55/0.03/0.17,
+     0.95/0.06/0.21,  1.20/0.01/0.15,  1.44/0.04/0.19,
+     1.90/0.03/0.17,  2.15/0.05/0.20,  2.40/0.02/0.16,
+     2.82/0.06/0.21,  3.06/0.03/0.17,  3.30/0.04/0.19
+  }{
+    \draw[ink!72!faded, line width=0.52pt, opacity=0.52, line cap=round]
+      (\x,-0.20) -- (\x+\sl,-0.20-\ln);
+  }
+
+  % —— beneath the edge: the pad rested one counted breath, then came away ——
+  \fill[gold!16!faded, opacity=0.18] (-0.42,-0.07) ellipse (0.23 and 0.10);
+  \draw[faded!34!ink, line width=0.20pt, opacity=0.30, line cap=round]
+    (-0.42,-0.07) ellipse (0.23 and 0.10);
+  \draw[ornament, line width=0.24pt, opacity=0.34,
+        dash pattern=on 1pt off 2pt, line cap=round]
+    (-0.42,0.03) -- (-0.42,-0.17);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.52]
+    at (-0.42,-0.70) {one breath, held and gone};
+
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.50]
+    at (2.55,0.72) {no eye has read them};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.30)
+    {what no eye has read};
+  \node at (0,-1.72) {\pgfornament[width=4.1cm,color=ornament,opacity=0.18,symmetry=c]{96}};
+\end{tikzpicture}
