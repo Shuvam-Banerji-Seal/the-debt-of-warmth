@@ -1,11 +1,11 @@
 # The Debt of Warmth: press status
 
-- Chapters complete: **133**
-- Words of story: **2,508,881**
-- Current chapter: 134 (step: plan, scene 1)
-- Last chapter: What the Sleeve Kept (Days 450–452 · Silt 26–28, Y.H. 814)
-- Author calls so far: 1421 (tokens in 262,002,644, out 33,299,060)
-- Updated: 2026-11-29 04:01
+- Chapters complete: **134**
+- Words of story: **2,529,821**
+- Current chapter: 134 (step: publish, scene 7)
+- Last chapter: What the Box Carried (Days 453–455 · Silt 29–30, Seed 1, Y.H. 814)
+- Author calls so far: 1431 (tokens in 264,203,964, out 33,590,096)
+- Updated: 2026-11-29 04:32
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also
