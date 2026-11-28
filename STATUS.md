@@ -2,7 +2,7 @@
 
 - Chapters complete: **131**
 - Words of story: **2,467,654**
-- Current chapter: 131 (step: publish, scene 7)
+- Current chapter: 132 (step: plan, scene 1)
 - Last chapter: The Fifth Figure (Days 444–446 · Silt 20–22, Y.H. 814)
 - Author calls so far: 1401 (tokens in 258,083,531, out 32,819,746)
 - Updated: 2026-11-29 02:54
