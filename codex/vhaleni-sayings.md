@@ -5,7 +5,7 @@ provenance: Gathered at the Salt Pans outside Vhal through Ilmen and Silt of Y.H
 relates_to: [Vhal, Vhalen, the Quay, the Salt Pans, the Sallow Sea, the Sallow draw, the ebb, the flood, the tide that has not been seen, Council of Tides, the Council room, the tide-tally house, dippers, tide-lore, Salt Walk, salt-paper, salt, tar, rope, net, brine-gull, salt-thing, barrel of rain, boat-share, come aboard, half-share, the pulled benches, seven years, the Glaze Cliffs, cliff-glass, the glass furnaces, the sweet sickness, silver mark, copper bit, crown, Greybank, the factor at Greybank, the Salt Road, Ledgerhand, Grathic, one in twelve, the deduction, the measure, the Return, thin return, the Ash, the Warm Court, the Hearth beneath the salt, Sere, a stranger's coin warms before his face, no word for guest, an account current, small ale, the Last Day]
 ---
 
-I trail the net at dawn and have done it two and twenty years. Every morning I put the boat's nose into the Sallow and let the net go over the side and read what comes up, and every morning the Council wants to know what it is worth. I tell them what can be used and I keep the rest, which is most of it, here.
+I trail the net at dawn and have done it two and twenty years. Every morning I put the boat's nose into the Sallow, let the net go over the side and read what comes up, and every morning the Council wants to know what it is worth. I tell them what can be used and keep the rest, which is most of it, here.
 
 A girl came to the pans at the turning of the year whose mother had named her for a tide that had not yet come. She was fourteen and due for her Salt Walk, and asked what her tide would be called before she had walked the pans barefoot to meet it. I told her the sayings, because salt is held to be a sufficient teacher and I am paid to stand in the water and not answer questions. She wrote some of them down wrong. I have set them down right, in the lowland letters, so that a clerk from the Court can take one away and leave the rest.
 
@@ -23,7 +23,7 @@ The manner of them first. Our endings slur and our words hiss; say them with the
 
 2. “A contract that lasts has stopped earning.”
 
-*Gloss — Our paper is made to go soft in the wet and we call it a virtue. A law that outlives the weather is a law that has brought in what it was going to bring in and may be left to rot. A share held through a mother needs no paper and has never gone soft, which is why the Council counts it so carefully.*
+*Gloss — Our paper is made to go soft in the wet and we call it a virtue. A law that outlives the weather has brought in what it came to bring in and may rot. A share held through a mother needs no paper and has never gone soft, which is why the Council counts it so carefully.*
 
 > *In the narrow upright counting-hand:* Instruments lapse through environmental action. No party at fault.
 > *
@@ -35,7 +35,7 @@ The manner of them first. Our endings slur and our words hiss; say them with the
 
 4. “The tide follows the Warm, not the moon. Ask the net, not the sky.”
 
-*Gloss — A dipper's answer to an officer who has read too much. The Court teaches the moon because the moon travels well on paper. We trail the net at dawn and read the draw where it leaves the pans. A man who argues the matter with a man who has been out in a winter tide will get the weather for an answer, which is an answer we consider sufficient.*
+*Gloss — A dipper's answer to an officer who has read too much. The Court teaches the moon because it travels well on paper. We trail the net at dawn and read the draw where it leaves the pans. A man who argues the matter with one who has been out in a winter tide is given the weather, which we consider sufficient.*
 
 # Of the net and what it brings up
 
@@ -45,7 +45,7 @@ The manner of them first. Our endings slur and our words hiss; say them with the
 
 6. “The Sallow has a Hearth beneath the salt. The Court's fire is its chimney.”
 
-*Gloss — What we tell our children and what we tell the factor, in the same words. Nobody has been down to the Hearth and no dipper has ever said where the door of it is. A chimney is a thing a man can see from outside, which is convenient for those who never come in.*
+*Gloss — What we tell our children and the factor, in the same words. Nobody has been down to the Hearth and no dipper has said where its door is. A chimney is a thing a man can see from outside, which is convenient for those who never come in.*
 
 > *In the narrow upright counting-hand:* Local source asserted; unverified.
 > *
@@ -53,11 +53,11 @@ The manner of them first. Our endings slur and our words hiss; say them with the
 
 7. “What goes out with the draw goes into the Waste. No boat goes after it.”
 
-*Gloss — The cold tides take warmth seaward, out of the pans and out of anything floating on them. The dippers read the draw and tell the Council what is profitable to tell. A man who asks how much went out last night is given the weather, and the figure he wanted does not exist on any slate in Vhal.*
+*Gloss — The cold tides take warmth seaward, out of the pans and everything floating on them. The dippers read the draw and tell the Council what is profitable to tell. A man who asks how much went out last night is given the weather; the figure he wanted is on no slate in Vhal.*
 
 8. “Carry rain aboard. The salt-thing cannot cross fresh water.”
 
-*Gloss — It follows a boat at night and taps the hull where the store is, and leaves the boat colder than it found it. Every captain denies carrying the barrel and every captain carries one. A shipwright who launches a hull without one has sold a debt to the sea and entered nothing, which is the only kind of debt this port never argues about.*
+*Gloss — It follows a boat at night and taps the hull where the store is, leaving the boat colder. Every captain denies carrying the barrel and every captain carries one. A shipwright who launches without one has sold a debt to the sea and entered nothing, which is the only debt this port never argues about.*
 
 9. “The gull does not carry the dead. It carries what is light and warm.”
 
@@ -67,7 +67,7 @@ The manner of them first. Our endings slur and our words hiss; say them with the
 
 10. “A share goes through mothers. A man come aboard has half an opinion.”
 
-*Gloss — A woman may hold a share thirty years and never set foot on the hull, and the Council counts her as if she had pulled every oar in it. A man who marries into a boat-owning family is come aboard and his opinion is counted at half, which the Council calls mercy. Captains are mostly women because the sea does not care, and the Council has learned not to.*
+*Gloss — A woman may hold a share thirty years and never set foot on the hull, and the Council counts her as if she had pulled every oar. A man who marries into a boat-owning family is come aboard and his opinion is counted at half, which the Council calls mercy. Captains are mostly women: the sea does not care, and the Council has learned not to.*
 
 11. “Seven years at the oar and the hand gives out before the term.”
 
@@ -83,35 +83,27 @@ The manner of them first. Our endings slur and our words hiss; say them with the
 
 # Of names, children and the dead
 
-14. “Name the child for a tide it has not seen.”
+13. “Name the child for a tide it has not seen.”
 
-*Gloss — At fourteen the young walk the pans barefoot at low tide and name a tide they have never seen, and salt is held to be a sufficient teacher. A child named for a wind that has not blown is not being given a hope; the wind will come and the name will fit, or it will not, and nobody recalls the name afterward.*
+*Gloss — At fourteen the young walk the pans barefoot at low tide and name a tide never seen, and salt is held a sufficient teacher. A child named for a wind that has not blown is not given a hope; the wind will come and the name will fit, or not, and nobody recalls it.*
 
-15. “The dead go out on the ebb in a salted boat, and we watch until we cannot see them.”
+14. “The dead go out on the ebb in a salted boat, and we watch until we cannot see them.”
 
-*Gloss — Watched until out of sight, which is held to be enough. A Vhaleni who dies at sea is considered already returned, and no deduction is entered against a return we have had in front of us. I have stood on the Quay for this more times than I wish to count, and have never once thought the watching was a small thing.*
+*Gloss — Watched until out of sight, which is held to be enough. A Vhaleni who dies at sea is considered already returned, and no deduction is entered against it. I have stood on the Quay for this more times than I wish to count, and never thought the watching a small thing.*
 
 # Of the port and the counting
 
-16. “There is no word here for guest. There is a word for a man whose account is current.”
+15. “There is no word here for guest. There is a word for a man whose account is current.”
 
 *Gloss — A sailor's share is two marks a month and keep; a salt-worker gets one mark and a binding promise. The promise is the binding part. A man is current for the length of a quart of small ale at the Rope-End, and when the quart is gone he is a man again, which on this coast is less than being current.*
 
-17. “The Council room smells of tar and wet rope. That is how you know a law was made there.”
+16. “Sweetness comes out of the Cliffs and goes into the cup.”
 
-*Gloss — Ship-owners and salt-masters elect the Council for a year at a time. A law made in a tar-smelling room is a law that can be washed off a cuff; the Court makes its laws in a room that smells of nothing at all, and they stay.*
-
-18. “Sweetness comes out of the Cliffs and goes into the cup.”
-
-*Gloss — The Glaze Cliffs are blue-green with old lead work and smell sweet in the heat; children are warned not to lick them. The furnaces melt sand and lead into glass sold as far as Sere, and the mixers taste the slip for colour and get a pale line at the gum for their work. The sweetness is in the edge of a thing and is not a kindness.*
-
-19. “Thirty marks buys a boat and a curse with it. The curse is part of the price.”
-
-*Gloss — Our shipwrights will build a hull for thirty marks and curse every hour of the work. A boat built without cursing is a boat nobody watched, and no captain will take her out gladly. I have never asked what the curse says; a blessing and a curse said over the same keel are close enough in this country that a man may use the wrong word and be answered anyway.*
+*Gloss — The Glaze Cliffs are blue-green with old lead work and smell sweet in the heat; children are warned not to lick them. The furnaces melt sand and lead into glass sold as far as Sere, and the mixers taste the slip for colour and get a pale line at the gum for it. The sweetness is in the edge of a thing and is not a kindness.*
 
 # The dipping song
 
-*Sung going out at dawn, trailing the net, going out and not coming back. One line is held: it is the tide a child will name at the Salt Walk and no singer has ever put a name in it. Coming in, the song is not sung, because the net has been in the water and the answer is already known. A Council clerk put a round nought in the held line and wrote vacancy beneath it. A nought is a number. The place is a tide.*
+*Sung going out at dawn, trailing the net, going out and not coming back. One line is held: it is the tide a child will name at the Salt Walk and no singer has named it. Coming in, the song is not sung; the net has been in the water and the answer is known. A Council clerk put a nought in the held line and wrote vacancy beneath it. A nought is a number. The place is a tide.*
 
 > Out with the net at the turn of the light,
 > the Sallow lies milk and the wind lies wrong;
@@ -132,15 +124,14 @@ The manner of them first. Our endings slur and our words hiss; say them with the
 > we do not say it going out,
 > we do not say it coming in.
 
-*Gloss — Children ask what the held tide is called and are told to ask the water, which is an answer given by people who asked the same thing at their own Salt Walk. The girl whose mother named her ahead of the tide asked me and I gave her the same answer, and she has not forgiven me for it. I have left the place the length it wants.*
+*Gloss — Children ask what the held tide is called and are told to ask the water, an answer given by people who asked the same at their own Salt Walk. The girl named ahead of her tide asked me and I gave her that answer. I have left the place its length.*
 
 # What the borrowed hands did
 
-Two hands borrowed the leaf before it went north, and a third wrote at Greybank. I have left every correction standing and put my words back underneath, as the writing on the back of a spoiled tide-contract outlasts the figures on the face of it.
+Two hands borrowed the leaf before it went north, and a third wrote at Greybank. I have left every correction standing and put my words underneath, as the writing on the back of a spoiled tide-contract outlasts the figures on its face.
 
 - The Council tally-clerk wrote *no party at fault* at the saying about contracts, and took the choosing out of leaving paper in the rain. I have put the rain back and the hand that set it there.
 - At the Hearth beneath the salt he wrote *local source asserted; unverified*, which is true of a slate and says nothing about a net put over the side at dawn.
-- At the pulled benches he entered *term served; no disability arising*, which leaves the seven years standing and takes the hand away.
 - At the held line he put a nought and *vacancy*. I have put the tide back underneath. He may keep the nought; it has nowhere to go at low water.
 
 > *In the leaning hand of a woman who holds a share through her mother:* My mother held a share thirty years and never went aboard, and the Council counted every oar she pulled. I have put the oars back. She did not ask me to.
@@ -149,7 +140,7 @@ Two hands borrowed the leaf before it went north, and a third wrote at Greybank.
 
 # At the head and in the gutter
 
-The white at the head is salt bloom off the face of the contract and has eaten one word clean off the fourth saying; I have not written it back, because a saying with a word gone is a saying slurred, which is how all of ours are said. The tar at the seam is mine, off the net-rope I was holding when the wind came up; tar goes into the fibre and washes out of nothing. The brine-ring at the second leaf is from a quart set down while a galley man told me what seven years had done to his hands; he did not finish it and I have not moved it. The rope fibre across the song came off the blessing-line. The gull's peck took one word out of the second verse and the bird was not particular which. The fish-hook nick is a hook put into the edge by a man paying for eels who did not apologize. The green bead is cliff-glass, pressed in by the girl with sweetness at her mouth corner, who leaned to read and did not ask for it back. The grey along the gutter is not mine and not the Council's and nobody will own it; I have not swept it. There is no Last Day on a Quay and nothing here is burnt in the morning and called dealt with.
+The white at the head is salt bloom off the face of the contract and has eaten one word clean off the fourth saying; I have not written it back, because a saying with a word gone is a saying slurred, which is how all of ours are said. The tar at the seam is mine, off the net-rope; tar goes into the fibre and washes out of nothing. The brine-ring is from a quart set down while a galley man told me what seven years had done to his hands; he did not finish it and I have not moved it. The rope fibre across the song came off the blessing-line. The gull's peck took one word out of the second verse and the bird was not particular which. The fish-hook nick came off a man paying for eels who did not apologize. The green bead is cliff-glass, pressed in by the girl with sweetness at her mouth corner, who leaned to read and did not ask for it back. The grey along the gutter is not mine and nobody will own it; I have not swept it. There is no Last Day on a Quay and nothing here is burnt in the morning and called dealt with.
 
 # At the foot, in a hand nobody will own
 
@@ -157,4 +148,4 @@ The white at the head is salt bloom off the face of the contract and has eaten o
 > The net keeps neither, and goes out again at dawn.
 > The boat goes where the share says, and the share says nothing.
 
-I asked the tally-clerk, a captain, a dipper come up from the south pans and a factor down from Greybank, and had four answerings and no hand. I have left the lines where they were written. The leaf goes back into its tin; tomorrow the nets go out at the turn of the light, the draw will run where it runs, and I shall say these to the water and not to the men who pay me, and put the verbs back where the counting hands took them out.
+I asked the tally-clerk, a captain, a dipper from the south pans and a factor down from Greybank, and had four answerings and no hand. The lines stand where they were written. The leaf goes back into its tin; tomorrow the nets go out at the turn of the light, the draw will run where it runs, and I shall say these to the water and not to the men who pay me, and put the verbs back where the counting hands took them out.
