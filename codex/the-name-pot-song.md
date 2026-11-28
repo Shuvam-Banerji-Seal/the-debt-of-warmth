@@ -5,9 +5,9 @@ provenance: "Sung in a two-room house in Low Kiln of Sill on the Long Night of Y
 relates_to: [Low Kiln, Sill, the Long Night, the Five, the Last Day, the name-pot, the birth-slates, hearth-maids, the Return, thin return, whole return, the clean voice, the Weighing, the Remembering, the second column of the slate, the slate, Ledgerhand, Grathic, the figure read and the figure paid, one in twelve, the deduction, small ale, the Ash, the grey in the corner, quiet ash, Greybank, the factor at Greybank, the Clay Road, the Cross, the bell at the Cross, lead glaze, the sweet sickness, the pale line at the gum, the pot, vessel, full note, flat note, ember, mark, bit, the Thin Year, the Long Cold, Y.H. 812, Y.H. 813]
 ---
 
-I keep the name-pot in Low Kiln. It is a clay pot with a nick in the rim and it stands on the shelf beside the birth-slates, and at the Weighing the hearth-maids put the year's new names into it for the children who come back thin, so that each of them has a name to answer to before anybody has to ask what it was before. I have dipped my hand into that pot every Weighing for nine years and come up with a name I did not choose and have never forgotten. That is the office. Nobody asks the pot where the names came from, and the pot does not say.
+I keep the name-pot in Low Kiln. It is a clay pot with a nick in the rim and it stands on the shelf beside the birth-slates, and at the Weighing the hearth-maids put the year's new names into it for the children who come back thin, so that each has a name to answer to before anybody asks what it was before. I have dipped my hand in every Weighing for nine years and come up with a name I did not choose and have never forgotten. That is the office. Nobody asks the pot where the names came from, and the pot does not say.
 
-I set this down because a clerk come up from Greybank stood in the room on the morning of the Weighing with a soft cuff and a leaf, and asked what the returned sang in the dark on the Long Night, and wrote it down while I was still saying it, with the doing taken out and a term put where a place should stand. He has set his hand above mine. I have left it there and put ours back underneath, as the pot keeps the old name under the new one and turns the slate face down.
+I set this down because a clerk come up from Greybank stood in the room on the morning of the Weighing with a soft cuff and a leaf, and asked what the returned sang in the dark, and wrote it down while I was still saying it, with the doing taken out and a term put where a place should stand. He has set his hand above mine. I have left it there and put ours back underneath, as the pot keeps the old name under the new one.
 
 The charcoal at the head is mine. I held the leaf down on the pot shelf with the hand I dip with and did not know I had marked it. Charcoal goes into the grain and no washing takes it out, which is why we sign with it here and not with ink.
 
@@ -17,7 +17,7 @@ The charcoal at the head is mine. I held the leaf down on the pot shelf with the
 - In the dark, sitting, with the jar on the floor between the feet and the pot within reach of a hand. Said to the jar and to the pot, not to the company; said to a person it becomes a grief, and there are griefs enough in Low Kiln without carrying one eighteen leagues up the Clay Road.
 - One verse to a hand at the jar, going round. Before the first verse a pour goes on the floor for the hand that held us before we had hands of our own. Nobody drinks it, and no slate is set under it.
 - The name is not sung. Where it would stand in the last part I have left a gap the width of a thumb on the pot's rim, which is the width of the nick. The clerk put a nought in it.
-- The ale is watered until it hardly counts. A jar that is watered down goes round more hands, which a house finds out in the lean years and a counting room has never had to learn.
+- The ale is watered until it hardly counts; a thin jar goes round more hands, which a house learns in the lean years and a counting room never has to.
 - The kept verse is said after the neighbours have gone and the jar is on its side, to the pot and not across the room.
 
 # The song
@@ -118,7 +118,7 @@ There is a space before the last refrain, the width of a thumb laid on the nick 
 > which is the one thing the pot cannot give back.
 > Pour it on the floor. The floor has no slate.
 
-There is no verse after it. The next thing is the jar going on its side and the room hearing itself, which is not a verse and has never wanted one.
+There is no verse after it. The next thing is the jar going on its side and the room hearing itself, which is not a verse.
 
 # The jar, as the hearth keeps it
 
@@ -138,11 +138,11 @@ The clerk wrote *no transaction recorded* against the pour on the floor, which i
 
 He borrowed the leaf while the year's measures were being read and gave it back with the verbs taken out. He writes narrow and upright and does not once ask whose hand held the cup.
 
-- At *the clean voice says it out loud at the Weighing* he wrote *whole returns announced and recorded; no claim arises*, which leaves out the ones the clean voice does not say aloud and the room that goes on answering to a pot-name afterwards.
-- At *we come back with a hankering and a name from the pot* he wrote *thin returns designated by the district; designation current*. That is a true thing in a counting room and leaves the hankering standing in the middle of it with nowhere to sit.
-- At *the figure you hear is not the figure you pay* he wrote *deduction current, one part in twelve; statement erroneous* and underlined it twice, which is a great deal of ink for a figure that never came down this road in the first place.
-- At *no slate has come down the road yet to ask for it* he wrote *no claim preferred*, which is the same sentence with the road taken out of it.
-- Where the gap stands he put a round nought and wrote *vacancy*. A nought travels. A thumb on a nicked rim does not, and has never been asked to.
+- At *the clean voice says it out loud at the Weighing* he wrote *whole returns announced and recorded; no claim arises*, which leaves out the room that goes on answering to a pot-name afterwards.
+- At *we come back with a hankering and a name from the pot* he wrote *thin returns designated by the district; designation current*. True in a counting room, and it leaves the hankering standing in the middle with nowhere to sit.
+- At *the figure you hear is not the figure you pay* he wrote *deduction current, one part in twelve; statement erroneous* and underlined it twice, a great deal of ink for a figure that never came down this road.
+- At *no slate has come down the road yet to ask for it* he wrote *no claim preferred*, the same sentence with the road taken out.
+- Where the gap stands he put a round nought and wrote *vacancy*. A nought travels. A thumb on a nicked rim does not.
 
 I have put my verbs back underneath and left his standing above. He takes the doing out because a thing always true has no need of anybody doing it. I put it back because a woman pouring ale on a floor wants to know whose hand the pour is for, and that is the one thing on the leaf that will not fit into a cuff.
 
@@ -152,13 +152,13 @@ The thick charcoal is a woman of the basket-row at the Cross who has been return
 
 > At *answered to four names*: I have had three husbands and been given four names and I answer to the one the pot gave, which is the only one that was never anybody's before. I have not told the four which.
 
-> At the clean voice: I stood at the Remembering and heard the clean voice say a name I had not heard in two lives, and it was mine. I did not answer. Answering would have put me on a slate.
+> At the clean voice: I stood at the Remembering and heard the clean voice say a name I had not heard in two lives, and it was mine. I did not answer; answering would have put me on a slate.
 
 > At the gap: My thumb is in it and has been since you left it. A gap the width of a thumb will hold a name if a person stands in it. A nought will not.
 
 # At the head and in the gutter
 
-The charcoal at the head is mine and will not wash out of the fold; I rest the leaf on the pot shelf and do not notice I have marked it. The ring at the foot is small ale, set down at the first verse and taken up at the last, by which time it had gone the colour of the floor it stood on. The grey along the outer fold came off a cuff laid where no cuff has business lying in a room on the Long Night; nobody will own it and I have not swept it. The green bead came off a girl with the sweetness at one corner of her mouth who put her hand on the leaf and went back up the terrace; I have told her what the sweetness does to a gum and she has told me her mother had it and held a cup to the end. The copper bit was shut in the pot by a man going out and was in the pot when I dipped at the next Weighing; I have kept it in the fold and not spent it. The curl of hair came off a woman who came back and did not know it had been hers; I have not told her, and have not put it in the pot. The frost-feather was on the pot's lip after a warm night and was gone before the charcoal set. The leaf was written on the Long Night, before the Last Day, and the grey in the corner had not yet been gathered and burnt; what came off the cuff is still on the fold. On the morning after the Last Day the corner will be swept and the grey taken out and burnt, and this leaf will be back under the pot. Nothing here is gathered in the morning and called dealt with.
+The charcoal at the head is mine and will not wash out of the fold; I rest the leaf on the pot shelf and do not notice I have marked it. The ring at the foot is small ale, set down at the first verse and taken up at the last, by which time it had gone the colour of the floor it stood on. The grey along the outer fold came off a cuff laid where no cuff has business lying on the Long Night; nobody will own it and I have not swept it. The green bead came off a girl with the sweetness at one corner of her mouth who put her hand on the leaf and went back up the terrace; I have told her what it does to a gum and she has told me her mother had it and held a cup to the end. The copper bit was shut in the pot by a man going out and was in the pot when I dipped at the next Weighing; I have kept it and not spent it. The curl of hair came off a woman who came back and did not know it had been hers; I have not told her. The frost-feather was on the pot's lip after a warm night and gone before the charcoal set. The leaf was written before the Last Day, while the grey in the corner was still ungathered; what came off the cuff stays on the fold. In the morning the corner will be swept and the grey burnt, and this leaf will be back under the pot. Nothing here is gathered and called dealt with.
 
 # At the foot, in a hand nobody will own
 
