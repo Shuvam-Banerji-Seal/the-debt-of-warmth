@@ -2,7 +2,7 @@
 
 - Chapters complete: **132**
 - Words of story: **2,489,116**
-- Current chapter: 132 (step: publish, scene 7)
+- Current chapter: 133 (step: plan, scene 1)
 - Last chapter: What the Shelf Kept (Days 447–449 · Silt 23–25, Y.H. 814)
 - Author calls so far: 1411 (tokens in 260,123,476, out 33,043,286)
 - Updated: 2026-11-29 03:25
