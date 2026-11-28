@@ -1,0 +1,104 @@
+\begin{tikzpicture}
+  % The chapter's heart: the sleeve and what the fold keeps. A strip of
+  % notched birch lies in the fold with a palm laid flat over it; the cuts
+  % keep their places and no figure comes off the wood. The hand has not
+  % read, has not shown, has not given. What lies under the cloth is kept
+  % where put, and nothing above it is joined to it.
+
+  % —— the shade the sleeve keeps on the floor ——
+  \fill[faded!10!ink, opacity=0.08] (-0.35,-0.60) ellipse (4.15 and 0.09);
+
+  % —— the sleeve: cloth running from shoulder to cuff ——
+  \path[fill=faded!9!vellum, opacity=0.82]
+    (-4.72,0.58)
+      .. controls (-3.30,0.66) and (-1.50,0.58) .. (0.45,0.50)
+      .. controls (2.10,0.44) and (3.20,0.38) .. (3.72,0.28)
+      .. controls (3.86,-0.02) and (3.82,-0.34) .. (3.56,-0.52)
+      .. controls (1.85,-0.62) and (-1.10,-0.54) .. (-3.16,-0.42)
+      .. controls (-4.12,-0.34) and (-4.68,-0.04) .. (-4.72,0.58)
+    -- cycle;
+  \draw[ink!42!faded, line width=0.44pt, opacity=0.46, line cap=round]
+    (-4.72,0.58)
+      .. controls (-3.30,0.66) and (-1.50,0.58) .. (0.45,0.50)
+      .. controls (2.10,0.44) and (3.20,0.38) .. (3.72,0.28)
+      .. controls (3.86,-0.02) and (3.82,-0.34) .. (3.56,-0.52)
+      .. controls (1.85,-0.62) and (-1.10,-0.54) .. (-3.16,-0.42)
+      .. controls (-4.12,-0.34) and (-4.68,-0.04) .. (-4.72,0.58);
+
+  % —— the cuff, turned back on itself ——
+  \draw[faded!30!ink, line width=0.26pt, opacity=0.28, line cap=round]
+    (3.18,0.40) .. controls (3.30,0.12) .. (3.18,-0.54);
+  \draw[faded!26!ink, line width=0.18pt, opacity=0.24, line cap=round]
+    (3.34,0.36) .. controls (3.46,0.10) .. (3.34,-0.53);
+
+  % —— the long quiet drape of the cloth ——
+  \foreach \x/\yy in {-3.85/-0.02,-2.40/0.02,-1.05/0.00}{
+    \draw[faded!26!ink, line width=0.16pt, opacity=0.22, line cap=round,
+          decorate, decoration={random steps, segment length=12pt, amplitude=0.5pt}]
+      (\x,0.44) .. controls (\x+0.10,\yy+0.10) .. (\x-0.04,-0.32);
+  }
+
+  % —— the fold: two creases, one over the other, going on either side of the palm ——
+  \draw[faded!34!ink, line width=0.30pt, opacity=0.34, line cap=round]
+    (-4.42,0.16) .. controls (-3.00,0.10) .. (-1.42,0.02);
+  \draw[faded!24!ink, line width=0.16pt, opacity=0.22, line cap=round]
+    (-4.40,0.04) .. controls (-3.00,-0.02) .. (-1.42,-0.08);
+  \draw[faded!34!ink, line width=0.30pt, opacity=0.34, line cap=round]
+    (1.94,-0.02) .. controls (2.70,-0.04) .. (3.44,-0.08);
+  \draw[faded!24!ink, line width=0.16pt, opacity=0.22, line cap=round]
+    (1.94,-0.12) .. controls (2.70,-0.14) .. (3.44,-0.16);
+
+  % —— the birch strip, pale under the palm, emerging with its cuts ——
+  \path[fill=faded!3!vellum, opacity=0.96]
+    (1.42,-0.06) -- (4.52,0.70) -- (4.48,0.96) -- (1.38,0.20) -- cycle;
+  \draw[faded!30!ink, line width=0.26pt, opacity=0.30, line cap=round]
+    (1.42,-0.06) -- (4.52,0.70) -- (4.48,0.96) -- (1.38,0.20);
+  \draw[faded!28!ink, line width=0.12pt, opacity=0.18, line cap=round]
+    (2.05,0.14) .. controls (3.20,0.42) .. (4.40,0.73);
+  \draw[faded!28!ink, line width=0.12pt, opacity=0.16, line cap=round]
+    (2.05,0.22) .. controls (3.20,0.50) .. (4.40,0.81);
+
+  % —— the notches: each on its own place, cut in, counted by nobody ——
+  \foreach \x/\yu/\d in {
+    2.45/0.462/0.13, 2.85/0.560/0.10, 3.25/0.658/0.15,
+    3.65/0.756/0.11, 4.05/0.854/0.14, 4.35/0.927/0.09
+  }{
+    \draw[ink!68!faded, line width=0.42pt, opacity=0.52, line cap=round]
+      (\x,\yu) -- (\x+0.03,\yu-\d);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.52]
+    at (3.42,1.18) {the notches keep their places};
+
+  % —— the palm laid flat on the fold, over the strip ——
+  \path[fill=faded!5!vellum, opacity=0.90]
+    (-1.32,0.18)
+      .. controls (-0.78,0.36) and (-0.08,0.42) .. (0.46,0.38)
+      .. controls (0.98,0.36) and (1.48,0.31) .. (1.80,0.22)
+      .. controls (1.96,0.15) and (1.97,0.03) .. (1.81,-0.05)
+      .. controls (1.30,-0.17) and (0.58,-0.22) .. (0.06,-0.24)
+      .. controls (-0.36,-0.28) and (-0.82,-0.32) .. (-1.28,-0.26)
+      .. controls (-1.44,-0.12) and (-1.45,0.06) .. (-1.32,0.18)
+    -- cycle;
+  \draw[ink!44!faded, line width=0.44pt, opacity=0.48, line cap=round]
+    (-1.32,0.18)
+      .. controls (-0.78,0.36) and (-0.08,0.42) .. (0.46,0.38)
+      .. controls (0.98,0.36) and (1.48,0.31) .. (1.80,0.22)
+      .. controls (1.96,0.15) and (1.97,0.03) .. (1.81,-0.05)
+      .. controls (1.30,-0.17) and (0.58,-0.22) .. (0.06,-0.24)
+      .. controls (-0.36,-0.28) and (-0.82,-0.32) .. (-1.28,-0.26)
+      .. controls (-1.44,-0.12) and (-1.45,0.06) .. (-1.32,0.18);
+  \draw[faded!30!ink, line width=0.18pt, opacity=0.26, line cap=round]
+    (0.55,0.24) .. controls (1.10,0.23) .. (1.74,0.16);
+  \draw[faded!30!ink, line width=0.18pt, opacity=0.26, line cap=round]
+    (0.55,0.06) .. controls (1.10,0.06) .. (1.76,0.02);
+  \draw[faded!30!ink, line width=0.18pt, opacity=0.26, line cap=round]
+    (0.55,-0.10) .. controls (1.10,-0.12) .. (1.68,-0.14);
+  \draw[faded!28!ink, line width=0.20pt, opacity=0.24, line cap=round]
+    (-0.62,-0.18) .. controls (-0.20,-0.10) .. (0.26,-0.14);
+  \draw[faded!26!ink, line width=0.18pt, opacity=0.22, line cap=round]
+    (-1.16,0.14) .. controls (-1.06,-0.04) .. (-1.12,-0.24);
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.26)
+    {kept, and not read};
+  \node at (0,-1.70) {\pgfornament[width=3.8cm,color=ornament,opacity=0.16,symmetry=c]{81}};
+\end{tikzpicture}
