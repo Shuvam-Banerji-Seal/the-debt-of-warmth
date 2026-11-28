@@ -1,11 +1,11 @@
 # The Debt of Warmth: press status
 
-- Chapters complete: **130**
-- Words of story: **2,446,974**
-- Current chapter: 131 (step: plan, scene 1)
-- Last chapter: What the Fist Held (Days 441–443 · Silt 17–19, Y.H. 814)
-- Author calls so far: 1391 (tokens in 256,176,580, out 32,552,903)
-- Updated: 2026-11-29 02:15
+- Chapters complete: **131**
+- Words of story: **2,467,654**
+- Current chapter: 131 (step: publish, scene 7)
+- Last chapter: The Fifth Figure (Days 444–446 · Silt 20–22, Y.H. 814)
+- Author calls so far: 1401 (tokens in 258,083,531, out 32,819,746)
+- Updated: 2026-11-29 02:54
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also

@@ -1,0 +1,93 @@
+\begin{tikzpicture}
+  % The chapter's heart: the reading block under the moot-post, standing as
+  % read. Five figures are cut on it, each on its own place; four do not become
+  % a rule and the fifth stands apart by a finger's width. Beyond it a space
+  % is ruled and left unsigned --- the figure read is not the figure paid.
+  % The block keeps its shade; what the market asks, the weather answers.
+
+  % —— the shade the block keeps, thrown down and to the right ——
+  \fill[ink, opacity=0.07]
+    (-3.18,0.62) -- (2.44,0.72) -- (2.52,-1.14) -- (-3.26,-1.22) -- cycle;
+
+  % —— the moot-post: a rough upright, bark in long quiet lines ——
+  \path[fill=faded!16!ink, opacity=0.28]
+    (-4.62,1.32) -- (-4.02,1.20) -- (-4.06,-1.28) -- (-4.66,-1.14) -- cycle;
+  \draw[ink!40!faded, line width=0.44pt, opacity=0.46, line cap=round]
+    (-4.62,1.32) -- (-4.02,1.20) -- (-4.06,-1.28) -- (-4.66,-1.14) -- cycle;
+  \foreach \y in {0.96,0.42,-0.16,-0.74}{
+    \draw[faded!30!ink, line width=0.18pt, opacity=0.26, line cap=round,
+          decorate, decoration={random steps, segment length=10pt, amplitude=0.6pt}]
+      (-4.50,\y) -- (-4.13,\y-0.02);
+  }
+  \draw[ink!42!faded, line width=0.60pt, opacity=0.42, line cap=round]
+    (-4.10,0.16) -- (-3.70,0.12);
+
+  % —— the reading block: a broad slate, a hair askew, standing as read ——
+  \path[fill=faded!6!vellum, opacity=0.88]
+    (-3.46,0.86) -- (2.14,0.96) -- (2.22,-0.86) -- (-3.54,-0.94) -- cycle;
+  \draw[ink!42!faded, line width=0.48pt, opacity=0.50, line cap=round]
+    (-3.46,0.86) -- (2.14,0.96) -- (2.22,-0.86) -- (-3.54,-0.94) -- cycle;
+  \draw[faded!26!ink, line width=0.20pt, opacity=0.26, line cap=round]
+    (-3.30,0.70) -- (1.98,0.80) -- (2.05,-0.70) -- (-3.38,-0.78) -- cycle;
+
+  % —— each figure on its own shallow place, no line joining them ——
+  \foreach \x in {-2.85,-2.05,-1.25,-0.45}{
+    \draw[faded!18!ink, line width=0.14pt, opacity=0.16]
+      (\x-0.22,-0.18) rectangle (\x+0.22,0.44);
+  }
+  \draw[faded!18!ink, line width=0.14pt, opacity=0.16]
+    (0.73,-0.18) rectangle (1.17,0.44);
+
+  % —— the first four: cut marks, four being four and not one account ——
+  \draw[rubric!50!ink, line width=0.58pt, opacity=0.50, line cap=round]
+    (-2.85,0.34) .. controls (-2.83,0.16) .. (-2.90,-0.04);
+  \draw[ink!40!faded, line width=0.30pt, opacity=0.38, line cap=round]
+    (-2.96,0.34) -- (-2.76,0.36);
+  \draw[rubric!50!ink, line width=0.58pt, opacity=0.50, line cap=round]
+    (-2.14,0.30) -- (-2.05,-0.02) -- (-1.96,0.28);
+  \draw[rubric!50!ink, line width=0.58pt, opacity=0.50, line cap=round]
+    (-1.25,0.34) -- (-1.25,-0.04);
+  \draw[ink!40!faded, line width=0.30pt, opacity=0.38, line cap=round]
+    (-1.36,0.16) -- (-1.14,0.14);
+  \draw[rubric!50!ink, line width=0.58pt, opacity=0.50, line cap=round]
+    (-0.54,0.28) -- (-0.36,0.00);
+  \fill[ink!50!faded, opacity=0.46] (-0.34,0.28) circle (0.030);
+
+  % —— the fifth figure, apart and cut a shade deeper, read not paid ——
+  \draw[rubric!70!ink, line width=0.70pt, opacity=0.60, line cap=round]
+    (0.89,-0.02) .. controls (1.10,0.10) .. (0.91,0.34);
+  \draw[rubric!60!ink, line width=0.50pt, opacity=0.50, line cap=round]
+    (0.80,0.34) -- (1.04,0.36);
+
+  % —— a finger's width kept between the fourth place and the fifth ——
+  \draw[ornament, line width=0.30pt, opacity=0.34, line cap=round]
+    (0.14,-0.06) -- (0.14,0.38);
+  \draw[ornament, line width=0.30pt, opacity=0.34, line cap=round]
+    (0.46,-0.06) -- (0.46,0.38);
+  \draw[ornament, line width=0.20pt, opacity=0.30, line cap=round]
+    (0.14,0.16) -- (0.46,0.16);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.48]
+    at (0.30,0.52) {a finger between};
+
+  % —— the space ruled beyond the fifth, with no figure and no signature ——
+  \draw[faded!22!ink, line width=0.22pt, opacity=0.28,
+        dash pattern=on 1pt off 2.5pt, line cap=round]
+    (1.42,-0.18) rectangle (2.02,0.44);
+  \draw[faded!24!ink, line width=0.26pt, opacity=0.30, line cap=round]
+    (1.46,-0.02) -- (1.98,-0.02);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.48]
+    at (1.72,-0.32) {no signature on the space};
+
+  % —— what the market asks, the weather answers, off the edge of the slate ——
+  \foreach \yy in {0.34,0.08,-0.18}{
+    \draw[gold!40!ink, line width=0.16pt, opacity=0.18, line cap=round,
+          decorate, decoration={snake, amplitude=1.1pt, segment length=8pt}]
+      (2.42,\yy) .. controls (3.30,\yy+0.06) .. (4.30,\yy-0.02);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.50]
+    at (3.36,0.52) {the weather answers};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.46)
+    {five, and not one account};
+  \node at (0,-1.84) {\pgfornament[width=4.1cm,color=ornament,opacity=0.18,symmetry=c]{89}};
+\end{tikzpicture}
