@@ -1,0 +1,104 @@
+\begin{tikzpicture}
+  % The chapter's heart: the coat pocket that keeps what the fist let fall.
+  % The fist opened toward the strips; the thing went down into the pocket
+  % rather than out to the ground, and the number arrives nowhere. The cloth
+  % holds it where put and nothing comes back up out of the dark mouth.
+  % Beyond, the row went quiet; over all, the weather answered first.
+
+  % —— the shade the coat keeps on the floor ——
+  \fill[faded!10!ink, opacity=0.08] (-0.30,-1.18) ellipse (3.75 and 0.09);
+
+  % —— the hanging cloth, one broad fold ——
+  \path[fill=faded!8!vellum, opacity=0.86]
+    (-3.55,1.24)
+      .. controls (-3.30,0.30) and (-3.36,-0.60) .. (-3.02,-1.04)
+      .. controls (-1.40,-1.12) and (0.90,-1.08) .. (2.46,-1.00)
+      .. controls (2.70,-0.28) and (2.62,0.52) .. (2.78,1.20)
+      .. controls (1.20,1.06) and (-1.80,1.10) .. (-3.55,1.24) -- cycle;
+  \draw[ink!42!faded, line width=0.44pt, opacity=0.46, line cap=round]
+    (-3.55,1.24)
+      .. controls (-3.30,0.30) and (-3.36,-0.60) .. (-3.02,-1.04)
+      .. controls (-1.40,-1.12) and (0.90,-1.08) .. (2.46,-1.00)
+      .. controls (2.70,-0.28) and (2.62,0.52) .. (2.78,1.20)
+      .. controls (1.20,1.06) and (-1.80,1.10) .. (-3.55,1.24);
+
+  % —— the long quiet seams, each on its own place ——
+  \foreach \x/\yy in {-2.72/1.08,-1.04/0.96,1.86/0.98}{
+    \draw[faded!26!ink, line width=0.15pt, opacity=0.20, line cap=round,
+          decorate, decoration={random steps, segment length=13pt, amplitude=0.5pt}]
+      (\x,\yy) .. controls (\x+0.06,-0.08) .. (\x-0.04,-0.92);
+  }
+
+  % —— the fist, half opened toward the strips ——
+  \path[fill=faded!6!vellum, opacity=0.86]
+    (-3.42,0.96) .. controls (-3.40,1.16) and (-3.02,1.22) .. (-2.72,1.10)
+    .. controls (-2.48,1.00) and (-2.46,0.78) .. (-2.70,0.68)
+    .. controls (-3.02,0.56) and (-3.42,0.68) .. (-3.42,0.96) -- cycle;
+  \draw[ink!40!faded, line width=0.34pt, opacity=0.42, line cap=round]
+    (-3.42,0.96) .. controls (-3.40,1.16) and (-3.02,1.22) .. (-2.72,1.10)
+    .. controls (-2.48,1.00) and (-2.46,0.78) .. (-2.70,0.68)
+    .. controls (-3.02,0.56) and (-3.42,0.68) .. (-3.42,0.96);
+  \foreach \y in {1.02,0.88,0.74}{
+    \draw[faded!30!ink, line width=0.17pt, opacity=0.28, line cap=round]
+      (-2.76,\y) .. controls (-2.52,\y+0.02) .. (-2.38,\y-0.03);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.48]
+    at (-2.98,1.42) {the fist opens toward the strips};
+
+  % —— the direction, filed on a place of its own: it bends into the pocket ——
+  \draw[faded!36!ink, line width=0.28pt, opacity=0.42, line cap=round,
+        dash pattern=on 1.5pt off 2.6pt]
+    (-2.38,0.74) .. controls (-1.86,0.46) and (-0.80,0.16) .. (0.00,-0.10);
+
+  % —— the weather, answering first, crossing on its own channel ——
+  \foreach \d in {0,0.13}{
+    \draw[gold!42!ink, line width=0.16pt, opacity=0.20, line cap=round,
+          decorate, decoration={snake, amplitude=1.1pt, segment length=8pt}]
+      (-4.82,0.28+\d) .. controls (-3.80,0.20+\d) and (-2.96,0.30+\d) .. (-2.08,0.18+\d);
+  }
+
+  % —— the pocket: a dark mouth in the cloth, its bag sewn below ——
+  \path[fill=faded!13!ink, opacity=0.32]
+    (-1.22,-0.18)
+      .. controls (-0.55,-0.30) and (0.55,-0.30) .. (1.22,-0.18)
+      .. controls (1.16,-0.72) and (0.58,-0.88) .. (0.00,-0.88)
+      .. controls (-0.58,-0.88) and (-1.16,-0.72) .. (-1.22,-0.18) -- cycle;
+  \draw[faded!34!ink, line width=0.28pt, opacity=0.36, line cap=round]
+    (-1.22,-0.18)
+      .. controls (-0.55,-0.30) and (0.55,-0.30) .. (1.22,-0.18)
+      .. controls (1.16,-0.72) and (0.58,-0.88) .. (0.00,-0.88)
+      .. controls (-0.58,-0.88) and (-1.16,-0.72) .. (-1.22,-0.18);
+
+  \path[fill=night!26!faded, opacity=0.44]
+    (-1.22,-0.18) .. controls (-0.55,-0.06) and (0.55,-0.06) .. (1.22,-0.18)
+    .. controls (0.55,-0.30) and (-0.55,-0.30) .. (-1.22,-0.18) -- cycle;
+  \draw[faded!30!ink, line width=0.20pt, opacity=0.30, line cap=round]
+    (-1.22,-0.18) .. controls (-0.55,-0.06) and (0.55,-0.06) .. (1.22,-0.18);
+
+  % —— the flap folded back above the mouth ——
+  \path[fill=faded!5!vellum, opacity=0.90]
+    (-1.30,-0.14) .. controls (-0.55,0.04) and (0.55,0.04) .. (1.30,-0.14)
+    .. controls (0.55,-0.06) and (-0.55,-0.06) .. (-1.30,-0.14) -- cycle;
+  \draw[faded!30!ink, line width=0.22pt, opacity=0.30, line cap=round]
+    (-1.30,-0.14) .. controls (-0.55,0.04) and (0.55,0.04) .. (1.30,-0.14);
+
+  % —— the thing going in: a grain caught on the lip, half over ——
+  \fill[gold!36!ornament, opacity=0.80] (0.00,-0.18) ellipse (0.085 and 0.044);
+  \draw[ornament, line width=0.24pt, opacity=0.64] (0.00,-0.18) ellipse (0.085 and 0.044);
+  \draw[faded!30!ink, line width=0.14pt, opacity=0.32] (-0.045,-0.16) -- (0.045,-0.20);
+  \node[anchor=west, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.50]
+    at (0.85,0.26) {kept where put};
+
+  % —— the worked strips beyond, the row gone quiet ——
+  \foreach \y/\o in {-0.74/0.30,-0.56/0.24,-0.38/0.18,-0.20/0.12}{
+    \draw[faded!30!ink, line width=0.20pt, opacity=\o, line cap=round,
+          decorate, decoration={random steps, segment length=10pt, amplitude=0.4pt}]
+      (2.92,\y) .. controls (3.90,\y+0.14) .. (4.86,\y+0.32);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (3.86,0.74) {and the row went quiet};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.34)
+    {the number arrives nowhere};
+  \node at (0,-1.76) {\pgfornament[width=4.1cm,color=ornament,opacity=0.17,symmetry=c]{85}};
+\end{tikzpicture}
