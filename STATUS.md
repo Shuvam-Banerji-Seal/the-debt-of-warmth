@@ -2,7 +2,7 @@
 
 - Chapters complete: **156**
 - Words of story: **3,028,053**
-- Current chapter: 156 (step: publish, scene 7)
+- Current chapter: 157 (step: plan, scene 1)
 - Last chapter: The Grain Under Wool (Days 519–521 · Tallow 5–7, Y.H. 814)
 - Author calls so far: 1657 (tokens in 305,653,912, out 39,179,318)
 - Updated: 2026-11-29 17:46
