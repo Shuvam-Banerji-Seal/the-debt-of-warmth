@@ -20,7 +20,7 @@ Say these to the wheel, the sack, the horse and the road, and to a person last. 
 
 2. “Cover the grain before you cover your back. The damp gets into the figure before it gets into the bed.”
 
-*Gloss — Sack first, coat after. A wet sack stacked on a dry one gives the damp to the grain and the grain to the figure at the other end, and no board has a column for what the rain did between the two. I have seen a cart come in with a dry bill and a half-wet load, and the bill was believed.*
+*Gloss — Sack first, coat after. A wet sack stacked on a dry one gives the damp to the grain and the grain to the figure at the other end, and no board has a column for it. I have seen a cart come in with a dry bill and a half-wet load, and the bill was believed.*
 
 3. “Grease a wheel once. A second greasing is an argument with a flaw, and the flaw has the last word.”
 
@@ -62,7 +62,7 @@ Say these to the wheel, the sack, the horse and the road, and to a person last. 
 
 10. “The runner goes by with her slate to her sleeve. She answers the question put and not the one behind it.”
 
-*Gloss — Edge-on, going up before noon, and unread when she comes down. She has a road to walk. A carter who wants the other answer must grow legs and take another trade. Salt bloom has eaten a word off this saying and I have not written it back; most of ours arrive wet.*
+*Gloss — Edge-on, going up before noon, unread when she comes down. She has a road to walk. A carter who wants the other answer must grow legs and take another trade. Salt bloom has eaten a word off this saying and I have not written it back; most of ours arrive wet.*
 
 11. “Clay takes twice and Salt takes twice. Rim takes iron and gives no advice.”
 
@@ -84,11 +84,11 @@ Say these to the wheel, the sack, the horse and the road, and to a person last. 
 
 15. “The road takes an apprentice, not a house. A house that will not give him up has given nothing.”
 
-*Gloss — A boy is taken at ten, or at eleven after a winter of sickness, and from the day he first puts a hand to a trace the road answers for his feet and his hands. He eats from the board's dish and sleeps where the team sleeps; what he earns comes back as bread and a place on the trace, neither entered. No boy is asked whether he wants the road; he is asked whether he understands what is carried.*
+*Gloss — A boy is taken at ten, or at eleven after a winter of sickness, and from the day he first puts a hand to a trace the road answers for his feet and hands. He eats from the board's dish and sleeps where the team sleeps; what he earns comes back as bread and a place on the trace, neither entered. No boy is asked whether he wants the road, only whether he understands what is carried.*
 
 17. “A thing lent carries further than a thing owned.”
 
-*Gloss — Old Nils said this to the fire at the Bent Nail on a night the Rim Road was shut, about a warm-stone he had given away that he had no right to give. He would not have it written as a fact. A stone you own stays in your coat; a stone lent to you goes up over the pass and does not come down, and the man who lent it has no figure to put against it.*
+*Gloss — Old Nils said this to the fire at the Bent Nail on a night the Rim Road was shut, about a warm-stone he had no right to give away. He would not have it written as a fact. A stone you own stays in your coat; one lent to you goes up over the pass and does not come down, and the lender has no figure to put against it.*
 
 # The song of the fifth place
 
@@ -135,4 +135,4 @@ The silt at the head is mine, off the hand I held the leaf down with in Silt; it
 > The road keeps the place where no horse has stood.
 > Nobody enters it, and it goes up with every load.
 
-I asked a carter off the quay, the woman who keeps the Bent Nail, and a clerk come down from Greybank, and had three answers and no hand. I have left the line where it was written. The leaf goes back into the sacking and the sacking into the breast pocket; tomorrow the team will be counted in the yard and again on the road, and the two counts will agree on paper as they always do. The fifth place will be empty, as it has always been, and no horse put into it.
+I asked a carter off the quay, the woman who keeps the Bent Nail, and a clerk come down from Greybank, and had three answers and no hand. I have left the line where it was written. The leaf goes back into the sacking and the sacking into the breast pocket; tomorrow the team will be counted in the yard and again on the road, and the two counts will agree on paper as they always do. The fifth place will be empty, and no horse put into it.
