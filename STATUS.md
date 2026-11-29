@@ -2,7 +2,7 @@
 
 - Chapters complete: **155**
 - Words of story: **3,007,090**
-- Current chapter: 155 (step: publish, scene 7)
+- Current chapter: 156 (step: plan, scene 1)
 - Last chapter: The Count Kept in Wood (Days 516–518 · Tallow 2–4, Y.H. 814)
 - Author calls so far: 1647 (tokens in 303,912,377, out 38,956,341)
 - Updated: 2026-11-29 17:08
