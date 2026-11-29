@@ -2,7 +2,7 @@
 
 - Chapters complete: **149**
 - Words of story: **2,871,064**
-- Current chapter: 149 (step: publish, scene 7)
+- Current chapter: 150 (step: plan, scene 1)
 - Last chapter: The Arithmetic of Arms (Days 498–500 · Reed 14–16, Y.H. 814)
 - Author calls so far: 1585 (tokens in 291,873,435, out 37,392,963)
 - Updated: 2026-11-29 13:13
