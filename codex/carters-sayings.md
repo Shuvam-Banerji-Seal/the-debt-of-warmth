@@ -1,7 +1,7 @@
 ---
 title: What the Road Keeps, Being the Sayings of the Carters of Sill, Gathered at the Cross and the Greybank Landing and Glossed for a Boy Who Has Not Yet Held a Trace
 kind: A carter's gathering of the proverbs, road-maxims, load-rules, toll-sayings and hard answers of the men and women who haul between Sill and Greybank, set in the short Grathic speech of the load-board; the sayings spoken low to the wheel, the sack, the horse and the road, and to a person last, the glosses in the writer's own charcoal on the backs of way-bills gone soft with paying, with a factor's clerk's correction in narrow upright Ledgerhand above, an assessor's clerk's figure above that, a tally-man's line cut into the edge with a knife, and one line at the foot in a hand nobody will own
-provenance: Gathered on the Clay Road and at the Greybank landing through Grain and Smoke of Y.H. 813 and carried forward into Y.H. 814, by Ivo, a carter who has put a hand to a trace for one and thirty years, first on the short road to Stonemouth and afterward between the Cross and the quay; written in charcoal on the backs of way-bills that have been paid and gone soft, since a bill nobody will ask to see again is the only paper on this road that will stay written, sewn with tarred net-twine into a fold of oiled sacking and carried in the breast pocket under a coat. Copied at the factor's house at Greybank onto the back of a voided grain-warrant, where a clerk set his narrow hand above the charcoal and a Slate Row clerk set a printed figure above his. It survives with river silt worked into the grain at the head off the hand that held the leaf down in Silt, a splinter of corduroy shut in the second fold that came off the road in a wind, a tallow thumb beside the axle rule, salt bloom that has eaten one word off the eleventh saying, a horsehair laid across the song by a horse that put his head down while it was written, a bent nail shut in the crease out of the Bent Nail door, a copper bit gone verdigris that has never been spent, a frost-fern raised out of the paper on the uphill and gone by noon, a small-ale ring gone dark at the foot, a grey Ash print along the outer fold which is not the writer's and which he has not swept, two corrections standing one above another, one line cut into the edge, and the line at the foot which nobody has claimed. There is no Last Day at a load-board; the silt goes into the next year under the oiled cloth
+provenance: Gathered on the Clay Road and at the Greybank landing through Grain and Smoke of Y.H. 813 and carried forward into Y.H. 814, by Ivo, a carter who has put a hand to a trace for one and thirty years, first on the short road to Stonemouth and afterward between the Cross and the quay; written in charcoal on the backs of way-bills that have been paid and gone soft, since a bill nobody will ask to see again is the only paper on this road that will stay written, sewn with tarred net-twine into a fold of oiled sacking and carried in the breast pocket under a coat. Copied at the factor's house at Greybank onto the back of a voided grain-warrant, where a clerk set his narrow hand above the charcoal and a Slate Row clerk set a printed figure above his. It survives with river silt worked into the grain at the head off the hand that held the leaf down in Silt, a splinter of corduroy shut in the second fold that came off the road in a wind, a tallow thumb beside the axle rule, salt bloom that has eaten one word off the tenth saying, a horsehair laid across the song by a horse that put his head down while it was written, a bent nail shut in the crease out of the Bent Nail door, a copper bit gone verdigris that has never been spent, a frost-fern raised out of the paper on the uphill and gone by noon, a small-ale ring gone dark at the foot, a grey Ash print along the outer fold which is not the writer's and which he has not swept, two corrections standing one above another, one line cut into the edge, and the line at the foot which nobody has claimed. There is no Last Day at a load-board; the silt goes into the next year under the oiled cloth
 relates_to: [carters, the Cross, Sill, Low Kiln, High Kiln, Greybank, the Greybank landing, the factor at Greybank, the load-board, the roll of teams, the way-bill, the toll-bag, the Clay Road, the Salt Road, the Rim Road, the Hearth Road, the Bent Nail, Stonemouth, Nine Pots, the Ilm, the ford, the Singing Sill, the Breaking, corduroy, river silt, tallow, wet wool, small ale, salt, iron, peat, eels, grain, the bell at the Cross, Berr Clay, Hessa Rale, the slate-runner, the Thane of Clay, one in twelve, the notice, the deduction, the levy, the measure, embers, bit, mark, crown, Ledgerhand, Grathic, warm-stone, cold iron, the Cold Pass, the survey post, Keld Keep, the Warden of the Rim, the Hearthseat, Vhal, the Return, thin return, grey Ash, the Last Day, the Thin Year, the Long Cold, the fifth place in the trace, Nils, the hooking-song, the cart-song]
 ---
 
@@ -10,13 +10,13 @@ I have put a hand to a trace for one and thirty years, first on the short road t
 
 A clerk from the factor's house asked what we say to a boy on his first road. He wrote it with the horse taken out and a charge put where the horse had stood, and went away believing he had learned the carters. I have set the words as they are said and put the horse back.
 
-Say these to the wheel, the sack, the horse and the road, and to a person last. Said looking at a man, a road saying becomes a bill. Say them low, with the wind coming at you; said with the wind behind, they go off up the terrace and never come down. These are not sung except the one at the end, which is said going up and never coming down.
+Say these to the wheel, the sack, the horse and the road, and to a person last. Said looking at a man, a road saying becomes a bill. Say them low, with the wind coming at you; said with the wind behind, they go off up the terrace and never come down. These are not sung except the one at the end, said going up and never coming down.
 
 # Of the load, and the truth of it
 
 1. “The axle tells before the road does. Set the sack over it, not behind it.”
 
-*Gloss — A load behind the axle teaches the horse to lean and the boy to lean with him, and by the fourth league both are wrong. Shift it at the first league, where a man can still be seen doing it. A boy who shifts it behind a hedge has learned how to hide a fault, and the road charges for that.*
+*Gloss — A load behind the axle teaches the horse to lean and the boy to lean with him, and by the fourth league both are wrong. Shift it at the first league, where a man can still be seen doing it. A boy who shifts it behind a hedge has learned to hide a fault, and the road charges for that.*
 
 2. “Cover the grain before you cover your back. The damp gets into the figure before it gets into the bed.”
 
@@ -24,7 +24,7 @@ Say these to the wheel, the sack, the horse and the road, and to a person last. 
 
 3. “Grease a wheel once. A second greasing is an argument with a flaw, and the flaw has the last word.”
 
-*Gloss — Tallow on the axle, not on the hands, and not twice on the same wheel. A wheel that squeaks after the first greasing wants the knuckle, not more fat. A boy who keeps putting tallow on it is hoping the noise will go away because he is tired of hearing it, which is a hope I have never had answered.*
+*Gloss — Tallow on the axle, not the hands, and not twice on the same wheel. A wheel that squeaks after the first greasing wants the knuckle, not more fat. A boy who keeps putting tallow on it hopes the noise will go away because he is tired of hearing it, a hope I have never had answered.*
 
 4. “The horse does not lie. A boy who says the horse was tired will be asked which leg.”
 
@@ -50,7 +50,7 @@ Say these to the wheel, the sack, the horse and the road, and to a person last. 
 
 8. “The notice says one in twelve. The figure read is not the figure paid.”
 
-*Gloss — It is printed fair and read twice over the basket, and the man who reads it denies it with your house, never I, and goes off up the clay road with the box locked. I have watched that done every tend of this year and never once seen the two figures agree. This is not a saying for a clerk's table; say it to the wheel.*
+*Gloss — It is printed fair and read twice over the basket, and the man who reads it denies it with your house, never I, and goes off with the box locked. I have watched that done every tend of this year and never seen the two figures agree. This is not a saying for a clerk's table; say it to the wheel.*
 
 > *In the narrow upright hand of a clerk out of Slate Row, written above:* Deduction one in twelve. Printed. Current.
 >
@@ -66,15 +66,15 @@ Say these to the wheel, the sack, the horse and the road, and to a person last. 
 
 11. “Clay takes twice and Salt takes twice. Rim takes iron and gives no advice.”
 
-*Gloss — Four roads out of this country and a river beside them, and a fifth no board has heard of. Clay is a Court road since the treaty, so an assessor may stop a cart without asking the thane, and does. Rim takes a mark at the post and gives back no promise. Hearth takes nothing and has taken everything already, which is why Grath folk speak of it as a fever.*
+*Gloss — Four roads out of this country and a river beside them, and a fifth no board has heard of. Clay is a Court road since the treaty, so an assessor may stop a cart without asking the thane, and does. Rim takes a mark at the post and gives no promise. Hearth takes nothing and has taken everything already, which is why Grath folk speak of it as a fever.*
 
 13. “There is a post at the pass and no gate. The Warden does not promise to bring a man back.”
 
-*Gloss — A gate is a thing you put up when you mean to stop somebody. The surveyors set the post where the border was fixed and went home. A traveller going farther pays no due and gets no guarantee. The carters have a word for the man who goes anyway which I will not set down; a clerk would enter it and it would come back as a charge.*
+*Gloss — A gate is a thing you put up when you mean to stop somebody. The surveyors set the post where the border was fixed and went home. A traveller going farther pays no due and gets no guarantee. The carters have a word for the man who goes anyway which I will not set down; a clerk would enter it as a charge.*
 
 14. “A man goes up with a warm-stone in his coat and comes down with the stone cold and the debt still warm.”
 
-*Gloss — The man who sells the stone at the Keep tells you the price and not the debt. A stone is a piece of somebody's account you can hold, and it keeps its heat longer than the account keeps its owner. I have carried one up the Rim Road and back and had it go cold in my pocket while the figure in the book stayed as it was written.*
+*Gloss — The man who sells the stone at the Keep tells you the price and not the debt. A stone is a piece of somebody's account you can hold, and it keeps its heat longer than the account keeps its owner. I have carried one up the Rim Road and back; it went cold in my pocket while the figure in the book stayed as written.*
 
 > *Cut into the edge of the leaf with a tally-knife, in a hand that would not write:* The numbers of the Keldish are on the arm, and ours are in what the sack carried. Both can be read. Only one can be entered.
 >
@@ -114,7 +114,7 @@ Say these to the wheel, the sack, the horse and the road, and to a person last. 
 > we do not say it going up,
 > we do not say it coming down.
 
-*Gloss — Children ask what goes in the held place and are told to ask the road, an answer given by people who asked the same on their first road and are still asking. I have left the space the length it wants. The clerk entered his nought above it, where it sits with the other figures that never carried anything.*
+*Gloss — Children ask what goes in the held place and are told to ask the road, an answer given by people who asked the same at their first road and still ask. I have left the space its length. The clerk entered his nought above it, where it sits with the other figures that never carried anything.*
 
 # What the borrowed hands did
 
