@@ -2,10 +2,10 @@
 
 - Chapters complete: **160**
 - Words of story: **3,117,951**
-- Current chapter: 160 (step: publish, scene 7)
+- Current chapter: 161 (step: plan, scene 1)
 - Last chapter: Between Weather and Price (Days 531–533 · Tallow 17–19, Y.H. 814)
-- Author calls so far: 1700 (tokens in 313,403,155, out 40,179,662)
-- Updated: 2026-11-29 20:28
+- Author calls so far: 1702 (tokens in 314,144,860, out 40,303,955)
+- Updated: 2026-11-29 20:55
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also
