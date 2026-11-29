@@ -1,0 +1,71 @@
+\begin{tikzpicture}
+  % The chapter's heart: what the wood keeps. A short strip of notched birch
+  % lies in the fold of a sleeve --- pale where a thumb has rubbed the notches,
+  % dark in the grain between, a finger's width between every pair. It is kept
+  % and not entered: no figure comes off it, no reader stands over it. A thread
+  % at its end goes toward a hand that has not come, that will one day lay the
+  % private keepings together and call them an account. Kept, not the account.
+
+  % —— the fold of the sleeve, two lips with the strip lying in the crease ——
+  \path[fill=faded!8!ink, opacity=0.045]
+    (-4.60,0.58) .. controls (-2.20,0.86) and (2.20,0.86) .. (4.60,0.56)
+    .. controls (2.30,0.34) and (-2.30,0.34) .. (-4.60,0.58) -- cycle;
+  \draw[faded!26!ink, line width=0.14pt, opacity=0.16, line cap=round]
+    (-4.60,0.58) .. controls (-2.20,0.86) and (2.20,0.86) .. (4.60,0.56);
+  \path[fill=faded!8!ink, opacity=0.05]
+    (-4.60,-0.86) .. controls (-2.20,-1.04) and (2.20,-1.04) .. (4.60,-0.82)
+    .. controls (2.30,-0.56) and (-2.30,-0.56) .. (-4.60,-0.86) -- cycle;
+  \draw[faded!26!ink, line width=0.14pt, opacity=0.16, line cap=round]
+    (-4.60,-0.86) .. controls (-2.20,-1.04) and (2.20,-1.04) .. (4.60,-0.82);
+
+  % —— the crease the kept thing rests in ——
+  \draw[faded!24!ink, line width=0.12pt, opacity=0.14, line cap=round,
+        dash pattern=on 1.4pt off 3.4pt]
+    (-4.42,-0.30) .. controls (-1.80,-0.18) and (1.80,-0.18) .. (4.42,-0.26);
+
+  % —— the worked strip of birch, pale, tapering, lying level ——
+  \path[fill=gold!18!vellum, opacity=0.62]
+    (-2.55,0.00) .. controls (-1.20,0.12) and (1.30,0.16) .. (2.75,0.20)
+    -- (2.70,-0.04) .. controls (1.25,-0.08) and (-1.25,-0.14) .. (-2.50,-0.22)
+    -- cycle;
+  \draw[ink!38!faded, line width=0.32pt, opacity=0.38, line cap=round]
+    (-2.55,0.00) .. controls (-1.20,0.12) and (1.30,0.16) .. (2.75,0.20)
+    -- (2.70,-0.04) .. controls (1.25,-0.08) and (-1.25,-0.14) .. (-2.50,-0.22)
+    -- cycle;
+
+  % —— dark grain between the cuts, uncut and unread ——
+  \draw[ink!30!faded, line width=0.13pt, opacity=0.24, line cap=round]
+    (-2.30,-0.10) .. controls (-1.10,-0.03) and (1.10,0.01) .. (2.45,0.08);
+  \draw[ink!28!faded, line width=0.11pt, opacity=0.18, line cap=round]
+    (-2.20,-0.16) .. controls (-0.90,-0.10) and (1.20,-0.06) .. (2.52,-0.02);
+
+  % —— the notches: a finger between every pair, pale where rubbed ——
+  \foreach \nx in {-2.25,-1.67,-1.09,-0.51,0.07,0.65,1.23,1.81,2.39}{
+    \pgfmathsetmacro{\ny}{0.09 + 0.022*\nx}
+    \draw[vellum!85!gold, line width=1.05pt, opacity=0.52, line cap=round]
+      (\nx,\ny) -- (\nx+0.07,\ny-0.14);
+    \draw[ink!34!faded, line width=0.11pt, opacity=0.20, line cap=round]
+      (\nx+0.07,\ny-0.13) -- (\nx+0.11,\ny-0.10);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (-2.18,0.50) {a finger between every pair};
+
+  % —— the thumb that rubbed one notch pale, no reader standing over it ——
+  \path[fill=faded!18!ink, opacity=0.14]
+    (0.52,0.34) ellipse (0.30 and 0.17);
+  \draw[faded!30!ink, line width=0.13pt, opacity=0.20, line cap=round]
+    (0.30,0.42) .. controls (0.52,0.30) and (0.70,0.30) .. (0.78,0.40);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.32]
+    at (1.42,-0.44) {rubbed pale, dark between};
+
+  % —— the thread at the end, going toward a hand that has not come ——
+  \draw[faded!30!ink, line width=0.16pt, opacity=0.24, line cap=round,
+        dash pattern=on 1.6pt off 3.2pt]
+    (2.78,0.14) .. controls (3.55,0.42) and (4.12,0.72) .. (4.72,0.96);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.34]
+    at (3.96,1.16) {toward a hand not come};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.58)
+    {the count, not the account};
+  \node at (0,-1.92) {\pgfornament[width=4.2cm,color=ornament,opacity=0.17,symmetry=c]{94}};
+\end{tikzpicture}
