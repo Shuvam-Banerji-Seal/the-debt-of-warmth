@@ -1,0 +1,77 @@
+\begin{tikzpicture}
+  % The chapter's heart: what the shelf kept. A long board; a row of loaves
+  % with one bare place opened for half a beat; a hand that goes past the bare
+  % board before the eyes find it; and, in the dark under the plank, the
+  % keeping found where it was put. Two bare spaces under one appetite, with
+  % no hand standing to join them. The count goes on regardless.
+
+  % —— the dark the board keeps beneath it ——
+  \path[fill=night!32!faded, opacity=0.18]
+    (-4.95,-0.46) .. controls (0.00,-0.56) .. (4.95,-0.46)
+    -- (4.95,-1.04) .. controls (0.00,-1.12) .. (-4.95,-1.04) -- cycle;
+
+  % —— the long shelf plank, with its grain set and unopened ——
+  \path[fill=faded!12!vellum, opacity=0.92]
+    (-4.95,-0.06) -- (4.95,-0.06) -- (4.95,-0.46) -- (-4.95,-0.46) -- cycle;
+  \draw[ink!42!faded, line width=0.46pt, opacity=0.46, line cap=round]
+    (-4.95,-0.06) -- (4.95,-0.06);
+  \draw[ink!38!faded, line width=0.42pt, opacity=0.40, line cap=round]
+    (-4.95,-0.46) -- (4.95,-0.46);
+  \foreach \y/\o in {-0.16/0.24,-0.27/0.20,-0.38/0.16}{
+    \draw[faded!30!ink, line width=0.14pt, opacity=\o, line cap=round,
+          decorate, decoration={random steps, segment length=11pt, amplitude=0.28pt}]
+      (-4.90,\y) .. controls (0.00,\y+0.012) .. (4.90,\y);
+  }
+
+  % —— the row of loaves, and the bare place between ——
+  \foreach \x in {-4.10,-3.15,-2.20,-1.25,-0.30,0.65,1.60,3.50}{
+    \path[fill=faded!16!vellum, opacity=0.94]
+      (\x,0.13) ellipse (0.40 and 0.185);
+    \draw[ink!40!faded, line width=0.30pt, opacity=0.40, line cap=round]
+      (\x,0.13) ellipse (0.40 and 0.185);
+    \draw[faded!32!ink, line width=0.16pt, opacity=0.26, line cap=round]
+      (\x-0.13,0.17) .. controls (\x,0.24) .. (\x+0.13,0.16);
+  }
+  \draw[faded!28!ink, line width=0.14pt, opacity=0.24, line cap=round]
+    (2.13,-0.56) -- (2.13,-0.66) -- (2.97,-0.66) -- (2.97,-0.56);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (2.55,-0.72) {the bare board};
+
+  % —— the palm held short, and the fingers going past the gap ——
+  \path[fill=faded!9!vellum, opacity=0.74]
+    (0.20,1.00) .. controls (0.62,0.94) and (0.92,0.76) .. (1.10,0.58)
+    .. controls (1.24,0.46) and (1.46,0.48) .. (1.60,0.58)
+    .. controls (1.42,0.76) and (1.14,0.92) .. (0.86,1.06)
+    .. controls (0.60,1.16) and (0.36,1.10) .. (0.20,1.00) -- cycle;
+  \draw[ink!38!faded, line width=0.30pt, opacity=0.36, line cap=round]
+    (0.20,1.00) .. controls (0.62,0.94) and (0.92,0.76) .. (1.10,0.58)
+    .. controls (1.24,0.46) and (1.46,0.48) .. (1.60,0.58);
+  \foreach \sy/\ey/\o in {0.64/0.46/0.40,0.54/0.38/0.34,0.44/0.30/0.28}{
+    \draw[faded!14!vellum, line width=6pt, opacity=0.80, line cap=round]
+      (1.46,\sy) .. controls (2.10,\sy+0.02) .. (2.96,\ey);
+    \draw[ink!40!faded, line width=0.24pt, opacity=\o, line cap=round]
+      (1.46,\sy) .. controls (2.10,\sy+0.02) .. (2.96,\ey);
+  }
+
+  % —— the eye still behind the hand ——
+  \node at (0.02,1.32) {\pgfornament[width=0.85cm,color=faded,opacity=0.34]{95}};
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (0.10,1.54) {hand before eyes};
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (2.55,0.92) {half a beat};
+
+  % —— the keeping, found where put, folded in the dark ——
+  \path[fill=faded!9!vellum, opacity=0.68]
+    (-1.62,-0.70) -- (-0.86,-0.66) -- (-0.92,-0.96) -- (-1.68,-0.92) -- cycle;
+  \draw[ink!38!faded, line width=0.30pt, opacity=0.36, line cap=round]
+    (-1.62,-0.70) -- (-0.86,-0.66) -- (-0.92,-0.96) -- (-1.68,-0.92) -- cycle;
+  \draw[faded!28!ink, line width=0.16pt, opacity=0.24, line cap=round,
+        dash pattern=on 1pt off 2pt]
+    (-1.62,-0.70) -- (-1.26,-0.83) -- (-0.86,-0.66);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (-1.27,-1.16) {found where put};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.48)
+    {two bare spaces, no hand to join them};
+  \node at (0,-1.82) {\pgfornament[width=4.2cm,color=ornament,opacity=0.17,symmetry=c]{98}};
+\end{tikzpicture}
