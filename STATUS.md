@@ -2,7 +2,7 @@
 
 - Chapters complete: **137**
 - Words of story: **2,591,884**
-- Current chapter: 137 (step: publish, scene 7)
+- Current chapter: 138 (step: plan, scene 1)
 - Last chapter: What Went Up the Road (Days 462–464 · Seed 8–10, Y.H. 814)
 - Author calls so far: 1461 (tokens in 269,561,047, out 34,332,869)
 - Updated: 2026-11-29 06:15
