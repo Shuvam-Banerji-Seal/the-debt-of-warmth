@@ -2,7 +2,7 @@
 
 - Chapters complete: **145**
 - Words of story: **2,770,180**
-- Current chapter: 145 (step: publish, scene 7)
+- Current chapter: 146 (step: plan, scene 1)
 - Last chapter: The Cord and the Reed (Days 486–488 · Reed 2–4, Y.H. 814)
 - Author calls so far: 1545 (tokens in 284,561,095, out 36,384,138)
 - Updated: 2026-11-29 10:58
