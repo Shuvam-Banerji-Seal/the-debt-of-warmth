@@ -1,0 +1,65 @@
+\begin{tikzpicture}
+  % The chapter's heart: the twice-mended pot. A hairline runs down the belly;
+  % an older brass staple bridges it, a tighter wire binds it below. Repair is
+  % kept from restoration as a graft from a cure --- the crack shows, and the
+  % pot gives no figure. Ask it what it cost and it answers to the thumb that
+  % lifts it. To the right the river keeps its note under a winter skin, the
+  % last word, and sets no figure over any of it.
+
+  % —— the belly, turned up thumb-first with the crack showing ——
+  \path[fill=faded!10!vellum, opacity=0.52]
+    (-2.16,0.86) .. controls (-2.34,0.30) and (-2.02,-0.52) .. (-1.35,-0.62)
+    -- (0.15,-0.62) .. controls (0.84,-0.52) and (0.96,0.26) .. (0.98,0.86)
+    -- cycle;
+  \draw[ink!40!faded, line width=0.34pt, opacity=0.46, line cap=round]
+    (-2.16,0.86) .. controls (-2.34,0.30) and (-2.02,-0.52) .. (-1.35,-0.62)
+    -- (0.15,-0.62) .. controls (0.84,-0.52) and (0.96,0.26) .. (0.98,0.86);
+  \draw[ink!42!faded, line width=0.36pt, opacity=0.50]
+    (-0.59,0.86) ellipse (1.57 and 0.17);
+  \draw[ink!30!faded, line width=0.12pt, opacity=0.30]
+    (-0.59,0.86) ellipse (1.40 and 0.10);
+
+  % —— the hairline: one stroke down the belly, with a small branch ——
+  \draw[rubric!40!ink, line width=0.44pt, opacity=0.52, line cap=round]
+    (-0.72,0.70) .. controls (-0.66,0.42) and (-0.78,0.20) .. (-0.66,-0.02)
+    .. controls (-0.58,-0.24) and (-0.70,-0.38) .. (-0.62,-0.54);
+  \draw[rubric!34!ink, line width=0.22pt, opacity=0.34, line cap=round]
+    (-0.70,0.16) .. controls (-0.52,0.06) and (-0.44,-0.06) .. (-0.30,-0.14);
+  \node[anchor=east, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (-2.26,0.06) {a graft, not a cure};
+
+  % —— the older brass staple, riveted either side of the crack ——
+  \draw[gold!55!ornament, line width=0.90pt, opacity=0.56, line cap=round]
+    (-0.96,0.34) .. controls (-0.94,0.56) and (-0.46,0.56) .. (-0.44,0.32);
+  \fill[gold!55!ornament, opacity=0.52] (-0.96,0.32) circle (0.045);
+  \fill[gold!55!ornament, opacity=0.52] (-0.44,0.30) circle (0.045);
+
+  % —— the tighter wire, passed twice and drawn about the belly ——
+  \draw[gold!35!ink, line width=0.52pt, opacity=0.48, line cap=round]
+    (-2.06,-0.16) .. controls (-1.20,-0.02) and (0.10,-0.04) .. (0.90,-0.24);
+  \draw[gold!30!ink, line width=0.38pt, opacity=0.36, line cap=round]
+    (-2.02,-0.27) .. controls (-1.16,-0.13) and (0.14,-0.15) .. (0.88,-0.35);
+  \node[anchor=west, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (1.04,-0.30) {no figure off it};
+
+  % —— the thumb at the near rim, lifting; nobody sets a number ——
+  \path[fill=faded!16!ink, opacity=0.16]
+    (-1.62,1.02) ellipse (0.27 and 0.13);
+  \draw[faded!30!ink, line width=0.14pt, opacity=0.26, line cap=round]
+    (-1.88,1.00) .. controls (-1.62,1.18) and (-1.38,1.12) .. (-1.30,1.01);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (-1.58,1.26) {thumb-first};
+
+  % —— the river's note under its winter skin: the last word, no figure ——
+  \draw[ash!45!faded, line width=0.10pt, opacity=0.20, line cap=round]
+    (1.56,-0.14) .. controls (2.56,-0.02) and (3.56,-0.28) .. (4.52,-0.12);
+  \draw[night!38!faded, line width=0.16pt, opacity=0.26, line cap=round,
+        decorate, decoration={snake, amplitude=0.8pt, segment length=10pt}]
+    (1.30,-0.34) .. controls (2.40,-0.10) and (3.40,-0.52) .. (4.62,-0.30);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (3.02,0.30) {the last word, and no figure set};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.56)
+    {ask the pot what it cost};
+  \node at (0,-1.92) {\pgfornament[width=4.2cm,color=ornament,opacity=0.17,symmetry=c]{84}};
+\end{tikzpicture}
