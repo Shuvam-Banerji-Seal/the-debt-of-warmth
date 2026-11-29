@@ -1070,6 +1070,33 @@ The block under the moot-post at which the slate is read aloud on market-day and
 The post by the block where the slate is read, with a nail in it from which the printed notice hangs --- a square of paper gone soft at one corner, with a row of marks the wind turns over and back. Sella sets the basket down beside it in the late morning, in the post's finger's width of shade, the only shade at that end of the square, and the boy lies with his cheek to its cold iron. She did so again on Stone 30, Y.H. 812, at the last market of the year, with both crusts in the fold at his side.
 **Relations:** At the Cross, beside the reading block.
 
+### The watch
+**Kind:** court post and open counting place. **Region:** the Cross, Sill.
+The keeper's post beside the Cross, where the consent-slate is kept under the watch-post and Title the Fourth of the Ordinances of the Keeping is written out for the collector who comes down off the Clay Road with the tube in its wool and a name already on his own slate. The collector sets the tube on the counter while he goes for a cup, and the keeper reads what is written beneath the ordinance before it goes back into his hand: a consent in Ledgerhand with nobody in any of its sentences, the verbs put back underneath in the keeper's hand, the form of consent left blank at the last line in nine years, the word *no* scored away with the clip's edge, two corrections in borrowed hands, and a line at the foot nobody will own. The order of reaching here is hand to the top slate, eye to the person, mouth after both; the keeper says a clerk who explains his own hand has begun to write a sermon, and sermons get copied. A man who brings a number up out of a fist is told there will be a slate at the watch; the number goes from fist to mouth to shoulder and arrives nowhere, and the keeper writes down the sentence and not the number, because there was no number to write. The watch is not a house: on the Last Day the houses sweep their corners and burn what they find and call it dealt with, while the Ash here stays where it fell. The slate keeps the yes, the wrist keeps the no, and the watch keeps the place where the no was.
+**Relations:** Beside the Cross where the Clay Road meets the river road, near the reading block under the moot-post; the Court's table stands at the Slate Row fringe east of the square; the clay road goes east the eighteen leagues to Greybank; the steep street climbs north to High Kiln; the Ilm lies below the south bridge.
+
+*The close ground of the watch drawn on `atlas/the-watch`: the rough watch-post with its notice gone soft at one corner and the consent-slate put back under it; the plank counter with three leaves of foolscap sewn with wire, their Ash thumb, scorch, green score, pale slip, crust-mark, wool thread and tide-line, the form with its blanks and the two borrowed corrections; the tube in its wool and the pale ring where it stood; the clip with its place for a wrist and the mark at the palm; the small watch-fire, the keeper with his hand to the slate, the collector come down off the Clay Road, and a number from a fist arriving nowhere; the Cross, Slate Row, High Kiln, Greybank and the Ilm drawn faint at the edges. Direction is from the consent-slate under the watch-post. Surveyed and inked in Y.H. 814, the month of Reed.*
+
+### The watch-post
+**Kind:** timber post, notice-board. **Region:** the watch, the Cross, Sill.
+The rough upright at the watch, with a notice nailed to it gone soft at one corner. The consent-slate goes back under it at the going of the light, to be taken up when a figure is disputed, which on the Account-days of Ember it was not.
+**Relations:** At the watch beside the Cross; the consent-slate lies under it. Drawn close on `atlas/the-watch`.
+
+### The consent-slate
+**Kind:** slate, record. **Region:** the watch, the Cross, Sill.
+The slate kept under the watch-post, written out for the watch in the Thin Year and carried forward at the Opening of the Slates. It holds Title the Fourth in Ledgerhand with the keeper's verbs restored beneath, the table of consents with six draws, no refusals entered and no hours entered, the form of consent with its blanks standing, the consent-song said low while the collector's man holds the tube in its wool, and the scored place where a word was scraped away with the clip's edge. The keeper's last column has no standing at any Weighing.
+**Relations:** Under the watch-post at the watch, beside the Cross. Drawn close on `atlas/the-watch`.
+
+### The clerk's counter at the watch
+**Kind:** counter, table. **Region:** the watch, the Cross, Sill.
+The plank counter at which the keeper reads what is written under the ordinance before the tube goes back into the collector's hand. On it lie the three leaves of foolscap sewn with wire, the consent-slate, a cup for the collector when he goes for one, and the pale round ring where a cold iron tube was set down and taken up. A brown crust-mark at the second fold of the leaf was left by a man come up from the clay yard with a number in his fist and no figure to spend it on.
+**Relations:** At the watch, before the post; the clay road comes down to it from Greybank. Drawn close on `atlas/the-watch`.
+
+### The watch-fire
+**Kind:** small fire, hearth. **Region:** the watch, the Cross, Sill.
+The fire kept at the watch, too near on a wet evening in Ash: it scorched the corner of the first rule on the leaf without taking the sense out of it. The grey Ash at the head of the leaf came off the keeper's thumb as he turned the leaf toward it.
+**Relations:** Beside the watch-post and the counter at the watch. Drawn close on `atlas/the-watch`.
+
 ### The assessor's house
 **Kind:** house. **Region:** Slate Row, Sill.
 The narrow house of Sill's assessor, built in Y.H. 776.
