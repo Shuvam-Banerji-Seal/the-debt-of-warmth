@@ -14,7 +14,7 @@ The chalk at the head is off the moot-post and will not wash out. The slip in ev
 *Written small, from watching, not from any order the Court has printed.*
 
 - Come before the sun is on the rim. A man who comes at noon sees his own shadow in the hole and calls it the pit's answer.
-- Tap a green pot with the knuckle before it goes to the fire. It answers full when the wall is sound and flat when the fault has gone all the way through. There is no word in that for a clerk to carry.
+- Tap a green pot with the knuckle before it goes to the fire. It answers full when the wall is sound and flat when the fault has gone all the way through. No word in that for a clerk to carry.
 - Do not tap the pit. A pit answers with its depth and tells you nothing.
 - Lay a thread of cupworm silk across a cracked sherd and leave it. It seals a hairline in green ware; it will not seal a palm, and I have left the trying standing.
 - Set the first sherd of each firing on the rim with its broken edge outward. Do not turn it up to see the bottom; a sherd turned up is a sherd being read.
@@ -31,13 +31,13 @@ She stood at the rim with her palm flat on the bank and the bucket-rope in the o
 
 “It gives,” she said. “It has given since before there were four kilns and before there was one, and it has never asked who dug it. The clay comes up and goes into pots and the pots go into the fire and the fire goes out, and the pit is the same hole in the morning. I have put a bucket down here one-and-thirty firings and never found the bottom, and never wanted to.”
 
-A priest come up from Greybank in the first year of the thin clay called the pit a little sister of the Nine Wells and a mercy of the Hearth drawn up through the west country. I have set that down because I heard it with my own ears and because it is comfortable. The pit has given no sign that it heard him.
+A priest come up from Greybank called the pit a little sister of the Nine Wells and a mercy of the Hearth. I have set that down because I heard it. The pit has given no sign that it heard him.
 
 > *Margin, in my hand:* She said *never asked who dug it* twice, once to the pit and once to the man over the ford. A thing said to a hole and a thing said to a person are not the same.
 
 ## Of the note
 
-She took the first green pot of the fourth kiln and tapped it, and it gave a small sound that went through and out the other side.
+She tapped the first green pot of the fourth kiln; it gave a small sound that went through and out the other side.
 
 “A pot tells you before it is fired,” she said. “This one will hold. That is all the preaching I have, and I have had one-and-thirty firings to find another sentence and could not.”
 
@@ -53,13 +53,13 @@ A woman beside me said a flat sherd ought to be thrown on the heap. Oda turned h
 
 “A slate can tell you what a road cost and cannot tell you where it hurt. I have never seen a figure with a stone in it. They write *unassessed* and go home, and the road lies where it lay. A man with a thumb lying the wrong way comes six leagues to have it set and does not ask whose road it was; he knows the answer would cost him a telling.”
 
-She said this to the rim and not to us.
+She said it to the rim, not to us.
 
 ## Of the silk and the returned
 
 “A thread of cupworm silk will seal a hairline in green ware,” she said, and laid one across the cracked sherd. “It holds the crack where it is. It does not mend the pot. It kept my brother's thumb three years and the boy who announced it beforehand lost his, which is a thing the crack heard coming.”
 
-“They tell us the dead come back warm,” she said. “A girl came up from the bank last lean week and could not say whose house she had been in, only that it had a low door and a shelf at the right. There are twenty such in Sill. We gave her barley-water and did not ask her to count the doors. If there is a mercy in this world it is in giving the cup before the asking, and it costs the giver a quart, which is a price no slate has ever entered.”
+“They tell us the dead come back warm,” she said. “A man came up from the ford last lean week and could not say whose house he had been in, only that it had a low door and a shelf at the right. There are twenty such in Sill. We gave him barley-water and did not ask him to count the doors. If there is a mercy in this world it is in giving the cup before the asking, and it costs the giver a quart, which is a price no slate has ever entered.”
 
 ## Of the figure
 
@@ -71,7 +71,7 @@ A man at the rim asked what the shrine kept, since the factor's man would want a
 
 # The testing-song
 
-*Sung low, standing, with a green pot held between the two hands and the knuckle at its rim. There is a gap in the third verse the length of a bucket going down and coming up, and no singer has put a word in it.*
+*Sung low, standing, with a green pot held between the two hands and the knuckle at its rim. There is a gap where a verse should stand, the length of a bucket going down and coming up, and no singer has put a word in it.*
 
 > Four for the kilns and one for the pit,
 > one for the hand that the saggar split;
@@ -88,7 +88,7 @@ A man at the rim asked what the shrine kept, since the factor's man would want a
 > Say what it holds and not what it is owed;
 > a figure travels and a hole stands still.
 
-A girl from the glaze carry asked what the space was for. Nobody answered her. The clerk put a round nought against it later, which I have left where he set it.
+A girl from the glaze carry asked what the space was for. Nobody answered. The clerk put a round nought against it later, which I have left where he set it.
 
 # The sherds, as the rim keeps them
 
@@ -107,7 +107,7 @@ There were sherds before these and Oda could set a firing to most of them; I hav
 
 # What the clerk did
 
-He came out from Greybank on the morning after with ink in two fingers of a soft cuff, borrowed the leaf while I was at the road-count, and gave it back with the verbs taken out.
+He came out from Greybank on the morning after, borrowed the leaf while I was at the road-count, and gave it back with the verbs taken out.
 
 - At *the pit gives and has never asked who dug it* he wrote *the deposit is a lawful source of supply; no charge arises* above and underlined it twice. He did not ask to see the bucket.
 - At *it costs a back and a cough and a tend and a half* he wrote *labour input not entered; deduction current, one part in twelve*, and set the printed figure against a man's lung as though they belonged in one column.
@@ -130,6 +130,6 @@ Struck through once and written again underneath, very small, in a hand that is 
 >
 > Ask the bucket what it found at the bottom.
 
-I asked Oda, the girl from the glaze carry, the man who came over the ford, and the clerk, and had four answerings and no hand. I have left the line struck through and standing, the only honest way to keep a sentence you cannot sign.
+I asked Oda, the girl from the glaze carry, the man over the ford, and the clerk, and had four answerings and no hand. I have left the line struck through and standing, the only honest way to keep a sentence you cannot sign.
 
-The leaf goes back into the sacking under the flat stone at the rim, with the silk thread shut in its fold. Next Ember the four kilns will fire and the first green pots will be tapped, and the road will go on not being mended, and the clerk will come and take the verbs out. I shall put them back as I did this time, and leave the nought in its place and the gap the length of a bucket going down.
+The leaf goes back into the sacking under the flat stone at the rim, with the silk thread shut in its fold. Next Ember the four kilns will fire and the first green pots will be tapped, and the road will go on not being mended, and the clerk will come and take the verbs out. I shall put them back, and leave the nought in its place and the gap the length of a bucket going down.
