@@ -1,0 +1,97 @@
+\begin{tikzpicture}
+  % The chapter's heart: the figure goes up twice and comes back once. A
+  % narrow slate sends a number over the carried basket --- once for the moot,
+  % once for the late households --- and never looks into it, never enters the
+  % space between. Eight readings of the year stand behind one unsigned figure;
+  % eight are eight and not an account, the figure read still not the figure
+  % paid. Nothing crosses under the wicker as sign, lesson, mending, cause,
+  % payment or payer. The basket stays as the basket was.
+
+  % —— the shade the carried basket keeps on the ground ——
+  \fill[faded!10!ink, opacity=0.07] (0.60,-1.02) ellipse (1.30 and 0.10);
+
+  % —— the eight readings of the year, standing, unsummed ——
+  \draw[faded!30!ink, line width=0.16pt, opacity=0.22, line cap=round]
+    (-4.92,-0.52) -- (-2.36,-0.52);
+  \foreach \x in {-4.72,-4.38,-4.04,-3.70,-3.36,-3.02,-2.68,-2.34}{
+    \draw[ink!48!faded, line width=0.40pt, opacity=0.34, line cap=round]
+      (\x,-0.50) -- (\x+0.02,0.16);
+    \fill[ink!48!faded, opacity=0.30] (\x+0.01,0.20) circle (0.032);
+  }
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (-3.55,-0.62) {eight stand, eight};
+
+  % —— the narrow slate held inward: a figure, and the space left unsigned ——
+  \path[fill=night!30!faded, opacity=0.34]
+    (-2.22,-0.16) -- (-1.52,-0.10) -- (-1.56,0.62) -- (-2.26,0.56) -- cycle;
+  \draw[ink!42!faded, line width=0.34pt, opacity=0.38, line cap=round]
+    (-2.22,-0.16) -- (-1.52,-0.10) -- (-1.56,0.62) -- (-2.26,0.56) -- cycle;
+  \foreach \y in {0.36,0.22,0.08}{
+    \pgfmathsetmacro{\sx}{-1.94-0.06*(\y-0.08)}
+    \pgfmathsetmacro{\sy}{\y+0.01}
+    \draw[rubric!48!ink, line width=0.22pt, opacity=0.34, line cap=round]
+      (-2.12,\y) -- (\sx,\sy);
+  }
+  \draw[faded!30!ink, line width=0.14pt, opacity=0.26, line cap=round,
+        dash pattern=on 1pt off 2pt]
+    (-2.14,-0.02) -- (-1.66,0.00);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (-1.90,0.84) {one figure, unsigned};
+
+  % —— the wicker basket, carried, its mouth open and unentered ——
+  \path[fill=faded!9!vellum, opacity=0.86]
+    (-0.34,0.00) -- (1.56,0.00) -- (1.26,-0.98) -- (-0.04,-0.98) -- cycle;
+  \draw[ink!40!faded, line width=0.42pt, opacity=0.42, line cap=round]
+    (-0.34,0.00) -- (1.56,0.00) -- (1.26,-0.98) -- (-0.04,-0.98) -- cycle;
+  % the dark kept inside the mouth
+  \path[fill=night!46!faded, opacity=0.48]
+    (0.61,0.00) ellipse (0.95 and 0.20);
+  \draw[ink!40!faded, line width=0.34pt, opacity=0.40, line cap=round]
+    (0.61,0.00) ellipse (0.95 and 0.20);
+  % staves and wefts of the weave
+  \foreach \x in {0.10,0.36,0.62,0.88,1.14,1.40}{
+    \draw[faded!30!ink, line width=0.16pt, opacity=0.26, line cap=round]
+      (\x,0.00) .. controls (\x+0.04,-0.50) .. (\x+0.10,-0.96);
+  }
+  \foreach \y/\o in {-0.16/0.26,-0.36/0.24,-0.56/0.22,-0.76/0.20}{
+    \pgfmathsetmacro{\lx}{-0.28+0.06*(-\y)}
+    \pgfmathsetmacro{\rx}{1.50-0.06*(-\y)}
+    \pgfmathsetmacro{\cy}{\y-0.03}
+    \draw[faded!30!ink, line width=0.15pt, opacity=\o, line cap=round,
+          decorate, decoration={random steps, segment length=9pt, amplitude=0.35pt}]
+      (\lx,\y) .. controls (0.60,\cy) .. (\rx,\y);
+  }
+  \draw[ink!38!faded, line width=0.30pt, opacity=0.34, line cap=round]
+    (0.61,0.18) .. controls (0.61,0.70) .. (0.61,0.18);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (0.61,-1.18) {the carried basket};
+
+  % —— the figure sent over, twice ——
+  \draw[gold!44!ink, line width=0.22pt, opacity=0.36, line cap=round]
+    (-3.02,0.96) .. controls (-1.00,1.38) and (2.10,1.32) .. (3.26,0.86);
+  \draw[gold!40!ink, line width=0.18pt, opacity=0.26, line cap=round]
+    (-3.00,0.76) .. controls (-0.90,1.14) and (2.00,1.10) .. (3.10,0.66);
+  \foreach \x/\y in {-2.10/1.14,-0.70/1.28,0.80/1.28,2.20/1.09}{
+    \fill[gold!44!ornament, opacity=0.44] (\x,\y) ellipse (0.048 and 0.022);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (0.20,1.52) {sent over the basket, twice};
+
+  % —— and coming back once, on its own channel ——
+  \draw[gold!34!ink, line width=0.16pt, opacity=0.20, line cap=round,
+        dash pattern=on 1.2pt off 2.6pt]
+    (2.92,0.60) .. controls (0.60,0.42) .. (-2.62,0.66);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (2.90,0.34) {once back};
+
+  % —— the space between, which nobody has entered ——
+  \draw[faded!28!ink, line width=0.14pt, opacity=0.20, line cap=round,
+        dash pattern=on 1pt off 2.4pt]
+    (0.61,0.30) .. controls (2.00,0.34) .. (3.02,0.46);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.36]
+    at (2.20,0.10) {nobody has entered the space between};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.52)
+    {over the basket, twice};
+  \node at (0,-1.80) {\pgfornament[width=4.1cm,color=ornament,opacity=0.17,symmetry=c]{96}};
+\end{tikzpicture}
