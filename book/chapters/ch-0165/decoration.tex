@@ -1,0 +1,96 @@
+\begin{tikzpicture}
+  % The chapter's heart: the turning hand that does not lighten across the
+  % dressed-grain row. The same weight goes down to the last piece, where the
+  % hand stays one breath longer, pressing the wool against a draft off the
+  % north bridge. The boy files it as one held change on a place of its own
+  % beside the older six, not among them --- a finger between, no figure
+  % entered, no payer named. The day goes out as it came on, by degrees too
+  % small for a hand to mark.
+
+  % —— the older six held changes, each kept on its own place ——
+  \foreach \dx in {-2.10,-1.74,-1.38,-1.02,-0.66,-0.30}{
+    \path[fill=faded!30!ink, opacity=0.26] (\dx,1.06) circle (0.045);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (-1.20,1.30) {six held changes, each in its place};
+
+  % —— a finger between, and the one new change kept beside, not among ——
+  \draw[gold!50!ornament, line width=2.0pt, opacity=0.46, line cap=round]
+    (0.12,0.94) -- (0.12,1.18);
+  \path[fill=rubric!50!ink, opacity=0.50] (0.52,1.06) circle (0.058);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.44]
+    at (0.78,1.30) {one beside, not among};
+
+  % —— the rack-board beneath the dressed grain ——
+  \draw[faded!26!ink, line width=0.30pt, opacity=0.32, line cap=round]
+    (-3.60,-0.98) -- (3.20,-0.98);
+  \draw[faded!22!ink, line width=0.12pt, opacity=0.22, line cap=round]
+    (-3.60,-1.04) -- (3.20,-1.04);
+
+  % —— the wool covering, draped low over the grain ——
+  \path[fill=faded!8!vellum, opacity=0.66]
+    (-3.30,-0.52)
+    .. controls (-2.30,-0.40) and (-1.00,-0.46) .. (0.40,-0.50)
+    .. controls (1.30,-0.53) and (1.95,-0.50) .. (2.42,-0.60)
+    -- (2.34,-0.86)
+    .. controls (1.40,-0.82) and (-0.20,-0.86) .. (-3.30,-0.84) -- cycle;
+  \draw[ink!32!faded, line width=0.38pt, opacity=0.52, line cap=round]
+    (-3.30,-0.52)
+    .. controls (-2.30,-0.40) and (-1.00,-0.46) .. (0.40,-0.50)
+    .. controls (1.30,-0.53) and (1.95,-0.50) .. (2.42,-0.60);
+  \foreach \fx in {-2.40,-1.20,0.00,1.20}{
+    \draw[faded!26!ink, line width=0.12pt, opacity=0.24, line cap=round]
+      (\fx,-0.50) .. controls (\fx+0.05,-0.62) and (\fx-0.05,-0.72) .. (\fx,-0.84);
+  }
+
+  % —— kernels showing at the lifted last corner of the wool ——
+  \foreach \kx/\ky in {2.50/-0.62,2.66/-0.66,2.58/-0.78,2.74/-0.74}{
+    \path[fill=ornament!40!faded, opacity=0.34] (\kx,\ky) ellipse (0.07 and 0.035);
+  }
+
+  % —— the turning hand, palm down, fingers at the wool ——
+  \path[fill=faded!12!vellum, opacity=0.74]
+    (-1.35,0.42)
+    .. controls (-0.95,0.55) and (-0.35,0.55) .. (0.20,0.46)
+    .. controls (0.62,0.40) and (1.00,0.28) .. (1.34,0.10)
+    .. controls (1.52,0.01) and (1.58,-0.12) .. (1.46,-0.20)
+    .. controls (1.30,-0.30) and (1.06,-0.36) .. (0.82,-0.40)
+    .. controls (0.46,-0.46) and (0.04,-0.50) .. (-0.46,-0.52)
+    .. controls (-0.92,-0.52) and (-1.30,-0.30) .. (-1.35,0.42) -- cycle;
+  \draw[ink!34!faded, line width=0.38pt, opacity=0.52, line cap=round]
+    (-1.35,0.42)
+    .. controls (-0.95,0.55) and (-0.35,0.55) .. (0.20,0.46)
+    .. controls (0.62,0.40) and (1.00,0.28) .. (1.34,0.10)
+    .. controls (1.52,0.01) and (1.58,-0.12) .. (1.46,-0.20);
+  \foreach \fy in {0.06,0.14,0.22,0.30}{
+    \draw[faded!28!ink, line width=0.12pt, opacity=0.30, line cap=round]
+      (0.30,\fy) .. controls (0.75,\fy-0.02) and (1.10,\fy-0.06) .. (1.40,\fy-0.10);
+  }
+
+  % —— the even pressure trace: the same weight, never lightening ——
+  \draw[faded!26!ink, line width=0.18pt, opacity=0.32, line cap=round,
+        dash pattern=on 2pt off 2.4pt]
+    (-2.90,-0.50) .. controls (-1.00,-0.51) and (1.00,-0.51) .. (2.20,-0.54);
+
+  % —— at the last piece, one breath longer, pressing down ——
+  \draw[rubric!40!ink, line width=0.42pt, opacity=0.54, line cap=round]
+    (2.16,-0.54) .. controls (2.32,-0.66) and (2.46,-0.66) .. (2.58,-0.56);
+  \path[fill=rubric!45!faded, opacity=0.46] (2.37,-0.73) circle (0.055);
+  \node[anchor=west, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.44]
+    at (2.66,-0.60) {one breath held};
+
+  % —— a draft off the north bridge lifting the wool's far corner ——
+  \draw[faded!24!ink, line width=0.18pt, opacity=0.28, line cap=round]
+    (2.42,-0.60) .. controls (2.70,-0.46) and (2.58,-0.18) .. (2.86,-0.02)
+    .. controls (3.04,0.10) and (2.92,0.30) .. (3.10,0.40);
+  \node[anchor=west, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (3.14,0.48) {a draft off the north bridge};
+
+  % —— no lightening across the row, nothing entered ——
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (-2.55,-1.14) {the same weight to the last};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.52)
+    {a day that is only a day};
+  \node at (0,-1.86) {\pgfornament[width=4.0cm,color=ornament,opacity=0.16,symmetry=c]{73}};
+\end{tikzpicture}
