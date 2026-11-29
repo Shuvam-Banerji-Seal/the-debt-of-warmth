@@ -1,0 +1,97 @@
+\begin{tikzpicture}
+  % The chapter's heart: a slate going up the road and a coal going under a
+  % pot, and the two want two hands that do not stand together. Fifteen are
+  % fifteen and eleven are eleven; no hand stands under either count to join
+  % them, and no signature closes the space between. The widow's mark is
+  % touched for one breath before a kiln and hangs back on its cord; the fire
+  % takes four low pulls with the silence where the fifth should have stood.
+
+  % —— the road going up: a slate travels it, writing inward, unopened ——
+  \draw[faded!30!ink, line width=0.14pt, opacity=0.30, line cap=round]
+    (-4.72,-1.12) .. controls (-3.70,-0.52) and (-2.70,0.18) .. (-1.98,1.02);
+  \draw[faded!22!ink, line width=0.12pt, opacity=0.22, line cap=round]
+    (-4.50,-1.26) .. controls (-3.50,-0.66) and (-2.52,0.06) .. (-1.80,0.90);
+  \foreach \t in {0,1,2,3,4,5,6,7}{
+    \pgfmathsetmacro{\px}{-4.42 + \t*0.35}
+    \pgfmathsetmacro{\py}{-1.06 + \t*0.29}
+    \draw[faded!26!ink, line width=0.16pt, opacity=0.28, line cap=round,
+          dash pattern=on 1.6pt off 2.4pt]
+      (\px,\py) -- (\px+0.18,\py+0.15);
+  }
+  \path[fill=faded!12!vellum, opacity=0.74]
+    (-3.62,-0.30) -- (-3.38,0.06) -- (-2.88,-0.14) -- (-3.12,-0.50) -- cycle;
+  \draw[ink!38!faded, line width=0.44pt, opacity=0.56, line cap=round]
+    (-3.62,-0.30) -- (-3.38,0.06) -- (-2.88,-0.14) -- (-3.12,-0.50) -- cycle;
+  \draw[faded!28!ink, line width=0.12pt, opacity=0.30, line cap=round]
+    (-3.44,-0.24) -- (-3.16,-0.39);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (-2.58,0.96) {a slate up the road, writing inward};
+
+  % —— two open hands turned away from each other: a gap no hand crosses ——
+  \draw[ink!34!faded, line width=0.42pt, opacity=0.52, line cap=round]
+    (-0.82,0.66) .. controls (-1.20,0.34) and (-1.20,-0.34) .. (-0.82,-0.66);
+  \draw[ink!34!faded, line width=0.42pt, opacity=0.52, line cap=round]
+    (0.82,0.66) .. controls (1.20,0.34) and (1.20,-0.34) .. (0.82,-0.66);
+  \draw[faded!28!ink, line width=0.14pt, opacity=0.28, line cap=round,
+        dash pattern=on 1pt off 2.6pt]
+    (-0.56,0.00) -- (-0.26,0.00);
+  \draw[faded!28!ink, line width=0.14pt, opacity=0.28, line cap=round,
+        dash pattern=on 1pt off 2.6pt]
+    (0.26,0.00) -- (0.56,0.00);
+  \node[anchor=north, font=\FellFont\itshape\small, text=faded]
+    at (0,-0.78) {two hands that do not stand together};
+
+  % —— the coal going under the broken pot: the opening, maintenance ——
+  \path[fill=faded!10!vellum, opacity=0.62]
+    (2.24,0.52) arc (180:0:0.74 and 0.34)
+    -- (3.72,0.52) -- (3.60,0.40) -- (2.36,0.40) -- cycle;
+  \draw[ink!36!faded, line width=0.44pt, opacity=0.54, line cap=round]
+    (2.24,0.52) arc (180:0:0.74 and 0.34);
+  \draw[ink!32!faded, line width=0.34pt, opacity=0.46, line cap=round]
+    (3.72,0.52) -- (3.60,0.42) -- (3.68,0.34) -- (3.54,0.26);
+  \draw[ink!28!faded, line width=0.24pt, opacity=0.36, line cap=round]
+    (2.36,0.44) .. controls (2.96,0.48) and (3.48,0.46) .. (3.62,0.42);
+
+  \path[fill=rubric!48!gold, opacity=0.46] (2.98,-0.06) circle (0.20);
+  \path[fill=rubric!60!ink, opacity=0.56] (2.98,-0.06) circle (0.11);
+  \draw[rubric!40!faded, line width=0.12pt, opacity=0.30, line cap=round]
+    (2.98,-0.06) circle (0.30);
+  \foreach \hx in {2.62,2.98,3.34}{
+    \draw[faded!28!ink, line width=0.14pt, opacity=0.28, line cap=round]
+      (\hx,0.16) .. controls (\hx-0.08,0.26) and (\hx+0.08,0.34) .. (\hx,0.44);
+  }
+  \node[anchor=west, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (3.78,-0.02) {a coal under the pot};
+
+  % —— four low pulls, and the fifth kept silent, unnamed ——
+  \foreach \fx in {2.52,2.84,3.16,3.48}{
+    \draw[faded!34!ink, line width=0.30pt, opacity=0.40, line cap=round]
+      (\fx,-0.42) arc (200:340:0.10 and 0.09);
+  }
+  \draw[faded!24!ink, line width=0.14pt, opacity=0.24, line cap=round,
+        dash pattern=on 1pt off 2.2pt]
+    (3.80,-0.42) arc (200:340:0.10 and 0.09);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (3.20,-0.64) {four pulls; the fifth unpaid};
+
+  % —— the widow's mark on its cord, touched one breath, hung back ——
+  \draw[faded!28!ink, line width=0.12pt, opacity=0.30, line cap=round]
+    (1.98,1.74) -- (1.98,1.34);
+  \path[fill=vellum, opacity=0.82] (1.98,1.18) circle (0.14);
+  \draw[ink!42!faded, line width=0.36pt, opacity=0.54]
+    (1.98,1.18) circle (0.14);
+  \draw[ink!34!faded, line width=0.20pt, opacity=0.44, line cap=round]
+    (1.93,1.13) -- (2.03,1.23);
+  \path[fill=faded!26!vellum, opacity=0.44]
+    (1.70,1.24) .. controls (1.78,1.20) and (1.82,1.14) .. (1.84,1.08)
+    .. controls (1.78,1.10) and (1.72,1.16) .. (1.70,1.24) -- cycle;
+  \node[anchor=east, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (1.62,1.34) {one breath; back on its cord};
+
+  % —— the space between the counts, unfigured and unsigned to the last ——
+  \draw[faded!24!ink, line width=0.12pt, opacity=0.24, line cap=round]
+    (-4.40,-1.44) .. controls (-2.40,-1.52) and (2.40,-1.52) .. (4.40,-1.44);
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.66)
+    {nothing joined, and no signature on the space};
+  \node at (0,-2.00) {\pgfornament[width=4.2cm,color=ornament,opacity=0.17,symmetry=c]{84}};
+\end{tikzpicture}
