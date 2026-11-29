@@ -7,7 +7,7 @@ relates_to: [the Return, Sill, the Fishstairs, the Singing Sill, the Ilm, the Br
 
 I keep the water-mark at the Fishstairs. There is a notch in the third step which I cut, one higher that my mother cut, and a third above that which nobody now living cut and which the water has not reached in my time. I mark where the river came to in Silt, keep the eel tally at dawn, and do not set the clocks. The clocks of Sill are set by the stone under the water, and nobody has explained why.
 
-I set this down because the women who come down at the going-out of the ice want a sentence they can say with their hands full of wet eel. The Court has an order for the draw, four sayings for a room, and a verse for the pot broken at a death-house door. It has nothing for a stone that sings under four feet of water and a river that takes a row of houses without choosing. I have said this for eleven goings-out and never made it longer.
+I set this down because the women who come down at the going-out of the ice want a sentence they can say with their hands full of wet eel. The Court has an order for the draw, four sayings for a room, and a verse for the pot broken at a death-house door. It has nothing for a stone that sings under four feet of water and a river that takes a row of houses without choosing. I have said this for eleven goings-out and never lengthened it.
 
 The clerk from Slate Row borrowed the leaf on an Account-day, with ink in two fingers and his cuff gone soft from washing, and set his words above mine where he thought mine wanted correcting. I have left him where he put himself. A leaf with two hands on it can be read by a woman who never stood on these stairs.
 
@@ -25,7 +25,7 @@ The silt is in every crease and will not come out, which is how the stairs sign 
 
 # The litany
 
-*I read from the tally. The stairs answer. The answer is the same at every station, which is why it is a litany and not an argument with a river.*
+*I read from the tally. The stairs answer. The answer is the same at every station.*
 
 ## I. Of the ledge
 
@@ -43,7 +43,7 @@ The silt is in every crease and will not come out, which is how the stairs sign 
 > The ice goes out in Ilmen and the stone gives its note,
 > low under the water, heard from the stairs.
 > The year begins with a sound nobody asked for,
-> and four thousand clocks are set by it.
+> and all the clocks of Sill are set by it.
 > Do not call the note a voice. A voice wants an answer
 > and the river has never owed one.
 
@@ -78,8 +78,7 @@ The silt is in every crease and will not come out, which is how the stairs sign 
 > One in twelve is printed on the notice at the Cross
 > and read twice, once for the moot and once for those late up the road.
 > The figure the household pays is not the printed one;
-> the two stand side by side like a full pot and a flat one,
-> and nobody at these stairs has made them agree.
+> the two stand side by side like a full pot and a flat one.
 > Write it small. A small figure travels in a cuff.
 
 *Here the reader touches the tally, which is the officer's figure. The other figure is not said aloud, nor said quietly. It is left in the silt.*
@@ -124,7 +123,7 @@ The silt is in every crease and will not come out, which is how the stairs sign 
 
 # The verse at the going out
 
-*Said low while the ice moves under the sill, to the stone and not to the river. The last line is said twice, the second time into the water.*
+*Said low while the ice moves under the sill, to the stone and not to the river. The last line is said twice, the second into the water.*
 
 > Go where the water goes. The stone will tell the hour.
 > The ice goes out and the eels come up;
@@ -137,27 +136,26 @@ The silt is in every crease and will not come out, which is how the stairs sign 
 A clerk of the assessor's house came down from Slate Row on an Account-day, with ink in two fingers and his cuff soft from washing. He writes in the narrow upright hand and took the person out as another man might take a bone out of a fish. I have put my words back underneath and left his standing over them.
 
 - At *the river took first and entered nothing* he wrote *act of weather; no deduction arising*. True in his book. In ours the weather has a row of houses to answer for and no slate to enter them on.
-- At *a liking for a stair they never stood on* he wrote *thin return; no documentary standing*. He has entered the liking and left the stair out, which is the whole art of that hand.
+- At *a liking for a stair they never stood on* he wrote *thin return; no documentary standing*. He has entered the liking and left the stair out, which is the art of that hand.
 - At *the stone keeps the hour* he struck the line and wrote *the Singing Sill is a natural feature; no observance appointed*. Under it, in mine: *A natural feature does not set the clocks of four thousand people, and I have never been paid to wind one.* He had to read the line before he could strike it.
-- In the space where a name would stand he put a round nought and wrote *vacancy* beside it. A nought is a figure. The place was the length of a wet boot.
 
 # What the eel-man put in the margin
 
 The letters are thick and lean, made with a charcoal stick in a hand that has gutted eels since before the clock had a face. He sat at the board with the hook still in his mouth and would not take it out to write. I have copied him as he set it down.
 
-> At *the town set its clock by the stone*: I have set that clock since I was fourteen. I have heard the note under the water every spring and never told a soul what I thought it said. I have no word for it in Grathic, and no column in the Court room to put it in.
+> At *the town set its clock by the stone*: I have set that clock since I was fourteen. I have heard the note under the water every spring and never told a soul what I thought it said. There is no word for it in Grathic and no column in the Court room.
 
 > At *Count the stair the water reached*: It came to the fourth stair in Silt of 812 and to the third in 813. I cut both marks with charcoal and the rain took them. I know the height of each, which is more than the slate knows, and I have never been asked.
 
 > At *the hand that held the eel-knife*: My boy went out in the flood of 812 and came back two doors up in 813. He turns his head toward the sound of water before he has seen the pail. I have not told his mother which of hers went into him. She asks the pot and the pot does not answer.
 
-> At the answer: I say the last line for the ones that went out with the ice, and say it low, because there is a man from Slate Row at the top of the stairs and a hook in my mouth, and between the two a man has little room to be heard.
+> At the answer: I say the last line for the ones that went out with the ice, and say it low, because there is a man from Slate Row at the top of the stairs and a hook in my mouth. Between the two a man has little room.
 
-I asked him to sign a name and he put the hook back between his teeth. There is always somebody at a gutting board with a thing they have carried a long way.
+I asked him to sign a name and he put the hook back between his teeth. There is always somebody at a gutting board with a thing carried a long way.
 
 # At the head and in the gutter
 
-The silt goes into the grain and never comes out, which is how the Fishstairs sign a leaf read standing on them. The bone at the head is mine and is charred from the lamp I held too near while I wrote the first station; a charred bone keeps better than ink and says less. The scale came off a fish already in the basket, so it cost nobody a supper. The frost along one edge is from the Rim Road in Stone, when the leaf lay against a coat and the words went thin; I have not gone over them, because a word written thin is a word said quietly, and most of ours are. The tallow thumb is mine. The ale stood from the first station to the eighth and went dark in the time it takes ice to move under a stone. The brine in the gutter has dried white, which is salt and not Ash. The grey along the outer fold came off the cuff of a woman who had been in a Low Kiln house on the morning after the Last Day and came down with her sleeve still carrying it. I have not swept it. A thing carried down to the water and set on a leaf has changed rooms, and carrying it further is not dealing with it.
+The silt goes into the grain and never comes out, which is how the Fishstairs sign a leaf read standing on them. The bone at the head is mine and is charred from the lamp I held too near while I wrote the first station; a charred bone keeps better than ink and says less. The scale came off a fish already in the basket. The frost along one edge is from the Rim Road in Stone, when the leaf lay against a coat and the words went thin; I have not gone over them, because a word written thin is a word said quietly, and most of ours are. The tallow thumb is mine. The ale stood from the first station to the eighth and went dark in the time it takes ice to move under a stone. The brine in the gutter has dried white, which is salt and not Ash. The grey along the outer fold came off the cuff of a woman who had been in a Low Kiln house on the morning after the Last Day and came down with her sleeve still carrying it. I have not swept it. A thing carried down to the water and set on a leaf has changed rooms.
 
 # At the foot
 
@@ -171,4 +169,4 @@ Struck again below that, and not written larger:
 
 > We set the clocks by a thing that does not explain itself.
 
-I asked the clerk from Slate Row, the eel-man at the board, and a woman who stood through the eighth station with a pail in her hand, and had three answers and no hand. I have left the struck lines where they were struck. The leaf goes back into the tin in the niche above the water-line, and next Silt the ice will go out and the stone will give its note and I shall say the eight stations to it with my hands full of eel, and the clerk will put a nought where the boot stood, and the eel-man will say the answer wrong through the hook and we shall not correct him. The mark on the third step is mine. The one on the fourth is my mother's. The one above that nobody now living cut, and the water has not come to it in my time, and I have kept the leaf against the day it does.
+I asked the clerk from Slate Row, the eel-man at the board, and a woman who stood through the eighth station with a pail in her hand, and had three answers and no hand. I have left the struck lines where they were struck. The leaf goes back into the tin in the niche above the water-line, and next Silt I shall say the eight stations to the stone with my hands full of eel, and the clerk will put a nought where the boot stood, and the eel-man will say the answer wrong through the hook and we shall not correct him. The mark on the third step is mine. The one on the fourth is my mother's. The one above that nobody now living cut, and the water has not come to it in my time, and I have kept the leaf against the day it does.
