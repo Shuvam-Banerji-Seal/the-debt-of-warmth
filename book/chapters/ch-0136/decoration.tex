@@ -1,0 +1,115 @@
+\begin{tikzpicture}
+  % The chapter's heart: the eighth opening. The kiln mouth with its clay
+  % lid lifted under the back of a hand; the widow's mark pressed for one
+  % breath and let go; the carried coal tipped under a broken pot. The fire
+  % takes in fours and the fifth place stands empty, its payer without a
+  % name. Eight openings in eight months are eight and not a rule, and no
+  % ninth is made due. Nothing above the mouth is joined to it.
+
+  % —— the shade the kiln keeps on the floor ——
+  \fill[faded!10!ink, opacity=0.08] (0.00,-1.00) ellipse (4.35 and 0.08);
+
+  % —— the broad masonry face of the kiln, its seams unfigured ——
+  \path[fill=faded!9!vellum, opacity=0.70]
+    (-4.55,-0.86) -- (4.55,-0.86) -- (4.55,1.26) -- (-4.55,1.26) -- cycle;
+  \draw[ink!40!faded, line width=0.40pt, opacity=0.40, line cap=round]
+    (-4.55,-0.86) -- (4.55,-0.86) -- (4.55,1.26) -- (-4.55,1.26) -- cycle;
+  \foreach \x/\yy in {-3.90/1.24,-2.94/1.24,-2.05/1.24,2.14/1.24,3.05/1.24,3.94/1.24}{
+    \draw[faded!28!ink, line width=0.16pt, opacity=0.22, line cap=round,
+          decorate, decoration={random steps, segment length=12pt, amplitude=0.5pt}]
+      (\x,\yy) .. controls (\x+0.03,0.92) .. (\x-0.04,0.52);
+  }
+  \draw[faded!26!ink, line width=0.18pt, opacity=0.20, line cap=round,
+        decorate, decoration={random steps, segment length=16pt, amplitude=0.5pt}]
+    (-4.50,0.50) .. controls (-2.00,0.46) and (2.00,0.44) .. (4.50,0.48);
+
+  % —— the eight carved openings along the crown, each on its own place ——
+  \foreach \fr in {0.06,0.17,0.28,0.39,0.50,0.61,0.72,0.83}{
+    \pgfmathsetmacro{\xx}{1.9*(-1 + 6*\fr*\fr - 4*\fr*\fr*\fr)}
+    \pgfmathsetmacro{\yy}{4.35*(\fr - \fr*\fr)}
+    \draw[faded!36!ink, line width=0.34pt, opacity=0.50, line cap=round]
+      (\xx,\yy-0.045) -- (\xx+0.02,\yy+0.075);
+  }
+  % —— the ninth place, left empty; no opening made due ——
+  \pgfmathsetmacro{\xx}{1.9*(-1 + 6*0.95*0.95 - 4*0.95*0.95*0.95)}
+  \pgfmathsetmacro{\yy}{4.35*(0.95 - 0.95*0.95)}
+  \draw[faded!26!ink, line width=0.24pt, opacity=0.16, line cap=round,
+        dash pattern=on 1pt off 2pt]
+    (\xx,\yy-0.035) -- (\xx,\yy+0.055);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.44]
+    at (0.00,1.42) {eight openings in eight months};
+
+  % —— the mouth: an arch filled with the dark, its outline unbroken ——
+  \path[fill=night!58!faded, opacity=0.46]
+    (-1.90,-0.72) -- (-1.90,0.00)
+      .. controls (-1.90,1.45) and (1.90,1.45) .. (1.90,0.00)
+    -- (1.90,-0.72) -- cycle;
+  \draw[ink!40!faded, line width=0.44pt, opacity=0.46, line cap=round]
+    (-1.90,-0.72) -- (-1.90,0.00)
+      .. controls (-1.90,1.45) and (1.90,1.45) .. (1.90,0.00)
+    -- (1.90,-0.72) -- cycle;
+  \draw[faded!30!ink, line width=0.16pt, opacity=0.24, line cap=round]
+    (-1.78,-0.68) .. controls (-1.78,1.28) and (1.78,1.28) .. (1.78,-0.68);
+
+  % —— the clay lid, lifted on its hinge under the back of a hand ——
+  \path[fill=faded!12!ink, opacity=0.56]
+    (-1.92,0.02) -- (-2.86,0.94) -- (-2.56,1.12) -- (-1.64,0.20) -- cycle;
+  \draw[ink!42!faded, line width=0.40pt, opacity=0.46, line cap=round]
+    (-1.92,0.02) -- (-2.86,0.94) -- (-2.56,1.12) -- (-1.64,0.20) -- cycle;
+  \draw[faded!28!ink, line width=0.18pt, opacity=0.26, line cap=round]
+    (-2.80,0.90) .. controls (-2.30,0.60) .. (-1.70,0.12);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (-2.60,1.34) {the lid lifted, coal going in};
+
+  % —— the broken pot's rim at the floor, and the coal beneath ——
+  \draw[ink!54!faded, line width=0.34pt, opacity=0.44, line cap=round]
+    (-1.02,-0.60) -- (-0.70,-0.53) -- (-0.38,-0.62) -- (-0.04,-0.55)
+    -- (0.30,-0.62) -- (0.64,-0.54) -- (0.98,-0.61);
+  \foreach \x/\yy in {-1.16/-0.69,-0.52/-0.68,0.16/-0.70,0.86/-0.68}{
+    \fill[ink!56!faded, opacity=0.34] (\x,\yy) circle (0.035);
+  }
+
+  % —— the fire, taking in fours, low pulls with dark cores ——
+  \foreach \cx in {-1.45,-0.72,0.01,0.74}{
+    \path[fill=rubric!52!gold, opacity=0.46]
+      (\cx-0.13,-0.58)
+        .. controls (\cx-0.17,-0.24) and (\cx-0.02,-0.06) .. (\cx,0.22)
+        .. controls (\cx+0.03,-0.06) and (\cx+0.17,-0.28) .. (\cx+0.13,-0.58)
+      -- cycle;
+    \path[fill=gold!40!vellum, opacity=0.40]
+      (\cx-0.055,-0.55)
+        .. controls (\cx-0.07,-0.26) and (\cx+0.01,-0.12) .. (\cx,0.02)
+        .. controls (\cx+0.05,-0.20) and (\cx+0.07,-0.36) .. (\cx+0.055,-0.55)
+      -- cycle;
+  }
+
+  % —— the fifth place: an outline only, no fire standing in it ——
+  \draw[faded!32!ink, line width=0.26pt, opacity=0.20, line cap=round,
+        dash pattern=on 1.5pt off 2.5pt]
+    (1.34,-0.57)
+      .. controls (1.30,-0.24) and (1.45,-0.06) .. (1.47,0.22)
+      .. controls (1.50,-0.06) and (1.64,-0.28) .. (1.60,-0.57);
+  \draw[faded!26!ink, line width=0.20pt, opacity=0.16, line cap=round,
+        dash pattern=on 1pt off 2pt]
+    (1.47,-0.48) -- (1.47,-0.98);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (1.47,-1.02) {the fifth stands empty};
+
+  % —— the widow's mark: a hand impressed once, let go, left on the stone ——
+  \fill[faded!24!ink, opacity=0.26] (3.30,0.34) ellipse (0.17 and 0.21);
+  \foreach \dx in {-0.13,-0.045,0.045,0.13}{
+    \draw[faded!30!ink, line width=0.30pt, opacity=0.30, line cap=round]
+      (3.30+\dx,0.50) -- (3.30+1.15*\dx,0.80);
+  }
+  \draw[faded!30!ink, line width=0.28pt, opacity=0.28, line cap=round]
+    (3.14,0.34) .. controls (2.98,0.20) .. (2.88,0.28);
+  \draw[gold!30!ink, line width=0.14pt, opacity=0.16, line cap=round,
+        decorate, decoration={snake, amplitude=1pt, segment length=8pt}]
+    (3.30,0.90) .. controls (3.24,1.00) and (3.36,1.04) .. (3.30,1.12);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.48]
+    at (3.30,1.30) {the widow's mark, one breath};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.36)
+    {eight openings, eight; the fifth unpaid};
+  \node at (0,-1.76) {\pgfornament[width=4.1cm,color=ornament,opacity=0.17,symmetry=c]{96}};
+\end{tikzpicture}
