@@ -1,0 +1,82 @@
+\begin{tikzpicture}
+  % The chapter's heart: the twice-mended pot, keeping its two repairs and
+  % its one crack. The hand goes to the wire before the eye goes to the
+  % hairline; the little-door burn shuts one breath on the metal, then on air.
+  % Repair is kept apart from restoration as a graft from a cure.
+
+  % —— faint rules carry the emblem out to the width of the slot ——
+  \draw[faded!24!ink, line width=0.14pt, opacity=0.26, line cap=round]
+    (-4.62,-0.02) .. controls (-3.40,-0.06) and (-2.46,-0.04) .. (-1.78,-0.03);
+  \draw[faded!24!ink, line width=0.14pt, opacity=0.26, line cap=round]
+    (1.78,-0.03) .. controls (2.46,-0.04) and (3.40,-0.06) .. (4.62,-0.02);
+  \node at (-4.46,-0.02) {\pgfornament[width=0.9cm,color=ornament,opacity=0.30,symmetry=c]{11}};
+  \node at ( 4.46,-0.02) {\pgfornament[width=0.9cm,color=ornament,opacity=0.30,symmetry=c]{11}};
+
+  % —— the pot's belly, filled faint: the clay the vessel keeps ——
+  \path[fill=faded!10!vellum, opacity=0.72]
+    (-1.12,0.86) .. controls (-1.56,0.48) and (-1.46,-0.34) .. (-0.64,-0.80)
+    .. controls (-0.28,-0.92) and (0.28,-0.92) .. (0.64,-0.80)
+    .. controls (1.46,-0.34) and (1.56,0.48) .. (1.12,0.86) -- cycle;
+  \draw[ink!34!faded, line width=0.44pt, opacity=0.54, line cap=round]
+    (-1.12,0.86) .. controls (-1.56,0.48) and (-1.46,-0.34) .. (-0.64,-0.80)
+    .. controls (-0.28,-0.92) and (0.28,-0.92) .. (0.64,-0.80)
+    .. controls (1.46,-0.34) and (1.56,0.48) .. (1.12,0.86) -- cycle;
+
+  % —— the rim, and the narrow dark of the inside ——
+  \path[fill=night!12!faded, opacity=0.30] (0,0.86) ellipse (1.12 and 0.17);
+  \draw[ink!36!faded, line width=0.42pt, opacity=0.56]
+    (0,0.86) ellipse (1.12 and 0.17);
+  \draw[faded!26!ink, line width=0.13pt, opacity=0.30]
+    (0,0.84) ellipse (0.94 and 0.10);
+  \draw[faded!24!ink, line width=0.24pt, opacity=0.34, line cap=round]
+    (-0.42,-0.84) .. controls (-0.20,-0.90) and (0.20,-0.90) .. (0.42,-0.84);
+
+  % —— the one crack, running from rim to belly and left showing ——
+  \draw[ink!48!faded, line width=0.52pt, opacity=0.62, line cap=round]
+    (0.03,0.76) -- (-0.02,0.57) -- (0.06,0.39) -- (-0.03,0.17)
+    -- (0.05,-0.03) -- (-0.05,-0.23) -- (0.02,-0.40) -- (-0.07,-0.57);
+
+  % —— the older brass staple, set low, its legs sunk into the clay ——
+  \draw[ornament, line width=2.2pt, opacity=0.72, line cap=round]
+    (-0.30,-0.44) -- (-0.30,-0.19) -- (0.22,-0.19) -- (0.22,-0.44);
+  \draw[gold!50!ornament, line width=0.60pt, opacity=0.62, line cap=round]
+    (-0.26,-0.42) -- (-0.26,-0.23) -- (0.18,-0.23) -- (0.18,-0.42);
+  \node[anchor=east, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.48]
+    at (-0.40,-0.34) {the older brass};
+
+  % —— the tighter wire, drawn taut above, crossing the hairline ——
+  \draw[rubric!52!ink, line width=0.92pt, opacity=0.68, line cap=round]
+    (-1.34,0.28) .. controls (-0.60,0.30) and (0.60,0.30) .. (1.34,0.28);
+  \draw[faded!30!ink, line width=0.14pt, opacity=0.34, line cap=round]
+    (-1.28,0.24) .. controls (-0.58,0.26) and (0.58,0.26) .. (1.28,0.24);
+  \node[anchor=west, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.48]
+    at (1.40,0.38) {the tighter wire};
+
+  % —— a finger kept between the two repairs, where the crack still shows ——
+  \draw[gold!46!ornament, line width=2.4pt, opacity=0.48, line cap=round]
+    (0.48,0.06) -- (0.48,-0.06);
+  \node[anchor=west, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.44]
+    at (0.60,0.00) {a finger between};
+
+  % —— the little-door burn: one breath shut on the wire ——
+  \draw[rubric, line width=0.72pt, opacity=0.74, line cap=round]
+    (-0.62,0.16) -- (-0.62,0.28) arc (180:0:0.13 and 0.15)
+    -- (-0.36,0.16) -- cycle;
+  \draw[rubric!55!ink, line width=0.30pt, opacity=0.44, line cap=round]
+    (-0.59,0.19) -- (-0.59,0.29) arc (180:0:0.10 and 0.12) -- (-0.39,0.19);
+
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (-0.49,0.62) {one breath};
+
+  % —— the same little door, shut on air again at every going of the light ——
+  \draw[rubric!40!faded, line width=0.40pt, opacity=0.30, line cap=round,
+        dash pattern=on 1pt off 2.2pt]
+    (2.26,0.50) -- (2.26,0.62) arc (180:0:0.13 and 0.15)
+    -- (2.52,0.50) -- cycle;
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (2.39,0.94) {then on air};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.26)
+    {what the hand finds first};
+  \node at (0,-1.60) {\pgfornament[width=4.2cm,color=ornament,opacity=0.17,symmetry=c]{81}};
+\end{tikzpicture}
