@@ -1,0 +1,81 @@
+\begin{tikzpicture}
+  % The chapter's heart: seven readings standing each on its own place, with
+  % a finger between every pair, behind one figure that is still unsigned.
+  % The hand lies flat on the counting board as a man lays down a tool where
+  % the next hand will find it. There is no next hand in the room. Seven are
+  % seven and not one account.
+
+  % —— the shade the board keeps on the floor ——
+  \fill[faded!10!ink, opacity=0.08] (0.00,-0.88) ellipse (4.45 and 0.08);
+
+  % —— the counting board: a long plank, its grain unfigured ——
+  \path[fill=faded!9!vellum, opacity=0.84]
+    (-4.70,0.22) -- (4.70,0.22) -- (4.70,-0.70) -- (-4.70,-0.70) -- cycle;
+  \draw[ink!40!faded, line width=0.42pt, opacity=0.42, line cap=round]
+    (-4.70,0.22) -- (4.70,0.22) -- (4.70,-0.70) -- (-4.70,-0.70) -- cycle;
+  \draw[faded!30!ink, line width=0.18pt, opacity=0.28, line cap=round]
+    (-4.60,0.13) -- (4.60,0.13);
+  \draw[ink!46!faded, line width=0.30pt, opacity=0.38, line cap=round]
+    (-4.70,-0.70) -- (4.70,-0.70);
+  \draw[faded!24!ink, line width=0.15pt, opacity=0.20, line cap=round]
+    (-4.70,-0.78) -- (4.70,-0.78);
+  \foreach \yy/\o in {0.02/0.14,-0.20/0.11,-0.44/0.09,-0.62/0.07}{
+    \draw[faded!26!ink, line width=0.15pt, opacity=\o, line cap=round,
+          decorate, decoration={random steps, segment length=18pt, amplitude=0.35pt}]
+      (-4.55,\yy) .. controls (0.00,\yy-0.025) .. (4.55,\yy+0.015);
+  }
+
+  % —— seven cuts, each capped, each on its own place, a finger between ——
+  \foreach \x in {-3.75,-2.50,-1.25,0.00,1.25,2.50,3.75}{
+    \draw[rubric!58!ink, line width=0.50pt, opacity=0.46, line cap=round]
+      (\x,0.02) -- (\x,-0.22);
+    \draw[faded!28!ink, line width=0.18pt, opacity=0.26, line cap=round]
+      (\x-0.07,0.02) -- (\x+0.07,0.02);
+    \draw[faded!28!ink, line width=0.18pt, opacity=0.22, line cap=round]
+      (\x-0.06,-0.22) -- (\x+0.06,-0.22);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.44]
+    at (-3.05,0.46) {seven, each on its own place};
+
+  % —— the slate above: a figure read, and no name put beneath it ——
+  \path[fill=night!24!faded, opacity=0.44]
+    (-4.20,0.62) -- (-1.60,0.62) -- (-1.60,1.24) -- (-4.20,1.24) -- cycle;
+  \draw[ink!46!faded, line width=0.36pt, opacity=0.44, line cap=round]
+    (-4.20,0.62) -- (-1.60,0.62) -- (-1.60,1.24) -- (-4.20,1.24) -- cycle;
+  \draw[faded!26!ink, line width=0.14pt, opacity=0.22, line cap=round]
+    (-4.12,0.70) -- (-1.68,0.70) -- (-1.68,1.16) -- (-4.12,1.16);
+  \foreach \x/\o in {-3.72/0.52,-3.42/0.44,-3.12/0.36}{
+    \draw[ink!62!faded, line width=0.40pt, opacity=\o, line cap=round]
+      (\x,0.86) -- (\x+0.03,1.08);
+  }
+  \draw[faded!32!ink, line width=0.20pt, opacity=0.28, line cap=round]
+    (-3.98,0.76) -- (-2.32,0.76);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (-2.90,1.42) {the figure is still unsigned};
+
+  % —— the hand laid flat: palm down, fingers together, the tool put by ——
+  \fill[faded!5!vellum, opacity=0.94] (1.95,-0.43) ellipse (0.92 and 0.25);
+  \foreach \y/\tip in {-0.22/-0.20,-0.36/-0.45,-0.50/-0.35,-0.64/-0.02}{
+    \draw[faded!5!vellum, line width=0.14cm, opacity=0.94, line cap=round]
+      (1.10,\y) -- (\tip,\y);
+    \draw[faded!30!ink, line width=0.13pt, opacity=0.26, line cap=round]
+      (1.08,\y+0.068) -- (\tip+0.10,\y+0.060);
+  }
+  \draw[faded!5!vellum, line width=0.13cm, opacity=0.94, line cap=round]
+    (2.30,-0.55) -- (2.85,-0.66);
+  \draw[faded!28!ink, line width=0.13pt, opacity=0.24, line cap=round]
+    (1.02,-0.19) .. controls (1.20,-0.43) .. (1.02,-0.67);
+  \draw[faded!28!ink, line width=0.18pt, opacity=0.26, line cap=round]
+    (2.86,-0.22) -- (2.86,-0.62);
+
+  % —— the place beyond the wrist, where no hand comes ——
+  \draw[faded!26!ink, line width=0.20pt, opacity=0.18, line cap=round,
+        dash pattern=on 1.5pt off 3pt]
+    (4.20,0.10) .. controls (4.58,-0.10) .. (4.24,-0.56);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (4.05,0.62) {no next hand};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.36)
+    {seven are seven, not one account};
+  \node at (0,-1.76) {\pgfornament[width=4.1cm,color=ornament,opacity=0.17,symmetry=c]{89}};
+\end{tikzpicture}
