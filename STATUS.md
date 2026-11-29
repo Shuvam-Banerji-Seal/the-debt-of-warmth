@@ -2,7 +2,7 @@
 
 - Chapters complete: **148**
 - Words of story: **2,845,661**
-- Current chapter: 148 (step: publish, scene 7)
+- Current chapter: 149 (step: plan, scene 1)
 - Last chapter: The Wide Step (Days 495–497 · Reed 11–13, Y.H. 814)
 - Author calls so far: 1575 (tokens in 290,088,807, out 37,181,618)
 - Updated: 2026-11-29 12:43
