@@ -24,16 +24,13 @@ Twelve copper bits to a silver mark; twenty marks to a Sere crown, which comes n
 | Kiln apple, baked in the embers, outside burnt | 1 bit | not cried; carried in an apron |
 | Brown-edged barley loaf | 1 bit | 1 bit; the crust to the child at the door, which is kindness |
 | Quart of small ale, watered until it barely counts | 1 bit | 1 bit |
-| Sour milk, a quart | 1 bit | 1 bit, and the same sour |
 | Green ware, a bowl out of the Glaze Room | 6 bits | a mark when it has been down the Salt Road; the green is the same |
 | A bowl mended with brass, the seam shown | 1 mark | 2 marks in Sere; a mended thing fetches more there than a whole one |
 | Tasting-spoon, dipped and not wiped | 1 bit | not cried; the spoon is not sold |
 | Salt herring | 2 bits | 2 bits, off the north bridge |
 | Smoked eel | 3 bits | 3 bits at the Fishstairs before the bridge shade goes off |
-| Turnips, two | 1 bit | 1 bit, gone soft on the boards |
 | Lead glaze, a pinched measure under the counter | not sold, not cried | not sold, not cried; the physician's word stands in the margin and mine under it |
 | Grey in a jar with no mark | 4 bits the thimble | the same grey in a phial with a Court licence, 60 marks |
-| A cup of barley-water at a house door | given | given; not sold, not entered |
 
 > *Margin, in mine:* The factor's clerk struck *outside burnt* from the apple, saying a stall has no use for a description. I put it back. No child in Low Kiln has ever been given an apple that was not burnt on the outside, and a crust without an edge is a thing this terrace has never seen.
 
@@ -53,7 +50,6 @@ Twelve copper bits to a silver mark; twenty marks to a Sere crown, which comes n
 | A place against the warm wall of the Glaze Room at the going of the light | no charge; the wall keeps it, and there is room for one |
 | Sour barley-water at the gum; wood-ash on a clean finger | given, not sold; no figure |
 | The pale line at the gum | no price; the physician from Greybank calls it lead |
-| A cup set down and not drunk while a thing is being said | the cup stays where it was set; nobody pays for the saying |
 | The kiln's breath | not a price; it kills a man in his sleep and is called a merciful death by those who have not had to identify him |
 
 > *In the cold margin hand of a physician come down from Greybank:* Against *sour barley-water at the gum* he set *lead; no remedy*, and against the pale line he wrote the same word a second time, as though writing it twice would take the line off the girl's mouth. I have left his word standing above and the barley-water beneath it, as a newer glaze lies over an older one and does not pretend the first was never fired.
@@ -71,7 +67,6 @@ Two hundred paces of steep stone between the Glaze Room and the Cross. There is 
 | A basket on a woman's arm | nothing; the arm has no wheel |
 | A loaded cart going down | nothing here; 1 bit at the south bridge |
 | A girl carrying the sweetness down the street | no gate, no figure; the road takes it out of her by afternoon |
-| A man from Slate Row asking what the street costs | no due; the answer is free and the street remembers the asking |
 | Barrow of grey going out | not weighed, not entered; no figure reaches it |
 
 > *Margin:* A cart pays and an arm does not. That is not a law about value. It is a law about wheels, and the town has made it into a law about people, which is what towns do when they have had a law long enough to forget who made it.
@@ -84,7 +79,6 @@ Two hundred paces of steep stone between the Glaze Room and the Cross. There is 
 | Loaded cart over the south bridge | 1 bit |
 | Foot passenger over the south bridge | 1 bit; nothing on Account-day, when a man comes down to hear the figure |
 | North bridge, any load or passenger | nothing; the Fishstairs argued it and won |
-| Basket of eels at the bridge shade | nothing; the same argument, won twice |
 | Plank walk at the Weir | 1 bit; the boards are counted and nobody says which will bear a man |
 
 ## The Clay Road
@@ -96,9 +90,7 @@ Eighteen leagues east by packed clay over corduroy, a Court road since the treat
 | Cart with a load, at this end | 2 bits |
 | The same at the Greybank quay, by the factor's man | 2 bits more |
 | Drove of pigs | 4 bits, and the pigs weighed at the Cross besides |
-| Beast on the hoof | 1 bit |
 | Barrow of grey going out through a north gate | not weighed, no figure reaches it |
-| A slate carried up in the dark | no due, no reader, and no figure comes off it |
 
 > *In a carter's thick charcoal, added at the foot of the column:* Paid going down and paid coming up, and the green bowl cracked on the corduroy between the two. *In mine:* Both stand. A road has two ends and both have a hand; the weather has one hand and does not write.
 
@@ -109,10 +101,7 @@ These are kept from the tallies of other men. I have set no figure of my own aga
 | | Due |
 |---|---|
 | Salt Road, a sack of salt at the coast pass | 1 mark to the Council of Tides, entered as a contribution freely entered |
-| Coil of rope, or a sheet of glass | 1 bit |
-| Contract written on salt-paper | no fee; it will not survive the journey, which the Council calls a virtue |
 | Rim Road, a cart at the pass | 1 mark, or iron to the value; no promise to bring a man back |
-| Surveyor's mark upon a load going down | 2 bits; the load is not weighed again in Grath |
 | Hearth Road, at the barrier | none; there is no barrier, the Court having taken it at home |
 | The shore road to the Glaze Cliffs | nothing at any gate; there is no gate, and the sweetness at the cliff is not a toll |
 
@@ -122,7 +111,7 @@ These are kept from the tallies of other men. I have set no figure of my own aga
 
 *Said low over the basket while the street is empty, to the bowl and not to the girl who brought it, and never while a man from Slate Row is standing on the terrace. The last line is said to the gum and not finished.*
 
-> Three bits the apple and one the ale,
+> One bit the apple and one the ale,
 > the green goes down with the girl;
 > the street takes a bit and the bridge takes a bit,
 > and the Cross reads twice and calls it once.
@@ -141,15 +130,15 @@ I have put no gloss on it. A stall-keeper who explains a song has begun to write
 
 # The hands that are not mine
 
-The factor's clerk took the doer out of every sentence, as though a bowl could set itself down and a street could charge itself without anybody standing on it. Where I wrote *I said it to the bowl*, he set *was entered* above; where I wrote *the road took a bit*, he wrote *a due arose*. I have put my words back underneath and left his standing over them, as an older repair shows through a newer seam on a bowl still used at table.
+The factor's clerk took the doer out of every sentence, as though a bowl could set itself down and a street could charge itself. Where I wrote *I said it to the bowl*, he set *was entered* above; where I wrote *the road took a bit*, he wrote *a due arose*. I have put my words back underneath and left his over them, as an older repair shows through a newer seam on a bowl still used at table.
 
-The physician wrote in the cold margin and took the girls out of the sickness, leaving the pale line where it stood with nobody under it. He has not struck a word of mine. A clerk who writes above without striking means to be done with a leaf; a physician who writes in a margin means to be done with a person.
+The physician wrote in the cold margin and took the girls out of the sickness, leaving the pale line with nobody under it. A clerk who writes above without striking means to be done with a leaf; a physician who writes in a margin means to be done with a person.
 
-A girl of the Glaze Room touched the leaf with a green bead at her mouth-corner and went back up the terrace without saying what she had seen. The bead is still in the corner. It is not a correction and I have not entered it.
+A girl of the Glaze Room touched the leaf with a green bead at her mouth-corner and went back up the terrace without saying what she had seen. The bead is still there. It is not a correction and I have not entered it.
 
 # At the head and in the gutter
 
-The pale at the head is slip off my own fingers, worked into the grain so deep that no washing takes it out, which is why this stall signs in charcoal and the factor signs in ink. The brown along the foot is silt off the sill, come up in an apron on a morning I carried the leaf down to hear the bell for myself. The scorch is a spark from the fourth kiln, put out under my hand and leaving the edge where it stood. The dark ring was made by a tasting-spoon set down while somebody asked a question I wanted the end of; she did not tell me the end. The crust in the second fold has gone hard as a slate and will not be eaten now. The green bead is not ours. High Kiln makes the sweet green and does not wear it; the girls come back from the glass furnaces with it at their mouths and bring nothing else home. The bare square is where a word stood for a morning and I scraped it away. The grey along the outer fold came off a cuff laid where no cuff has business lying on a counted rim. I have not swept it. There is a Last Day in Sill and they burn the corners in the morning and call it dealt with; there is no morning after at this stall, and the slip goes into the next bowl under a potter's nail.
+The pale at the head is slip off my own fingers, worked into the grain so deep that no washing takes it out, which is why this stall signs in charcoal and the factor signs in ink. The brown along the foot is silt off the sill, come up in an apron on a morning I carried the leaf down to hear the bell. The scorch is a spark off the kiln, put out under my hand. The dark ring was made by a tasting-spoon set down while somebody asked a question I wanted the end of; she did not tell me the end. The crust in the second fold has gone hard as a slate. The green bead is not ours: High Kiln makes the sweet green and does not wear it, and the girls who taste it in the Glaze Room carry it at the corners of their mouths and bring nothing else home. The bare square is where a word stood for a morning and I scraped it away. The grey along the outer fold came off a cuff laid where no cuff has business lying on a counted rim; I have not swept it. There is a Last Day in Sill and they burn the corners in the morning and call it dealt with. There is no morning after at this stall.
 
 # At the foot, in a hand nobody will own
 
