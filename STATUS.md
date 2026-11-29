@@ -2,7 +2,7 @@
 
 - Chapters complete: **136**
 - Words of story: **2,571,190**
-- Current chapter: 136 (step: publish, scene 7)
+- Current chapter: 137 (step: plan, scene 1)
 - Last chapter: The Eighth Opening (Days 459–461 · Seed 5–7, Y.H. 814)
 - Author calls so far: 1451 (tokens in 267,717,342, out 34,079,785)
 - Updated: 2026-11-29 05:38
