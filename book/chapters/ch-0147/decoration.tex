@@ -1,0 +1,94 @@
+\begin{tikzpicture}
+  % The chapter's heart: ten readings stand behind one unsigned figure. Ten
+  % went up the clay road and came back one number with no hand beneath it; ten
+  % are ten and not one account, the figure read still not the figure paid. The
+  % narrow slate is held inward and the figure sent twice over the basket, but
+  % nothing crosses under the roof. The cord of office lies folded square, and
+  % the count in wood keeps its own place, the fifth pull where it was put.
+
+  % —— the small shade the slate and the basket keep on the ground ——
+  \fill[faded!10!ink, opacity=0.06] (0.20,-1.02) ellipse (4.50 and 0.10);
+
+  % —— the clay road, going up and out of sight ——
+  \draw[faded!32!ornament, line width=0.70pt, opacity=0.13]
+    (4.05,-0.82) .. controls (0.10,-0.22) and (-2.10,0.62) .. (-4.70,1.24);
+  \draw[faded!32!ornament, line width=0.60pt, opacity=0.10]
+    (4.30,-1.02) .. controls (0.30,-0.46) and (-1.90,0.86) .. (-4.46,1.44);
+
+  % —— ten slates going up the road, ten and not one account ——
+  \foreach \sx/\sy/\ss in {
+    0.55/-0.34/0.30, 0.05/-0.14/0.28, -0.45/0.06/0.26, -0.95/0.26/0.24,
+    -1.45/0.44/0.22, -1.95/0.60/0.20, -2.45/0.75/0.18, -2.95/0.88/0.16,
+    -3.45/0.99/0.14, -3.95/1.08/0.12
+  }{
+    \pgfmathsetmacro{\hw}{0.90*\ss}
+    \pgfmathsetmacro{\hh}{1.25*\ss}
+    \path[fill=night!70!faded, opacity=0.28]
+      (\sx-\hw,\sy+\hh) -- (\sx+\hw,\sy+0.96*\ss)
+      -- (\sx+\hw,\sy-\hh) -- (\sx-\hw,\sy-0.96*\ss) -- cycle;
+    \draw[ink!42!faded, line width=0.20pt, opacity=0.28]
+      (\sx-\hw,\sy+\hh) -- (\sx+\hw,\sy+0.96*\ss)
+      -- (\sx+\hw,\sy-\hh) -- (\sx-\hw,\sy-0.96*\ss) -- cycle;
+    \draw[vellum!72!gold, line width=0.48pt, opacity=0.24]
+      (\sx-0.34*\ss,\sy+0.42*\ss) -- (\sx-0.30*\ss,\sy-0.34*\ss);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (-2.85,1.52) {ten are ten, not one account};
+
+  % —— the narrow reading slate, held inward ——
+  \path[fill=night!88!ink, opacity=0.84]
+    (0.92,1.18) -- (1.86,1.10) -- (1.80,-0.34) -- (0.86,-0.26) -- cycle;
+  \draw[ink!52!faded, line width=0.42pt, opacity=0.52]
+    (0.92,1.18) -- (1.86,1.10) -- (1.80,-0.34) -- (0.86,-0.26) -- cycle;
+  \draw[ink!40!faded, line width=0.16pt, opacity=0.30]
+    (1.02,1.07) -- (1.76,1.00) -- (1.71,-0.22) -- (0.96,-0.15) -- cycle;
+
+  % —— one chalk figure: one in twelve, with no hand beneath it ——
+  \draw[vellum!80!gold, line width=1.5pt, opacity=0.62, line cap=round]
+    (1.36,0.84) .. controls (1.31,0.66) and (1.28,0.50) .. (1.27,0.32);
+  \draw[vellum!70!gold, line width=0.9pt, opacity=0.42, line cap=round]
+    (1.06,0.06) -- (1.68,0.04);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.44]
+    at (1.40,1.30) {one in twelve};
+  \node[anchor=east, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (0.82,0.05) {no hand beneath};
+
+  % —— the figure sent twice over the basket, and no further ——
+  \draw[faded!32!ink, line width=0.18pt, opacity=0.30, line cap=round,
+        dash pattern=on 2pt off 3pt]
+    (1.84,0.52) .. controls (2.62,0.66) and (3.02,0.18) .. (3.24,-0.16);
+  \draw[faded!32!ink, line width=0.18pt, opacity=0.22, line cap=round,
+        dash pattern=on 2pt off 3pt]
+    (1.84,0.30) .. controls (2.60,0.40) and (3.06,-0.02) .. (3.27,-0.10);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (2.66,0.72) {twice over the basket};
+
+  % —— the wicker basket that receives the figure and keeps nothing ——
+  \draw[ink!42!faded, line width=0.30pt, opacity=0.40, line cap=round]
+    (3.14,-0.20) .. controls (3.14,-0.62) and (3.28,-0.84) .. (3.60,-0.86)
+    .. controls (3.92,-0.84) and (4.06,-0.62) .. (4.06,-0.20);
+  \draw[ink!42!faded, line width=0.36pt, opacity=0.44, line cap=round]
+    (3.60,-0.30) ellipse (0.46 and 0.10);
+  \foreach \by in {-0.40,-0.54,-0.68}{
+    \draw[faded!30!ink, line width=0.16pt, opacity=0.26, line cap=round]
+      (3.15,\by) .. controls (3.60,\by-0.06) .. (4.05,\by);
+  }
+  \foreach \bx in {3.32,3.60,3.88}{
+    \draw[faded!30!ink, line width=0.16pt, opacity=0.24, line cap=round]
+      (\bx,-0.30) .. controls (\bx,-0.58) .. (\bx+0.03,-0.84);
+  }
+
+  % —— the red wool cord of office, folded square under the coat ——
+  \path[fill=rubric!48!gold, opacity=0.30]
+    (-0.60,-0.52) -- (-0.26,-0.52) -- (-0.26,-0.18) -- (-0.60,-0.18) -- cycle;
+  \draw[rubric!55!gold, line width=0.26pt, opacity=0.44]
+    (-0.60,-0.52) -- (-0.26,-0.52) -- (-0.26,-0.18) -- (-0.60,-0.18) -- cycle;
+  \draw[rubric!48!gold, line width=0.18pt, opacity=0.34]
+    (-0.60,-0.18) -- (-0.26,-0.52);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.36]
+    at (-0.43,-0.62) {cord folded square};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.56)
+    {ten readings behind one unsigned figure};
+  \node at (0,-1.90) {\pgfornament[width=4.2cm,color=ornament,opacity=0.17,symmetry=c]{99}};
+\end{tikzpicture}
