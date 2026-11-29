@@ -1,0 +1,73 @@
+\begin{tikzpicture}
+  % The chapter's heart: the space between weather and price. Weather has the
+  % first word and the price the second, and between them a measured interval
+  % is held open with nothing in it --- a gap and not a payer. The yard keeps
+  % its count in arms, the house in loaves, and neither shows a slate a figure.
+  % Below, the river keeps the last word and sets no figure under the going.
+
+  % —— the empty span, held between two marks and measured, not filled ——
+  \foreach \px/\tilt in {-1.28/-3, 1.28/3}{
+    \draw[faded!42!ink, line width=0.50pt, opacity=0.50, line cap=round]
+      (\px,-0.44) -- (\px+\tilt*0.02,0.58);
+    \draw[faded!26!ink, line width=0.10pt, opacity=0.22, line cap=round]
+      (\px-0.10,0.58) -- (\px+0.10,0.58);
+  }
+  \draw[faded!24!ink, line width=0.12pt, opacity=0.24, line cap=round,
+        dash pattern=on 1pt off 3.4pt]
+    (-1.20,0.06) -- (1.20,0.06);
+  \draw[faded!34!ink, line width=0.26pt, opacity=0.42,
+        decorate, decoration={brace, amplitude=5pt, raise=7pt}]
+    (-1.28,0.66) -- (1.28,0.66);
+  \node[anchor=south, font=\FellFont\itshape\small, text=faded]
+    at (0,1.02) {a gap, and not a payer};
+
+  % —— weather answers first, a gust going out and not into the gap ——
+  \draw[faded!34!ink, line width=0.30pt, opacity=0.42, line cap=round,
+        decorate, decoration={snake, amplitude=1.1pt, segment length=9pt}]
+    (-4.36,0.30) .. controls (-3.30,0.52) and (-2.24,0.02) .. (-1.46,0.14);
+  \foreach \cx/\cy in {-3.72/0.42,-3.20/0.18,-2.64/0.32,-2.00/0.06}{
+    \path[fill=gold!40!ornament, opacity=0.30] (\cx,\cy) circle (0.026);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (-3.04,0.92) {weather has the first word};
+
+  % —— the price comes after, from a voice with no face, and stops outside ——
+  \foreach \kx in {1.66,1.92,2.18}{
+    \draw[rubric!40!ink, line width=0.34pt, opacity=0.42, line cap=round]
+      (\kx,0.36) -- (\kx+0.06,-0.16);
+  }
+  \draw[faded!24!ink, line width=0.10pt, opacity=0.20, line cap=round,
+        dash pattern=on 1pt off 2.6pt]
+    (1.60,0.16) .. controls (1.48,0.14) and (1.40,0.11) .. (1.32,0.09);
+  \node[anchor=west, font=\FellFont\itshape\small, text=faded]
+    at (2.40,0.20) {three bits the peck};
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.32]
+    at (2.02,-0.32) {the second, from no face};
+
+  % —— the two keepings that will show no slate a figure ——
+  \draw[faded!28!ink, line width=0.16pt, opacity=0.22, line cap=round]
+    (-3.74,-0.92) .. controls (-3.20,-0.70) and (-2.60,-0.74) .. (-2.08,-0.96);
+  \draw[faded!24!ink, line width=0.10pt, opacity=0.18, line cap=round]
+    (-3.74,-0.99) .. controls (-3.16,-0.80) and (-2.60,-0.84) .. (-2.08,-1.04);
+  \path[fill=gold!20!faded, opacity=0.16]
+    (2.58,-0.84) .. controls (2.68,-0.62) and (3.26,-0.62) .. (3.36,-0.84) -- cycle;
+  \draw[faded!26!ink, line width=0.12pt, opacity=0.20, line cap=round]
+    (2.58,-0.84) .. controls (2.68,-0.62) and (3.26,-0.62) .. (3.36,-0.84);
+  \draw[faded!22!ink, line width=0.09pt, opacity=0.16, line cap=round]
+    (2.76,-0.72) .. controls (2.94,-0.78) and (3.10,-0.68) .. (3.20,-0.76);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.32]
+    at (0,-1.20) {arms and loaves; no slate figure shown};
+
+  % —— below, the river keeps water over water and sets no figure under it ——
+  \draw[ash!40!faded, line width=0.10pt, opacity=0.18, line cap=round]
+    (-4.38,-1.46) .. controls (-2.20,-1.34) and (1.80,-1.58) .. (4.34,-1.44);
+  \draw[night!30!faded, line width=0.12pt, opacity=0.18, line cap=round,
+        decorate, decoration={snake, amplitude=0.8pt, segment length=11pt}]
+    (-4.16,-1.68) .. controls (-1.80,-1.56) and (1.90,-1.80) .. (4.12,-1.66);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.30]
+    at (0,-1.92) {the river keeps the last word};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-2.14)
+    {the space between weather and price};
+  \node at (0,-2.46) {\pgfornament[width=4.2cm,color=ornament,opacity=0.17,symmetry=c]{85}};
+\end{tikzpicture}
