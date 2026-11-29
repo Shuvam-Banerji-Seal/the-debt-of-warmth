@@ -1,11 +1,11 @@
 # The Debt of Warmth: press status
 
-- Chapters complete: **165**
-- Words of story: **3,232,413**
-- Current chapter: 166 (step: plan, scene 1)
-- Last chapter: A Day That Is Only a Day (Days 546–548 · Ember 2–4, Y.H. 814)
-- Author calls so far: 1752 (tokens in 322,985,172, out 41,473,354)
-- Updated: 2026-11-29 23:57
+- Chapters complete: **166**
+- Words of story: **3,253,854**
+- Current chapter: 166 (step: publish, scene 7)
+- Last chapter: The Staple Before the Wire (Days 549–551 · Ember 5–7, Y.H. 814)
+- Author calls so far: 1762 (tokens in 324,880,630, out 41,725,367)
+- Updated: 2026-11-30 00:31
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also

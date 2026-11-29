@@ -1,0 +1,69 @@
+\begin{tikzpicture}
+  % The chapter's heart: the order in which a thumb goes to a mended thing.
+  % For one lifting the older brass staple is taken before the tighter wire;
+  % by the going of the light the old order is back and the reversal is not
+  % named, not counted, not given a payer --- kept on a place of its own with
+  % the hairline showing between the two repairs.
+
+  % —— faint rules carry the emblem out to the width of the slot ——
+  \draw[faded!24!ink, line width=0.14pt, opacity=0.26, line cap=round]
+    (-4.62,-0.04) .. controls (-3.60,-0.02) and (-2.90,-0.06) .. (-2.52,-0.05);
+  \draw[faded!24!ink, line width=0.14pt, opacity=0.26, line cap=round]
+    (3.62,-0.05) .. controls (4.00,-0.06) and (4.32,-0.02) .. (4.62,-0.04);
+  \node at (-4.52,-0.04) {\pgfornament[width=0.8cm,color=ornament,opacity=0.30]{3}};
+  \node at ( 4.52,-0.04) {\pgfornament[width=0.8cm,color=ornament,opacity=0.30,symmetry=v]{3}};
+
+  % —— the mended line: one seam carrying two repairs ——
+  \draw[faded!26!ink, line width=0.30pt, opacity=0.34, line cap=round]
+    (-3.05,-0.04) .. controls (-1.60,0.06) and (1.60,0.06) .. (3.55,-0.04);
+
+  % —— the hairline left showing between staple and wire ——
+  \draw[ink!46!faded, line width=0.44pt, opacity=0.56, line cap=round]
+    (0.18,0.16) -- (0.12,0.00) -- (0.22,-0.16) -- (0.14,-0.34) -- (0.23,-0.52);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.44]
+    at (0.24,0.24) {the hairline, left showing};
+
+  % —— the older brass staple, set low and rough, its legs in the clay ——
+  \draw[ornament, line width=2.0pt, opacity=0.70, line cap=round]
+    (-2.04,-0.40) -- (-2.04,0.00) -- (-1.44,0.00) -- (-1.44,-0.40);
+  \draw[gold!50!ornament, line width=0.50pt, opacity=0.60, line cap=round]
+    (-1.98,-0.38) -- (-1.98,-0.05) -- (-1.50,-0.05) -- (-1.50,-0.38);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (-1.74,-0.48) {the older staple};
+
+  % —— one thumb's press on the older staple, for one lifting ——
+  \path[fill=rubric!45!gold, opacity=0.42] (-1.74,0.00) ellipse (0.17 and 0.10);
+  \draw[faded!30!ink, line width=0.10pt, opacity=0.28]
+    (-1.74,0.00) ellipse (0.23 and 0.14);
+  \draw[faded!26!ink, line width=0.10pt, opacity=0.22]
+    (-1.74,0.00) ellipse (0.30 and 0.18);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (-1.74,0.26) {first, for one lifting};
+
+  % —— the tighter wire, drawn taut over the seam ——
+  \draw[rubric!52!ink, line width=0.90pt, opacity=0.66, line cap=round]
+    (0.92,0.02) .. controls (1.80,0.06) and (2.80,0.06) .. (3.50,0.02);
+  \draw[faded!30!ink, line width=0.12pt, opacity=0.30, line cap=round]
+    (0.96,-0.03) .. controls (1.80,0.01) and (2.80,0.01) .. (3.46,-0.03);
+  \path[fill=rubric!40!gold, opacity=0.30] (2.20,0.03) ellipse (0.14 and 0.08);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (2.20,-0.16) {then the tighter wire};
+
+  % —— the one order, taken once: a curve from staple to wire ——
+  \draw[-{Stealth[scale=0.8]}, rubric!50!ink, line width=0.62pt, opacity=0.58,
+        line cap=round]
+    (-1.74,0.34) .. controls (-0.70,0.86) and (1.10,0.86) .. (2.20,0.36);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.44]
+    at (0.20,0.96) {the order, once};
+
+  % —— the old order back by the going of the light, faint and undoubled ——
+  \draw[-{Stealth[scale=0.7]}, faded!30!ink, line width=0.28pt, opacity=0.30,
+        line cap=round, dash pattern=on 1pt off 2.4pt]
+    (2.20,-0.34) .. controls (1.10,-0.82) and (-0.70,-0.82) .. (-1.74,-0.56);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (0.20,-0.92) {back before the going of the light};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.32)
+    {the older seam, first for one lifting};
+  \node at (0,-1.68) {\pgfornament[width=4.0cm,color=ornament,opacity=0.17,symmetry=c]{87}};
+\end{tikzpicture}
