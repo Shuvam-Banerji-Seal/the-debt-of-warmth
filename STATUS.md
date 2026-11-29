@@ -2,7 +2,7 @@
 
 - Chapters complete: **166**
 - Words of story: **3,253,854**
-- Current chapter: 166 (step: publish, scene 7)
+- Current chapter: 167 (step: plan, scene 1)
 - Last chapter: The Staple Before the Wire (Days 549–551 · Ember 5–7, Y.H. 814)
 - Author calls so far: 1762 (tokens in 324,880,630, out 41,725,367)
 - Updated: 2026-11-30 00:31
