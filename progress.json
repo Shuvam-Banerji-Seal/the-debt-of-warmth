@@ -12,9 +12,9 @@
     "map-home",
     "portraits"
   ],
-  "chapter": 141,
-  "step": "publish",
-  "scene": 7,
+  "chapter": 142,
+  "step": "plan",
+  "scene": 1,
   "consolidated_through": 140,
   "built": {
     "1": 20,
@@ -23,7 +23,8 @@
     "4": 80,
     "5": 100,
     "6": 120,
-    "7": 140
+    "7": 140,
+    "8": 141
   },
   "calls": 1504,
   "failures_in_row": 0,
