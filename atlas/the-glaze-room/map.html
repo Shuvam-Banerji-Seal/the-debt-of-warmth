@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Glaze Room — High Kiln, Sill</title>
+<style>
+@font-face{font-family:Fell;src:url('../../fonts/IMFeENrm28P.otf');}
+@font-face{font-family:FellIt;src:url('../../fonts/IMFeENit28P.otf');}
+@font-face{font-family:FellSC;src:url('../../fonts/IMFeENsc28P.otf');}
+@font-face{font-family:Cinzel;src:url('../../fonts/Cinzel-Regular.ttf');}
+@font-face{font-family:CinzelDec;src:url('../../fonts/CinzelDecorative-Bold.ttf');}
+@font-face{font-family:Garamond;src:url('../../fonts/EBGaramond-Regular.otf');}
+html,body{margin:0;width:2400px;height:1600px;overflow:hidden;background:#c9b791;}
+#paper{position:absolute;inset:0;background:
+  radial-gradient(ellipse at 50% 48%, rgba(255,249,228,.40), rgba(125,90,50,.10) 62%, rgba(66,42,20,.30) 100%),
+  linear-gradient(115deg, rgba(150,110,62,.10), rgba(255,250,230,.06) 40%, rgba(120,80,40,.10));}
+svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
+</style>
+</head>
+<body>
+<div id="paper"></div>
+<svg id="m" viewBox="0 0 2400 1600" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+(function(){
+  'use strict';
+  var NS='http://www.w3.org/2000/svg';
+  var svg=document.getElementById('m');
+  var INK='#2b1b0e', FADE='#6b5331', RED='#7e1f14', SEA='#547a72', SEAWASH='#a9bfb2',
+      GOLD='#a9833c', GREEN='#7c8a5e', MG='#5d6b46', PALE='#efe3c6', ASH='#9a9080',
+      EARTH='#d8c8a4', STONE='#cbb68d', FROST='#87988d', GLAZE='#6f8a74';
+
+  function E(tag,attrs,parent){
+    var n=document.createElementNS(NS,tag),k;
+    for(k in attrs){ if(attrs[k]!==null && attrs[k]!==undefined && attrs[k]!==''){ n.setAttribute(k,attrs[k]); } }
+    (parent||svg).appendChild(n);
+    return n;
+  }
+  function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return ((t^t>>>14)>>>0)/4294967296;};}
+  var rnd=mulberry32(813188);
+  function rr(a,b){return a+(b-a)*rnd();}
+  function jit(pts,amp,seg){
+    seg=seg||7; var out=[],i,s;
+    for(i=0;i<pts.length-1;i++){
+      var x1=pts[i][0],y1=pts[i][1],x2=pts[i+1][0],y2=pts[i+1][1];
+      var dx=x2-x1,dy=y2-y1,len=Math.sqrt(dx*dx+dy*dy)||1;
+      var nx=-dy/len,ny=dx/len,n=Math.max(1,Math.round(len/seg));
+      for(s=0;s<n;s++){ var t=s/n,o=(rnd()-0.5)*2*amp; out.push([x1+dx*t+nx*o,y1+dy*t+ny*o]); }
+    }
+    out.push(pts[pts.length-1]); return out;
+  }
+  function D(pts,close){
+    var s='M'+pts[0][0].toFixed(1)+' '+pts[0][1].toFixed(1);
+    for(var i=1;i<pts.length;i++){s+=' L'+pts[i][0].toFixed(1)+' '+pts[i][1].toFixed(1);}
+    return close?s+' Z':s;
+  }
+
+  /* ---------- layers, inked in order ---------- */
+  var defs=E('defs',{});
+  E('image',{x:0,y:0,width:2400,height:1600,href:'../../design/textures/parchment.jpg',preserveAspectRatio:'xMidYMid slice',opacity:0.52});
+  var gWash=E('g',{}), gTerr=E('g',{}), gWater=E('g',{}), gStruct=E('g',{}),
+      gRoad=E('g',{}), gFrame=E('g',{}), gText=E('g',{});
+  var i,k;
+
+  /* foxing, folds and the old damp of the paper */
+  for(i=0;i<30;i++){
+    E('ellipse',{cx:rr(80,2320),cy:rr(80,1520),rx:rr(16,80),ry:rr(10,48),
+      fill:'#8a612f',opacity:rr(0.012,0.05),transform:'rotate('+rr(0,180)+' '+rr(200,2200)+' '+rr(200,1400)+')'},gWash);
+  }
+  [700,1240,1780].forEach(function(x){E('line',{x1:x,y1:60,x2:x+2,y2:1540,stroke:'#7a5a30','stroke-width':1,opacity:0.07},gWash);});
+  E('line',{x1:60,y1:806,x2:2340,y2:806,stroke:'#7a5a30','stroke-width':1,opacity:0.05},gWash);
+
+  /* the High Kiln terrace: a warm, dry ledge above the clay town */
+  E('path',{d:D(jit([[560,300],[900,276],[1240,286],[1580,274],[1860,292],[1980,400],[1960,560],
+                     [1860,700],[1660,800],[1280,824],[920,812],[660,772],[560,640],[540,460]],4.2,30),true),
+    fill:'#cdb487',opacity:0.26},gWash);
+  /* the barley strip along the top of the terrace */
+  E('path',{d:D(jit([[600,318],[880,302],[1180,310],[1500,300],[1800,312],[1800,376],[1500,366],[1180,376],[880,366],[600,380]],3,22),true),
+    fill:'#c2b07a',opacity:0.22},gWash);
+  /* the broken lip of the terrace, falling away to Low Kiln */
+  E('path',{d:D(jit([[560,790],[860,808],[1160,826],[1460,818],[1760,798],[1960,764],[1980,900],[1700,980],
+                     [1360,1010],[980,996],[700,952],[560,900]],4,28),true),
+    fill:'#b79b70',opacity:0.22},gWash);
+  /* Low Kiln below, drawn faint for neighbourhood only */
+  E('path',{d:D(jit([[520,1120],[840,1096],[1220,1112],[1620,1094],[1980,1116],[2100,1250],[2000,1420],
+                     [1500,1460],[1000,1450],[600,1410],[500,1280]],5,32),true),
+    fill:'#c9b98f',opacity:0.16},gWash);
+  /* the Ilm cut along the foot of the chart, with the sill below */
+  E('path',{d:D(jit([[500,1504],[800,1492],[1100,1504],[1400,1490],[1700,1506],[2000,1492],[2320,1508],
+                     [2320,1566],[500,1566]],3,20),true),fill:SEAWASH,opacity:0.30},gWash);
+
+  /* ---------- terrain: terrace furrows, turf tufts, broken-lip hatching, lead dust ---------- */
+  function tuft(x,y,s,p){
+    var g=E('g',{transform:'translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+s.toFixed(2)+')'},p);
+    E('path',{d:'M-5 2 q-2 -8 -6 -12 M0 2 L0 -14 M5 2 q2 -7 7 -11 M-2 2 q-1 -6 -3 -9',
+      fill:'none',stroke:MG,'stroke-width':1.1,opacity:0.8},g);
+  }
+  function cobble(x,y,s,p){
+    E('path',{d:'M'+x.toFixed(1)+' '+y.toFixed(1)+' q'+rr(4,8).toFixed(1)+' -3 '+rr(9,14).toFixed(1)+' 0 q-4 4 -10 3 z',
+      fill:STONE,stroke:FADE,'stroke-width':0.6,opacity:0.65},p);
+  }
+  /* the furrows of the barley strip */
+  for(i=0;i<16;i++){
+    var by=322+i*4;
+    E('path',{d:'M'+rr(620,720).toFixed(0)+' '+by+' q120 -5 260 0 q160 5 300 -1 q120 -4 220 1',
+      fill:'none',stroke:FADE,'stroke-width':1,opacity:rr(0.18,0.34)},gTerr);
+  }
+  for(i=0;i<46;i++){tuft(rr(600,1820),rr(300,388),rr(0.5,0.9),gTerr);}
+  /* hatch along the broken terrace lip */
+  for(i=0;i<48;i++){
+    var hx=580+i*29;
+    E('line',{x1:hx,y1:800+rr(-6,10),x2:hx-rr(8,16),y2:828+rr(6,20),
+      stroke:FADE,'stroke-width':1,opacity:rr(0.3,0.6)},gTerr);
+  }
+  for(i=0;i<40;i++){cobble(rr(600,1900),rr(820,980),rr(0.6,1.2),gTerr);}
+  /* grey dust that settles on the sill of the glaze room */
+  for(i=0;i<34;i++){
+    E('path',{d:'M'+rr(800,1640).toFixed(0)+' '+rr(1000,1090).toFixed(0)+' l'+rr(2,7).toFixed(1)+' 0',
+      stroke:ASH,'stroke-width':1.4,opacity:rr(0.2,0.5)},gTerr);
+  }
+
+  /* ---------- water: the Ilm and its ripples ---------- */
+  var river=jit([[500,1532],[800,1524],[1100,1536],[1400,1522],[1700,1538],[2000,1526],[2320,1534]],3,20);
+  for(k=0;k<river.length-1;k++){
+    E('line',{x1:river[k][0],y1:river[k][1],x2:river[k+1][0],y2:river[k+1][1],
+      stroke:SEA,'stroke-width':2,'stroke-linecap':'round',opacity:0.35},gWater);
+  }
+  for(i=0;i<40;i++){
+    var ix=rr(540,2280),iy=rr(1510,1556);
+    E('path',{d:'M'+ix.toFixed(1)+' '+iy.toFixed(1)+' l'+rr(9,20).toFixed(1)+' -3 l'+rr(6,14).toFixed(1)+' 4 l-'+rr(8,16).toFixed(1)+' 3 z',
+      fill:'#dfe4d2',stroke:SEA,'stroke-width':0.7,opacity:rr(0.35,0.7)},gWater);
+  }
+  for(i=0;i<28;i++){
+    var sx=rr(1080,1420),sy=rr(1508,1544);
+    E('path',{d:'M'+sx.toFixed(1)+' '+sy.toFixed(1)+' q8 -8 16 0 q8 -8 16 0',
+      fill:'none',stroke:SEA,'stroke-width':1,opacity:0.55},gWater);
+  }
+
+  /* ---------- structures ---------- */
+  function smallHouse(x,y,s,p){
+    var g=E('g',{transform:'translate('+x+' '+y+') scale('+s+')'},p);
+    E('rect',{x:-16,y:-14,width:32,height:20,fill:'#e2d3ad',stroke:INK,'stroke-width':1.6},g);
+    E('path',{d:'M-20 -14 L0 -26 L20 -14 Z',fill:'#cbb58f',stroke:INK,'stroke-width':1.6},g);
+    E('rect',{x:-4,y:-5,width:8,height:11,fill:'#6b5331',stroke:INK,'stroke-width':1},g);
+  }
+  function terraceKiln(x,y,s,p){
+    var g=E('g',{transform:'translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+s.toFixed(2)+')'},p);
+    E('path',{d:'M-34 12 L-28 -20 L26 -20 L34 12 Z',fill:'#dfcda6',stroke:INK,'stroke-width':1.8},g);
+    E('path',{d:'M-40 -20 L-2 -38 L32 -20 Z',fill:'#cbb58f',stroke:INK,'stroke-width':1.8},g);
+    E('path',{d:'M-9 12 q4 -12 12 -12 q9 0 12 12 z',fill:'#7a6a51',stroke:INK,'stroke-width':1.2},g);
+    E('path',{d:'M12 -32 q-10 -12 2 -22 q10 -10 0 -20',fill:'none',stroke:FADE,'stroke-width':1.8,opacity:0.5},g);
+  }
+
+  /* faint neighbourhood: House Clay, two master potters' kilns, the terrace path */
+  var faint=E('g',{opacity:0.5}); gStruct.appendChild(faint);
+  E('path',{d:D(jit([[744,452],[784,440],[1704,442],[1740,470],[1736,1010],[1696,1030],[780,1024],[742,996]],3,26),true),
+    fill:'none',stroke:FADE,'stroke-width':1.4,'stroke-dasharray':'6 6',opacity:0.75},faint);
+  terraceKiln(1880,600,0.9,faint);
+  terraceKiln(640,560,0.82,faint);
+  smallHouse(1840,900,0.95,faint);
+  smallHouse(1900,960,0.85,faint);
+  /* Low Kiln below: the Vail roof with its smoke, a few low houses */
+  smallHouse(900,1240,0.9,faint);
+  smallHouse(1080,1270,0.8,faint);
+  terraceKiln(1260,1270,0.86,faint);
+  E('path',{d:'M1298 1234 q-12 -16 2 -28 q12 -12 0 -26',fill:'none',stroke:FADE,'stroke-width':1.6,opacity:0.5},faint);
+
+  /* ---- THE GLAZE ROOM: an open cut at the scale of a hand at the mixing tub ---- */
+  var room=E('g',{}); gStruct.appendChild(room);
+  /* the clay floor of the room */
+  E('path',{d:D(jit([[772,470],[1000,452],[1280,458],[1540,450],[1688,468],[1700,940],[1500,988],
+                     [1180,998],[900,988],[772,946],[760,700]],3.4,26),true),
+    fill:'#e6d8b4',stroke:INK,'stroke-width':2.2},room);
+  /* the back wall with a window set high, to catch the north light */
+  E('path',{d:'M780 470 q420 -22 900 -2',fill:'none',stroke:INK,'stroke-width':2.6},room);
+  E('path',{d:'M784 480 q420 -22 892 -2',fill:'none',stroke:FADE,'stroke-width':1,opacity:0.6},room);
+  E('rect',{x:1330,y:492,width:120,height:66,fill:'#cdd8cd',stroke:INK,'stroke-width':2},room);
+  E('line',{x1:1390,y1:492,x2:1390,y2:558,stroke:INK,'stroke-width':1.3},room);
+  E('line',{x1:1330,y1:525,x2:1450,y2:525,stroke:INK,'stroke-width':1.3},room);
+  E('path',{d:'M1322 492 l8 -8 l120 0 l8 8',fill:'none',stroke:FADE,'stroke-width':1,opacity:0.7},room);
+
+  /* the four mixing tubs in the order the mix is made: slip, lead, colour, water */
+  function tub(x,y,col,p){
+    var g=E('g',{transform:'translate('+x+' '+y+')'},p);
+    E('path',{d:'M-52 -16 q52 -16 104 0 l-10 44 q-42 14 -84 0 z',fill:'#c6ae82',stroke:INK,'stroke-width':2},g);
+    E('ellipse',{cx:0,cy:-16,rx:52,ry:17,fill:col,stroke:INK,'stroke-width':2},g);
+    E('ellipse',{cx:0,cy:-16,rx:43,ry:12,fill:'none',stroke:FADE,'stroke-width':0.9,opacity:0.7},g);
+    E('path',{d:'M-30 -18 q28 -7 56 -1',fill:'none',stroke:'#ffffff','stroke-width':1,opacity:0.45},g);
+  }
+  tub(900,648,'#b8b2a2',room);
+  tub(1050,636,'#d7d6cb',room);
+  tub(1204,644,GLAZE,room);
+  tub(1356,656,'#92a9a2',room);
+  /* a tasting spoon laid across the rim of the colour tub; never washed, nobody's */
+  E('path',{d:'M1176 628 L1236 620',fill:'none',stroke:GOLD,'stroke-width':3.4,'stroke-linecap':'round'},room);
+  E('ellipse',{cx:1168,cy:629,rx:11,ry:7,transform:'rotate(-8 1168 629)',fill:GOLD,stroke:INK,'stroke-width':1.2},room);
+  /* the sweet vapour going up off the tubs in fine curls */
+  for(i=0;i<7;i++){
+    var vx=860+i*80;
+    E('path',{d:'M'+vx+' 612 q-10 -20 2 -34 q12 -14 0 -30',fill:'none',stroke:GREEN,'stroke-width':1,opacity:0.35},room);
+  }
+
+  /* the bench before the tubs, with the green stain worked into the wood */
+  E('path',{d:'M818 742 L1600 742 L1588 792 L830 792 Z',fill:'#cdb98f',stroke:INK,'stroke-width':2},room);
+  E('line',{x1:840,y1:780,x2:1580,y2:780,stroke:FADE,'stroke-width':1,opacity:0.6},room);
+  E('path',{d:D(jit([[930,748],[1000,744],[1050,752],[1120,746],[1180,754],[1240,746],[1300,752],[1360,746],[930,748]],2.2,16),false),
+    fill:'none',stroke:GREEN,'stroke-width':8,opacity:0.32},room);
+  /* the green stain worked into the floor between the tubs */
+  E('path',{d:D(jit([[880,850],[1040,836],[1220,848],[1380,834],[1480,852],[1360,884],[1120,892],[920,880]],4,24),true),
+    fill:GREEN,opacity:0.20},room);
+  for(i=0;i<14;i++){
+    E('ellipse',{cx:rr(900,1460),cy:rr(806,960),rx:rr(5,16),ry:rr(3,8),
+      fill:GREEN,opacity:rr(0.12,0.3)},room);
+  }
+
+  /* the lead-glaze jar, stopped, with a pale bloom at its lip */
+  E('path',{d:'M1480 600 q-22 6 -20 46 l4 54 q26 10 52 0 l4 -54 q2 -40 -20 -46 z',
+    fill:'#bcae8b',stroke:INK,'stroke-width':2},room);
+  E('ellipse',{cx:1490,cy:600,rx:22,ry:8,fill:GLAZE,stroke:INK,'stroke-width':1.6},room);
+  E('path',{d:'M1474 594 q16 -6 32 0',fill:'none',stroke:'#e7e3d2','stroke-width':2,opacity:0.8},room);
+  E('path',{d:'M1464 700 q26 8 52 0',fill:'none',stroke:FADE,'stroke-width':1,opacity:0.6},room);
+
+  /* the glaze shelf against the east wall, bowls stood a night after dipping */
+  function bowl(x,y,p){
+    E('path',{d:'M'+x+' '+y+' q12 16 24 0 q-2 10 -12 10 q-10 0 -12 -10 z',
+      fill:'#cfd6c8',stroke:INK,'stroke-width':1.1},p);
+  }
+  E('line',{x1:1552,y1:556,x2:1680,y2:556,stroke:INK,'stroke-width':2},room);
+  E('line',{x1:1552,y1:618,x2:1680,y2:618,stroke:INK,'stroke-width':2},room);
+  E('line',{x1:1560,y1:556,x2:1560,y2:618,stroke:FADE,'stroke-width':1.2},room);
+  E('line',{x1:1672,y1:556,x2:1672,y2:618,stroke:FADE,'stroke-width':1.2},room);
+  bowl(1580,552,room); bowl(1624,552,room); bowl(1660,552,room);
+  bowl(1580,614,room); bowl(1624,614,room); bowl(1660,614,room);
+
+  /* the door in the west wall, open to the steep street climbing from the Cross */
+  E('path',{d:'M772 856 L772 708 q0 -16 16 -16 L838 692 L838 864 Z',fill:'#e7d9b7',stroke:INK,'stroke-width':2.2},room);
+  E('path',{d:'M838 692 q26 4 26 30 L864 862',fill:'none',stroke:INK,'stroke-width':2},room);
+  E('circle',{cx:824,cy:792,r:3.4,fill:INK},room);
+  /* a pale line at a man's gum, enlarged in the margin of the room, not a person */
+  E('path',{d:'M1000 928 q40 -18 78 -4',fill:'none',stroke:INK,'stroke-width':1.1,opacity:0.7},room);
+  E('path',{d:'M1016 930 q28 -10 48 -3',fill:'none',stroke:'#d9c7a1','stroke-width':5,opacity:0.9},room);
+  E('path',{d:'M1016 927 q28 -10 48 -3',fill:'none',stroke:RED,'stroke-width':1,opacity:0.8},room);
+
+  /* ---------- roads ---------- */
+  /* the steep street climbing from the north bridge and the Cross to the room's door */
+  E('path',{d:D(jit([[560,1300],[680,1200],[770,1090],[830,960],[852,868]],2.6,24)),
+    fill:'none',stroke:INK,'stroke-width':2.6,'stroke-dasharray':'9 7','stroke-linecap':'round',opacity:0.78},gRoad);
+  /* the terrace path east toward Greybank, and west along the ridge */
+  E('path',{d:D(jit([[740,1090],[980,1108],[1240,1118],[1500,1108],[1760,1094],[2020,1106],[2300,1094]],2.4,26)),
+    fill:'none',stroke:INK,'stroke-width':2.2,'stroke-dasharray':'9 7','stroke-linecap':'round',opacity:0.7},gRoad);
+  E('path',{d:D(jit([[760,1088],[660,1064],[560,1040],[470,1010]],2,20)),
+    fill:'none',stroke:FADE,'stroke-width':1.5,'stroke-dasharray':'6 7',opacity:0.6},gRoad);
+  function edgeArrow(x,y,dir,p){
+    E('path',{d:'M'+x+' '+y+' L'+(x+dir*44)+' '+y+' M'+(x+dir*44)+' '+y+' l'+(dir*-9)+' -6 M'+(x+dir*44)+' '+y+' l'+(dir*-9)+' 6',
+      fill:'none',stroke:INK,'stroke-width':1.7},p);
+  }
+  edgeArrow(2300,1094,1,gRoad);
+  edgeArrow(470,1010,-1,gRoad);
+  /* the arrow of the sweet wind going off the terrace and down over Low Kiln */
+  E('path',{d:'M1720 1020 q120 40 250 26 q90 -10 170 44',fill:'none',stroke:GREEN,'stroke-width':2,
+    'stroke-dasharray':'4 9',opacity:0.55},gRoad);
+  E('path',{d:'M2140 1090 l-12 -8 l2 16 z',fill:GREEN,opacity:0.65},gRoad);
+
+  /* ---------- text helpers: every label inked last, above everything ---------- */
+  function T(x,y,text,o,p){
+    var t=E('text',{x:x,y:y,'font-family':(o&&o.font)||'Cinzel','font-size':(o&&o.size)||20,
+      fill:(o&&o.fill)||INK,'letter-spacing':(o&&o.ls)||0,
+      'text-anchor':(o&&o.anchor)||'start',opacity:(o&&o.opacity)||1,
+      'font-weight':(o&&o.weight)||null,
+      'stroke':(o&&o.halo)?PALE:null,'stroke-width':(o&&o.halo)?3.2:null,'paint-order':(o&&o.halo)?'stroke':null,
+      transform:(o&&o.rot)?('rotate('+o.rot+' '+x+' '+y+')'):null},p||gText);
+    t.textContent=text; return t;
+  }
+  function note(x,y,lines,o){
+    o=o||{};var lh=o.lh||22;
+    lines.forEach(function(ln,k){T(x,y+k*lh,ln,{font:'FellIt',size:o.size||16,fill:o.fill||'#5a4127',opacity:o.opacity||0.92});});
+  }
+  function leader(x1,y1,x2,y2,p){
+    E('path',{d:'M'+x1+' '+y1+' L'+x2+' '+y2,fill:'none',stroke:FADE,'stroke-width':0.9,opacity:0.6},p||gText);
+  }
+
+  /* the room, named in place */
+  T(1190,584,'THE GLAZE ROOM',{font:'FellSC',size:22,ls:5,fill:FADE,anchor:'middle',halo:true});
+  T(1190,610,'High Kiln — the terrace above Low Kiln, Sill',{font:'FellIt',size:14,fill:FADE,anchor:'middle',halo:true});
+  leader(900,700,900,630,gText);
+  T(900,694,'the four mixing tubs',{font:'Fell',size:15,fill:INK,anchor:'middle',halo:true});
+  T(900,716,'slip, lead, the colour, the water',{font:'FellIt',size:12,fill:FADE,anchor:'middle',halo:true});
+  leader(1200,624,1204,606,gText);
+  T(1210,610,'the tasting spoon, laid across the rim',{font:'FellIt',size:13,fill:GOLD,anchor:'start',halo:true});
+  leader(1140,800,1160,846,gText);
+  T(1130,792,'the green stain worked into the bench',{font:'FellIt',size:13,fill:GREEN,anchor:'end',halo:true});
+  T(1130,814,'and the floor between the tubs',{font:'FellIt',size:12,fill:GREEN,anchor:'end',halo:true});
+  leader(1490,704,1502,660,gText);
+  T(1500,720,'the lead-glaze jar, stopped',{font:'FellIt',size:13,fill:INK,anchor:'start',halo:true});
+  leader(1620,612,1648,584,gText);
+  T(1640,584,'bowls stood a night after dipping',{font:'FellIt',size:12,fill:INK,anchor:'start',halo:true});
+  leader(880,776,880,750,gText);
+  T(878,776,'the high window, to the north light',{font:'FellIt',size:12,fill:FADE,anchor:'end',halo:true});
+  T(800,952,'the door to the steep street',{font:'FellIt',size:13,fill:FADE,anchor:'start',halo:true});
+  T(1078,962,'the pale line at the gum',{font:'FellIt',size:12,fill:RED,anchor:'middle',halo:true});
+
+  /* neighbours and distances, faint as report */
+  T(1190,458,'House Clay',{font:'FellSC',size:15,ls:2,fill:FADE,opacity:0.85,anchor:'middle',halo:true});
+  T(1880,676,'a master potter’s kiln',{font:'FellIt',size:13,fill:FADE,opacity:0.85,anchor:'start',halo:true});
+  T(640,636,'another kiln',{font:'FellIt',size:13,fill:FADE,opacity:0.85,anchor:'end',halo:true});
+  T(1190,346,'the barley strip on the terrace',{font:'FellIt',size:14,fill:FADE,anchor:'middle',halo:true});
+  T(1190,1074,'the broken lip of the terrace',{font:'FellIt',size:13,fill:FADE,anchor:'middle',halo:true});
+  T(700,1210,'the steep street up from the Cross',{font:'FellIt',size:13,fill:FADE,anchor:'start',halo:true});
+  T(1660,1080,'east, the clay road to Greybank',{font:'FellIt',size:13,fill:FADE,anchor:'start',halo:true});
+  T(470,984,'west along the ridge',{font:'FellIt',size:13,fill:FADE,anchor:'middle',halo:true});
+  T(1150,1240,'Low Kiln, below the sill',{font:'FellIt',size:14,fill:FADE,opacity:0.9,anchor:'middle',halo:true});
+  T(1290,1302,'the Vail roof',{font:'FellIt',size:12,fill:FADE,opacity:0.9,anchor:'start',halo:true});
+  T(1160,1438,'the Ilm',{font:'FellIt',size:19,fill:SEA,anchor:'start',halo:true});
+  T(1330,1478,'the Singing Sill',{font:'FellIt',size:13,fill:SEA,anchor:'middle',halo:true});
+  T(2200,1080,'the sweet wind off the terrace',{font:'FellIt',size:12,fill:GREEN,anchor:'end',halo:true});
+
+  /* ---------- marginal notes in the surveyor's voice ---------- */
+  note(110,312,[
+    'This is the room where the glaze is mixed and tasted.',
+    'The sweet on the breath here is the lead. The first sign',
+    'of the sweet sickness is a pale line at the gum, and a',
+    'man goes on tasting after it has shown.'
+  ],{size:15,fill:'#574226'});
+  note(110,472,[
+    'On Ember 14 of Y.H. 813 a glaze-room hand was carried out',
+    'across the yard and up the clay road. No figure was set',
+    'against the carrying and the yard went around the place',
+    'where the two men crossed it.'
+  ],{size:15,fill:'#574226'});
+  note(110,632,[
+    'Berr Clay comes up from the Cross with the green of tasted',
+    'glaze at one mouth-corner and reads one in twelve twice over',
+    'the basket. The green is a colour and not a name, and the',
+    'slate does not know what it cost.'
+  ],{size:15,fill:'#574226'});
+  note(110,792,[
+    'A wrong wind off this terrace carries the sweet edge down',
+    'over the boards of the Clay Yard, touches the fold of dressed',
+    'grain and goes out on the wind that brought it. A direction',
+    'arrived nowhere, and not a second edge paid.'
+  ],{size:15,fill:'#574226'});
+  note(110,952,[
+    'The Vail kiln-house below buys its glaze here. The mended',
+    'pot keeps its hairline showing under a glaze out of this room,',
+    'and nobody under that roof calls the crack a fault to hide.'
+  ],{size:15,fill:'#574226'});
+
+  note(1660,312,[
+    'The tubs stand in the order the mix is made: slip, lead, the',
+    'colour, the water. The spoon laid across the rim is the spoon',
+    'that tastes. It has never been washed and belongs to nobody.',
+    'Fenna Clay works the mix.'
+  ],{size:15,fill:'#574226'});
+  note(1660,472,[
+    'The green stain has worked into the bench and the floor between',
+    'the tubs. It is the colour the district reads at a mouth and',
+    'cannot enter in a slate, however many times it is seen.'
+  ],{size:15,fill:'#574226'});
+  note(1660,632,[
+    'The bowls on the shelf have taken the glaze and stood a night.',
+    'Some go down in a cup to houses under the sill, and a colour',
+    'travels where no figure follows it and no slate is opened.'
+  ],{size:15,fill:'#574226'});
+  note(1660,792,[
+    'The lead comes from the Glaze Cliffs on the Sallow shore, five',
+    'leagues along the coast from Vhal. The cliffs smell sweet in the',
+    'heat and children there are warned not to lick the stone.'
+  ],{size:15,fill:'#574226'});
+  note(1660,952,[
+    'The climb from the north bridge and the Cross is two hundred',
+    'paces and smells of lead at the top. The terrace lip is broken',
+    'above the Low Kiln road. This chart sets the room and not its',
+    'price; the price travels up the clay road in another hand.'
+  ],{size:15,fill:'#574226'});
+
+  /* ---------- title cartouche ---------- */
+  E('path',{d:'M684 58 L1716 58 L1736 78 L1736 194 L1716 214 L684 214 L664 194 L664 78 Z',
+    fill:'#e7d9b7',stroke:INK,'stroke-width':3,opacity:0.94},gFrame);
+  E('path',{d:'M690 68 L1710 68 L1726 84 L1726 188 L1710 204 L690 204 L674 188 L674 84 Z',
+    fill:'none',stroke:INK,'stroke-width':1.2,opacity:0.8},gFrame);
+  E('path',{d:'M628 136 q30 -22 54 0 q-24 22 -54 0 z M1772 136 q-30 -22 -54 0 q24 22 54 0 z',
+    fill:'#e7d9b7',stroke:INK,'stroke-width':1.6},gFrame);
+  T(1190,120,'THE GLAZE ROOM',{font:'CinzelDec',size:37,ls:3,anchor:'middle',fill:INK});
+  T(1190,156,'High Kiln, Sill — the room where the lead is mixed and tasted',{font:'FellIt',size:18,anchor:'middle',fill:FADE});
+  T(1190,188,'surveyed and inked in Y.H. 813 — the month of Ember, the firing',{font:'FellSC',size:14,ls:2,anchor:'middle',fill:RED});
+  for(i=0;i<27;i++){
+    var sx=684+i*38.2;
+    E('path',{d:'M'+sx+' 72 l2.5 5 l5 0 l-4 3.5 l1.5 5 l-5 -3 l-5 3 l1.5 -5 l-4 -3.5 l5 0 z',
+      fill:GOLD,stroke:INK,'stroke-width':0.4,opacity:0.6},gFrame);
+    E('path',{d:'M'+sx+' 200 l2.5 -5 l5 0 l-4 -3.5 l1.5 -5 l-5 3 l-5 -3 l1.5 5 l-4 3.5 l5 0 z',
+      fill:GOLD,stroke:INK,'stroke-width':0.4,opacity:0.6},gFrame);
+  }
+
+  /* ---------- compass rose ---------- */
+  var rx=2180,ry=380;
+  E('circle',{cx:rx,cy:ry,r:46,fill:'none',stroke:INK,'stroke-width':1.1,opacity:0.6},gFrame);
+  E('circle',{cx:rx,cy:ry,r:37,fill:'none',stroke:INK,'stroke-width':0.7,opacity:0.4},gFrame);
+  for(i=0;i<16;i++){
+    var a=i*Math.PI/8,len=(i%2===0)?40:23;
+    E('path',{d:'M'+rx+' '+ry+' L'+(rx+Math.sin(a)*len).toFixed(1)+' '+(ry-Math.cos(a)*len).toFixed(1),
+      stroke:INK,'stroke-width':i%2===0?1.4:0.8,opacity:i%2===0?0.85:0.5},gFrame);
+  }
+  E('path',{d:'M'+rx+' '+(ry-40)+' L'+(rx-9)+' '+ry+' L'+rx+' '+(ry+40)+' L'+(rx+9)+' '+ry+' Z',fill:'#efe3c6',stroke:INK,'stroke-width':1.2},gFrame);
+  E('path',{d:'M'+rx+' '+(ry-40)+' L'+rx+' '+ry+' L'+(rx+9)+' '+ry+' Z',fill:RED,opacity:0.8},gFrame);
+  T(rx,ry-54,'N',{size:21,anchor:'middle',fill:RED});
+  ['E','S','W'].forEach(function(cdir,j){
+    var ca=[Math.PI/2,Math.PI,3*Math.PI/2][j];
+    T(rx+Math.sin(ca)*60+3,ry-Math.cos(ca)*60+7,cdir,{font:'FellSC',size:16,anchor:'middle',fill:FADE});
+  });
+
+  /* ---------- convention of signs ---------- */
+  E('rect',{x:110,y:1112,width:540,height:394,fill:'#e7d9b7',stroke:INK,'stroke-width':2.4,opacity:0.95},gFrame);
+  E('rect',{x:118,y:1120,width:524,height:378,fill:'none',stroke:INK,'stroke-width':0.9,opacity:0.7},gFrame);
+  T(380,1154,'CONVENTION OF SIGNS',{font:'FellSC',size:21,ls:3,anchor:'middle'});
+  E('line',{x1:140,y1:1166,x2:620,y2:1166,stroke:INK,'stroke-width':1,opacity:0.6},gFrame);
+  tub(164,1222,'#b8b2a2',gFrame); T(238,1218,'the four mixing tubs',{font:'Fell',size:15});
+  E('path',{d:'M140 1270 L184 1270',fill:'none',stroke:GOLD,'stroke-width':3.4,'stroke-linecap':'round'},gFrame);
+  E('ellipse',{cx:136,cy:1270,rx:9,ry:6,fill:GOLD,stroke:INK,'stroke-width':1},gFrame);
+  T(238,1274,'the tasting spoon',{font:'Fell',size:15});
+  E('ellipse',{cx:162,cy:1314,rx:22,ry:10,fill:GREEN,opacity:0.32,stroke:INK,'stroke-width':0.8},gFrame);
+  T(238,1318,'the green stain',{font:'Fell',size:15});
+  E('line',{x1:142,y1:1358,x2:186,y2:1358,stroke:INK,'stroke-width':2},gFrame);
+  bowl(158,1354,gFrame); bowl(178,1354,gFrame);
+  T(238,1362,'bowls stood a night',{font:'Fell',size:15});
+  E('line',{x1:142,y1:1398,x2:186,y2:1398,stroke:INK,'stroke-width':2,'stroke-dasharray':'6 5'},gFrame);
+  T(238,1402,'the steep street, up and down',{font:'Fell',size:15});
+  E('path',{d:'M142 1440 q10 -6 20 0 M142 1448 q10 -6 20 0',fill:'none',stroke:GREEN,'stroke-width':1.6},gFrame);
+  T(238,1448,'the sweet wind off the terrace',{font:'Fell',size:15});
+
+  /* ---------- scale bar ---------- */
+  T(1560,1418,'A HUNDRED PACES',{font:'FellSC',size:13,ls:1.4,fill:FADE});
+  E('rect',{x:1560,y:1428,width:480,height:13,fill:'#e7d9b7',stroke:INK,'stroke-width':1.6},gFrame);
+  for(i=0;i<4;i++){
+    E('rect',{x:1560+i*120,y:1428,width:120,height:13,fill:(i%2===0)?INK:'#e7d9b7',stroke:INK,'stroke-width':1.2},gFrame);
+    T(1560+i*120,1462,[0,25,50,75][i]+'',{font:'Fell',size:15,anchor:'middle',fill:INK});
+  }
+  T(2050,1442,'paces',{font:'FellIt',size:16,fill:FADE});
+  T(1560,1492,'The Glaze Room stands on the High Kiln terrace; Low Kiln lies below the sill at Sill.',{font:'FellIt',size:13,fill:FADE});
+
+  /* ---------- engraved ornament in the margin: a dipped bowl with a tasting spoon ---------- */
+  var ox=330,oy=196;
+  var og=E('g',{transform:'translate('+ox+' '+oy+')'},gFrame);
+  E('path',{d:'M-30 -8 q30 34 60 0 q-4 22 -30 22 q-26 0 -30 -22 z',fill:'#e0d1ae',stroke:INK,'stroke-width':1.6},og);
+  E('path',{d:'M-26 -8 q26 12 52 0',fill:'none',stroke:GLAZE,'stroke-width':2.2,opacity:0.8},og);
+  E('path',{d:'M-2 -30 L26 -34',fill:'none',stroke:GOLD,'stroke-width':2.6,'stroke-linecap':'round'},og);
+  E('ellipse',{cx:-8,cy:-29,rx:9,ry:5.5,transform:'rotate(-8 -8 -29)',fill:GOLD,stroke:INK,'stroke-width':1},og);
+  for(i=0;i<4;i++){
+    E('path',{d:'M'+(-22+i*16)+' -18 q-6 -10 2 -18 q8 -8 0 -16',fill:'none',stroke:GREEN,'stroke-width':0.8,opacity:0.35},og);
+  }
+  T(330,262,'a colour that travels where no figure follows',{font:'FellIt',size:13,fill:FADE,anchor:'middle'});
+
+  /* ---------- the ruled border and its hatch ---------- */
+  E('rect',{x:34,y:34,width:2332,height:1532,fill:'none',stroke:INK,'stroke-width':7},gFrame);
+  E('rect',{x:52,y:52,width:2296,height:1496,fill:'none',stroke:INK,'stroke-width':1.8},gFrame);
+  for(i=0;i<116;i++){
+    var px=56+i*19.7;
+    E('line',{x1:px,y1:34,x2:px,y2:52,stroke:INK,'stroke-width':1,opacity:0.5},gFrame);
+    E('line',{x1:px,y1:1548,x2:px,y2:1566,stroke:INK,'stroke-width':1,opacity:0.5},gFrame);
+  }
+  for(i=0;i<76;i++){
+    var py=56+i*19.6;
+    E('line',{x1:34,y1:py,x2:52,y2:py,stroke:INK,'stroke-width':1,opacity:0.5},gFrame);
+    E('line',{x1:2348,y1:py,x2:2366,y2:py,stroke:INK,'stroke-width':1,opacity:0.5},gFrame);
+  }
+  [[52,52,1,1],[2348,52,-1,1],[52,1548,1,-1],[2348,1548,-1,-1]].forEach(function(c){
+    E('path',{d:'M'+(c[0]+c[2]*8)+' '+(c[1]+c[3]*44)+' q'+(c[2]*30)+' '+(c[3]*4)+' '+(c[2]*44)+' '+(c[3]*34)
+      +' M'+(c[0]+c[2]*44)+' '+(c[1]+c[3]*8)+' q'+(c[2]*4)+' '+(c[3]*30)+' '+(c[2]*34)+' '+(c[3]*44),
+      fill:'none',stroke:INK,'stroke-width':1.6,opacity:0.8},gFrame);
+  });
+})();
+</script>
+</body>
+</html>

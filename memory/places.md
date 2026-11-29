@@ -427,7 +427,39 @@ On Tallow 22, Y.H. 813 a kiln-master come up from this terrace on the wrong wind
 ### The Glaze Room
 **Kind:** workshop. **Region:** High Kiln, Sill.
 The room where the glaze is mixed and tasted by the glaze-mixers of House Clay; the lead in the mix causes the sweet-sickness, whose first sign is a pale line at the gum. Fenna Clay works here.
-**Relations:** Inside High Kiln, on the terrace above Low Kiln; the Vail kiln-house buys its glaze here.
+**Relations:** Inside High Kiln, on the terrace above Low Kiln; the Vail kiln-house buys its glaze here. The steep street climbs two hundred paces from the Cross and the north bridge; the clay road goes east to Greybank.
+
+*The close ground of the room drawn on `atlas/the-glaze-room`: the four tubs in the order the mix is made, the tasting spoon laid across the rim, the green stain worked into bench and floor, the stopped lead-glaze jar, the shelf of bowls stood a night after dipping, and the high window to the north light; House Clay and two master potters' kilns about it, the broken terrace lip falling away to Low Kiln, the sweet wind arrowed down off the terrace, the Ilm and the Singing Sill at the foot. Surveyed and inked in Y.H. 813, the month of Ember. Direction is from the high window.*
+
+### The mixing tubs
+**Kind:** tubs, implements. **Region:** the Glaze Room, High Kiln, Sill.
+The four tubs of the Glaze Room, set in the order the mix is made --- slip, lead, the colour, the water. Sweet vapour goes up off them in fine curls; the sweet on the breath there is the lead.
+**Relations:** Inside the Glaze Room, in House Clay on the High Kiln terrace. Drawn on `atlas/the-glaze-room`.
+
+### The tasting spoon
+**Kind:** spoon, implement. **Region:** the Glaze Room, High Kiln, Sill.
+The spoon laid across the rim of the colour tub, the spoon that tastes the mix. It has never been washed and belongs to nobody; no name is set on it and no figure has ever been read off it.
+**Relations:** Lies across a tub of the Glaze Room, in House Clay. Drawn on `atlas/the-glaze-room`.
+
+### The green stain
+**Kind:** stain, Sign. **Region:** the Glaze Room, High Kiln, Sill.
+The green of lead glaze worked into the bench and the floor between the tubs of the Glaze Room. It is the same colour the district reads at a mouth and cannot enter in a slate; it is a colour and not a name.
+**Relations:** On the bench and floor of the Glaze Room, in House Clay. Drawn on `atlas/the-glaze-room`.
+
+### The lead-glaze jar
+**Kind:** jar, holding. **Region:** the Glaze Room, High Kiln, Sill.
+The stopped jar of lead glaze in the Glaze Room, with a pale bloom at its lip. The glaze the Vail kiln-house buys comes from such a jar; under it the twice-mended pot keeps its hairline showing, and nobody under the Vail roof calls the crack a fault to hide.
+**Relations:** Inside the Glaze Room, in House Clay; the Vail kiln-house buys its glaze here. Drawn on `atlas/the-glaze-room`.
+
+### The glaze shelf
+**Kind:** shelf, rack. **Region:** the Glaze Room, High Kiln, Sill.
+The shelf against the east wall of the Glaze Room where bowls stand a night after dipping. Some go down in a cup to houses under the sill, and a colour travels where no figure follows it and no slate is opened.
+**Relations:** Inside the Glaze Room, in House Clay. Drawn on `atlas/the-glaze-room`.
+
+### The high window
+**Kind:** window, opening. **Region:** the Glaze Room, High Kiln, Sill.
+The window set high in the back wall of the Glaze Room, to the north light. It is the one opening in the room that is named on the surveyor's chart; the door gives on the steep street climbing from the Cross.
+**Relations:** In the back wall of the Glaze Room, in House Clay. Drawn on `atlas/the-glaze-room`.
 
 ### The Cross
 On Reed 18, Y.H. 813 Berr Clay came up short off the clay road with the red cord folded under his coat, wiped his thumb twice, paid two marks short for two pair of eels and said *A number goes into a slate, not a bundle* and *your house*, never *I*; the true subtraction stayed in the locked box up the clay road and the low sentence about one in twelve was spent on the boards with nobody leaning in. No fifth green came to a silent woman's mouth at the pot board in these three days. Ch 32.
