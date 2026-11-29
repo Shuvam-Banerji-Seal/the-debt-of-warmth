@@ -1,0 +1,127 @@
+\begin{tikzpicture}
+  % The chapter's heart: three directions kept each on its own place, with a
+  % finger between every pair. A cord with knots nobody counts; a hand into the
+  % reeds that is not seen coming back; a cutting whose cost is asked as a
+  % direction and answered by the wind and the river's own low note. Nothing
+  % passes between the places: no cord read, no figure taken, no payer standing.
+  % What is carried is not what is read.
+
+  % —— the shade the three places keep on the ground ——
+  \fill[faded!10!ink, opacity=0.06] (0.00,-0.62) ellipse (4.60 and 0.11);
+
+  % —— the weather answering first: wind off the Ilm ——
+  \foreach \d/\o in {0.00/0.32,0.16/0.22}{
+    \draw[gold!28!ornament, line width=0.18pt, opacity=\o, line cap=round,
+          decorate, decoration={snake, amplitude=1.1pt, segment length=9pt}]
+      (-4.90,0.96+\d) .. controls (-1.70,1.14+\d) and (1.90,0.98+\d) .. (4.90,1.06+\d);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.44]
+    at (-3.62,1.30) {the weather answers first};
+  % —— chaff going over the well-head and out toward the strips ———
+  \foreach \x/\y in {-4.10/1.02,-3.30/1.09,-2.50/1.12,-1.70/1.13,-0.90/1.08,
+                     -0.10/1.04,0.70/1.03,1.50/1.04,2.30/1.02,3.10/1.00,3.90/1.03}{
+    \fill[ornament!55!faded, opacity=0.26] (\x,\y) ellipse (0.055 and 0.016);
+  }
+
+  % —— the cord: knots at arm's length, one tied low by teeth and thumb ——
+  \draw[faded!32!ink, line width=0.30pt, opacity=0.42, line cap=round]
+    (-2.08,0.78) .. controls (-1.92,0.42) .. (-2.04,0.10);
+  \foreach \kx/\ky/\o in {-2.00/0.58/0.38,-1.99/0.38/0.36,-2.02/0.22/0.34}{
+    \draw[faded!36!ink, line width=0.24pt, opacity=\o, line cap=round]
+      (\kx,\ky) ellipse (0.055 and 0.035);
+  }
+  \draw[rubric!40!gold, line width=0.28pt, opacity=0.46, line cap=round]
+    (-2.04,0.11) ellipse (0.075 and 0.05);
+  \draw[rubric!40!gold, line width=0.18pt, opacity=0.36, line cap=round]
+    (-2.11,0.15) -- (-1.97,0.07);
+  \node[anchor=east, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (-2.34,0.48) {the cord};
+  \node[anchor=east, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.36]
+    at (-2.22,-0.04) {tied low};
+
+  % —— the reed: a stem, two leaves, and a going-in that stops ———
+  \draw[moss!70!faded, line width=0.34pt, opacity=0.46, line cap=round]
+    (2.00,0.06) .. controls (2.10,0.36) and (1.96,0.60) .. (2.12,0.82);
+  \path[fill=moss!60!faded, opacity=0.26]
+    (2.06,0.30) .. controls (1.66,0.34) and (1.46,0.52) .. (1.36,0.70)
+    .. controls (1.68,0.52) and (1.92,0.44) .. (2.06,0.42) -- cycle;
+  \path[fill=moss!60!faded, opacity=0.22]
+    (2.04,0.50) .. controls (2.42,0.52) and (2.62,0.66) .. (2.70,0.80)
+    .. controls (2.42,0.66) and (2.20,0.62) .. (2.06,0.60) -- cycle;
+  \draw[faded!30!ink, line width=0.14pt, opacity=0.28, line cap=round,
+        dash pattern=on 1pt off 2pt]
+    (2.00,0.10) .. controls (2.26,0.02) .. (2.46,-0.10);
+  \node[anchor=west, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (2.30,0.48) {the reed};
+  \node[anchor=west, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.36]
+    at (2.48,-0.12) {not seen coming back};
+
+  % —— a finger's width between the two, held open ———
+  \draw[faded!26!ink, line width=0.14pt, opacity=0.24, line cap=round]
+    (-0.09,0.10) -- (-0.09,0.80) (0.09,0.10) -- (0.09,0.80)
+    (-0.09,0.80) -- (0.09,0.80) (-0.09,0.10) -- (0.09,0.10);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (0.00,0.92) {a finger between};
+
+  % —— the first place: a cord coiled, its knots unsummed ———
+  \path[fill=faded!12!vellum, opacity=0.80] (-3.05,-0.42) ellipse (0.82 and 0.16);
+  \draw[ink!38!faded, line width=0.30pt, opacity=0.36, line cap=round]
+    (-3.05,-0.42) ellipse (0.82 and 0.16);
+  \draw[faded!32!ink, line width=0.20pt, opacity=0.34, line cap=round]
+    (-3.55,-0.40) .. controls (-3.40,-0.22) and (-3.20,-0.54) .. (-3.00,-0.36)
+    .. controls (-2.84,-0.20) and (-2.72,-0.50) .. (-2.58,-0.40);
+  \foreach \kx/\ky in {-3.38/-0.35,-3.18/-0.42,-2.98/-0.33,-2.78/-0.43}{
+    \draw[faded!34!ink, line width=0.18pt, opacity=0.32, line cap=round]
+      (\kx,\ky) circle (0.032);
+  }
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (-3.05,-0.76) {knots nobody counts};
+
+  % —— the second place: a going-in, with no coming-back ———
+  \path[fill=night!18!faded, opacity=0.14] (0.00,-0.50) ellipse (0.82 and 0.16);
+  \draw[ink!38!faded, line width=0.30pt, opacity=0.34, line cap=round]
+    (0.00,-0.50) ellipse (0.82 and 0.16);
+  \foreach \fx in {-0.24,-0.08,0.08}{
+    \draw[faded!28!ink, line width=0.14pt, opacity=0.24, line cap=round,
+          dash pattern=on 1pt off 2pt]
+      (\fx,-0.40) -- (\fx+0.02,-0.30);
+  }
+  \draw[faded!28!ink, line width=0.14pt, opacity=0.22, line cap=round,
+        dash pattern=on 1pt off 2pt]
+    (0.30,-0.58) .. controls (0.14,-0.40) .. (-0.04,-0.44);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (0.00,-0.84) {an absence, not a body};
+
+  % —— the third place: cuttings, and the arm that carried them ———
+  \path[fill=faded!12!vellum, opacity=0.80] (3.05,-0.58) ellipse (0.82 and 0.16);
+  \draw[ink!38!faded, line width=0.30pt, opacity=0.36, line cap=round]
+    (3.05,-0.58) ellipse (0.82 and 0.16);
+  \foreach \rx/\ry in {2.78/-0.60,3.04/-0.64,3.30/-0.56}{
+    \draw[moss!60!faded, line width=0.26pt, opacity=0.36, line cap=round]
+      (\rx-0.16,\ry-0.05) -- (\rx+0.16,\ry+0.05);
+    \fill[ink!40!faded, opacity=0.28] (\rx+0.16,\ry+0.05) circle (0.022);
+  }
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (3.05,-0.92) {ask the arm that carried};
+
+  % —— the finger between every pair of places ———
+  \foreach \gx in {-1.53,1.53}{
+    \draw[faded!28!ink, line width=0.14pt, opacity=0.26, line cap=round]
+      (\gx,-0.30) -- (\gx,-0.64);
+    \draw[faded!28!ink, line width=0.14pt, opacity=0.20, line cap=round]
+      (\gx+0.07,-0.30) -- (\gx+0.07,-0.64);
+  }
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.34]
+    at (-1.50,-0.86) {a finger between};
+
+  % —— the river's note under its winter skin, answering after the wind ———
+  \draw[ash!55!gold, line width=0.22pt, opacity=0.30, line cap=round,
+        decorate, decoration={snake, amplitude=1.0pt, segment length=12pt}]
+    (-4.70,-1.16) .. controls (-1.20,-1.06) and (1.60,-1.24) .. (4.70,-1.12);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (2.20,-1.36) {low over lower, ending on its own finishing};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.64)
+    {what is carried is not what is read};
+  \node at (0,-1.92) {\pgfornament[width=4.2cm,color=ornament,opacity=0.17,symmetry=c]{96}};
+\end{tikzpicture}
