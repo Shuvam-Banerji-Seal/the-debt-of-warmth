@@ -1,0 +1,64 @@
+\begin{tikzpicture}
+  % The chapter's heart: one figure on a narrow slate, read twice and not paid.
+  % Thirteen readings stand behind it, each on its own place, and the line under
+  % the figure keeps its blank because no hand has come down to sign it. A box
+  % is shut with the key gone up into a coat pocket that never comes down.
+  % Six honest answers stand on the sixth place; the seventh stays empty.
+
+  % —— thirteen readings standing behind the one figure ——
+  \foreach \i in {0,1,...,12}{
+    \pgfmathsetmacro{\sx}{-4.34 + \i*0.27}
+    \pgfmathsetmacro{\hh}{0.24 + 0.15*mod(\i,3)}
+    \pgfmathsetmacro{\oo}{0.34 - 0.018*\i}
+    \draw[faded!30!ink, line width=0.12pt, opacity=\oo, line cap=round]
+      (\sx,-0.62) -- (\sx+0.03,\hh);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.36]
+    at (-2.90,0.84) {thirteen stand behind};
+
+  % —— the narrow slate, held writing-inward, leaning ——
+  \path[fill=faded!9!vellum, opacity=0.70]
+    (-0.55,1.35) -- (0.95,1.55) -- (1.15,-0.55) -- (-0.35,-0.75) -- cycle;
+  \path[fill=night!8!faded, opacity=0.16]
+    (-0.43,1.24) -- (0.86,1.42) -- (1.04,-0.45) -- (-0.25,-0.63) -- cycle;
+  \draw[ink!42!faded, line width=0.36pt, opacity=0.50, line cap=round]
+    (-0.55,1.35) -- (0.95,1.55) -- (1.15,-0.55) -- (-0.35,-0.75) -- cycle;
+  \draw[ink!30!faded, line width=0.14pt, opacity=0.30, line cap=round]
+    (-0.43,1.24) -- (0.86,1.42) -- (1.04,-0.45) -- (-0.25,-0.63) -- cycle;
+
+  % —— the figure on the face, and its faint second reading ——
+  \draw[rubric!55!ink, line width=0.42pt, opacity=0.56, line cap=round]
+    (0.18,0.34) -- (0.30,0.82) -- (0.24,0.34);
+  \draw[rubric!55!ink, line width=0.28pt, opacity=0.40, line cap=round]
+    (0.14,0.50) -- (0.35,0.46);
+  \draw[faded!30!ink, line width=0.20pt, opacity=0.22, line cap=round]
+    (0.34,0.31) -- (0.45,0.76) -- (0.39,0.31);
+
+  % —— the line under the figure, and the blank where a hand should sign ——
+  \draw[ink!40!faded, line width=0.18pt, opacity=0.42, line cap=round]
+    (-0.16,-0.06) -- (0.42,-0.04);
+  \draw[faded!28!ink, line width=0.12pt, opacity=0.24, line cap=round,
+        dash pattern=on 1.0pt off 2.8pt]
+    (0.44,-0.04) -- (0.96,-0.01);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.36]
+    at (0.38,-0.92) {no hand signs it};
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (0.20,1.72) {the thirteenth};
+
+  % —— the box shut up the road, with the key gone up and not coming down ——
+  \draw[ink!34!faded, line width=0.22pt, opacity=0.30, line cap=round]
+    (2.36,-0.44) -- (3.30,-0.44) -- (3.30,0.16) -- (2.36,0.16) -- cycle;
+  \draw[ink!30!faded, line width=0.16pt, opacity=0.24, line cap=round]
+    (2.76,0.16) -- (2.76,0.34) -- (2.90,0.34) -- (2.90,0.16);
+  \draw[faded!28!ink, line width=0.14pt, opacity=0.24]
+    (2.83,0.06) circle (0.035);
+  \draw[faded!26!ink, line width=0.10pt, opacity=0.20, line cap=round,
+        dash pattern=on 1.0pt off 2.4pt]
+    (2.90,-0.30) .. controls (3.34,-0.26) and (3.66,-0.06) .. (3.92,0.18);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.34]
+    at (2.84,0.62) {the key does not come down};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.52)
+    {thirteen stand behind one unsigned figure};
+  \node at (0,-1.96) {\pgfornament[width=4.2cm,color=ornament,opacity=0.17,symmetry=c]{101}};
+\end{tikzpicture}
