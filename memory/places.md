@@ -660,6 +660,11 @@ Shallow pans worn in the clay of the yard where slip is mixed and spent slip is 
 
 *The close ground of the Clay Yard drawn on `atlas/the-clay-yard`: the yard, the Vail kiln-house and wheel-shed, the drying racks, the houses of the row and the Slip Brook behind them. Direction is from the Vail kiln-house.*
 
+### the nineteen steps
+**Kind:** walk, counted way. **Region:** the Clay Yard, Low Kiln, Sill.
+The walk from the slip pits east to the drying rack, counted in nineteen steps by the women of the yard and never set on a slate. A woman's walk from House Silt to the Vail kiln-house was counted against Dessa's nineteen out and nineteen back; on Ilmen 9, Y.H. 813 the clay-heavy brook came up behind the drying racks in the night and took Dessa from the end of these steps, and no collector was called. Nineteen is the yard's own count and no figure stands over it.
+**Relations:** From the slip pits across the Clay Yard to the drying racks; the Slip Brook runs behind the racks at its east end. Drawn on `atlas/the-slip-brook` as a dotted walk set down without a figure.
+
 ### The flagstones
 **Kind:** yard paving. **Region:** the Clay Yard, the Vail kiln-house, Low Kiln.
 The paved ground before the Vail kiln-house where Tarn takes his broom only after it has been instructed. The stones keep the shallow bright patch where his stroke stopped on the first fraction of change in the equality under the roof, a place nobody enters; the stroke goes on over it without the half-check and the patch stays where it stopped, joined to no cause and to no ear. On Reed 14, Y.H. 813 the stroke went on over the flagstones and past the bright patch while Jorra's bent finger stood in the cold damper ahead of Sella's unfinished sentence, and neither man named the other's silence (T036/T076).
@@ -1674,6 +1679,8 @@ On Ilmen 9, Y.H. 813 its clay-heavy rise came up behind the drying racks in the 
 Through Days 61–67, Y.H. 813 it ran clay-heavy and higher behind the drying racks, going over itself with a low note the district had no word for; the boy filed water-over-water on a place of its own and the yard called it the thaw, with the year's flood four days off at the close of Chapter 14.
 **Relations:** Runs behind the Vail kiln-house and enters the Ilm at Sill.
 
+*The brook drawn on `atlas/the-slip-brook`: the narrow clay water from the marsh behind the drying racks, past the Vail roof and the slip pits and through the Clay Yard into the Ilm at Sill, with its skimmed-milk skin, its thin grey film, its clay-heavy rise a little higher than it should and the low note it makes going over itself; the Singing Sill and the hard ledge at the joining, the worked barley fields and the reedbeds, the Vail kiln-house, the drying racks, the yard well, House Silt, House Reed and the shrine, and the nineteen steps. The Ilmen 9 taking of Dessa Silt is set down in the surveyor's margin and marked nowhere on the water, for a mark would be a figure and no figure stands. Surveyed and inked in Y.H. 814, the month of Tallow. Direction is downstream from the marsh.*
+
 ### The Clay Road
 **Kind:** road. **Region:** Grath.
 Packed clay over corduroy, five days by cart in Grain and six in Silt; surfaced as a Court road by the treaty of Y.H. 418.
@@ -1804,6 +1811,8 @@ Ditches cut to drain the low ground, which hold no damp; the low ground itself i
 The hard stone under the falls that gives a low note when the Warm rises in Ilmen; the town takes its name from it. On Ilmen 7, Y.H. 813 it gave its low note a little earlier than it should, coming up through the boards of the well-platform, and the yard called it weather while the neighbours argued an early thaw against a late one. On Ilmen 9, Y.H. 813 a low note came early through the boards of the Weir; on Ilmen 25 it gave that note earlier than it should once more, coming up through the boards of the Vail kiln-house and spoken of from the Weir, and the yard called it weather, keeping it apart from the told bell, the heard bell and the kiln's own missing breath.
 On Silt 7, Y.H. 813 it gave its low note a week ahead of its hour, felt in the roots of the teeth and against the roof of the mouth before the ear placed it out in the water; a woman at the tubs said the water ran fast under the ice and then said weather and went home warm on it, and the boy set the early note beside the told bell, the heard bell and the kiln's gap in four places joined by nobody. Ch 14.
 **Relations:** Under the Ilm at Sill, below the Fishstairs and the north bridge.
+
+*The close ground of the ledge drawn on `atlas/the-singing-sill`: the brown stone in tiers under the four-foot fall, the note cut as engraved curls rising out of it and reported again through boards at a distance, the two bridges, the Fishstairs and the out-of-line landing, Low Kiln and the Slip Brook below, the note called weather and the town's clocks set by it. Surveyed and inked in Y.H. 814, the month of Tallow. Direction is from the stone.*
 
 ---
 
