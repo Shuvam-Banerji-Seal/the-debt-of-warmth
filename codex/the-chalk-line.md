@@ -47,7 +47,7 @@ We are a guild of a kind, though the word is a clay-country one and there is no 
 | Fourth | Set the lintel under the master's eye and keep the space where the well was | The boy's own name in the sentence, which goes back into the mouth |
 | Fifth | Lay a corner alone and tap what he has laid | The last of the boy's account with any house |
 
-13. Five is the common end of a keeping and not a short one. A boy who has come through the courses is not paid out and sent down the terrace; he stays where the walls want him, on a house he will not see finished. The yard does not choose. The stone does, and the town after it.
+13. Five is the common end of a keeping and not a short one. A boy through the courses is not paid out and sent down the terrace; he stays where the walls want him, on a house he will not see finished. The yard does not choose. The stone does, and the town after it.
 
 ## The table of faults
 
@@ -112,4 +112,4 @@ The lime at the head is off the sleeve I wipe the block with and goes into the g
 > The wall keeps the line. The slate keeps the figure.
 > The well keeps nothing, and the Court paid for the filling.
 
-I asked a mason who came up in 776, a clerk of the College, and a woman who sells at the pot-board, and had three answers and no hand. I have left the lines where they were written. The leaf goes back into the box and the cord into its coil. Tomorrow a house will bring a boy at ten with a name he keeps in his mouth, and I shall put the butt of the hammer-handle into his hand before he dresses a face, and snap the line once, and leave the last course out of the verse, and set it in silence over the place where the well was.
+I asked an old mason of the third yard, a clerk of the College, and a woman who sells at the pot-board, and had three answers and no hand. I have left the lines where they were written. The leaf goes back into the box and the cord into its coil. Tomorrow a house will bring a boy at ten with a name he keeps in his mouth, and I shall put the butt of the hammer-handle into his hand before he dresses a face, and snap the line once, and leave the last course out of the verse, and set it in silence over the place where the well was.
