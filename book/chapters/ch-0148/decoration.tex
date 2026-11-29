@@ -1,0 +1,84 @@
+\begin{tikzpicture}
+  % The chapter's heart: the yard goes wide around the place it does not fill.
+  % A word crosses the boards with nobody standing under it and reaches the
+  % well as a word; weather answers first and barley's price after. The wide
+  % step is a keeping and not a sign. At the close a hand lies flat on the
+  % fold where the next hand would find it, and no next hand comes.
+
+  % —— the shade the circuit keeps on the ground ——
+  \fill[faded!10!ink, opacity=0.06] (0.00,-0.54) ellipse (4.40 and 0.10);
+
+  % —— the course not taken: a straight line across the empty place ——
+  \draw[faded!26!ink, line width=0.12pt, opacity=0.16, line cap=round,
+        dash pattern=on 1pt off 3.2pt]
+    (-4.58,0.06) .. controls (-1.40,0.10) and (1.60,0.10) .. (4.58,0.04);
+
+  % —— the walked circuit: out, wide around, and on, once and not twice ——
+  \draw[ink!40!faded, line width=0.34pt, opacity=0.36, line cap=round,
+        dash pattern=on 2.2pt off 3.4pt]
+    (-4.58,0.30) .. controls (-2.70,0.26) and (-1.72,0.54) .. (-1.02,0.42)
+    .. controls (-0.26,0.28) and (0.06,-0.94) .. (0.96,-0.88)
+    .. controls (1.96,-0.82) and (2.42,0.24) .. (4.58,0.30);
+
+  % —— the empty place: neither dug nor filled, no figure set on it ——
+  \draw[ink!38!faded, line width=0.26pt, opacity=0.30, line cap=round,
+        dash pattern=on 2pt off 3pt]
+    (0.00,-0.18) ellipse (0.82 and 0.26);
+  \node[anchor=west, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (1.00,-0.18) {the empty place, not filled};
+
+  % —— the wide step, at the widest of the returning line ——
+  \path[fill=ink!34!faded, opacity=0.32]
+    (0.06,-0.95) .. controls (0.18,-1.00) and (0.34,-1.00) .. (0.46,-0.96)
+    .. controls (0.58,-0.92) and (0.64,-0.86) .. (0.62,-0.83)
+    .. controls (0.48,-0.86) and (0.30,-0.88) .. (0.18,-0.88)
+    .. controls (0.10,-0.88) and (0.06,-0.92) .. (0.06,-0.95) -- cycle;
+  \path[fill=ink!34!faded, opacity=0.32]
+    (-0.10,-0.93) ellipse (0.09 and 0.055);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (0.40,-1.10) {the wide step};
+
+  % —— a word crossing the boards, nobody standing under it ——
+  \draw[faded!34!ink, line width=0.16pt, opacity=0.26, line cap=round,
+        dash pattern=on 1.6pt off 3.2pt]
+    (-4.58,0.92) .. controls (-1.70,1.04) and (1.20,0.88) .. (3.34,0.78);
+  \foreach \mx/\my in {-4.16/0.93,-3.18/0.98,-2.20/1.00,-1.22/1.00,
+                       -0.24/0.96,0.74/0.92,1.72/0.88,2.70/0.82}{
+    \draw[faded!30!ink, line width=0.14pt, opacity=0.28, line cap=round]
+      (\mx,\my) ellipse (0.042 and 0.026);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (-2.55,1.20) {a word, nobody under it};
+
+  % —— the well: the word arrives as a word, and weather answers first ——
+  \draw[ink!40!faded, line width=0.26pt, opacity=0.34, line cap=round]
+    (3.70,0.20) ellipse (0.34 and 0.11);
+  \draw[ink!40!faded, line width=0.22pt, opacity=0.28, line cap=round]
+    (3.40,0.20) -- (3.40,0.66) (4.00,0.20) -- (4.00,0.66);
+  \draw[ink!40!faded, line width=0.28pt, opacity=0.30, line cap=round]
+    (3.28,0.66) .. controls (3.70,0.80) .. (4.12,0.66);
+  \draw[gold!28!ornament, line width=0.16pt, opacity=0.22, line cap=round,
+        decorate, decoration={snake, amplitude=0.9pt, segment length=10pt}]
+    (2.60,1.02) .. controls (3.60,1.16) and (4.30,1.06) .. (4.86,1.12);
+  \foreach \cx/\cy in {3.20/1.06,3.52/1.10,3.84/1.14,4.16/1.10,4.48/1.14}{
+    \fill[ornament!55!faded, opacity=0.26] (\cx,\cy) ellipse (0.05 and 0.015);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.36]
+    at (4.10,1.38) {weather has the first say};
+
+  % —— the hand laid flat on the fold; no next hand ——
+  \draw[faded!30!ink, line width=0.22pt, opacity=0.30, line cap=round]
+    (-2.35,-1.22) -- (-0.35,-1.22);
+  \path[fill=faded!12!vellum, opacity=0.80]
+    (-2.14,-1.20) .. controls (-1.86,-1.14) and (-1.40,-1.12) .. (-1.12,-1.16)
+    .. controls (-1.20,-1.24) and (-1.86,-1.26) .. (-2.14,-1.20) -- cycle;
+  \draw[ink!38!faded, line width=0.24pt, opacity=0.32, line cap=round]
+    (-2.14,-1.20) .. controls (-1.86,-1.14) and (-1.40,-1.12) .. (-1.12,-1.16)
+    .. controls (-1.20,-1.24) and (-1.86,-1.26) .. (-2.14,-1.20);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.36]
+    at (-1.63,-1.40) {no next hand};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.66)
+    {the yard goes wide around the place where the hand went in};
+  \node at (0,-1.92) {\pgfornament[width=4.2cm,color=ornament,opacity=0.17,symmetry=c]{81}};
+\end{tikzpicture}
