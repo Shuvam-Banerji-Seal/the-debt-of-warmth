@@ -2,7 +2,7 @@
 title: "The Well-House Asking at Cold Acre, Being Four Riddles Put Across the Water in Stone, the Pig Question Put by the House, the Cup That Came Up Flat, a Story Told After It, the Grain Found on the Well-Head at Morning, and the Figure a Factor's Clerk Set Above"
 kind: "A well-keeper's record of a winter night, set down for the settling of an argument about a cup and not for the improvement of the reader; the manner of the asking in the hand that keeps the well, the riddles in the words they were put, the answers as the room gave them back, the story told after the fifth, the score in barley grains on the well-head, the figures of a factor's clerk entered above, a rendering-woman's gloss pressed into the margin in broad charcoal, and one line at the foot in a hand nobody will own"
 provenance: "Written on Stone 17, Y.H. 813, the winter after the Thin Year, at the well-house at Cold Acre two leagues north of Sill on the ridge, by the woman who keeps the well and the loaf-oven and draws the first pail at morning; set down at first light from what she remembered of the voices the night before, because what is asked of water is not entered in the morning. Written in charcoal off the well-house fire on the back of a spoiled barley measure from the factor's tally at Greybank, folded and sewn with eel-sinew into a fold of oiled sackcloth and kept in the tin beside the pail-hook, where the house keeps nothing else dry; copied forward at the Opening of the Slates, Ilmen 1, Y.H. 814, onto the back of a Court grain-warrant voided by a wet thumb. It survives with a peat thumb at the head, a barley husk shut fast in the fold, a press of frozen wool across the first leaf, a small-ale ring gone dark, a spot of tallow, a scorch where the leaf went too near the oven, frost raised white out of the paper on the climb from Sill and gone before the second leaf was finished, grey Ash worked into the gutter off a cuff that had no business in the corner where the tin is kept, the charcoal rubbed thin where a sleeve has gone over it, one correction in the narrow upright hand of a factor's clerk come up from Greybank to count the winter barley, a gloss in the broad charcoal of a woman from the Tallow Works, and a line at the foot which nobody has claimed"
-relates_to: [Cold Acre, Sill, Greybank, the well that never freezes, the well-house, Stone, Ash, the Five, Kindling, the Ilm, the Clay Road, the Mud End road, the Tallow Works, the carried fire, the Ash, one in twelve, the deduction, the measure, thin return, barley, the browned crust, tallow, peat, small ale, the factor's clerk, Ledgerhand, embers, the Long Cold]
+relates_to: [Cold Acre, Sill, Greybank, the well that never freezes, the well-house, Stone, Ash, the Five, Kindling, the Ilm, the Clay Road, the Weir, Mud End, the Tallow Works, the carried fire, one in twelve, the deduction, barley, tallow, peat, small ale, the factor's clerk, the Long Cold]
 ---
 
 I keep the well at Cold Acre and the loaf-oven beside it, which is a different work from keeping an account, though both begin with the hand on the rope before the eye goes to the person waiting. Six houses stand on the ridge and one well has never frozen, so in Stone people come up from Sill and across from the Tallow road for water, and while they wait they ask one another questions they already know the answers to. That is a riddle. A question whose answer nobody knows is a wager, and there is wagering enough in this hamlet without water in it.
@@ -11,9 +11,9 @@ The well-house is stone with a turf roof and a floor packed hard as old bread. I
 
 # The manner of the asking, as the house keeps it
 
-1. A question is put once. Ask for it again and you owe a pail, because the second asking is for your own pleasure and not for the well-house.
-2. Answer in one breath, standing where you stand. A second answer is a different question and is not heard, because in a room full of steam nobody can tell whose mouth it came from, which is the reason here and the only one.
-3. Four are scored in grains on the stone. A fifth may be put to the water and is not scored, because the water has no place at the board and cannot be read in the morning.
+1. A question is put once. Ask for it again and you owe a pail, the second asking being for your own pleasure.
+2. Answer in one breath, standing where you stand. A second answer is a different question and is not heard, because in a room full of steam nobody can tell whose mouth it came from, which is the only reason here.
+3. Four are scored in grains on the stone. A fifth may be put to the water and is not scored, the water having no place at the board.
 4. The judge is the well. I say whether an answer serves and I do not say why. A reason given is a riddle given away, and the giver can go home and sell it in Sill.
 5. No slate lies in this room. What is said over the water goes off with the morning, as the ale does.
 6. No question goes to the water until the four have gone to the room. A person who asks the water first gets what the water gives.
@@ -54,7 +54,7 @@ The fourth I put myself, because the room had grown noisy and wanted quieting, a
 > the slate books me at six marks and the house books me at a winter.
 > What am I?
 
-“The pig,” said the man who had killed it, to the well-stone and not to the room. “Six marks is what it's worth to the factor. I've ate the trotter and I've seen the bladder given to the little one, and I still couldn't tell you what it's worth to this house.” I set no grain for my own question. The house has figures enough without my adding to them.
+“The pig,” said the man who had killed it, to the well-stone and not to the room. “Six marks is what it's worth to the factor. I've ate the trotter and seen the bladder given to the little one, and I still couldn't tell you what it's worth to this house.” I set no grain for my own question. The house has figures enough.
 
 # The fifth, which was put to the water
 
@@ -93,7 +93,7 @@ A factor's clerk come up from Greybank to count the winter barley borrowed the l
 - At the fifth he wrote *vessel defect; replace*, and underlined it once, as near as a factor's clerk comes to being troubled. He did not ask why a cup had rung flat after eleven winters, and I did not tell him.
 - At the fifth grain he wrote *spillage; no account*, and asked who had spilled it. I told him nobody in the room had been carrying grain. He wrote *unattributed* and put his pen back in his coat.
 
-I have put my words under his and left his above, as the ash is left on the Last Day and burnt in the morning and called dealt with. The clean line is not the same as gone, and there is no article about the line.
+I have put my words under his and left his above, as the ash is left on the Last Day and burnt in the morning and called dealt with. The clean line is not the same as gone.
 
 # In the margin, in broad charcoal
 
