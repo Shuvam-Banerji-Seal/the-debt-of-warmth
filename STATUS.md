@@ -1,11 +1,11 @@
 # The Debt of Warmth: press status
 
-- Chapters complete: **154**
-- Words of story: **2,985,970**
-- Current chapter: 155 (step: plan, scene 1)
-- Last chapter: A Mark Before the Kiln (Days 513–515 · Reed 29–30, Tallow 1, Y.H. 814)
-- Author calls so far: 1637 (tokens in 301,870,952, out 38,727,955)
-- Updated: 2026-11-29 16:34
+- Chapters complete: **155**
+- Words of story: **3,007,090**
+- Current chapter: 155 (step: publish, scene 7)
+- Last chapter: The Count Kept in Wood (Days 516–518 · Tallow 2–4, Y.H. 814)
+- Author calls so far: 1647 (tokens in 303,912,377, out 38,956,341)
+- Updated: 2026-11-29 17:08
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also

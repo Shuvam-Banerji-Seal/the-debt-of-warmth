@@ -1,0 +1,67 @@
+\begin{tikzpicture}
+  % The chapter's heart: the count kept in wood. Six cuts stand in the grain
+  % and the seventh place is left smooth at the lip. A thumb has worn the end
+  % but nobody has read the marks aloud; the wood asks nothing. Beneath it the
+  % river keeps the last word and sets no figure under any of it.
+
+  % —— the tally strip: a length of worn wood, grain running the whole way ——
+  \path[fill=faded!9!vellum, opacity=0.60]
+    (-4.46,0.34) .. controls (-4.62,0.18) and (-4.58,-0.06) .. (-4.38,-0.18)
+    -- (4.00,-0.18) .. controls (4.24,-0.06) and (4.24,0.18) .. (4.08,0.34)
+    -- cycle;
+  \draw[ink!42!faded, line width=0.34pt, opacity=0.48, line cap=round]
+    (-4.46,0.34) .. controls (-4.62,0.18) and (-4.58,-0.06) .. (-4.38,-0.18)
+    -- (4.00,-0.18) .. controls (4.24,-0.06) and (4.24,0.18) .. (4.08,0.34);
+  \draw[ink!40!faded, line width=0.28pt, opacity=0.44, line cap=round]
+    (-4.46,0.34) .. controls (-1.20,0.40) and (2.00,0.28) .. (4.08,0.34);
+  \foreach \gy in {0.22,0.08,-0.05}{
+    \draw[faded!26!ink, line width=0.10pt, opacity=0.16, line cap=round]
+      (-4.16,\gy) .. controls (-1.20,\gy+0.03) and (1.70,\gy-0.03) .. (3.94,\gy);
+  }
+  \draw[faded!24!ink, line width=0.09pt, opacity=0.14, line cap=round]
+    (2.20,0.12) .. controls (2.46,0.20) and (2.62,0.04) .. (2.86,0.10);
+
+  % —— six honest cuts, deep in the wood, with a face catching the light ——
+  \foreach \nx in {-2.55,-1.85,-1.15,-0.45,0.25,0.95}{
+    \path[fill=ink!48!faded, opacity=0.42]
+      (\nx-0.11,0.36) -- (\nx+0.11,0.36) -- (\nx+0.02,-0.06) -- (\nx-0.02,-0.06) -- cycle;
+    \draw[ink!55!faded, line width=0.24pt, opacity=0.46, line cap=round]
+      (\nx-0.11,0.36) -- (\nx+0.02,-0.06) -- (\nx+0.11,0.36);
+    \draw[gold!30!ornament, line width=0.10pt, opacity=0.22, line cap=round]
+      (\nx-0.07,0.26) -- (\nx+0.01,-0.02);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (-0.80,0.76) {six in the wood};
+
+  % —— the seventh at the lip: a ghost of a cut, never made ——
+  \draw[faded!28!ink, line width=0.12pt, opacity=0.24, line cap=round,
+        dash pattern=on 1.2pt off 2.4pt]
+    (3.19,0.36) -- (3.30,0.06) -- (3.41,0.36);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (3.30,0.78) {the seventh empty};
+
+  % —— the end worn smooth by a thumb; the marks were never read aloud ——
+  \path[fill=faded!22!ink, opacity=0.17]
+    (-3.72,0.10) ellipse (0.34 and 0.20);
+  \draw[ink!30!faded, line width=0.13pt, opacity=0.26]
+    (-3.72,0.10) ellipse (0.34 and 0.20);
+  \draw[faded!28!ink, line width=0.10pt, opacity=0.20, line cap=round]
+    (-3.90,0.04) .. controls (-3.72,-0.02) and (-3.52,0.02) .. (-3.42,0.10);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.34]
+    at (-3.72,0.62) {worn by a thumb};
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.32]
+    at (-3.72,-0.40) {told by nobody};
+
+  % —— below, the river keeps water over water and sets no figure under it ——
+  \draw[ash!38!faded, line width=0.10pt, opacity=0.18, line cap=round]
+    (-4.34,-0.96) .. controls (-2.20,-0.86) and (1.80,-1.08) .. (4.30,-0.94);
+  \draw[night!30!faded, line width=0.09pt, opacity=0.14, line cap=round,
+        dash pattern=on 1.4pt off 3.2pt]
+    (-4.10,-1.16) .. controls (-1.80,-1.06) and (1.90,-1.28) .. (4.12,-1.14);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.32]
+    at (0,-1.36) {no figure set under it};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.74)
+    {the count kept in wood};
+  \node at (0,-2.06) {\pgfornament[width=4.2cm,color=ornament,opacity=0.17,symmetry=c]{89}};
+\end{tikzpicture}
