@@ -29,19 +29,19 @@ I keep the calling-book in the assessor's house in Slate Row. Before the tenth, 
 
 ## II. Of the setting of the figure
 
-5. One part in twelve is printed on the notice and is the figure called. No other figure is read in the square. What will not agree with the notice is copied again in the same hand.
+5. One part in twelve is printed on the notice and is the figure called. No other figure is read in the square, and what will not agree with the notice is copied again.
 
-6. The assessor passes a finger over the figure before his eyes go to the house. A man who looks at the house first and the figure second has already decided what the house is worth and will spend the morning making the figure agree. The order is finger, then eye, then mouth.
+6. The assessor passes a finger over the figure before his eyes go to the house. A man who looks at the house first has already decided what it is worth and will spend the morning making the figure agree. The order is finger, then eye, then mouth.
 
-7. A worth once set stands. It is carried forward and not changed back, though the house be emptied or burned to its sill before the next tend. The worth-roll goes forward with the roll of the dead, and neither is closed.
+7. A worth once set stands, carried forward and not changed back, though the house be burned to its sill before the next tend. The worth-roll goes forward with the roll of the dead, and neither is closed.
 
-8. Where a house is valued too low, the error is entered to the house and not to the assessor. Neither the house nor the assessor is asked.
+8. Where a house is valued too low, the error is entered to the house, not the assessor, and neither is asked.
 
 ## III. Of the calling
 
-9. The levy is called on the tenth, twentieth and thirtieth of every tend, in the square, before the pigs are weighed, from the block under the moot-post, in a low voice into the top of the crowd. No man crosses himself at the bell.
+9. The levy is called on the tenth, twentieth and thirtieth of every tend, in the square before the pigs are weighed, from the block under the moot-post, in a low voice. No man crosses himself at the bell.
 
-10. The figure goes twice over the basket: once for the moot and once for the households that came late. Twice is two and not one said louder. A figure read twice is two accounts, and the second is not laid across the first to make a row come out even.
+10. The figure goes twice over the basket: once for the moot, once for households that came late. Twice is two and not one said louder. A figure read twice is two accounts, the second not laid across the first to make a row come out even.
 
 11. The caller takes himself out of his sentence. He says *your house*, never *I*. He says *The levy is called. It is not called by me.* A sentence with nobody in it can be read at a whole square and nobody there can ask who said it.
 
@@ -53,22 +53,21 @@ I keep the calling-book in the assessor's house in Slate Row. Before the tenth, 
 
 13. What is subtracted in the house is not spoken in the square. It goes up the road in a box locked, and the key goes up in a coat pocket that does not come back down. The printed figure stands where the notice has it, and a figure read aloud is not the figure paid.
 
-14. The narrow slate goes up edge-on to the sleeve of the woman who carries it. She does not read it. A figure does not become a reading because a person has carried it the length of a district under her arm.
+14. The narrow slate goes up edge-on to the sleeve of the woman who carries it. She does not read it; a figure does not become a reading because it was carried the length of a district under an arm.
 
 15. Each reading stands where it was made; a later is not laid across an earlier, and a row of readings is not an account. No signature stands between the figure read over a house and the price of what it gave up, and no doctrine has risen out of that space.
 
-16. The worth-roll is carried forward at the Opening of the Slates and not closed. On the Remembering, worths are announced for houses whose doors have stood shut a year, and the reader does not ask who is behind them.
+16. The worth-roll is carried forward at the Opening of the Slates and not closed. On the Remembering, worths are announced for houses whose doors have stood shut a year, and nobody asks who was behind them.
 
 # The table of worths
 
-*The figure is the Court's and is written first. What stands beneath is mine and has no standing in any court in Sarn.*
+*The figure is the Court's and written first. What stands beneath is mine and has no standing in any court.*
 
 | What stood in the house | As entered | What stands beneath |
 |---|---|---|
 | A door, a hearth, a shelf of pots | embers, no deduction arising | Nineteen steps down and up at the going of the light |
 | Five hands eating under the roof | five, and no figure | Five, and the absence of a sixth with no column |
 | A crust laid down and not eaten | nothing | A horn-brown corner two inches from a mouth that could not lift it |
-| A child in a basket at the reading | not a vessel, not entered | A finger's width of shade and the half-pace kept from every open slate |
 | What was kept warm through the night | nothing entered | A question put to a pail, answered by weather, with no owner |
 
 # The faults and their correcting
@@ -76,7 +75,7 @@ I keep the calling-book in the assessor's house in Slate Row. Before the tenth, 
 | Fault | As entered at the house | What the under-clerk sets beneath |
 |---|---|---|
 | A verb in the ordinance | The page copied again, in the same hand | The verb restored where it stood |
-| A hand counted twice | The figure corrected | The hand, and the absence left where it was |
+| A hand counted twice | The figure corrected | The absence left where it was |
 | The second reading laid across the first | Two accounts, entered apart | The space between, left unjoined |
 | A question put beneath a figure | Nothing entered | The question, at the edge, with no payer under it |
 
@@ -86,11 +85,11 @@ I keep the calling-book in the assessor's house in Slate Row. Before the tenth, 
 
 *Copied with the blanks as they stand. In thirteen tendings nobody has filled the last line.*
 
-> Called this day, being the ---- of -------, in the year of the Hearth ----, the worth of the house of ---------------------- set at ---- embers, one in twelve as the notice says, read twice over the basket; the cord worn at the reading and folded on the road; the subtraction carried up in the box and the slate gone up unread; the roll carried forward and not closed. Called by ----------------------, who is not the man whose house it is.
+> Called this day, being the ---- of -------, in the year of the Hearth ----, the worth of the house of ---------------------- set at ---- embers, one in twelve as the notice says, read twice over the basket; the subtraction carried up in the box and the slate gone up unread; the roll carried forward and not closed. Called by ----------------------, who is not the man whose house it is.
 
 # The worth-song, pasted inside the cover
 
-*Said low at the drawer on an Account-day morning, the flat of the hand over the place where a name would go. Never while the calling-slate lies open. The last line belongs to the women who carry; the officers say it wrong on purpose.*
+*Said low at the drawer on an Account-day morning, the flat of the hand over a name's empty place. Never while the calling-slate lies open. The last line belongs to the women who carry; the officers say it wrong on purpose.*
 
 > Count the hearth and count the door,
 > the pots at the shelf and the hands on the floor;
@@ -112,13 +111,13 @@ I keep the calling-book in the assessor's house in Slate Row. Before the tenth, 
 > the sum stays where the sum was set,
 > and the space is unsigned and the roll not closed.
 
-The crust across the third verse was laid down by a woman who asked what the month would take and took it away gone stiff. I have flattened it. The words hold.
+The crust across the third verse was laid down by a woman asking what the month would take and taken away gone stiff. I have flattened it. The words hold.
 
 # What the borrowed hands did
 
-A clerk of the College came down from Slate Row with ink in two fingers of a soft cuff. Against *I put the people back underneath* he set *entries are restored in the margin*, as though a person were a word and a word a figure to be carried up the road in a tin. He struck the verb out of rule 11, leaving the levy called by nobody and the caller gone from his sentence. I have put *says* back underneath. A hand that takes the speaker out of a sentence has done the office a service and the reader a kindness, and both go into the book in the same neat hand.
+A clerk of the College came down from Slate Row with ink in two fingers of a soft cuff. Against *I put the people back underneath* he set *entries are restored in the margin*, as though a person were a word and a word a figure carried up the road in a tin. He struck the verb out of rule 11, leaving the levy called by nobody. I have put *says* back underneath. A hand that takes the speaker out of a sentence has done the office a service and the reader a kindness, and both go into the book in the same neat hand.
 
-The other hand is tall and leaning, with a little gold in it, from the factor's house at Greybank. Against *one in twelve* it wrote *the lawful deduction, market rate*, and set a figure where I had left the place the length of a question. I have struck neither. A house of Sere can call a figure a rate, because a rate can be emptied and refilled; a clerk who has held the pail calls it a price.
+The other hand is tall and leaning, with a little gold in it, from the factor's house at Greybank. Against *one in twelve* it wrote *the lawful deduction, market rate*, and set a figure where I had left a question. I struck neither. Sere can call a figure a rate, because a rate can be emptied and refilled; a clerk who has held the pail calls it a price.
 
 # At the head and in the gutter
 
@@ -130,4 +129,4 @@ The brown at the head is iron-gall and mine. The grey in the gutter came off a c
 
 I asked the reader's clerk, a woman who brought a crust, and a runner off the clay road, and had three answers and no hand. I have left the line where it was written.
 
-The leaves go back under the calling-slate. On the tenth the book will be carried to the bench; the cord will be worn and folded before noon, and the box will go up the road locked, the key in a pocket that does not come back down. The figure will be read twice, the sum will stand where it was set, and the space between the figure and what it cost will stay unsigned. I shall put the verbs back where I can and leave the red fibre where it caught. Nothing has been joined or closed.
+The leaves go back under the calling-slate. On the tenth the book goes to the bench, the box up the road locked, the key in a pocket that does not come back down. The figure will be read twice, the sum will stand where it was set, and the space between the figure and what it cost will stay unsigned. I shall put the verbs back where I can and leave the red fibre where it caught. Nothing has been joined or closed.
