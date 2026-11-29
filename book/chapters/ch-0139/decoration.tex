@@ -1,0 +1,98 @@
+\begin{tikzpicture}
+  % The chapter's heart: what the shelf kept. The charcoal marks under the
+  % loaf shelf, held unread by a finger kept along the top edge; no hand goes
+  % beneath the front edge, no slate is opened, no figure is given. The marks
+  % want no slate, the fire's fifth pull wants no hand, and the weather answers
+  % for both before barley's own figure comes up. Two absences stay two, with
+  % a finger between.
+
+  % —— the shade the shelf keeps on the floor ——
+  \fill[faded!12!ink, opacity=0.07] (0.00,-1.06) ellipse (4.70 and 0.16);
+
+  % —— the loaf shelf: a plank, its grain unfigured ——
+  \path[fill=faded!9!vellum, opacity=0.86]
+    (-4.95,-0.16) -- (4.95,-0.16) -- (4.95,0.26) -- (-4.95,0.26) -- cycle;
+  \draw[ink!40!faded, line width=0.42pt, opacity=0.42, line cap=round]
+    (-4.95,-0.16) -- (4.95,-0.16) -- (4.95,0.26) -- (-4.95,0.26) -- cycle;
+  \path[fill=faded!20!ink, opacity=0.10]
+    (-4.95,-0.16) -- (4.95,-0.16) -- (4.95,-0.02) -- (-4.95,-0.02) -- cycle;
+  \foreach \yy/\o in {0.18/0.16,0.08/0.13,-0.09/0.10}{
+    \draw[faded!30!ink, line width=0.14pt, opacity=\o, line cap=round,
+          decorate, decoration={random steps, segment length=18pt, amplitude=0.35pt}]
+      (-4.80,\yy) .. controls (0.00,\yy-0.02) .. (4.80,\yy+0.01);
+  }
+
+  % —— loaves set on the top, and the fold of wool the instruction goes to ——
+  \foreach \cx/\s in {-3.75/0.74,-2.55/0.68,-1.42/0.72}{
+    \path[fill=gold!18!ornament, opacity=0.52]
+      (\cx-\s,0.26)
+        .. controls (\cx-\s,0.26+1.15*\s) and (\cx+\s,0.26+1.15*\s) .. (\cx+\s,0.26)
+      -- cycle;
+    \draw[ink!38!faded, line width=0.30pt, opacity=0.32, line cap=round]
+      (\cx-\s,0.26)
+        .. controls (\cx-\s,0.26+1.15*\s) and (\cx+\s,0.26+1.15*\s) .. (\cx+\s,0.26);
+    \draw[faded!32!ink, line width=0.16pt, opacity=0.26, line cap=round]
+      (\cx-0.20*\s,0.26+0.78*\s) -- (\cx-0.02*\s,0.26+1.02*\s);
+  }
+  \path[fill=faded!24!ink, opacity=0.20]
+    (-0.92,0.26) .. controls (-0.74,0.54) and (-0.20,0.52) .. (0.08,0.26) -- cycle;
+  \draw[ink!40!faded, line width=0.26pt, opacity=0.30, line cap=round]
+    (-0.92,0.26) .. controls (-0.74,0.54) and (-0.20,0.52) .. (0.08,0.26);
+  \draw[faded!30!ink, line width=0.14pt, opacity=0.24, line cap=round]
+    (-0.62,0.44) .. controls (-0.34,0.36) .. (-0.06,0.42);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (-0.42,0.66) {the instruction goes to the wool};
+
+  % —— the hand kept along the top, never beneath the front edge ——
+  \fill[faded!5!vellum, opacity=0.94] (3.02,0.36) ellipse (0.64 and 0.19);
+  \draw[faded!5!vellum, line width=0.14cm, opacity=0.94, line cap=round]
+    (3.02,0.31) -- (1.05,0.31);
+  \fill[faded!5!vellum, opacity=0.94] (1.02,0.31) circle (0.085);
+  \foreach \y in {0.17,0.05,-0.07}{
+    \draw[faded!5!vellum, line width=0.095cm, opacity=0.90, line cap=round]
+      (3.30,\y) -- (3.62,\y-0.05);
+  }
+  \draw[faded!30!ink, line width=0.12pt, opacity=0.24, line cap=round]
+    (1.08,0.40) -- (3.06,0.43);
+  \draw[faded!30!ink, line width=0.12pt, opacity=0.22, line cap=round]
+    (3.60,0.14) .. controls (3.80,0.06) .. (3.62,-0.12);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.44]
+    at (2.05,0.86) {the finger kept along the top};
+
+  % —— the charcoal under the shelf: clusters, a finger between, unread ——
+  \fill[ink!30!faded, opacity=0.13]
+    (-4.90,-0.18) -- (4.90,-0.18) -- (4.90,-0.72) -- (-4.90,-0.72) -- cycle;
+  \foreach \x in {-3.95,-3.60,-3.25, -1.48,-1.13,-0.78, 0.92,1.27}{
+    \draw[ink!62!faded, line width=0.42pt, opacity=0.40, line cap=round]
+      (\x,-0.24) -- (\x+0.05,-0.62);
+  }
+  \draw[faded!30!ink, line width=0.18pt, opacity=0.26, line cap=round]
+    (-4.72,-0.70) .. controls (0.00,-0.66) .. (1.70,-0.70);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.44]
+    at (-1.45,-0.80) {charcoal under the shelf, unread};
+
+  % —— the front edge, unbroken: no hand goes beneath ——
+  \draw[faded!28!ink, line width=0.22pt, opacity=0.30, line cap=round,
+        dash pattern=on 2pt off 2.6pt]
+    (-4.92,-0.15) -- (4.92,-0.15);
+
+  % —— the carried fire's four low pulls, and the fifth that wants no hand ——
+  \foreach \cx in {2.72,3.10,3.48,3.86}{
+    \path[fill=rubric!44!gold, opacity=0.34]
+      (\cx-0.11,-0.40)
+        .. controls (\cx-0.14,-0.22) and (\cx-0.02,-0.14) .. (\cx,-0.02)
+        .. controls (\cx+0.03,-0.16) and (\cx+0.14,-0.24) .. (\cx+0.11,-0.40)
+      -- cycle;
+  }
+  \draw[faded!32!ink, line width=0.24pt, opacity=0.20, line cap=round,
+        dash pattern=on 1.2pt off 2.4pt]
+    (4.14,-0.40)
+      .. controls (4.11,-0.22) and (4.23,-0.14) .. (4.25,-0.02)
+      .. controls (4.28,-0.16) and (4.39,-0.24) .. (4.36,-0.40);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (3.49,-0.80) {the fifth wants no hand};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.36)
+    {what the shelf kept, wanting no slate};
+  \node at (0,-1.76) {\pgfornament[width=4.1cm,color=ornament,opacity=0.17,symmetry=c]{80}};
+\end{tikzpicture}
