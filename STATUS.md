@@ -1,11 +1,11 @@
 # The Debt of Warmth: press status
 
-- Chapters complete: **153**
-- Words of story: **2,964,068**
-- Current chapter: 154 (step: plan, scene 1)
-- Last chapter: What a Bundle Costs (Days 510–512 · Reed 26–28, Y.H. 814)
-- Author calls so far: 1627 (tokens in 300,068,026, out 38,467,142)
-- Updated: 2026-11-29 15:53
+- Chapters complete: **154**
+- Words of story: **2,985,970**
+- Current chapter: 154 (step: publish, scene 7)
+- Last chapter: A Mark Before the Kiln (Days 513–515 · Reed 29–30, Tallow 1, Y.H. 814)
+- Author calls so far: 1637 (tokens in 301,870,952, out 38,727,955)
+- Updated: 2026-11-29 16:34
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also

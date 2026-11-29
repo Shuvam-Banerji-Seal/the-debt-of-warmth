@@ -1,0 +1,86 @@
+\begin{tikzpicture}
+  % The chapter's heart: the mark stays under the coat and the figure goes up
+  % the road. The hand goes to the mark for one breath before the kiln; the fire
+  % takes in fours with the silence where the fifth should stand. Two counts
+  % that would want two hands to join them, and no hand standing under either.
+  % Ten openings are ten, and no eleventh came due.
+
+  % —— the ground the kiln stands on, with no edge to the road ——
+  \draw[faded!26!ink, line width=0.12pt, opacity=0.18, line cap=round,
+        dash pattern=on 1.6pt off 3.4pt]
+    (-4.86,-1.30) .. controls (-2.40,-1.34) and (2.40,-1.34) .. (4.88,-1.30);
+
+  % —— the kiln mouth: a dark arch with the banked fire inside ——
+  \path[fill=night!72, opacity=0.36]
+    (-1.62,-1.24) -- (-1.62,0.02) .. controls (-1.60,1.00) and (-0.86,1.32) .. (0,1.34)
+    .. controls (0.86,1.32) and (1.60,1.00) .. (1.62,0.02) -- (1.62,-1.24) -- cycle;
+  \draw[ink!46!faded, line width=0.42pt, opacity=0.50, line cap=round]
+    (-1.62,-1.24) -- (-1.62,0.02) .. controls (-1.60,1.00) and (-0.86,1.32) .. (0,1.34)
+    .. controls (0.86,1.32) and (1.60,1.00) .. (1.62,0.02) -- (1.62,-1.24);
+  \draw[faded!32!ink, line width=0.14pt, opacity=0.26, line cap=round]
+    (-1.32,-1.20) .. controls (0,-1.10) .. (1.32,-1.20);
+
+  % —— four low pulls, with a fifth that does not stand ——
+  \foreach \fx/\fh in {-1.14/0.26,-0.58/0.60,0.00/0.42,0.60/0.68}{
+    \path[fill=gold!36!rubric, opacity=0.32]
+      (\fx,-0.96) .. controls (\fx-0.20,-0.42) and (\fx-0.10,\fh-0.20) .. (\fx+0.02,\fh)
+      .. controls (\fx+0.12,\fh-0.24) and (\fx+0.20,-0.42) .. (\fx,-0.96) -- cycle;
+    \draw[rubric!50!ink, line width=0.22pt, opacity=0.42, line cap=round]
+      (\fx,-0.92) .. controls (\fx-0.09,-0.44) and (\fx-0.04,\fh-0.16) .. (\fx+0.02,\fh-0.06);
+  }
+  \draw[faded!40!ink, line width=0.14pt, opacity=0.30, line cap=round,
+        dash pattern=on 1.6pt off 2.6pt]
+    (1.18,-0.92) .. controls (1.00,-0.40) and (1.08,0.12) .. (1.20,0.30)
+    .. controls (1.30,0.10) and (1.36,-0.42) .. (1.18,-0.92) -- cycle;
+  \node[anchor=west, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.36]
+    at (1.30,0.52) {the fifth stands empty};
+
+  % —— the widow's mark under the coat: a hand laid on it for one breath ——
+  \draw[ink!34!faded, line width=0.22pt, opacity=0.34, line cap=round]
+    (-3.90,1.06) .. controls (-3.44,0.70) and (-3.16,0.68) .. (-2.94,0.16)
+    .. controls (-2.76,0.68) and (-2.54,0.72) .. (-2.14,1.04);
+  \draw[rubric!48!ink, line width=0.52pt, opacity=0.46, line cap=round]
+    (-3.02,0.44) -- (-2.82,0.28)
+    (-3.00,0.27) -- (-2.85,0.45);
+  \path[fill=faded!16!ink, opacity=0.15]
+    (-3.30,0.86) ellipse (0.36 and 0.22);
+  \draw[ink!34!faded, line width=0.16pt, opacity=0.30]
+    (-3.30,0.86) ellipse (0.36 and 0.22);
+  \draw[ink!32!faded, line width=0.14pt, opacity=0.26, line cap=round]
+    (-3.02,0.74) .. controls (-2.86,0.60) and (-2.80,0.44) .. (-2.88,0.36);
+  \foreach \fy in {0.80,0.92}{
+    \draw[ink!30!faded, line width=0.10pt, opacity=0.22, line cap=round]
+      (-3.62,\fy) -- (-3.50,\fy+0.02);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (-3.06,1.26) {one breath};
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.36]
+    at (-3.08,-0.06) {the mark stays under the coat};
+
+  % —— the figure goes up the road, and is not looked into ——
+  \draw[faded!30!ink, line width=0.14pt, opacity=0.26, line cap=round,
+        dash pattern=on 1.6pt off 3.4pt]
+    (1.80,-0.62) .. controls (2.94,-0.44) and (3.94,-0.04) .. (4.92,0.40);
+  \path[fill=faded!10!vellum, opacity=0.42]
+    (3.04,-0.22) -- (3.18,-0.28) -- (3.24,0.00) -- (3.10,0.06) -- cycle;
+  \draw[ink!36!faded, line width=0.16pt, opacity=0.32]
+    (3.04,-0.22) -- (3.18,-0.28) -- (3.24,0.00) -- (3.10,0.06) -- cycle;
+  \draw[rubric!50!ink, line width=0.42pt, opacity=0.40, line cap=round]
+    (3.11,-0.03) -- (3.17,-0.19);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.36]
+    at (3.86,0.70) {the figure goes up the road};
+
+  % —— a reaching that breaks: no hand has laid the two together ——
+  \draw[faded!32!ink, line width=0.12pt, opacity=0.22, line cap=round,
+        dash pattern=on 1.4pt off 3.0pt]
+    (-2.52,1.48) .. controls (-1.22,1.74) and (0.40,1.76) .. (1.86,1.60);
+  \draw[faded!32!ink, line width=0.12pt, opacity=0.22, line cap=round,
+        dash pattern=on 1.4pt off 3.0pt]
+    (2.56,1.54) .. controls (3.22,1.38) and (3.86,1.08) .. (4.34,0.84);
+  \node[anchor=south, font=\FellFont\itshape\small, text=faded] at (2.22,1.86)
+    {no hand has laid the two together};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.62)
+    {the fire keeps its fifth to itself};
+  \node at (0,-1.94) {\pgfornament[width=4.2cm,color=ornament,opacity=0.17,symmetry=c]{96}};
+\end{tikzpicture}
