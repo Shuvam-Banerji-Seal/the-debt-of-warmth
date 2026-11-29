@@ -2,7 +2,7 @@
 
 - Chapters complete: **162**
 - Words of story: **3,163,071**
-- Current chapter: 162 (step: publish, scene 7)
+- Current chapter: 163 (step: plan, scene 1)
 - Last chapter: What the Month Keeps (Days 537–539 · Tallow 23–25, Y.H. 814)
 - Author calls so far: 1722 (tokens in 317,455,625, out 40,789,659)
 - Updated: 2026-11-29 22:05
