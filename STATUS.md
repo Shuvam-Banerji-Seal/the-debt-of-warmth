@@ -1,11 +1,11 @@
 # The Debt of Warmth: press status
 
-- Chapters complete: **155**
-- Words of story: **3,007,090**
-- Current chapter: 156 (step: plan, scene 1)
-- Last chapter: The Count Kept in Wood (Days 516–518 · Tallow 2–4, Y.H. 814)
-- Author calls so far: 1647 (tokens in 303,912,377, out 38,956,341)
-- Updated: 2026-11-29 17:08
+- Chapters complete: **156**
+- Words of story: **3,028,053**
+- Current chapter: 156 (step: publish, scene 7)
+- Last chapter: The Grain Under Wool (Days 519–521 · Tallow 5–7, Y.H. 814)
+- Author calls so far: 1657 (tokens in 305,653,912, out 39,179,318)
+- Updated: 2026-11-29 17:46
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also
