@@ -1,0 +1,71 @@
+\begin{tikzpicture}
+  % The chapter's heart: the river's softer edge. Water over water, low over
+  % lower, under a winter skin that goes soft at one edge and ends on its own
+  % finishing, answering nothing. Six honest answers stand; the seventh is
+  % empty. No hand comes, no slate is opened, no payer stands.
+
+  % —— the shade the river keeps on the bank ——
+  \fill[faded!10!ink, opacity=0.08] (0.00,-0.74) ellipse (4.60 and 0.10);
+
+  % —— the dark water, low over lower, under and beyond the skin ——
+  \path[fill=night!40!faded, opacity=0.42]
+    (-5.05,-0.52) .. controls (0.00,-0.58) .. (5.05,-0.46)
+    -- (5.05,0.30) .. controls (0.00,0.34) .. (-5.05,0.34) -- cycle;
+  \path[fill=night!58!faded, opacity=0.30]
+    (-5.05,-0.52) .. controls (0.00,-0.58) .. (5.05,-0.46)
+    -- (5.05,-0.08) .. controls (0.00,-0.14) .. (-5.05,-0.12) -- cycle;
+  \draw[faded!30!ink, line width=0.16pt, opacity=0.26, line cap=round]
+    (-5.02,-0.11) .. controls (0.00,-0.06) .. (5.02,-0.07);
+
+  % —— the note under the skin, ending on its own finishing ——
+  \draw[rubric!40!ink, line width=0.22pt, opacity=0.30, line cap=round]
+    (-4.70,0.10) .. controls (-2.00,0.16) and (0.20,0.06) .. (2.05,0.12);
+  \draw[faded!28!ink, line width=0.14pt, opacity=0.20, line cap=round,
+        dash pattern=on 1pt off 2.6pt]
+    (2.05,0.12) .. controls (2.40,0.14) .. (2.62,0.10);
+
+  % —— the winter skin, tapering to a soft edge at the right ——
+  \path[fill=faded!6!vellum, opacity=0.90]
+    (-5.02,0.22) -- (1.55,0.22)
+      .. controls (2.45,0.20) and (2.95,0.15) .. (3.28,0.10)
+      .. controls (2.70,0.30) and (2.15,0.44) .. (1.52,0.46)
+    -- (-5.02,0.46) -- cycle;
+  \draw[ink!40!faded, line width=0.40pt, opacity=0.42, line cap=round]
+    (-5.02,0.46) .. controls (0.00,0.45) .. (1.52,0.46)
+      .. controls (2.15,0.44) and (2.70,0.30) .. (3.28,0.10)
+      .. controls (2.95,0.15) and (2.45,0.20) .. (1.55,0.22)
+    -- (-5.02,0.22);
+  \foreach \x/\o in {-4.55/0.30,-3.95/0.28,-3.35/0.26,-2.75/0.24,-2.15/0.22,
+                     -1.55/0.20,-0.95/0.18,-0.35/0.16,0.25/0.14,0.85/0.12,1.35/0.10}{
+    \draw[faded!30!ink, line width=0.14pt, opacity=\o, line cap=round,
+          decorate, decoration={random steps, segment length=6pt, amplitude=0.32pt}]
+      (\x,0.44) .. controls (\x+0.05,0.34) .. (\x-0.03,0.23);
+  }
+  \draw[faded!26!ink, line width=0.13pt, opacity=0.18, line cap=round]
+    (-4.95,0.36) .. controls (-1.00,0.35) .. (1.30,0.34);
+
+  % —— the softened edge: open water, gentle, answering nothing ——
+  \foreach \d/\o in {0.00/0.22,0.12/0.18,0.24/0.14}{
+    \draw[gold!34!ornament, line width=0.16pt, opacity=\o, line cap=round,
+          decorate, decoration={snake, amplitude=0.9pt, segment length=8pt}]
+      (3.36,0.20+\d) .. controls (4.10,0.26+\d) and (4.55,0.16+\d) .. (4.94,0.22+\d);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.44]
+    at (4.15,0.66) {softer at one edge};
+
+  % —— six honest answers on the sixth place; the seventh stands empty ——
+  \foreach \x in {-4.30,-3.55,-2.80,-2.05,-1.30,-0.55}{
+    \fill[faded!34!ink, opacity=0.26] (\x,0.60) circle (0.035);
+  }
+  \draw[faded!28!ink, line width=0.14pt, opacity=0.20, line cap=round]
+    (0.20,0.60) circle (0.045);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (-2.25,0.86) {six stand, the seventh is empty};
+
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (-2.40,-0.60) {water over water, under the skin};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.36)
+    {the river goes on under its skin};
+  \node at (0,-1.76) {\pgfornament[width=4.1cm,color=ornament,opacity=0.17,symmetry=c]{81}};
+\end{tikzpicture}
