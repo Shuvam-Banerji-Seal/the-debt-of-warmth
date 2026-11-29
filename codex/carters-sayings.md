@@ -42,11 +42,11 @@ Say these to the wheel, the sack, the horse and the road, and to a person last. 
 
 6. “Count in the yard, count on the road. What stands between the two counts is a place, not a horse.”
 
-*Gloss — The difference is the fifth place in the trace, always there and never filled, where the spare shaft lies if a horse goes lame. A boy who counts five horses has not counted; he has wished. I have known a man make that wish for nine and thirty years and still put the fifth place empty at the end of it.*
+*Gloss — The difference is the fifth place in the trace, always there and never filled, where the spare shaft lies if a horse goes lame. A boy who counts five horses has not counted; he has wished. I have known a man put that place empty for nine and thirty years.*
 
 7. “Two bits going, two bits coming. A man pays twice to travel one road.”
 
-*Gloss — Two bits at the Sill end and two at the landing, and nothing on Account-day for a foot passenger, which is the factor's jest and not the road's. A cart I knew paid at both ends and came back carrying nothing but figures. This is the first road saying a boy learns and the last one he believes.*
+*Gloss — Two bits at the Sill end and two at the landing. A cart I knew paid at both ends and came back carrying nothing but figures. This is the first road saying a boy learns and the last one he believes.*
 
 8. “The notice says one in twelve. The figure read is not the figure paid.”
 
@@ -58,44 +58,41 @@ Say these to the wheel, the sack, the horse and the road, and to a person last. 
 
 9. “The Hearth takes nothing at the gate. It took it at home before you put the horse to.”
 
-*Gloss — There is no barrier on the Hearth Road and no figure at any gate, the most honest figure in the standing list and the dearest. A carter out of High Kiln showed me the empty column and said it was the only part of the book a man could read twice. What is taken before a journey does not show at the end of one.*
+*Gloss — There is no barrier on the Hearth Road and no figure at any gate, the most honest figure in the standing list and the dearest. A carter out of High Kiln showed me the empty column and called it the only part of the book a man could read twice. What is taken before a journey does not show at the end of one.*
 
 10. “The runner goes by with her slate to her sleeve. She answers the question put and not the one behind it.”
 
-*Gloss — Edge-on, going up before noon, and unread when she comes down. She has a road to walk. A carter who wants the other answer must grow legs and take another trade. Salt bloom has eaten one word off this saying and I have not written it back; a saying with a word gone is a saying carried in the wet, which is how most of ours arrive.*
+*Gloss — Edge-on, going up before noon, and unread when she comes down. She has a road to walk. A carter who wants the other answer must grow legs and take another trade. Salt bloom has eaten a word off this saying and I have not written it back; most of ours arrive wet.*
 
 11. “Clay takes twice and Salt takes twice. Rim takes iron and gives no advice.”
 
-*Gloss — Four roads out of this country and a river beside them, and a fifth way no board has heard of. Clay is a Court road since the treaty, so an assessor may stop a cart without asking the thane, and does. Rim takes a mark at the post and gives back no promise. Hearth takes nothing and has already taken everything, which is why Grath folk speak of that road as if it were a fever.*
+*Gloss — Four roads out of this country and a river beside them, and a fifth no board has heard of. Clay is a Court road since the treaty, so an assessor may stop a cart without asking the thane, and does. Rim takes a mark at the post and gives back no promise. Hearth takes nothing and has taken everything already, which is why Grath folk speak of it as a fever.*
 
 13. “There is a post at the pass and no gate. The Warden does not promise to bring a man back.”
 
-*Gloss — A gate is a thing you put up when you mean to stop somebody. The surveyors set the post where the border was fixed and went home. A traveller going farther into the Rim pays no due and gets no guarantee. The carters have a word for the man who goes anyway which I will not set down, because a clerk would enter it and it would come back as a charge.*
+*Gloss — A gate is a thing you put up when you mean to stop somebody. The surveyors set the post where the border was fixed and went home. A traveller going farther pays no due and gets no guarantee. The carters have a word for the man who goes anyway which I will not set down; a clerk would enter it and it would come back as a charge.*
 
 14. “A man goes up with a warm-stone in his coat and comes down with the stone cold and the debt still warm.”
 
-*Gloss — The man who sells the stone at the Keep tells you the price and not the debt. A stone is a piece of somebody's account you can hold in your hand, and it keeps its heat longer than the account keeps its owner. I have carried one up the Rim Road and back and had it go cold in my pocket while the figure in the book stayed exactly as it was written.*
+*Gloss — The man who sells the stone at the Keep tells you the price and not the debt. A stone is a piece of somebody's account you can hold, and it keeps its heat longer than the account keeps its owner. I have carried one up the Rim Road and back and had it go cold in my pocket while the figure in the book stayed as it was written.*
 
-> *Cut into the edge of the leaf with a tally-knife, in a hand that would not write:* The numbers of the Keldish are on the arm, and ours are in what the sack carried. Both can be read. Only one can be entered. *
-> The cut has gone grey in the fold. He said it standing outside the factor's door and would not come in to set it down.
+> *Cut into the edge of the leaf with a tally-knife, in a hand that would not write:* The numbers of the Keldish are on the arm, and ours are in what the sack carried. Both can be read. Only one can be entered.
+>
+> The cut has gone grey in the fold. He said it outside the factor's door and would not come in to set it down.
 
 # Of boys, and what the road calls them
 
 15. “The road takes an apprentice, not a house. A house that will not give him up has given nothing.”
 
-*Gloss — A boy is taken at ten, or at eleven after a winter of sickness, and from the day he first puts a hand to a trace the road answers for his feet and his hands. He eats from the board's dish and sleeps where the team sleeps, and what he earns goes into the load and comes back as bread and a place on the trace, neither entered. No boy is asked whether he wants the road; he is asked whether he understands what is carried.*
-
-16. “Call him by what he does until a name comes back on a slate.”
-
-*Gloss — Trace-boy, loader, wrist. A name said once at the board is enough; a name said too often travels up the Clay Road and comes back entered, and then the road has two boys where there was one. Four years is the common end of a keeping and not a short one. The carter does not choose where a boy goes afterward; the road does, and the factor after it.*
+*Gloss — A boy is taken at ten, or at eleven after a winter of sickness, and from the day he first puts a hand to a trace the road answers for his feet and his hands. He eats from the board's dish and sleeps where the team sleeps; what he earns comes back as bread and a place on the trace, neither entered. No boy is asked whether he wants the road; he is asked whether he understands what is carried.*
 
 17. “A thing lent carries further than a thing owned.”
 
-*Gloss — Old Nils said this to the fire at the Bent Nail on a night the Rim Road was shut, about a warm-stone he had given away that he had no right to give. He would not have it written as a fact, and I have kept it as a saying. A stone you own stays in your coat. A stone lent to you goes up over the pass and does not come down, and the man who lent it has no figure to put against it and no way of asking.*
+*Gloss — Old Nils said this to the fire at the Bent Nail on a night the Rim Road was shut, about a warm-stone he had given away that he had no right to give. He would not have it written as a fact. A stone you own stays in your coat; a stone lent to you goes up over the pass and does not come down, and the man who lent it has no figure to put against it.*
 
 # The song of the fifth place
 
-*Said going up the Clay Road in the first dark of Silt, while the team is still fresh enough to pull and the boys are walking. Not said coming down; coming down a man has his own count to keep. The last line of the third part is held and nobody fills it. A tally-man from the quay put a round nought in the held place when the clerk was copying this at the landing. A nought is a figure. The place is not.*
+*Said going up the Clay Road in the first dark of Silt, while the team is fresh and the boys are walking. Not said coming down; coming down a man has his own count. The last line of the third part is held and nobody fills it. A tally-man from the quay put a round nought in the held place when the clerk copied this at the landing. A nought is a figure. The place is not.*
 
 > The clay is up and the corduroy down,
 > five days in the dry and six in the wet;
@@ -117,20 +114,20 @@ Say these to the wheel, the sack, the horse and the road, and to a person last. 
 > we do not say it going up,
 > we do not say it coming down.
 
-*Gloss — Children ask what goes in the held place and are told to ask the road, which is an answer given by people who asked the same thing on their first road and are still asking it. I have left the space the length it wants. The clerk entered the nought above it, where it sits with the other figures that have never carried anything.*
+*Gloss — Children ask what goes in the held place and are told to ask the road, an answer given by people who asked the same on their first road and are still asking. I have left the space the length it wants. The clerk entered his nought above it, where it sits with the other figures that never carried anything.*
 
 # What the borrowed hands did
 
-Two hands borrowed the leaf at the landing, and neither has walked it. I have left every correction standing and put my words beneath, the way a load sits over an axle and the road goes on under both.
+Two hands borrowed the leaf at the landing, and neither has walked it. I have left every correction standing and put my words beneath.
 
 - The factor's clerk struck *what stands between the two counts is a place, not a horse* and set *team stands at four; no entry arising* above it. A team stands at four, which is true of a slate and silent about the shaft. I have put the place back underneath.
 - He wrote *road charges, current* against *two bits going, two bits coming*, which leaves the two bits standing and takes the man who paid them out of the sentence.
-- The clerk out of Slate Row set the printed figure above *the figure read is not the figure paid* and underlined it twice. He is right about the notice and has never stood where the difference goes up the road in a locked box.
-- At the held place in the song the tally-man put his nought and wrote *vacancy*. I have left the nought where he set it. It has nowhere to go on a road, and the place is as wide as it was before he came.
+- The clerk out of Slate Row set the printed figure above *the figure read is not the figure paid* and underlined it twice. He is right about the notice and has never watched the difference go up the road in a locked box.
+- At the held place in the song the tally-man put his nought and wrote *vacancy*. I have left it where he set it. It has nowhere to go on a road, and the place is as wide as before he came.
 
 # At the head and in the gutter
 
-The silt at the head is mine, off the hand I held the leaf down with in Silt; it has gone into the grain and no dry sleeve takes it out, which is why carters sign in charcoal and not in ink. The corduroy in the fold came off the Clay Road in a wind, the only part of this paper that travelled the road without a load on it. The tallow at the axle rule is off the thumb that greases a wheel before the board is read. Salt bloom ate a word off the runner saying and I have not written it back. The horsehair across the song came off a horse that put his head down while I was writing and stood still long enough for me to finish the verse. The bent nail in the crease is out of the Bent Nail door and has been bent since before I came that way; a straight nail in a bent hole is a thing that will not hold. The bit gone verdigris has lain here since the Long Cold and is the only coin in this account that has never been spent. The frost came up out of the paper on the uphill and was gone by noon. The ale ring stood from the first saying to the last and was drunk by nobody. The grey along the outer fold came off a cuff laid where no cuff has business lying, and I have not swept it. There is no Last Day at a load-board; the silt goes into the next year under the oiled cloth.
+The silt at the head is mine, off the hand I held the leaf down with in Silt; it has gone into the grain and no dry sleeve takes it out, which is why carters sign in charcoal and not in ink. The corduroy in the fold came off the Clay Road in a wind, the only part of this paper to travel the road without a load. The tallow at the axle rule is off the thumb that greases a wheel before the board is read. Salt bloom ate a word off the runner saying and I have not written it back. The horsehair across the song came off a horse that put his head down while I wrote and stood still long enough for me to finish the verse. The bent nail in the crease is out of the Bent Nail door and has been bent since before I came; a straight nail in a bent hole will not hold. The bit gone verdigris has lain here since the Long Cold and is the only coin in this account never spent. The frost came up out of the paper on the uphill and was gone by noon. The ale ring stood from the first saying to the last and was drunk by nobody. The grey along the outer fold came off a cuff laid where no cuff has business lying, and I have not swept it. There is no Last Day at a load-board; the silt goes into the next year under the oiled cloth.
 
 # At the foot, in a hand nobody will own
 
