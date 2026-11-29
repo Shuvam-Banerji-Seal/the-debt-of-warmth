@@ -5,38 +5,26 @@ provenance: "Sung on the south bank of the Ilm between Greybank and Sill, bringi
 relates_to: [Greybank, the Greybank quay, Sill, the Ilm, the south bank, the Changing Stone, the bend, the Singing Sill, the Clay Road, the factor at Greybank, the barge-master, the tow-rope, the shine, the change of shoulder, salt, coarse tile, the full note, the flat note, the knuckle, vessel, the Cross, the bell at the Cross, four four and a gap, one in twelve, the figure read and the figure paid, the deduction, the slate, Ledgerhand, Grathic, bit, mark, the Ash, the Last Day, small ale, tar, brine-gull, lead glaze, the green at the mouth, Grain, Smoke]
 ---
 
-I bring the barge up the Ilm from Greybank to Sill, and I have done it eleven springs. The barge goes down with the year's coarse tile and comes up with salt, and anything that goes down of its own accord has to be brought back by a woman's shoulder. The rope wears a shine where the shoulders of this bank have gone up it, laid down one on another before any of us came, and by that shine a woman knows where to set her own before she has felt for it. There is a flat stone below the bend where we lay the rope when we pass it from one shoulder to the other. We call it the Changing Stone. We do not lift the rope clear; we set it down and take it up from the same place, and the stone keeps the shine of every rope that has rested there. No number is said over the change where a man with a slate can hear.
+I bring the barge up the Ilm from Greybank to Sill, and I have done it eleven springs. The barge goes down with the year's coarse tile and comes up with salt, and anything that goes down of its own accord has to be brought back by a woman's shoulder. The rope wears a shine where the shoulders of this bank have gone up it, laid down one on another before any of us came, and by that shine a woman knows where to set her own. There is a flat stone below the bend where we lay the rope when we pass it from one shoulder to the other. We call it the Changing Stone. We set the rope down and take it up from the same place, and the stone keeps the shine of every rope that has rested there. No number is said over the change where a man with a slate can hear.
 
-A man come up from Greybank with the salt still on his boots and ink settled in two fingers of his cuff stood on the path and asked what the women said while they hauled. He wrote it down before I had finished, with the doing taken out and a figure put where a shoulder should stand, and went back over the quay with his hands clean. So I have set the words down as we say them, to the rope and not to the women on the bank, and put the verbs back where he took them out.
+A man come up from Greybank with ink settled in two fingers of his cuff stood on the path and asked what the women said while they hauled. He wrote it down before I had finished, with the doing taken out and a figure put where a shoulder should stand, and went back over the quay with his hands clean. So I have set the words down as we say them, to the rope and not to the women on the bank, and put the verbs back where he took them out.
 
 The tar at the head is mine. I held the tally down with the hand that takes the rope and did not know I had marked it. Tar goes into the grain and no washing takes it out, which is why we sign with it here and not with ink.
 
 # How it is hauled
 
 - Take the rope where the shine is. A shoulder set beside it takes the weight wrong, and the barge pays for it in the current and cannot say which shoulder did it.
-- Step from the hip and let the rope have your weight. A woman who pulls with her arms is spent by the bend and spends the day after it, which no tally on this bank has held.
-- Keep to the dry path above the water mark. A foot in the wet slips a pace back for every two it takes, and the woman behind must carry the pace she did not make.
+- Step from the hip and let the rope have your weight. A woman who pulls with her arms is spent by the bend and spends the day after it, which no tally here has held.
+- Keep to the dry path. A foot in the wet slips a pace back for every two it takes, and the woman behind must carry the pace she did not make.
 - Lay the rope on the flat stone at the change, not in the mud. A rope laid in mud comes up heavy and takes the bank with it, and nobody wants to carry the bank up to Sill.
-- Knuckle the stern as you pass. One with salt in her answers full and the note goes up the rope into the shoulder; one gone light gives back flat, and the shoulder feels it before the ear, which is the only warning this river gives.
+- Knuckle the stern as you pass. One with salt in her answers full and the note goes up the rope into the shoulder; one gone light gives back flat, which is the only warning this river gives.
 - Count the paces going up, never the barge coming down. The fourth is the shoulder taking the rope, and is not a pace. If a girl asks why, tell her to haul a spring and find out; if she asks again, do not answer her, because the answer is a place on a body and a body cannot be told to a person who wants a figure.
-- Do not sing it on an Account-day. The bell comes down the water four, four and a gap, and the gap is the change of shoulder; a hauling-song set against it comes home wrong in the shoulder blade. The last part is kept back for when the factor's man has gone over the quay and the bank can hear itself.
+- Do not sing it on an Account-day. The bell comes down the water four, four and a gap, and the gap is the change of shoulder; a hauling-song set against it comes home wrong in the shoulder blade. The last part is kept back for when the quay is clear.
 
 # The song
 
-*Said low into the rope, with the shoulder under the shine and the feet on the dry path. One verse to three paces going up. The fourth is not a pace; it is the rope coming down on the flat stone and going up on the other shoulder, and it is not said aloud. The refrain goes into the bank, not across the river; said to a woman beside you it becomes instruction, and instruction on this bank is instruction she will carry up the Clay Road.*
+*Said low into the rope, with the shoulder under the shine. One verse to three paces going up. The fourth is not a pace; it is the rope coming down on the flat stone and going up on the other shoulder, and it is not said aloud. The refrain goes into the bank, not across the river; said to a woman beside you it becomes instruction.*
 
-> *Step it and strain it, three to the stone,*
-> *and the fourth is the shoulder taking the rope;*
-> *the river keeps the going-down, the stone keeps the shine,*
-> *and the figure goes up the road and the rope stays here.*
-
-## Of the shine
-
-> The rope has a place where the shoulders have gone up,
-> laid down one on another before any of us came;
-> set yours where the shine is and let the rope tell you
-> what the bank wants and what the water will take.
->
 > *Step it and strain it, three to the stone,*
 > *and the fourth is the shoulder taking the rope;*
 > *the river keeps the going-down, the stone keeps the shine,*
@@ -90,11 +78,11 @@ The tar at the head is mine. I held the tally down with the hand that takes the 
 > *the river keeps the going-down, the stone keeps the shine,*
 > *and the figure goes up the road and the rope stays here.*
 
-There is a space before the last refrain, the length of a shoulder laid against the rope before you take the weight. I have left it on the tally. A clerk put a round nought in it once, a thing you can hold up and look at; a shoulder laid flat is not.
+There is a space before the last refrain, the length of a shoulder laid against the rope before you take the weight. I have left it on the tally. A clerk put a round nought in it once, a thing you can hold up; a shoulder laid flat is not.
 
 # The part they keep back
 
-*Not said while the factor's man stands on the path, nor while a man with a slate is at the quay. Said to the stone and not across the river.*
+*Not said while the factor's man stands on the path. Said to the stone and not across the river.*
 
 > The path keeps the paces. The stone keeps the shine.
 > The river keeps the going-down and will not give it back.
@@ -105,17 +93,17 @@ There is a space before the last refrain, the length of a shoulder laid against 
 > The clerk has no word for a shoulder that stands still.
 > He can carry the figure. He cannot carry the shine.
 
-There is no verse after it. The next thing is the rope coming down on the flat stone, which is not a verse and has never wanted one.
+There is no verse after it. The next thing is the rope coming down on the flat stone.
 
 # What the barge-master set above it
 
 He came down off the Clay Road with the sweet edge of the glaze at one corner of his mouth and read the tally with one eye on the quay. Against *the rope coming down where the flat stone is* he wrote in broad charcoal: *Rope rested at the bend; no delay in the passage. No loss arises.* Against *the fourth is the shoulder taking the rope* he set: *Change of bearing is not a pace. Nothing enters.* He did not look at the stone while he wrote.
 
-Underneath, in mine: he is right about the pace and wrong about the loss. A change is not a step, but it is where the weight goes from one woman to another, and a rope laid in mud instead of on the dry stone is a day's bread carried up to Sill in the hem of a coat. He reads with one eye on the quay, as a man does who has never put his shoulder into a rope against the current.
+Underneath, in mine: he is right about the pace and wrong about the loss. A change is where the weight goes from one woman to another, and a rope laid in mud instead of on the dry stone is a day's bread carried up to Sill in the hem of a coat. He reads with one eye on the quay, as a man does who has never put his shoulder into a rope against the current.
 
 # What the factor's clerk did
 
-He borrowed the leaf at Greybank on the morning the salt was weighed, with his cuff gone soft and ink sitting in two fingers of it. He took the verbs out and set his words above mine, the way a newer repair lies over an older one on a pot, and I have left his hand standing and put ours underneath.
+He borrowed the leaf at Greybank on the morning the salt was weighed, with ink sitting in two fingers of it. He took the verbs out and set his words above mine, the way a newer repair lies over an older one on a pot, and I have left his hand standing and put ours underneath.
 
 | Where | What the bank says | What the clerk entered |
 |---|---|---|
@@ -125,7 +113,7 @@ He borrowed the leaf at Greybank on the morning the salt was weighed, with his c
 | The fourth | The shoulder taking the rope | Three paces entered, fourth nil |
 | The space | A shoulder laid flat before the weight comes on | Vacancy |
 
-- At *a barge gone light gives back small and flat* he wrote *vessel unsound; not a chargeable defect*. He thinks a flat note is a barge that has reached its term. On this bank it is a light load and a woman who has carried more than the tally knows.
+- At *a barge gone light gives back small and flat* he wrote *vessel unsound; not a chargeable defect*. He thinks a flat note is a barge that has reached its term. On this bank it is a light load, and a woman who has carried more than the tally knows it first.
 - At *the river takes a barge down for nothing at all* he wrote *downstream passage; no charge arising*. True in a figure and false on the path, where the going-down is paid for by the coming-up and the coming-up out of a woman's shoulder.
 - At *one in twelve is printed and read twice* he wrote *deduction current, one part in twelve; twice read*, and set the printed figure above it. He has entered the number that was read and not the number that was paid.
 - Where I had left the space he put a round nought and wrote *vacancy* beneath it. A nought is a number and travels up the Clay Road. A shoulder laid flat against a rope is a place, and stays where the rope put it.
@@ -134,9 +122,9 @@ He borrowed the leaf at Greybank on the morning the salt was weighed, with his c
 
 The thick charcoal belongs to a woman who has coiled rope at the quay since before the Thin Year. I have copied it as it stands, without making the hands agree.
 
-At *the stone keeps the shine*: *I have laid a rope on that stone for more winters than I will say to a man with a slate. It has kept every one. I have never seen a figure come off it, and I have seen a man from the College stand over it with his hands in his coat and go away with nothing written.*
+At *the stone keeps the shine*: *I have laid a rope on that stone for more winters than I will say to a man with a slate. It has kept every one. I have seen a man from the College stand over it with his hands in his coat and go away with nothing written.*
 
-At *a girl who asks why*: *My girl asked me and I sent her to the stone. She put her rope where the shine was and never asked again. That was the year of the flower, and she has the place on her shoulder now that her old woman had before her, and there is no column on any slate for it.*
+At *a girl who asks why*: *I sent my girl to the stone. She put her rope where the shine was and never asked again. That was the year of the flower, and she has the place on her shoulder now that her old woman had before her, and there is no column on any slate for it.*
 
 At the part they keep back: *Every trade keeps a fourth. The bank keeps a cut, the well keeps a pail, the stairs keep a step, and here the stone keeps the change. I have never asked what the shine would be worth with a figure on it, because it is the only thing on this quay the slate has never wanted.*
 
@@ -150,6 +138,6 @@ The tar at the head is mine and has gone into the grain; there is no Last Day on
 > *The barge goes up the water. The rope stays on the bank.*
 > *The fourth is the shoulder, and nobody enters it.*
 
-I asked the woman of the Greybank quay, the barge-master come down for the tally, and a man waiting with a cart at the top of the path, and had three answers and no hand. I have left the lines where they were written.
+I asked the woman of the quay, the barge-master, and a man waiting with a cart at the top of the path, and had three answers and no hand. I have left the lines where they were written.
 
-The tally goes back under the coil on the quay. Tomorrow the barge will come up against the water, three paces to the stone and the fourth where the rope comes down and goes up again, and if the clerk comes out with his soft cuff he may have the nought. He cannot have the shine, because it is a place on a body, and he has no word for a place that stays where the rope put it.
+The tally goes back under the coil. Tomorrow the barge will come up against the water, three paces to the stone and the fourth where the rope comes down and goes up again, and if the clerk comes out with his soft cuff he may have the nought. He cannot have the shine, because it is a place on a body, and he has no word for a place that stays where the rope put it.
