@@ -2,7 +2,7 @@
 
 - Chapters complete: **153**
 - Words of story: **2,964,068**
-- Current chapter: 153 (step: publish, scene 7)
+- Current chapter: 154 (step: plan, scene 1)
 - Last chapter: What a Bundle Costs (Days 510–512 · Reed 26–28, Y.H. 814)
 - Author calls so far: 1627 (tokens in 300,068,026, out 38,467,142)
 - Updated: 2026-11-29 15:53
