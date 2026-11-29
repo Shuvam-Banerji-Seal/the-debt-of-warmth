@@ -27,11 +27,11 @@ The white at the head is Sallow salt, and no cloth takes it out of the grain. Th
 
 She put her palm flat on the stone and left it there while the cord went out to the boat and the tide came up under the slip boards.
 
-“A share goes through a mother,” she said. “Not down to a daughter, not across to a husband. Through. My mother held this one before me and I have held it one and thirty years, and I have never been aboard the boat it belongs to. That is not a wrong. A share is a thing you keep for somebody, and you do not have to sit on it to keep it.”
+“A share goes through a mother,” she said. “Not down to a daughter, not across to a husband. Through. My mother held this before me and I have held it one and thirty years, and I have never been aboard the boat it belongs to. That is not a wrong. A share is a thing you keep for somebody, and you need not sit on it to keep it.”
 
-“A man who marries into a boat-owning family is come aboard,” she said. “His opinion on the boat is counted at half. People call that a lessening. It is not. It is the Quay saying that a boat has been here longer than he has and will be here longer than all of us, and that a man new to her should speak softly about her while he learns where she leaks.”
+“A man who marries into a boat-owning family is come aboard,” she said. “His opinion on the boat is counted at half. People call that a lessening. It is not. It is the Quay saying a boat has been here longer than he has, and a man new to her should speak softly while he learns where she leaks.”
 
-> *Margin, in my hand:* She said *through* twice, once to the stone and once to a girl who had come down for barley. I have left both sayings where they stood. A date would have been safer, but there is no date on this stone.
+> *Margin, in my hand:* She said *through* twice, once to the stone and once to a girl come down for barley. I have left both. A date would have been safer, but there is no date on this stone.
 
 ## Of the half
 
@@ -59,7 +59,7 @@ He asked whose hand set the stone and she gave him the same year again. I have p
 
 “There is no word in this port for a guest and no word for a friend,” she said. “Only a man whose account is current. A man who comes back off the benches is not current. He is the half we cannot say twice, and he stands to leeward of his own boat like a stranger waiting for the rain to stop.”
 
-A girl asked whether that was mercy or refusal. There is no Vhaleni word that holds the two together and she would not choose one.
+A girl asked whether that was mercy or refusal. She would not choose one.
 
 “It is what we say,” she said. “Mercy has a giver in it. I have never seen one at the head of this slip.”
 
@@ -69,11 +69,11 @@ A girl asked whether that was mercy or refusal. There is no Vhaleni word that ho
 
 “The Court says its fire is the only one and our sea has none,” she said. “The dippers say the Sallow has a Hearth beneath the salt and the Court's fire is its chimney. I have never been under the salt. My mother said it and her mother before her, and neither went down a shaft to look.”
 
-> *In my hand:* She said *which is held to be enough* twice, once to the boat and once to a woman with a creel who had stopped to hear. I have left both. Enough is a word the Quay uses when it has no other figure to offer.
+> *In my hand:* She said *which is held to be enough* twice, once to the boat and once to a woman with a creel. I have left both. Enough is the word this Quay uses when it has no figure to offer.
 
 # The blessing-song
 
-*Sung low, standing, with the palm on the stone and the cord in the other hand. The women say the half-line twice with her. There is an ebb-line before the last verse, left the length of the ebb as it is sung, and no singer has put a figure in it.*
+*Sung low, standing, palm on the stone and the cord in the other hand. The women say the half-line twice with her. There is an ebb-line before the last verse, left the length of the ebb as it is sung, and no singer has put a figure in it.*
 
 > The stone keeps the place and the cord keeps the stem,
 > the salt keeps the shape of the hand that put it there;
@@ -94,7 +94,7 @@ A girl asked whether that was mercy or refusal. There is no Vhaleni word that ho
 > We watch till she stops being a boat we can see,
 > and call it enough, and go back to the cord.
 
-The clerk put a round nought in the ebb-line and wrote *vacancy* beside it. When I asked what an ebb was worth that nobody had entered, he said nothing a clerk could carry over the slip, which is the first true thing he said all morning. I have left the nought where he set it.
+The clerk put a round nought in the ebb-line and wrote *vacancy* beside it. When I asked what an ebb was worth that nobody had entered, he said nothing a clerk could carry over the slip, the first true thing he said all morning. I have left the nought where he set it.
 
 # The shares, as the stone keeps them
 
@@ -108,11 +108,11 @@ The clerk put a round nought in the ebb-line and wrote *vacancy* beside it. When
 | The bench-man's half | the pulled benches | no voice said over it | *third party not resident* |
 | The fifth, by the wall of the slip | nobody | nothing | a round nought, *vacancy* |
 
-There were shares before these that the woman can set a tide to, and I have not written the tides, for a row of tides is a thing a clerk can carry away and a cord stretched to a boat's stem is not.
+There were shares before these that the woman can set a tide to, and I have not written the tides, for a row of tides is a thing a clerk can carry away and a cord is not.
 
 # What the clerk did
 
-He came up from Greybank on the fourteenth with a book that had *salt* in it, borrowed the leaf while I was at the tally, and gave it back with the verbs taken out.
+He came up from Greybank on the fourteenth with a book that had *salt* in it, borrowed the leaf at the tally, and gave it back with the verbs taken out.
 
 - At *a share goes through a mother* he wrote *title passes by maternal line; no transfer duty arising*, true in a counting room and silent about the hands that held it.
 - At *the half is a different way of belonging* he wrote *fractional interest; voting entitlement reduced by one half*, leaving out the belonging and keeping the fraction. It leaves the man to leeward standing where nobody has to hear him.
@@ -124,7 +124,7 @@ I have put the verbs back underneath and left his hand above, as the tide leaves
 
 # At the head and in the gutter
 
-The salt at the head has gone into the grain; no damp takes it out, which is why this house signs with it and not with ink. The tar came off the rail and has taken the corner off one word, which I have not written in again, for a saying with a word gone is a saying said slowly and all of ours are. The rope fibre caught in the sewing while the painter was made fast. The fish-scale came down with a basket and has no business on a tally, which is why it has stayed. The bead is glass off the Cliffs and the only bright thing in this leaf. The ring is the cup, sour now and standing where it was set from the first voice to the last. The grey came off a cuff going through the door and nobody will own it. There is no Last Day in a tide-house; the salt goes into the next tide under the boards.
+The salt at the head has gone into the grain; no damp takes it out, which is why this house signs with it and not with ink. The tar came off the rail and took the corner off one word, which I have not written in again, for a saying with a word gone is said slowly and all of ours are. The rope fibre caught in the sewing. The fish-scale has no business on a tally, so it stayed. The bead is glass off the Cliffs and the only bright thing in this leaf. The ring is the cup, sour now and standing where it was set from the first voice to the last. The grey came off a cuff and nobody will own it. There is no Last Day in a tide-house; the salt goes into the next tide under the boards.
 
 # At the foot, in a hand nobody will own
 
@@ -138,4 +138,4 @@ Struck through once and written again underneath, very small, in a hand that is 
 
 I asked the woman who kept the share, the girl from the glass furnaces, the man from the Council room and the clerk from Greybank, and had four answerings and no hand. I have left the lines struck through and standing, which is the only honest way to keep a sentence you cannot sign.
 
-The leaf goes back behind the nail and the pinch of salt into the crease. Next Ash another boat will lie on her timbers with her paint not dry, the cord will go out to her stem and the half will be said twice, and the clerk will come up with his *fractional interest* and I shall put the woman's words underneath where she put them. The tide will come up under the slip boards and go out again carrying whatever the Quay has set on it, and the stone will stand where the stone stands and keep what it keeps.
+The leaf goes back behind the nail and the pinch of salt into the crease. Next Ash another boat will lie on her timbers with her paint not dry, the cord will go out to her stem and the half will be said twice, and the clerk will come up with his *fractional interest* and I shall put the woman's words underneath. The tide will come up under the slip boards and go out carrying whatever the Quay has set on it, and the stone will stand where the stone stands and keep what it keeps.
