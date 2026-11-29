@@ -2,7 +2,7 @@
 
 - Chapters complete: **161**
 - Words of story: **3,141,869**
-- Current chapter: 161 (step: publish, scene 7)
+- Current chapter: 162 (step: plan, scene 1)
 - Last chapter: What a Figure Knows (Days 534–536 · Tallow 20–22, Y.H. 814)
 - Author calls so far: 1712 (tokens in 315,588,043, out 40,566,241)
 - Updated: 2026-11-29 21:27
