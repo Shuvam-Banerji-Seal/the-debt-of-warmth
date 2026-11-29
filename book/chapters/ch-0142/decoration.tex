@@ -1,0 +1,80 @@
+\begin{tikzpicture}
+  % The chapter's heart: the round asks and the weather answers, and nobody
+  % has put a name under any of it. Three askings come down the yard on three
+  % afternoons, each with its name-space left empty. The wind off the Ilm
+  % answers first, moving the chaff over the well-head and out toward the
+  % strips; barley's price comes after from a faceless voice. The kindness
+  % went up the road and went with it; the marks stay where they were put.
+  % A round well-head, an unseen weather, three nameless askings, a road.
+
+  % —— the shade the well keeps on the ground ——
+  \fill[faded!10!ink, opacity=0.07] (-1.20,-1.06) ellipse (2.60 and 0.12);
+
+  % —— the round well-head: stone rim and the dark mouth ——
+  \path[fill=faded!14!vellum, opacity=0.88]
+    (-1.20,-0.30) ellipse (2.30 and 0.72);
+  \path[fill=night!44!faded, opacity=0.44]
+    (-1.20,-0.24) ellipse (1.78 and 0.50);
+  \draw[ink!42!faded, line width=0.42pt, opacity=0.44, line cap=round]
+    (-1.20,-0.30) ellipse (2.30 and 0.72);
+  \draw[ink!40!faded, line width=0.30pt, opacity=0.36, line cap=round]
+    (-1.20,-0.24) ellipse (1.78 and 0.50);
+  \draw[faded!30!ink, line width=0.14pt, opacity=0.22, line cap=round]
+    (-1.20,-0.30) ellipse (2.05 and 0.60);
+
+  % —— the joints of the rim, set and unopened ——
+  \foreach \a in {15,45,75,105,135,165,195,225,255,285,315,345}{
+    \pgfmathsetmacro{\jx}{-1.20+2.05*cos(\a)}
+    \pgfmathsetmacro{\jy}{-0.30+0.60*sin(\a)}
+    \pgfmathsetmacro{\kx}{-1.20+2.30*cos(\a)}
+    \pgfmathsetmacro{\ky}{-0.30+0.72*sin(\a)}
+    \draw[faded!32!ink, line width=0.12pt, opacity=0.20, line cap=round]
+      (\jx,\jy) -- (\kx,\ky);
+  }
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.36]
+    at (-3.20,-1.14) {the yard well};
+
+  % —— the rope of the round, going down into the mouth ——
+  \draw[faded!28!ink, line width=0.18pt, opacity=0.24, line cap=round]
+    (0.18,0.92) .. controls (0.04,0.28) .. (-0.30,-0.28);
+
+  % —— the weather answering first, wind off the Ilm ——
+  \foreach \d/\o in {0.00/0.30,0.16/0.24,0.32/0.18}{
+    \draw[gold!30!ornament, line width=0.18pt, opacity=\o, line cap=round,
+          decorate, decoration={snake, amplitude=1.1pt, segment length=9pt}]
+      (-5.00,0.34+\d) .. controls (-1.90,0.62+\d) and (1.60,0.50+\d) .. (4.96,0.58+\d);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (-3.90,0.98) {the weather answers first};
+
+  % —— chaff carried over the well-head and out toward the strips ——
+  \foreach \x/\y in {-3.40/0.62,-2.60/0.71,-1.80/0.66,-0.90/0.73,-0.10/0.64,
+                     0.80/0.70,1.70/0.63,2.60/0.68,3.50/0.61,4.30/0.65}{
+    \fill[ornament!50!faded, opacity=0.30] (\x,\y) ellipse (0.055 and 0.018);
+  }
+
+  % —— three askings rising, each with its name-space left empty ——
+  \foreach \ax in {-3.50,-1.20,1.10}{
+    \draw[faded!34!ink, line width=0.16pt, opacity=0.30, line cap=round]
+      (\ax,0.80) .. controls (\ax-0.06,1.02) .. (\ax+0.04,1.26);
+    \draw[faded!30!ink, line width=0.12pt, opacity=0.24, line cap=round]
+      (\ax-0.04,0.86) .. controls (\ax+0.10,1.06) .. (\ax+0.02,1.22);
+    \draw[faded!28!ink, line width=0.12pt, opacity=0.20, line cap=round,
+          dash pattern=on 1pt off 2.4pt]
+      (\ax-0.28,0.74) -- (\ax+0.28,0.74);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (-1.20,1.44) {three askings, no name under any};
+
+  % —— the road, and the kindness that went up it, ownerless, unpaid ——
+  \draw[faded!28!ink, line width=0.16pt, opacity=0.22, line cap=round,
+        dash pattern=on 3pt off 2pt]
+    (1.90,-0.30) .. controls (3.00,-0.10) and (4.20,0.40) .. (5.05,1.10);
+  \fill[rubric!40!gold, opacity=0.34] (3.75,0.22) circle (0.055);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (3.95,0.78) {a kindness went up the road};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.44)
+    {the round asks, the weather answers};
+  \node at (0,-1.80) {\pgfornament[width=4.1cm,color=ornament,opacity=0.17,symmetry=c]{97}};
+\end{tikzpicture}
