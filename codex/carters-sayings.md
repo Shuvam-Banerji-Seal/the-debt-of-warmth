@@ -5,7 +5,6 @@ provenance: Gathered on the Clay Road and at the Greybank landing through Grain 
 relates_to: [carters, the Cross, Sill, Low Kiln, High Kiln, Greybank, the Greybank landing, the factor at Greybank, the load-board, the roll of teams, the way-bill, the toll-bag, the Clay Road, the Salt Road, the Rim Road, the Hearth Road, the Bent Nail, Stonemouth, Nine Pots, the Ilm, the ford, the Singing Sill, the Breaking, corduroy, river silt, tallow, wet wool, small ale, salt, iron, peat, eels, grain, the bell at the Cross, Berr Clay, Hessa Rale, the slate-runner, the Thane of Clay, one in twelve, the notice, the deduction, the levy, the measure, embers, bit, mark, crown, Ledgerhand, Grathic, warm-stone, cold iron, the Cold Pass, the survey post, Keld Keep, the Warden of the Rim, the Hearthseat, Vhal, the Return, thin return, grey Ash, the Last Day, the Thin Year, the Long Cold, the fifth place in the trace, Nils, the hooking-song, the cart-song]
 ---
 
-
 I have put a hand to a trace for one and thirty years, first on the short road to Stonemouth and afterward between the Cross and the Greybank quay, and in that time I have carried more figures than load. I write on the backs of paid bills, the only paper on this road that stays written, because a saying has to go where the man goes and slate stays where it is put.
 
 A clerk from the factor's house asked what we say to a boy on his first road. He wrote it with the horse taken out and a charge put where the horse had stood, and went away believing he had learned the carters. I have set the words as said and put the horse back.
@@ -82,11 +81,11 @@ Say these to the wheel, the sack, the horse and the road, and to a person last. 
 
 # Of boys, and what the road calls them
 
-15. “The road takes an apprentice, not a house. A house that will not give him up has given nothing.”
+14. “The road takes an apprentice, not a house. A house that will not give him up has given nothing.”
 
 *Gloss — A boy is taken at ten, or at eleven after a winter of sickness, and from the day he first puts a hand to a trace the road answers for his feet and hands. He eats from the board's dish and sleeps where the team sleeps; what he earns comes back as bread and a place on the trace, neither entered. No boy is asked whether he wants the road, only whether he understands what is carried.*
 
-17. “A thing lent carries further than a thing owned.”
+15. “A thing lent carries further than a thing owned.”
 
 *Gloss — Old Nils said this to the fire at the Bent Nail on a night the Rim Road was shut, about a warm-stone he had no right to give away. He would not have it written as a fact. A stone you own stays in your coat; one lent to you goes up over the pass and does not come down, and the lender has no figure to put against it.*
 
