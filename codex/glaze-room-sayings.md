@@ -7,7 +7,7 @@ relates_to: [High Kiln, the Glaze Room, House Clay, Sill, Low Kiln, the Clay Yar
 
 I keep the third spoon at the mix and have done it eleven years. A girl came up from below the sill at nine with a rim of slip on her sleeve and asked why the green at a mixer's mouth was called the mark of a good hand. She had been told it was skill and believed it. I told her to ask the dish. She wrote it down wrong; I have set it right here on the backs of tallies the damp took. A figure washed off a tally cannot be entered against a girl. A sentence can.
 
-Say these low, to the dish, the spoon, the wheel, the rack and the jar on the wall, and to a person last. Said looking at a person, one of our sayings becomes a lesson, and a lesson wants somebody to pay for it. Our speech is short and the ends of the words fall into the slop-pail with the taste. Do not say them while the factor's man is on the terrace; he takes the doer out of a sentence as a mixer takes a skin off a dish. Where the house's saying and the bench disagree, I have set the house above and the bench underneath and made nobody choose, which is the whole art of keeping a leaf in this room.
+Say these low, to the dish, the spoon, the wheel, the rack and the jar on the wall, and to a person last. Said looking at a person, one of our sayings becomes a lesson, and a lesson wants somebody to pay for it. Our speech is short and the ends of the words fall into the slop-pail with the taste. Do not say them while the factor's man is on the terrace; he takes the doer out of a sentence as a mixer takes a skin off a dish. Where the house's saying and the bench disagree, I have set the house above and the bench underneath and made nobody choose, which is the art of keeping a leaf in this room.
 
 # Of the dish and the tasting
 
@@ -29,13 +29,13 @@ Say these low, to the dish, the spoon, the wheel, the rack and the jar on the wa
 
 5. “The first taste is the one you are given. The rest you take.”
 
-*Gloss — In the fourth year a girl tastes once, with the side of the thumb, and spits. After that nobody gives her a taste and nobody stops her. A girl who asks to taste again has already been paid and does not know it.*
+*Gloss — In the fourth year a girl tastes once, with the side of the thumb, and spits. After that nobody gives her a taste. A girl who asks to taste again has already been paid and does not know it.*
 
 # Of the pot and the note
 
 6. “A cup that sings has a flaw beneath.”
 
-*Gloss — The room's proverb and the one that goes down the terrace. A full note means the glaze has filled the crack, not that the crack is gone. We tap before dipping and again after. A kiln-master corrected me on the note below and said nothing about the girl who holds the cup, which is the manner of kiln-masters.*
+*Gloss — The room's proverb and the one that goes down the terrace. A full note means the glaze has filled the crack, not that the crack is gone. We tap before dipping. A kiln-master corrected me on the note below and said nothing about the girl who holds the cup, which is the manner of kiln-masters.*
 
 7. “Knuckle before you dip. A pot gone through keeps its crack under the glaze.”
 
@@ -47,13 +47,13 @@ Say these low, to the dish, the spoon, the wheel, the rack and the jar on the wa
 
 9. “The rack keeps what the dish forgets.”
 
-*Gloss — A colour goes up on a cup, down the steep street in a basket, into a house under the sill, and no figure follows it and no slate is opened. We say this to the rack, which has stood full of other people's suppers eleven years.*
+*Gloss — A colour goes up on a cup, down the steep street in a basket, into a house under the sill, and no figure follows it and no slate is opened. We say this to the rack, full of other people's suppers eleven years.*
 
 # Of the green and who pays for it
 
 10. “The green is the mark of a girl who does her work.”
 
-*Gloss — What the house says and the district says and the Thane says with the green at one corner of his mouth while he reads the notice twice. Entered as an occupational mark; no deduction arises. It is lead. It comes up at the gum before a girl thinks to look, and after that the hand goes so slowly that a woman can go on holding a cup for years and blame the cup. I have set the house's sentence above mine and left both standing, as the older staple stands under the newer wire on a pot still used at table.*
+*Gloss — What the house says and the district says and the Thane says with the green at one corner of his mouth. Entered as an occupational mark; no deduction arises. It is lead. It comes up at the gum before a girl thinks to look, and after that the hand goes so slowly that a woman can go on holding a cup for years and blame the cup. I have set the house's sentence above mine and left both standing, as an older staple stands under a newer wire.*
 
 11. “A green bead answers a green bead. Take the bead away.”
 
@@ -75,11 +75,11 @@ Say these low, to the dish, the spoon, the wheel, the rack and the jar on the wa
 
 15. “The flame comes up the yard in a clay dish. Our lead comes up in a cask.”
 
-*Gloss — On Kindling every hearth in the districts touches its own flame to the carried coal and passes it on. The cask comes up the Clay Road and the factor's clerk does not open it. Two things arrive here from somewhere else; one is passed from hand to hand and one is entered at a factor's house. Both end on a cup.*
+*Gloss — On Kindling every hearth in the districts touches its own flame to the carried coal and passes it on. The cask comes up the Clay Road and the factor's clerk does not open it. Two things arrive from elsewhere; one is passed hand to hand, one is entered at a factor's house. Both end on a cup.*
 
 16. “A wrong wind carries our sweetness down the terrace and brings nothing back.”
 
-*Gloss — On some afternoons the sweet edge goes down over the boards below and the yard calls it weather, and the weather answers first. A woman from under the sill came up to ask what it was and I told her to ask the wind. I have set the saying here so that it stays where it was said.*
+*Gloss — On some afternoons the sweet edge goes down over the boards below and the yard calls it weather, and the weather answers first. A woman from under the sill came up to ask what it was and I told her to ask the wind. I have set it here so it stays where it was said.*
 
 17. “One in twelve is printed. The green is not entered.”
 
@@ -101,7 +101,7 @@ Say these low, to the dish, the spoon, the wheel, the rack and the jar on the wa
 
 # The spoon-song
 
-*Said low at the wheel while a dish goes under the bridge of the spoon, to the pot and not to a person. The third line is said to the rack. There is a place after the last line the length of a dipping; no singer has filled it and the room has never asked anybody to.*
+*Said low at the wheel while a dish goes under the bridge of the spoon, to the pot and not to a person. The third line is said to the rack. There is a place after the last line the length of a dipping; no singer has filled it.*
 
 > Four to the tubs and one to the spoon,
 > slip in the morning and lead at noon;
@@ -125,7 +125,7 @@ Say these low, to the dish, the spoon, the wheel, the rack and the jar on the wa
 
 Four hands have been at this leaf and not one has washed a dish.
 
-- A kiln-master of this terrace wrote in broad charcoal against *a cup that sings has a flaw beneath*: *Glaze does not mend a crack. It makes a crack harder to see. Tap before you dip.* He is right about the pot and has said nothing about the girl who holds it. I have left his line above mine.
+- A kiln-master of this terrace wrote in broad charcoal against *a cup that sings has a flaw beneath*: *Glaze does not mend a crack. It makes a crack harder to see. Tap before you dip.* He is right about the pot and silent about the girl. I have left his line above mine.
 - A factor's clerk set *occupational mark; no deduction arises* above the saying about the green, and *the flux is retained* above the word *lead*, taking the lead out as though a lead could be carried off in a cuff. Against *nobody counts it* he wrote *not entered*. At the held place he put the round nought. I have put my words underneath and left his above, as a repair lies over an older repair.
 - A physician from Greybank pressed a cold objection into the gutter: *the pale line is the beginning of the sweet sickness; the only physic is departure from the trade.* He was right and had nothing a house below the sill could pay. I have not crossed him out.
 - Against the green, in green, a girl wrote without signing: *My mother's green was wider than mine and she told me it was skill. I have put the lead back where she put the spoon.* The green has gone into the grain. I have not brushed it and will not say whose hand it was.
