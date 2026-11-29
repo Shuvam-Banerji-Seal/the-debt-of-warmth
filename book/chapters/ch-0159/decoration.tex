@@ -1,0 +1,85 @@
+\begin{tikzpicture}
+  % The chapter's heart: one small vessel kept warm under a roof, mended twice
+  % and never figured. The older staple and the tighter wire are held apart,
+  % a graft from a cure, with the hairline still showing between them. Warmth
+  % goes up out of the mouth with no number on it; the banked fire underneath
+  % gives its heat without a slate. What the house keeps warm it does not say.
+
+  % —— the banked hearth, spanning the width, with its ash skin ——
+  \draw[ink!30!faded, line width=0.22pt, opacity=0.32, line cap=round]
+    (-4.66,-1.06) .. controls (-2.30,-1.20) and (2.30,-1.20) .. (4.66,-1.06);
+  \path[fill=rubric!28!night, opacity=0.18] (-3.42,-1.10) ellipse (0.22 and 0.09);
+  \path[fill=rubric!28!night, opacity=0.18] (-2.82,-1.14) ellipse (0.14 and 0.09);
+  \path[fill=rubric!28!night, opacity=0.18] ( 2.98,-1.12) ellipse (0.18 and 0.09);
+  \path[fill=rubric!28!night, opacity=0.18] ( 3.56,-1.08) ellipse (0.13 and 0.09);
+  \foreach \cx in {-1.00,-0.54,-0.06,0.42,0.88}{
+    \path[fill=rubric!34!night, opacity=0.26] (\cx,-1.00) ellipse (0.18 and 0.10);
+  }
+  \draw[ash!42!faded, line width=0.14pt, opacity=0.26, line cap=round]
+    (-1.24,-0.92) .. controls (-0.60,-0.84) and (0.60,-0.84) .. (1.24,-0.92);
+  \draw[ash!36!faded, line width=0.10pt, opacity=0.18, line cap=round]
+    (-4.52,-1.13) .. controls (-2.20,-1.27) and (2.20,-1.27) .. (4.52,-1.13);
+
+  % —— the small vessel: rim, belly, little foot and two handles ——
+  \path[fill=faded!9!vellum, opacity=0.66]
+    (-1.18,0.30) .. controls (-1.34,-0.32) and (-1.02,-0.86) .. (0,-0.92)
+    .. controls (1.02,-0.86) and (1.34,-0.32) .. (1.18,0.30) -- cycle;
+  \draw[ink!46!faded, line width=0.42pt, opacity=0.56, line cap=round]
+    (-1.18,0.30) .. controls (-1.34,-0.32) and (-1.02,-0.86) .. (0,-0.92)
+    .. controls (1.02,-0.86) and (1.34,-0.32) .. (1.18,0.30);
+  \path[fill=night!10!faded, opacity=0.20] (0,0.30) ellipse (1.18 and 0.17);
+  \draw[ink!46!faded, line width=0.40pt, opacity=0.58]
+    (0,0.30) ellipse (1.18 and 0.17);
+  \draw[ink!38!faded, line width=0.28pt, opacity=0.40]
+    (0,-0.92) ellipse (0.58 and 0.10);
+  \draw[ink!36!faded, line width=0.28pt, opacity=0.36, line cap=round]
+    (-1.20,0.12) .. controls (-1.60,0.14) and (-1.62,-0.28) .. (-1.26,-0.34);
+  \draw[ink!36!faded, line width=0.28pt, opacity=0.36, line cap=round]
+    (1.20,0.12) .. controls (1.60,0.14) and (1.62,-0.28) .. (1.26,-0.34);
+
+  % —— the hairline crack, left showing through both mends ——
+  \draw[rubric!48!ink, line width=0.36pt, opacity=0.50, line cap=round,
+        decorate, decoration={random steps, segment length=5pt, amplitude=1.4pt}]
+    (0.04,0.24) -- (0.00,-0.86);
+
+  % —— the older brass staple, set high ——
+  \draw[gold!55!ornament, line width=0.62pt, opacity=0.58, line cap=round]
+    (-0.24,0.06) -- (-0.24,-0.12);
+  \draw[gold!55!ornament, line width=0.62pt, opacity=0.58, line cap=round]
+    (0.26,0.06) -- (0.26,-0.12);
+  \draw[gold!55!ornament, line width=0.50pt, opacity=0.56, line cap=round]
+    (-0.30,-0.06) -- (0.32,-0.06);
+
+  % —— the tighter wire, wrapped lower: the two repairs kept apart ——
+  \foreach \wy in {-0.44,-0.50,-0.56,-0.62}{
+    \draw[ash!48!ink, line width=0.36pt, opacity=0.52, line cap=round]
+      (-0.30,\wy) -- (0.30,\wy-0.06);
+  }
+  \draw[ash!40!ink, line width=0.20pt, opacity=0.36, line cap=round]
+    (0.30,-0.68) .. controls (0.42,-0.72) and (0.40,-0.84) .. (0.30,-0.86);
+
+  \draw[faded!24!ink, line width=0.10pt, opacity=0.22, line cap=round,
+        dash pattern=on 1pt off 2.4pt]
+    (-0.30,-0.06) .. controls (-1.00,-0.06) and (-1.60,0.02) .. (-2.10,0.10);
+  \node[anchor=east, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.44]
+    at (-2.18,0.12) {the older staple};
+  \draw[faded!24!ink, line width=0.10pt, opacity=0.22, line cap=round,
+        dash pattern=on 1pt off 2.4pt]
+    (0.30,-0.58) .. controls (1.10,-0.60) and (1.66,-0.56) .. (2.08,-0.48);
+  \node[anchor=west, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.44]
+    at (2.16,-0.46) {the tighter wire};
+
+  % —— warmth going up out of the mouth, with no figure on it ——
+  \draw[faded!32!ink, line width=0.20pt, opacity=0.28, line cap=round]
+    (-0.42,0.46) .. controls (-0.60,0.74) and (-0.26,0.88) .. (-0.40,1.12);
+  \draw[faded!28!ink, line width=0.18pt, opacity=0.24, line cap=round]
+    (0.04,0.48) .. controls (-0.12,0.76) and (0.24,0.90) .. (0.06,1.20);
+  \draw[faded!24!ink, line width=0.14pt, opacity=0.20, line cap=round]
+    (0.46,0.46) .. controls (0.30,0.70) and (0.60,0.84) .. (0.48,1.08);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (0.04,1.32) {no figure on the warmth};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.40)
+    {what the house keeps warm};
+  \node at (0,-1.74) {\pgfornament[width=4.2cm,color=ornament,opacity=0.17,symmetry=c]{97}};
+\end{tikzpicture}
