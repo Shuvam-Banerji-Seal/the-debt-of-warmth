@@ -2,7 +2,7 @@
 
 - Chapters complete: **143**
 - Words of story: **2,723,417**
-- Current chapter: 143 (step: publish, scene 7)
+- Current chapter: 144 (step: plan, scene 1)
 - Last chapter: What the Shelf Kept (Days 480–482 · Seed 26–28, Y.H. 814)
 - Author calls so far: 1524 (tokens in 280,791,171, out 35,878,902)
 - Updated: 2026-11-29 09:46
