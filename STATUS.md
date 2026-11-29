@@ -2,7 +2,7 @@
 
 - Chapters complete: **165**
 - Words of story: **3,232,413**
-- Current chapter: 165 (step: publish, scene 7)
+- Current chapter: 166 (step: plan, scene 1)
 - Last chapter: A Day That Is Only a Day (Days 546–548 · Ember 2–4, Y.H. 814)
 - Author calls so far: 1752 (tokens in 322,985,172, out 41,473,354)
 - Updated: 2026-11-29 23:57
