@@ -1,0 +1,95 @@
+\begin{tikzpicture}
+  % The chapter's heart: the weather answers first. Wind off the river under
+  % the well-roof sets the chaff moving over the well-head and out toward the
+  % strips; only after it has gone does the price of barley come up, three bits
+  % the peck, from a voice with no face put under it. The half-beat between is
+  % a gap and not a payer. No face is found, no hand comes.
+
+  % —— the shade the well keeps on the ground ——
+  \fill[faded!10!ink, opacity=0.08] (-0.40,-1.22) ellipse (4.45 and 0.08);
+
+  % —— the well-roof, two posts and a shallow cover, wind passing beneath ——
+  \draw[ink!38!faded, line width=0.34pt, opacity=0.34, line cap=round]
+    (-4.10,-0.30) -- (-4.10,1.00);
+  \draw[ink!38!faded, line width=0.34pt, opacity=0.34, line cap=round]
+    (-1.60,-0.30) -- (-1.60,1.00);
+  \draw[ink!40!faded, line width=0.36pt, opacity=0.38, line cap=round]
+    (-4.42,1.00) -- (-2.85,1.44) -- (-1.28,1.00);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (-2.85,1.58) {under the well-roof};
+
+  % —— the well-head: a rough ring of stone, its dark kept inside ——
+  \path[fill=faded!9!vellum, opacity=0.84]
+    (-2.85,-0.25) ellipse (1.30 and 0.66);
+  \draw[ink!40!faded, line width=0.44pt, opacity=0.44, line cap=round]
+    (-2.85,-0.25) ellipse (1.30 and 0.66);
+  \fill[night!44!faded, opacity=0.46]
+    (-2.85,-0.19) ellipse (1.02 and 0.48);
+  \draw[faded!30!ink, line width=0.18pt, opacity=0.26, line cap=round]
+    (-2.85,-0.19) ellipse (1.02 and 0.48);
+  \foreach \a in {20,65,110,155,200,245,290,335}{
+    \pgfmathsetmacro{\ox}{1.30*cos(\a)}
+    \pgfmathsetmacro{\oy}{0.66*sin(\a)}
+    \pgfmathsetmacro{\ix}{1.02*cos(\a)}
+    \pgfmathsetmacro{\iy}{0.48*sin(\a)}
+    \draw[faded!30!ink, line width=0.20pt, opacity=0.28, line cap=round]
+      (-2.85+\ox,-0.25+\oy) -- (-2.85+\ix,-0.19+\iy);
+  }
+
+  % —— the rope down into the round, and the pail at the lip ——
+  \draw[faded!32!ink, line width=0.18pt, opacity=0.30, line cap=round]
+    (-3.05,0.98) .. controls (-2.78,0.46) .. (-2.15,0.06);
+  \path[fill=faded!10!vellum, opacity=0.74]
+    (-2.36,-0.40) -- (-1.94,-0.40) -- (-2.01,0.00) -- (-2.29,0.00) -- cycle;
+  \draw[ink!40!faded, line width=0.30pt, opacity=0.38, line cap=round]
+    (-2.36,-0.40) -- (-1.94,-0.40) -- (-2.01,0.00) -- (-2.29,0.00) -- cycle;
+  \draw[faded!28!ink, line width=0.16pt, opacity=0.26]
+    (-2.33,0.00) -- (-1.97,0.00);
+  \draw[faded!28!ink, line width=0.15pt, opacity=0.24]
+    (-2.15,0.00) .. controls (-2.26,-0.18) .. (-2.12,-0.38);
+
+  % —— the wind, answering first, crossing on its own channel ——
+  \foreach \d in {0,0.17,0.34}{
+    \draw[gold!42!ink, line width=0.16pt, opacity=0.22, line cap=round,
+          decorate, decoration={snake, amplitude=1.1pt, segment length=9pt}]
+      (-4.90,0.04+\d) .. controls (-3.60,0.20+\d) and (-2.00,0.26+\d) .. (-0.60,0.16+\d)
+      .. controls (0.40,0.06+\d) and (1.30,0.18+\d) .. (2.02,0.10+\d);
+  }
+
+  % —— the chaff carried over the round and out, before the barley ——
+  \foreach \x/\y in {-4.30/0.30,-3.84/0.48,-3.36/0.39,-2.86/0.54,-2.38/0.37,
+                     -1.88/0.51,-1.34/0.35,-0.82/0.47,-0.30/0.36,0.24/0.46,
+                     0.78/0.35,1.30/0.45,1.78/0.38}{
+    \fill[gold!44!ornament, opacity=0.50] (\x,\y) ellipse (0.042 and 0.019);
+    \draw[gold!38!ornament, line width=0.14pt, opacity=0.28, line cap=round]
+      (\x-0.13,\y-0.02) -- (\x-0.03,\y);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (-0.20,0.82) {chaff, before the barley};
+
+  % —— the half-beat between: a gap and not a payer ——
+  \draw[faded!30!ink, line width=0.18pt, opacity=0.24, line cap=round,
+        dash pattern=on 1pt off 2.4pt]
+    (2.26,0.14) -- (2.26,0.86);
+
+  % —— the barley's price, come up after, from a voice with no face ——
+  \draw[faded!30!ink, line width=0.18pt, opacity=0.24, line cap=round,
+        dash pattern=on 1.2pt off 2.4pt]
+    (2.62,0.90) .. controls (2.98,1.08) and (3.38,1.08) .. (3.74,0.90);
+  \foreach \x/\y in {2.84/1.00,3.18/1.06,3.52/1.00}{
+    \fill[gold!38!ornament, opacity=0.44] (\x,\y) ellipse (0.055 and 0.026);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (3.18,1.30) {no face under the voice};
+
+  % —— the worked strips, out where the chaff goes ——
+  \foreach \yy/\o in {-0.34/0.26,-0.16/0.22,0.02/0.18,0.20/0.14}{
+    \draw[faded!30!ink, line width=0.18pt, opacity=\o, line cap=round,
+          decorate, decoration={random steps, segment length=10pt, amplitude=0.4pt}]
+      (4.02,\yy) .. controls (4.52,\yy+0.10) .. (4.96,\yy+0.22);
+  }
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.36)
+    {the weather answers first};
+  \node at (0,-1.76) {\pgfornament[width=4.1cm,color=ornament,opacity=0.17,symmetry=c]{98}};
+\end{tikzpicture}
