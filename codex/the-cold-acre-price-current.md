@@ -5,7 +5,7 @@ provenance: Written at Cold Acre, two leagues north of Sill on the ridge, by Kes
 relates_to: [Cold Acre, the six houses, the well that never freezes, the well-shrine, the well-rope, the eleventh link, the twelfth link, the stone lip, the clay dish, the ridge road, the north gate, the Bone Orchard, the Tallow Works, the Tallow road, the meal mill, the mill road, Sill, the Cross, the moot-post, Account-day, the bell at the Cross, Low Kiln, High Kiln, Greybank, the factor at Greybank, Slate Row, the Ilm, the Singing Sill, the Long Cold, ninety-four days, Stone, Bone, the Thin Year, the Last Day, the Ash, one in twelve, the deduction, the measure, the collector, cold iron, ember, bit, mark, crown, Ledgerhand, Grathic, birch bark, barley, a peck, turnips, hare, a common stone, warm-stone, pig, tallow, quiet ash, Nils of Cold Acre, Gedde, Kess of Cold Acre, the Hearth, the Nine Wells, the Return]
 ---
 
-I keep the barley measure and the seed account for the six houses, and I have set a peck on that stone lip every market morning these seven-and-twenty harvests. A man comes up the ridge with a hare across his shoulders and asks what it will fetch, and I tell him what the carrying arm says. The arm knows the weight. The Cross knows the figure. They have never been introduced, and the well has never asked either of them anything.
+I keep the barley measure and the seed account for the six houses, and have set a peck on that stone lip these seven-and-twenty harvests. A man comes up with a hare across his shoulders and asks what it will fetch, and I tell him what the carrying arm says. The arm knows the weight. The Cross knows the figure. They have never been introduced, and the well has never asked either of them anything.
 
 The assessor's clerk left this docket on his third measuring, the column for what the water cost still empty. He left it empty because there is nowhere in the house of the world where such a figure would stand. I have written the market on the back of that blank, which is the first use it has been put to.
 
@@ -28,7 +28,6 @@ Say the figures to the pail and not to the man asking; said looking at a man, a 
 | Turnips, two | 1 bit | 1 bit; the same two, gone soft on the boards |
 | Hare, judged by the carrying arm | no figure; the arm tells what it carried | a man has asked two bits and been answered with the weather |
 | A common stone from the well | not sold; fetched for the asking | 1 bit charged at the mill for going up; the stone is not a warm-stone and nobody calls it one |
-| Coarse barley loaf, brown-edged | not baked here | 1 bit; the crust to the child at the door |
 | Salt herring; smoked eel | not kept here | 2 bits; 3 bits at the Fishstairs before the bridge shade goes off |
 | A pig driven north | 2 bits at the gate here | a drove going down the Clay Road: 4 bits, and the pigs weighed at the Cross besides |
 
@@ -47,13 +46,13 @@ Say the figures to the pail and not to the man asking; said looking at a man, a 
 | A dish set on the stone, not in the water | left from the first voice to the last, undrunk | no charge, and no figure reaches it |
 | A hand gone white at the pail | a stone warmed on the wrist, three breaths and three more | no figure; the coals came from somebody's hearth |
 
-> *In the narrow upright hand, against the last four rows:* No charge arising. *And against the empty column:* Vacancy.
+> *In the narrow upright hand, against the four rows:* No charge arising. *And against the empty column:* Vacancy.
 >
 > *Underneath, in mine:* A vacancy is a thing a Court can enter. The well is not a vacancy; it gives water on the ninety-fourth day and has never once asked who was drawing. A nought is a figure a man can carry down the ridge in his cuff. The column is not a nought, and it has never gone anywhere.
 
 # The dues of the roads
 
-There is one road down from here and four ways besides. What is below is what a man pays going down and what he is told he paid when he comes back up. The two do not agree, and the difference is the whole art of travel in this country.
+There is one road down and four ways besides. What is below is what a man pays going down and what he is told he paid coming back; the two do not agree, and the difference is the whole art of travel.
 
 ## The ridge road, two leagues down to Sill
 
@@ -77,7 +76,6 @@ A league from the Cross, where pots are broken for the dead. There is a gate and
 | Loaded cart through the north gate | nothing; the south bridge is the one that charges, at 1 bit |
 | A pot broken at the door of a death-house | no fee; the pot was somebody's and is not fetched back |
 | Hare carried through the gate | judged by the carrying arm; no figure |
-| A man come up for the common stone | 1 bit at the mill, none at the well |
 
 > *Margin:* A clerk from Slate Row asked me to put a figure against the broken pot, saying a thing lost in a death-house was consumed. I told him the pot was broken to let the heat out and there was no heat left in it. He wrote *not entered* above the row and went away satisfied, which is a thing a clerk can do with a row and a man cannot.
 
@@ -88,7 +86,6 @@ The works render sheep fat two leagues east and the smell comes down on a north 
 | | Due |
 |---|---|
 | Quart of rendered fat at the works | 2 bits, and the quart is not filled level |
-| Beast on the bank way upriver | 1 bit |
 | Plank walk at the Weir | 1 bit; the boards are counted and nobody says which will bear a man |
 | Basket of eels at the bridge shade | nothing; the Fishstairs folk argued it and won |
 
@@ -147,4 +144,4 @@ The clay at the head is well-clay off my own hand and no washing takes it out of
 
 I asked the curb-woman, a hunter come down with a hare across his shoulders, and a clerk up from Greybank, and had three answers and no hand. I have left the lines where they were written.
 
-The docket goes back into the seed-measure sack on its nail, and the sack is never used for the well. In the morning a man will come up and ask what his peck is worth and I shall give him the figure I gave yesterday, and by the time he has carried it down the ridge it will be a thing that was true. The well will go on giving on the eleventh link and asking nothing on the twelfth, and at the end of the winter the column will stand as empty as the clerk left it, with the market written on the back of it where a man must turn the paper over to read.
+The docket goes back into the seed-measure sack on its nail, and the sack is never used for the well. In the morning a man will ask what his peck is worth and I shall give him the figure I gave yesterday; by the time he has carried it down the ridge it will be a thing that was true. The well will go on giving on the eleventh link and asking nothing on the twelfth, and the column will stand as empty as the clerk left it, with the market on the back where a man must turn the paper over to read.
