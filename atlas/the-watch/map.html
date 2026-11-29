@@ -173,7 +173,7 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
     }
     /* the wire stitches */
     for(q=0;q<4;q++){
-      E('path',{d:'M-72 -26+q*13 q7 -5 14 0 q-7 6 -14 0',fill:'none',stroke:INK,'stroke-width':1,opacity:0.8},g);
+      E('path',{d:'M-72 '+(-26+q*13)+' q7 -5 14 0 q-7 6 -14 0',fill:'none',stroke:INK,'stroke-width':1,opacity:0.8},g);
     }
     /* grey Ash thumb at the head */
     E('ellipse',{cx:-52,cy:-26,rx:8,ry:5,fill:ASH,opacity:0.7,transform:'rotate(-18 -52 -26)'},g);
@@ -338,7 +338,7 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   wrist(1496,984,0.86,gStruct);
   fire(1048,930,1.02,gStruct);
   seatedClerk(1320,672,1.0,gStruct);
-  collector(1740,632,0.98,gStruct);
+  collector(1650,624,0.98,gStruct);
   /* the Ash that stays where it fell: this watch is not a house */
   for(i=0;i<9;i++){
     E('ellipse',{cx:rr(1020,1660),cy:rr(1030,1100),rx:rr(3,9),ry:rr(1.5,4),
@@ -387,29 +387,29 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   /* the watch, named in place */
   T(1300,486,'THE WATCH',{font:'FellSC',size:23,ls:5,fill:FADE,anchor:'middle',halo:true});
   T(1300,512,'beside the Cross in Sill',{font:'FellIt',size:14,fill:FADE,anchor:'middle',halo:true});
-  leader(1250,610,1200,648,gText);
-  T(1248,600,'the watch-post',{font:'Fell',size:15,fill:INK,anchor:'end',halo:true});
-  T(1248,622,'the slate goes back under it',{font:'FellIt',size:12,fill:FADE,anchor:'end',halo:true});
-  leader(1330,810,1370,778,gText);
-  T(1332,800,'the consent-slate',{font:'Fell',size:15,fill:INK,anchor:'end',halo:true});
-  T(1332,822,'Title the Fourth, in Ledgerhand',{font:'FellIt',size:12,fill:FADE,anchor:'end',halo:true});
-  T(1442,748,'three leaves of foolscap, sewn with wire',{font:'FellIt',size:13,fill:INK,anchor:'middle',halo:true});
+  leader(1080,600,1170,646,gText);
+  T(1070,590,'the watch-post',{font:'Fell',size:15,fill:INK,anchor:'end',halo:true});
+  T(1070,612,'the slate goes back under it',{font:'FellIt',size:12,fill:FADE,anchor:'end',halo:true});
+  leader(1050,790,1132,832,gText);
+  T(1040,780,'the consent-slate',{font:'Fell',size:15,fill:INK,anchor:'end',halo:true});
+  T(1040,802,'Title the Fourth, in Ledgerhand',{font:'FellIt',size:12,fill:FADE,anchor:'end',halo:true});
+  leader(1450,732,1452,770,gText);
+  T(1450,724,'three leaves of foolscap, sewn with wire',{font:'FellIt',size:13,fill:INK,anchor:'middle',halo:true});
   leader(1600,808,1560,826,gText);
   T(1650,792,'the tube in its wool',{font:'FellIt',size:14,fill:INK,anchor:'end',halo:true});
   T(1650,814,'set down while he goes for a cup',{font:'FellIt',size:12,fill:FADE,anchor:'end',halo:true});
-  leader(1580,916,1612,900,gText);
-  T(1600,940,'the pale round ring',{font:'FellIt',size:12,fill:FADE,anchor:'start',halo:true});
+  leader(1608,884,1608,894,gText);
+  T(1608,876,'the pale round ring',{font:'FellIt',size:12,fill:FADE,anchor:'middle',halo:true});
   leader(1440,960,1466,956,gText);
   T(1436,944,'the clip, at the wrist',{font:'FellIt',size:14,fill:RED,anchor:'end',halo:true});
   T(1436,1028,'the wrist keeps the no; no hour entered',{font:'FellIt',size:12,fill:RED,anchor:'end',halo:true});
   leader(1094,920,1060,924,gText);
   T(1100,908,'the watch-fire',{font:'FellIt',size:13,fill:INK,anchor:'end',halo:true});
   T(1096,996,'the Ash stays where it fell',{font:'FellIt',size:12,fill:FADE,anchor:'end',halo:true});
-  leader(1320,740,1334,704,gText);
-  T(1272,650,'the keeper of the watch',{font:'FellIt',size:13,fill:INK,anchor:'end',halo:true});
-  T(1272,672,'he puts the verbs back underneath',{font:'FellIt',size:12,fill:FADE,anchor:'end',halo:true});
-  T(1810,566,'a collector come down off the Clay Road',{font:'FellIt',size:13,fill:INK,anchor:'start',halo:true});
-  T(1810,588,'a name already on his own slate',{font:'FellIt',size:12,fill:FADE,anchor:'start',halo:true});
+  T(1320,598,'the keeper of the watch',{font:'FellIt',size:13,fill:INK,anchor:'middle',halo:true});
+  T(1320,620,'he puts the verbs back underneath',{font:'FellIt',size:12,fill:FADE,anchor:'middle',halo:true});
+  T(1620,492,'a collector come down off the Clay Road',{font:'FellIt',size:13,fill:INK,anchor:'end',halo:true});
+  T(1620,514,'a name already on his own slate',{font:'FellIt',size:12,fill:FADE,anchor:'end',halo:true});
   T(690,1036,'a number in a fist',{font:'FellIt',size:14,fill:RED,anchor:'end',halo:true});
   T(1136,890,'arrives nowhere',{font:'FellIt',size:13,fill:RED,anchor:'middle',halo:true});
 
