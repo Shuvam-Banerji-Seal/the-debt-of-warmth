@@ -1,0 +1,92 @@
+\begin{tikzpicture}
+  % The chapter's heart: the count a woman keeps in wood, and the fire at the
+  % kiln mouth. Nine notches stand on the strip --- nine are nine, not one
+  % account; the figure read is still not the figure paid. At the mouth the
+  % fire takes with four low pulls and the fifth place is a silence, unpaid
+  % these four hundred and eighty-five days; nine openings in nine months are
+  % nine and not a rule, and no tenth is made due. The widow's mark is touched
+  % for one breath before the kiln and at no other hour. Nothing passes between
+  % the strip and the mouth: each count keeps its own place, with a finger
+  % between them.
+
+  % —— the shadow the kiln keeps on the ground ——
+  \fill[faded!10!ink, opacity=0.07] (0.30,-1.02) ellipse (2.16 and 0.11);
+
+  % ————— the figure: a short strip of notched birch —————
+  \path[fill=faded!8!vellum, opacity=0.90]
+    (-4.34,0.16) .. controls (-3.50,0.21) .. (-2.62,0.13)
+    -- (-2.62,-0.12) .. controls (-3.50,-0.05) .. (-4.34,-0.10) -- cycle;
+  \draw[ink!38!faded, line width=0.34pt, opacity=0.40, line cap=round,
+        decorate, decoration={random steps, segment length=6pt, amplitude=0.12pt}]
+    (-4.34,0.16) .. controls (-3.50,0.21) .. (-2.62,0.13);
+  \draw[ink!36!faded, line width=0.30pt, opacity=0.36, line cap=round]
+    (-2.62,0.13) -- (-2.62,-0.12) -- (-4.34,-0.10) -- (-4.34,0.16);
+  % nine notches, standing, unsummed; the end left bare
+  \foreach \nx in {-4.14,-3.96,-3.78,-3.60,-3.42,-3.24,-3.06,-2.88,-2.70}{
+    \draw[ink!46!faded, line width=0.22pt, opacity=0.42, line cap=round]
+      (\nx,0.15) -- (\nx+0.05,-0.04);
+  }
+  % the fold of a sleeve across the strip --- no hand, no reader
+  \draw[faded!26!ink, line width=0.20pt, opacity=0.26, line cap=round]
+    (-3.74,0.36) .. controls (-3.62,0.16) and (-3.62,-0.10) .. (-3.52,-0.34);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (-3.48,-0.46) {nine in wood, not an account};
+
+  % ————— the fire: the kiln mouth —————
+  \path[fill=night!34!faded, opacity=0.34]
+    (-1.95,-0.96) -- (-1.95,-0.16)
+    .. controls (-1.95,0.72) and (-1.02,1.02) .. (0.05,1.02)
+    .. controls (1.10,1.02) and (1.95,0.70) .. (1.95,-0.16)
+    -- (1.95,-0.96) -- cycle;
+  \draw[ink!44!faded, line width=0.48pt, opacity=0.46, line cap=round]
+    (-1.95,-0.96) -- (-1.95,-0.16)
+    .. controls (-1.95,0.72) and (-1.02,1.02) .. (0.05,1.02)
+    .. controls (1.10,1.02) and (1.95,0.70) .. (1.95,-0.16)
+    -- (1.95,-0.96);
+  % the mouth's dark inner lip
+  \draw[faded!28!ink, line width=0.14pt, opacity=0.22, line cap=round]
+    (-1.72,-0.16) .. controls (-1.72,0.56) and (-0.92,0.80) .. (0.05,0.80)
+    .. controls (0.98,0.80) and (1.72,0.54) .. (1.72,-0.16);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (0.05,1.22) {the ninth opening, no tenth due};
+
+  % —— the banked fire, low under the mouth ——
+  \path[fill=rubric!22!gold, opacity=0.30]
+    (-1.72,-0.90) .. controls (-0.80,-0.84) and (0.80,-0.84) .. (1.72,-0.90)
+    -- (1.72,-0.58) .. controls (0.70,-0.50) and (-0.70,-0.50) .. (-1.72,-0.58) -- cycle;
+  \foreach \cx/\cy/\rr in {-1.44/-0.72/0.10,-1.10/-0.67/0.08,-0.74/-0.71/0.11,
+                           -0.38/-0.66/0.09,-0.02/-0.71/0.10,0.34/-0.66/0.09,
+                           0.70/-0.71/0.11,1.06/-0.67/0.08,1.42/-0.72/0.10}{
+    \fill[rubric!55!gold, opacity=0.42] (\cx,\cy) ellipse (\rr cm and 0.034 cm);
+  }
+
+  % —— four low pulls ———
+  \foreach \fx in {-1.28,-0.44,0.40,1.22}{
+    \path[fill=rubric!55!gold, opacity=0.50]
+      (\fx-0.15,-0.60) .. controls (\fx-0.21,-0.40) and (\fx-0.05,-0.30) .. (\fx,-0.10)
+      .. controls (\fx+0.11,-0.32) and (\fx+0.20,-0.42) .. (\fx+0.15,-0.60)
+      .. controls (\fx,-0.55) .. (\fx-0.15,-0.60) -- cycle;
+  }
+  % —— the fifth place: a silence, not a pull ———
+  \draw[faded!30!ink, line width=0.16pt, opacity=0.28, line cap=round,
+        dash pattern=on 1.2pt off 2.4pt]
+    (1.60,-0.60) .. controls (1.56,-0.42) and (1.68,-0.34) .. (1.72,-0.14)
+    .. controls (1.81,-0.36) and (1.86,-0.44) .. (1.84,-0.60);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (1.78,-0.04) {the fifth stands empty};
+
+  % —— the widow's mark, touched for one breath before the kiln ——
+  \fill[gold!55!ornament, opacity=0.52] (-1.80,-0.86) ellipse (0.055 and 0.075);
+  \foreach \mx/\my in {-1.89/-0.74,-1.84/-0.72,-1.79/-0.71,-1.74/-0.72}{
+    \draw[gold!55!ornament, line width=0.22pt, opacity=0.50, line cap=round]
+      (\mx,\my) -- (\mx+0.01,\my+0.09);
+  }
+  \draw[gold!55!ornament, line width=0.22pt, opacity=0.46, line cap=round]
+    (-1.73,-0.83) -- (-1.64,-0.78);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (-2.58,-1.02) {one breath at the mark};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.52)
+    {the figure and the fire, each on its own place};
+  \node at (0,-1.82) {\pgfornament[width=4.2cm,color=ornament,opacity=0.17,symmetry=c]{88}};
+\end{tikzpicture}
