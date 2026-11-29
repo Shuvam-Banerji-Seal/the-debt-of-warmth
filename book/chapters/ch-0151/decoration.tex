@@ -1,0 +1,90 @@
+\begin{tikzpicture}
+  % The chapter's heart: the figure goes up twice, once for the moot and once
+  % for those who came late, and neither time knows the body it was read over.
+  % Eleven pale readings stand behind one dark mark; the line where a hand
+  % would put its name is left empty, and the count stays in arms elsewhere.
+
+  % —— the shade the carried body lays on the boards ——
+  \fill[faded!10!ink, opacity=0.055] (1.55,-1.04) ellipse (0.92 and 0.10);
+
+  % —— the ground the readings stand on, with no edge to the road ——
+  \draw[faded!26!ink, line width=0.12pt, opacity=0.16, line cap=round,
+        dash pattern=on 1.6pt off 3.4pt]
+    (-4.46,-0.70) .. controls (-2.20,-0.74) and (-1.10,-0.72) .. (0.24,-0.68);
+
+  % —— eleven readings, edge-on, standing behind the one ——
+  \foreach \i in {0,1,...,10}{
+    \pgfmathsetmacro{\sx}{-4.24 + 0.252*\i}
+    \pgfmathsetmacro{\st}{0.64 - 0.013*\i}
+    \draw[faded!30!ink, line width=0.15pt, opacity=0.16, line cap=round]
+      (\sx,-0.64) -- (\sx+0.02,\st) -- (\sx+0.17,\st-0.05) -- (\sx+0.14,-0.66) -- cycle;
+    \draw[ink!34!faded, line width=0.11pt, opacity=0.17, line cap=round]
+      (\sx+0.05,\st-0.31) -- (\sx+0.12,\st-0.39);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (-2.90,0.92) {eleven behind one};
+
+  % —— the one reading block: a figure on it, and the line nobody signed ——
+  \path[fill=faded!8!vellum, opacity=0.55]
+    (-0.98,-0.64) .. controls (-1.04,-0.10) and (-1.06,0.42) .. (-1.02,0.84)
+    -- (0.04,0.92) .. controls (0.06,0.42) and (0.10,-0.12) .. (0.12,-0.58)
+    -- cycle;
+  \draw[ink!42!faded, line width=0.34pt, opacity=0.44, line cap=round]
+    (-0.98,-0.64) .. controls (-1.04,-0.10) and (-1.06,0.42) .. (-1.02,0.84)
+    -- (0.04,0.92) .. controls (0.06,0.42) and (0.10,-0.12) .. (0.12,-0.58)
+    -- cycle;
+  \draw[ink!26!faded, line width=0.12pt, opacity=0.20, line cap=round]
+    (-0.86,0.70) .. controls (-0.84,0.28) and (-0.82,-0.14) .. (-0.80,-0.50);
+  % the figure: one dark stroke, read twice, answering to nothing
+  \draw[rubric!58!ink, line width=0.85pt, opacity=0.58, line cap=round]
+    (-0.62,0.56) .. controls (-0.68,0.30) and (-0.64,0.04) .. (-0.57,-0.14)
+    -- (-0.32,-0.16);
+  \draw[rubric!58!ink, line width=0.42pt, opacity=0.40, line cap=round]
+    (-0.79,0.34) -- (-0.49,0.26);
+  % the empty line where a name would go
+  \draw[faded!34!ink, line width=0.14pt, opacity=0.26, line cap=round,
+        dash pattern=on 2pt off 2.6pt]
+    (-0.84,-0.42) -- (0.00,-0.46);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (-0.42,-0.72) {nobody signed};
+
+  % —— the figure goes up twice over the basket and does not look down ——
+  \draw[faded!32!ink, line width=0.24pt, opacity=0.34, line cap=round]
+    (-0.98,0.86) .. controls (0.46,1.28) and (2.28,1.20) .. (4.56,0.94);
+  \draw[faded!34!ink, line width=0.18pt, opacity=0.25, line cap=round,
+        dash pattern=on 2pt off 3.2pt]
+    (-0.96,0.64) .. controls (0.48,1.00) and (2.30,0.86) .. (4.54,0.58);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (3.72,1.16) {up twice};
+
+  % —— the basket, carried; the body inside it is not read ——
+  \draw[ink!38!faded, line width=0.28pt, opacity=0.34, line cap=round]
+    (1.55,-0.52) ellipse (0.70 and 0.14);
+  \draw[ink!34!faded, line width=0.26pt, opacity=0.30, line cap=round]
+    (0.88,-0.52) .. controls (0.92,-0.90) .. (1.12,-1.02)
+    -- (2.00,-1.02) .. controls (2.20,-0.90) .. (2.22,-0.52);
+  \foreach \wy in {-0.64,-0.78,-0.92}{
+    \draw[faded!30!ink, line width=0.12pt, opacity=0.24, line cap=round]
+      (0.92,\wy) .. controls (1.55,\wy+0.09) .. (2.18,\wy);
+  }
+  \foreach \wx in {1.10,1.44,1.78,2.08}{
+    \draw[faded!30!ink, line width=0.10pt, opacity=0.20, line cap=round]
+      (\wx,-0.56) -- (\wx+0.07,-0.98);
+  }
+  \path[fill=vellum!80!faded, opacity=0.32]
+    (1.20,-0.50) .. controls (1.24,-0.28) and (1.54,-0.22) .. (1.72,-0.30)
+    .. controls (1.88,-0.36) and (1.92,-0.46) .. (1.90,-0.50) -- cycle;
+  \draw[ink!30!faded, line width=0.12pt, opacity=0.20, line cap=round]
+    (1.36,-0.40) .. controls (1.54,-0.32) and (1.72,-0.34) .. (1.82,-0.44);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (1.60,-1.22) {the body it was read over};
+
+  % —— weather, under the figure, with the last word and no figure set ——
+  \draw[gold!26!ornament, line width=0.15pt, opacity=0.20, line cap=round,
+        decorate, decoration={snake, amplitude=0.9pt, segment length=11pt}]
+    (2.56,-0.94) .. controls (3.52,-1.08) and (4.16,-0.98) .. (4.66,-1.06);
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.66)
+    {read twice, and signed by nobody};
+  \node at (0,-1.92) {\pgfornament[width=4.2cm,color=ornament,opacity=0.17,symmetry=c]{71}};
+\end{tikzpicture}
