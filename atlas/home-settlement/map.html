@@ -36,7 +36,7 @@ svg{display:block;position:absolute;inset:0;width:1600px;height:2200px;}
     return n;
   }
   function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return ((t^t>>>14)>>>0)/4294967296;};}
-  var rnd=mulberry32(8120612);
+  var rnd=mulberry32(8140912);
   function rr(a,b){return a+(b-a)*rnd();}
 
   function jit(pts,amp,seg){
@@ -339,6 +339,33 @@ svg{display:block;position:absolute;inset:0;width:1600px;height:2200px;}
   E('path',{d:'M636 936 L636 918 L656 918 L656 936 z',fill:'#efe3c6',stroke:INK,'stroke-width':1.1},gBuild);
   mill(1452,1118,gBuild);
 
+  /* ---------- ground added at the re-survey of Y.H. 814 ---------- */
+  /* the Drawing house, two doors down the yard: a flat knock heard and not entered */
+  house(966,1290,68,32,gBuild,false);
+  E('path',{d:'M940 1290 q6 -7 12 0',fill:'none',stroke:RED,'stroke-width':1.1,opacity:0.7},gBuild);
+  /* the red wool cord folded square in the drawer of House Clay */
+  E('path',{d:'M540 698 l14 0 l0 5 l-14 0 z',fill:'none',stroke:RED,'stroke-width':1.3,opacity:0.85},gBuild);
+  /* the four tubs of the Glaze Room, in the order the mix is made, and the tasting spoon */
+  [938,958,978,998].forEach(function(tx){
+    E('ellipse',{cx:tx,cy:706,rx:7,ry:3.4,fill:'#b9c6a4',stroke:INK,'stroke-width':0.9,opacity:0.8},gBuild);
+  });
+  E('path',{d:'M968 700 l20 -4',fill:'none',stroke:INK,'stroke-width':1,opacity:0.7},gBuild);
+  /* the reading block under the moot-post, and the pot board at the market's edge */
+  E('path',{d:'M866 948 l16 -2 l2 9 l-16 2 z',fill:'#d8c8a4',stroke:INK,'stroke-width':1},gBuild);
+  E('path',{d:'M862 938 l0 -14 M856 938 l12 0',fill:'none',stroke:INK,'stroke-width':1.4},gBuild);
+  E('path',{d:'M952 944 l30 -3',fill:'none',stroke:INK,'stroke-width':2,opacity:0.8},gBuild);
+  /* the out-of-line landing below the north bridge, where a fifth step should stand */
+  E('path',{d:'M626 1014 l60 -2 l4 11 l-62 2 z',fill:'#d9c9a5',stroke:FADE,'stroke-width':1,
+    'stroke-dasharray':'3 4',opacity:0.9},gBuild);
+  E('path',{d:'M680 1016 l8 -3',fill:'none',stroke:RED,'stroke-width':1.2,opacity:0.7},gBuild);
+  /* the Ash barrow and the broken-pot ground beyond the Orchard's graves */
+  E('path',{d:D(jit([[664,480],[700,466],[734,478],[742,492],[700,496],[664,490]],2,8),true),
+    fill:'#9a9080',stroke:FADE,'stroke-width':1,opacity:0.85},gBuild);
+  for(var ps2=0;ps2<9;ps2++){
+    E('path',{d:'M'+(878+ps2*8)+' '+rr(462,484).toFixed(1)+' l5 -2 l2 4 z',
+      fill:'#c9b99a',stroke:FADE,'stroke-width':0.7,opacity:0.8},gBuild);
+  }
+
   /* ---------- lettering ---------- */
   function T(x,y,text,o,p){
     o=o||{};
@@ -382,7 +409,8 @@ svg{display:block;position:absolute;inset:0;width:1600px;height:2200px;}
   T(960,700,'glaze mixed and tasted here',{font:'FellIt',size:11,fill:FADE,anchor:'middle'});
   T(1378,566,'the barley fields',{font:'FellIt',size:13,fill:MG,anchor:'middle'});
   T(220,1490,'the turnip grounds',{font:'FellIt',size:13,fill:MG,anchor:'middle'});
-  T(1410,1556,'the barley fields',{font:'FellIt',size:12,fill:MG,anchor:'middle'});
+  T(1410,1556,'the worked strips',{font:'FellIt',size:12,fill:MG,anchor:'middle'});
+  T(1410,1573,'the barley fields east of Low Kiln',{font:'FellIt',size:10,fill:MG,anchor:'middle',opacity:0.85});
   T(740,852,'the steep street',{font:'FellIt',size:12,fill:FADE,rot:-26});
 
   T(900,846,'the Cross',{size:21,ls:1,anchor:'middle'});
@@ -420,6 +448,18 @@ svg{display:block;position:absolute;inset:0;width:1600px;height:2200px;}
   T(1310,1552,'the yard well',{font:'FellIt',size:11,fill:FADE,anchor:'middle'});
   T(820,1918,'SILL',{font:'FellSC',size:26,ls:10,fill:FADE,anchor:'middle',opacity:0.55});
 
+  /* names lettered in at the re-survey, above everything already inked */
+  T(966,1246,'the Drawing house',{font:'Fell',size:12,anchor:'middle',fill:FADE});
+  T(966,1262,'a flat knock, heard and not entered',{font:'FellIt',size:10,anchor:'middle',fill:FADE,opacity:0.85});
+  T(700,1146,'the out-of-line landing',{font:'FellIt',size:11,fill:RED});
+  leader(694,1140,660,1016);
+  T(818,964,'the reading block under the moot-post',{font:'FellIt',size:10,fill:FADE,anchor:'middle'});
+  leader(812,958,874,940);
+  T(1000,956,'the pot board',{font:'FellIt',size:10,fill:FADE,anchor:'middle'});
+  T(700,510,'the Ash barrow',{font:'FellIt',size:10,fill:FADE,anchor:'middle'});
+  leader(700,504,700,492);
+  T(910,510,'the broken-pot ground',{font:'FellIt',size:10,fill:FADE,anchor:'middle'});
+
   /* marginal notes in the cartographer's voice */
   note(108,296,[
     'Sill takes its name from the stone the Ilm crosses here',
@@ -427,6 +467,32 @@ svg{display:block;position:absolute;inset:0;width:1600px;height:2200px;}
     'in Ilmen it gives a low note under the current, and the',
     'old people say the year has properly begun.'
   ],{size:14,lh:20});
+  note(1130,300,[
+    'Nine readings of Y.H. 814 stand behind one unsigned',
+    'figure. The true subtractions go up the Clay Road in',
+    'a locked box; the figure read is not the figure paid.'
+  ],{size:12,lh:17,fill:'#574226'});
+  note(1130,420,[
+    'The basket is set in the moot-post\'s finger\'s width',
+    'of shade where no slate lies. The bell goes four, four',
+    'and a gap, and nobody crosses himself.'
+  ],{size:12,lh:17,fill:'#574226'});
+  note(108,440,[
+    'Two doors down the yard the Drawing house keeps a',
+    'flat knock outside the six hearings. Six pages lie',
+    'face-down under a loose board and have no seventh.'
+  ],{size:13,lh:18,fill:'#574226'});
+  note(108,1080,[
+    'Below the north bridge a soft-cuffed clerk is set at',
+    'the out-of-line landing with his slate turned inward,',
+    'for a measure nobody called: a report, not a sighting.'
+  ],{size:12,lh:17,fill:'#574226'});
+  note(108,1380,[
+    'Seven places in the yard are gone around with a look',
+    'and a wide step and are marked nowhere: the two greys,',
+    'the space under the lowest rack, the pan\'s gone ring,',
+    'the trough, the field\'s empty place, the returning line.'
+  ],{size:12,lh:17,fill:'#574226'});
   note(108,676,[
     'The Fishstairs sell eels at dawn and rumours at noon.',
     'The man above them walks the Weir at dusk and will not',
@@ -463,7 +529,7 @@ svg{display:block;position:absolute;inset:0;width:1600px;height:2200px;}
     fill:'#e7d9b7',stroke:INK,'stroke-width':1.6},gFrame);
   T(800,142,'SILL AND THE TWO KILNS',{font:'CinzelDec',size:36,ls:3,anchor:'middle'});
   T(800,180,'the birth-town, where the Ilm crosses the hard stone',{font:'FellIt',size:19,anchor:'middle',fill:FADE});
-  T(800,216,'surveyed and inked in Y.H. 812 — the Thin Year',{font:'FellSC',size:13,ls:2,anchor:'middle',fill:RED});
+  T(800,216,'first surveyed Y.H. 812, the Thin Year — re-inked Y.H. 814, the month of Seed',{font:'FellSC',size:11,ls:1.4,anchor:'middle',fill:RED});
   for(var st=0;st<25;st++){
     var sx=252+st*45.6;
     E('path',{d:'M'+sx+' 88 l2.3 4.6 l5 0 l-3.9 3.3 l1.5 4.7 l-4.9 -2.9 l-4.9 2.9 l1.5 -4.7 l-3.9 -3.3 l5 0 z',
@@ -518,8 +584,8 @@ svg{display:block;position:absolute;inset:0;width:1600px;height:2200px;}
     T(1000+sc*110,2010,[0,1,2,3,4][sc]+'',{font:'Fell',size:13,anchor:'middle'});
   }
   T(1456,1996,'leagues',{font:'FellIt',size:14,fill:FADE});
-  T(1000,2050,'A man on foot makes four leagues in a day on the Clay Road; a loaded cart, three.',{font:'FellIt',size:12,fill:FADE});
-  T(1000,2078,'Nineteen steps, the slip-pit woman counts, from the pit to the drying rack.',{font:'FellIt',size:12,fill:FADE});
+  T(1000,2050,'Nineteen steps to the rack; nine readings behind one unsigned figure.',{font:'FellIt',size:12,fill:FADE});
+  T(1000,2078,'The pot is mended twice and the crack left showing; the fire misses its fifth.',{font:'FellIt',size:12,fill:FADE});
   T(1000,2102,'The dead are potted at the Orchard; the pot is broken to let the heat out.',{font:'FellIt',size:11,fill:FADE});
 
   /* ---------- the ruled border ---------- */

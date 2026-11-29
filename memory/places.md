@@ -1607,6 +1607,8 @@ By Seed 5–11, Y.H. 813 the river ran low under the finger's-width-open door of
 
 **Relations:** Rises in the Rim about 120 leagues west of Sill; passes Stonemouth, the Weir and Sill; runs east through Greybank and reaches the Sallow Sea some 80 leagues below Sill.
 
+*The river from the Rim to the Sallow drawn on `atlas/the-ilm`: the shortened upper reach under the Rim peaks; the lead-stained Ferr and its poisoned well coming down at Stonemouth; the V of eel traps, plank walk and blessing stone at the Weir; the four-foot ledge and Singing Sill at Sill with the north and south bridges and the out-of-line Fishstairs; the dotted Silt flood line of the Breaking past Low Kiln and the clay-heavy Slip Brook; Mud End and the east marsh with Reedholt faint; the quay, Court's granaries, Counting House and winter ford at Greybank; and the mouth at Vhal among the Glaze Cliffs with the Sallow draw set against the wind. The Clay, Salt, river, Rim, Hearth and marsh roads are dashed in. Surveyed and inked in Y.H. 814, the month of Seed. Direction is downstream from the Rim; the upper reach is shortened and the lower reach keeps a nearer measure.*
+
 ### The Ferr
 **Kind:** river, tributary. **Region:** upper Grath.
 A colder tributary carrying lead dust from the western workings; its water is said to thin a man who drinks it through a season.
