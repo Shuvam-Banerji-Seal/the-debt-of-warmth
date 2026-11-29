@@ -1677,6 +1677,8 @@ Through Days 61–67, Y.H. 813 it ran clay-heavy and higher behind the drying ra
 Packed clay over corduroy, five days by cart in Grain and six in Silt; surfaced as a Court road by the treaty of Y.H. 418.
 **Relations:** Runs east from the Cross at Sill to Greybank, 18 leagues; the Salt Road continues from Greybank.
 
+*The road the district's arithmetic travels drawn on `atlas/the-clay-road`: the eighteen leagues from the Cross at Sill to the quay at Greybank, with the levy of clay and the levy of warmth riding it together, a cart going up with the box locked and the true subtraction inside, a slate going up under an arm unread, and a fist-number sent toward a slate at the watch arriving nowhere; Nine Pots, Stonemouth and the poisoned well on the Ferr upriver, the worked strips, Slip Brook, Mud End and Reedholt between the road and the Ilm, the burned kilns and the district left cold for a season, Cold Acre above, the Rim's cold wash at the west edge, and Greybank's granaries, bank, Counting House, market, burial grounds and winter ford at the east, with the Salt Road and Hearth Road going off from there. Surveyed and inked in Y.H. 814, the month of Reed. Direction is from the Cross; the figure of eighteen is the road's own.*
+
 ### The Salt Road
 **Kind:** road. **Region:** Grath to Vhalen.
 The trade route from the clay towns to the Sallow ports, by Greybank and the coast pass.
