@@ -2,7 +2,7 @@
 
 - Chapters complete: **147**
 - Words of story: **2,821,244**
-- Current chapter: 147 (step: publish, scene 7)
+- Current chapter: 148 (step: plan, scene 1)
 - Last chapter: Ten Behind the Figure (Days 492–494 · Reed 8–10, Y.H. 814)
 - Author calls so far: 1565 (tokens in 288,236,816, out 36,907,523)
 - Updated: 2026-11-29 12:03
