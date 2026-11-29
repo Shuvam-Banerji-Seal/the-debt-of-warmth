@@ -1,0 +1,109 @@
+\begin{tikzpicture}
+  % The chapter's heart: the yard counts in arms, glances and handfuls, and no
+  % figure comes off any of them. An open hand keeps its tally on its own body
+  % --- strokes with a finger between each --- while a look stands where a
+  % number would have stood and the slate beside it stays blank. The arithmetic
+  % is in the arm; the round number is told by nobody and set down nowhere.
+
+  % —— the shade the hand and the blank slate keep on the ground ——
+  \fill[faded!10!ink, opacity=0.06] (0.00,-1.24) ellipse (4.20 and 0.10);
+
+  % —— faint flourishes at the two ends, so the count has no edge ——
+  \node at (-4.16,0.16) {\pgfornament[width=1.6cm,color=ornament,opacity=0.14,symmetry=v]{11}};
+  \node at ( 4.16,0.16) {\pgfornament[width=1.6cm,color=ornament,opacity=0.14]{11}};
+
+  % —— a look where a number would have stood: no figure, only a glance ——
+  \node at (-3.05,0.86) {\pgfornament[width=0.66cm,color=faded,opacity=0.32]{95}};
+  \draw[faded!30!ink, line width=0.16pt, opacity=0.26, line cap=round,
+        dash pattern=on 1.6pt off 3.4pt]
+    (-2.62,0.84) .. controls (-1.60,0.92) and (-0.70,1.04) .. (-0.30,1.02);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (-2.10,1.12) {a look where a number stood};
+
+  % —— the open counting hand: palm, four fingers and a thumb ——
+  \path[fill=faded!12!vellum, opacity=0.90]
+    (-0.42,-1.06) .. controls (-0.58,-0.72) and (-0.66,-0.30) .. (-0.60,0.18)
+    -- (0.62,0.18) .. controls (0.72,-0.30) and (0.68,-0.72) .. (0.46,-1.06)
+    -- (-0.42,-1.06) -- cycle;
+  \draw[ink!40!faded, line width=0.40pt, opacity=0.42, line cap=round]
+    (-0.42,-1.06) .. controls (-0.58,-0.72) and (-0.66,-0.30) .. (-0.60,0.18)
+    -- (0.62,0.18) .. controls (0.72,-0.30) and (0.68,-0.72) .. (0.46,-1.06)
+    -- (-0.42,-1.06) -- cycle;
+
+  \path[fill=faded!10!vellum, opacity=0.90]
+    (-0.60,0.18) .. controls (-0.62,0.56) .. (-0.55,0.92)
+    .. controls (-0.48,1.02) .. (-0.40,0.92)
+    .. controls (-0.34,0.56) .. (-0.32,0.18) -- cycle;
+  \draw[ink!38!faded, line width=0.34pt, opacity=0.40, line cap=round]
+    (-0.60,0.18) .. controls (-0.62,0.56) .. (-0.55,0.92)
+    .. controls (-0.48,1.02) .. (-0.40,0.92)
+    .. controls (-0.34,0.56) .. (-0.32,0.18);
+
+  \path[fill=faded!10!vellum, opacity=0.90]
+    (-0.31,0.18) .. controls (-0.30,0.68) .. (-0.24,1.08)
+    .. controls (-0.16,1.18) .. (-0.06,1.08)
+    .. controls (0.00,0.68) .. (0.02,0.18) -- cycle;
+  \draw[ink!38!faded, line width=0.34pt, opacity=0.40, line cap=round]
+    (-0.31,0.18) .. controls (-0.30,0.68) .. (-0.24,1.08)
+    .. controls (-0.16,1.18) .. (-0.06,1.08)
+    .. controls (0.00,0.68) .. (0.02,0.18);
+
+  \path[fill=faded!10!vellum, opacity=0.90]
+    (0.03,0.18) .. controls (0.08,0.62) .. (0.14,0.96)
+    .. controls (0.22,1.06) .. (0.30,0.96)
+    .. controls (0.34,0.62) .. (0.36,0.18) -- cycle;
+  \draw[ink!38!faded, line width=0.34pt, opacity=0.40, line cap=round]
+    (0.03,0.18) .. controls (0.08,0.62) .. (0.14,0.96)
+    .. controls (0.22,1.06) .. (0.30,0.96)
+    .. controls (0.34,0.62) .. (0.36,0.18);
+
+  \path[fill=faded!10!vellum, opacity=0.90]
+    (0.37,0.18) .. controls (0.44,0.52) .. (0.50,0.74)
+    .. controls (0.56,0.82) .. (0.62,0.74)
+    .. controls (0.64,0.52) .. (0.62,0.18) -- cycle;
+  \draw[ink!38!faded, line width=0.34pt, opacity=0.40, line cap=round]
+    (0.37,0.18) .. controls (0.44,0.52) .. (0.50,0.74)
+    .. controls (0.56,0.82) .. (0.62,0.74)
+    .. controls (0.64,0.52) .. (0.62,0.18);
+
+  \path[fill=faded!10!vellum, opacity=0.90]
+    (-0.60,-0.40) .. controls (-0.92,-0.32) .. (-1.20,0.10)
+    .. controls (-1.28,0.24) .. (-1.10,0.28)
+    .. controls (-0.84,0.24) .. (-0.58,0.00) -- cycle;
+  \draw[ink!38!faded, line width=0.34pt, opacity=0.40, line cap=round]
+    (-0.60,-0.40) .. controls (-0.92,-0.32) .. (-1.20,0.10)
+    .. controls (-1.28,0.24) .. (-1.10,0.28)
+    .. controls (-0.84,0.24) .. (-0.58,0.00);
+
+  % —— the joints of the fingers that do the counting ——
+  \draw[ink!34!faded, line width=0.14pt, opacity=0.28, line cap=round]
+    (-0.56,0.80) .. controls (-0.47,0.77) .. (-0.40,0.79);
+  \draw[ink!34!faded, line width=0.14pt, opacity=0.28, line cap=round]
+    (-0.26,0.98) .. controls (-0.17,0.95) .. (-0.08,0.97);
+  \draw[ink!34!faded, line width=0.14pt, opacity=0.28, line cap=round]
+    (0.10,0.86) .. controls (0.19,0.83) .. (0.28,0.85);
+  \draw[ink!34!faded, line width=0.14pt, opacity=0.28, line cap=round]
+    (0.46,0.66) .. controls (0.53,0.64) .. (0.60,0.66);
+
+  % —— the tally on the palm: a finger between every pair ——
+  \foreach \tx in {-0.34,-0.10,0.14,0.38}{
+    \draw[vellum!80!gold, line width=0.90pt, opacity=0.42, line cap=round]
+      (\tx,-0.16) -- (\tx+0.03,-0.48);
+  }
+  \node[anchor=west, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.36]
+    at (0.88,-0.86) {a finger between each};
+
+  % —— the slate beside it, left blank: no figure set down ——
+  \path[fill=night!14!vellum, opacity=0.16]
+    (2.05,0.50) -- (2.86,0.38) -- (2.80,-0.48) -- (1.99,-0.36) -- cycle;
+  \draw[ink!34!faded, line width=0.26pt, opacity=0.28]
+    (2.05,0.50) -- (2.86,0.38) -- (2.80,-0.48) -- (1.99,-0.36) -- cycle;
+  \draw[ink!30!faded, line width=0.14pt, opacity=0.20]
+    (2.13,0.41) -- (2.78,0.31) -- (2.72,-0.39) -- (2.07,-0.29) -- cycle;
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (2.42,-0.66) {no figure set down};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.56)
+    {counted in arms, told by nobody};
+  \node at (0,-1.90) {\pgfornament[width=4.2cm,color=ornament,opacity=0.17,symmetry=c]{80}};
+\end{tikzpicture}

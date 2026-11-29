@@ -1,11 +1,11 @@
 # The Debt of Warmth: press status
 
-- Chapters complete: **148**
-- Words of story: **2,845,661**
-- Current chapter: 149 (step: plan, scene 1)
-- Last chapter: The Wide Step (Days 495–497 · Reed 11–13, Y.H. 814)
-- Author calls so far: 1575 (tokens in 290,088,807, out 37,181,618)
-- Updated: 2026-11-29 12:43
+- Chapters complete: **149**
+- Words of story: **2,871,064**
+- Current chapter: 149 (step: publish, scene 7)
+- Last chapter: The Arithmetic of Arms (Days 498–500 · Reed 14–16, Y.H. 814)
+- Author calls so far: 1585 (tokens in 291,873,435, out 37,392,963)
+- Updated: 2026-11-29 13:13
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also
