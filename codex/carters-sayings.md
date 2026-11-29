@@ -8,7 +8,7 @@ relates_to: [carters, the Cross, Sill, Low Kiln, High Kiln, Greybank, the Greyba
 
 I have put a hand to a trace for one and thirty years, first on the short road to Stonemouth and afterward between the Cross and the Greybank quay, and in that time I have carried more figures than load. I write on the backs of paid bills, the only paper on this road that stays written, because a saying has to go where the man goes and slate stays where it is put.
 
-A clerk from the factor's house asked what we say to a boy on his first road. He wrote it with the horse taken out and a charge put where the horse had stood, and went away believing he had learned the carters. I have set the words as they are said and put the horse back.
+A clerk from the factor's house asked what we say to a boy on his first road. He wrote it with the horse taken out and a charge put where the horse had stood, and went away believing he had learned the carters. I have set the words as said and put the horse back.
 
 Say these to the wheel, the sack, the horse and the road, and to a person last. Said looking at a man, a road saying becomes a bill. Say them low, with the wind coming at you; said with the wind behind, they go off up the terrace and never come down. These are not sung except the one at the end, said going up and never coming down.
 
@@ -28,11 +28,11 @@ Say these to the wheel, the sack, the horse and the road, and to a person last. 
 
 4. “The horse does not lie. A boy who says the horse was tired will be asked which leg.”
 
-*Gloss — Feed after the load, not before; a horse watered hot at the ford and loaded cold stands at the third league and makes the boy walk it. A horse has no reason to spare a boy's feelings and no way of saying the thing a boy wants him to say.*
+*Gloss — Feed after the load, not before; a horse watered hot at the ford and loaded cold stands at the third league and makes the boy walk it. A horse has no reason to spare a boy's feelings and no way to say the thing a boy wants him to say.*
 
 5. “A sack remembers the hands that filled it. A board remembers only the figure.”
 
-*Gloss — The road writes on the sack and the Cross writes on a board, and the board is read twice. Ask the sack first and the board second, and keep the two answerings apart. A man who mixes them has a figure that agrees with itself, which is not the same as a load that arrived.*
+*Gloss — The road writes on the sack and the Cross on a board, and the board is read twice. Ask the sack first and the board second, and keep the two answerings apart. A man who mixes them has a figure that agrees with itself, which is not a load that arrived.*
 
 > *In the narrow upright hand of a clerk of the factor, struck above this saying:* Charges entered at both termini. Consignment received as stated.
 >
@@ -68,11 +68,11 @@ Say these to the wheel, the sack, the horse and the road, and to a person last. 
 
 *Gloss — Four roads out of this country and a river beside them, and a fifth no board has heard of. Clay is a Court road since the treaty, so an assessor may stop a cart without asking the thane, and does. Rim takes a mark at the post and gives no promise. Hearth takes nothing and has taken everything already, which is why Grath folk speak of it as a fever.*
 
-13. “There is a post at the pass and no gate. The Warden does not promise to bring a man back.”
+12. “There is a post at the pass and no gate. The Warden does not promise to bring a man back.”
 
 *Gloss — A gate is a thing you put up when you mean to stop somebody. The surveyors set the post where the border was fixed and went home. A traveller going farther pays no due and gets no guarantee. The carters have a word for the man who goes anyway which I will not set down; a clerk would enter it as a charge.*
 
-14. “A man goes up with a warm-stone in his coat and comes down with the stone cold and the debt still warm.”
+13. “A man goes up with a warm-stone in his coat and comes down with the stone cold and the debt still warm.”
 
 *Gloss — The man who sells the stone at the Keep tells you the price and not the debt. A stone is a piece of somebody's account you can hold, and it keeps its heat longer than the account keeps its owner. I have carried one up the Rim Road and back; it went cold in my pocket while the figure in the book stayed as written.*
 
@@ -118,7 +118,7 @@ Say these to the wheel, the sack, the horse and the road, and to a person last. 
 
 # What the borrowed hands did
 
-Two hands borrowed the leaf at the landing, and neither has walked it. I have left every correction standing and put my words beneath.
+Two hands borrowed the leaf at the landing; neither has walked it. I have left every correction standing and put my words beneath.
 
 - The factor's clerk struck *what stands between the two counts is a place, not a horse* and set *team stands at four; no entry arising* above it. A team stands at four, which is true of a slate and silent about the shaft. I have put the place back underneath.
 - He wrote *road charges, current* against *two bits going, two bits coming*, which leaves the two bits standing and takes the man who paid them out of the sentence.
