@@ -2,7 +2,7 @@
 
 - Chapters complete: **158**
 - Words of story: **3,072,480**
-- Current chapter: 158 (step: publish, scene 7)
+- Current chapter: 159 (step: plan, scene 1)
 - Last chapter: The Space Between Weather and Price (Days 525–527 · Tallow 11–13, Y.H. 814)
 - Author calls so far: 1677 (tokens in 309,481,583, out 39,681,157)
 - Updated: 2026-11-29 19:02
