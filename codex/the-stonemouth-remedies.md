@@ -35,7 +35,7 @@ Against the lime line the physician wrote *calcium burns; fat, not ash*, in a ha
 | The birth-flower | Nothing. Two fingers crossed, and the word the mother gives | A woman washed one in water drawn below the Lead Run and her child went pale in nine days. Four I did not wash went pale also, on the same water in the pottage. I have set the one beside the four and not joined them. When asked what it is I give a date. | Nobody knows. The child's skin, perhaps. |
 | The quiet after the cart | Nothing. A place by the fire and no question | A woman comes in from the rope with her arms in the shape of a load and sits for the length of two pots. I give her the bench and a cup and ask nothing. The physician writes *no efficacy*, never having sat on the bench. | Nobody. This is the honest row. |
 
-Nothing at this quarry is given away. It is carried from one house to another and called a cure, and the carrying is paid for by whoever has arms. That is the one sentence here I will answer for.
+Nothing at this quarry is given away. It is carried from one house to another and called a cure, paid for by whoever has arms. That is the one sentence I will answer for.
 
 # The note under the knuckle
 
