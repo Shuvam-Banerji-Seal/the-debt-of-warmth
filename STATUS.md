@@ -1,11 +1,11 @@
 # The Debt of Warmth: press status
 
-- Chapters complete: **160**
-- Words of story: **3,117,951**
-- Current chapter: 161 (step: plan, scene 1)
-- Last chapter: Between Weather and Price (Days 531–533 · Tallow 17–19, Y.H. 814)
-- Author calls so far: 1702 (tokens in 314,144,860, out 40,303,955)
-- Updated: 2026-11-29 20:55
+- Chapters complete: **161**
+- Words of story: **3,141,869**
+- Current chapter: 161 (step: publish, scene 7)
+- Last chapter: What a Figure Knows (Days 534–536 · Tallow 20–22, Y.H. 814)
+- Author calls so far: 1712 (tokens in 315,588,043, out 40,566,241)
+- Updated: 2026-11-29 21:27
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also
