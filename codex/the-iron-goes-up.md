@@ -5,9 +5,9 @@ provenance: "Written at Keld Keep, at the shaft mouth of the First Seam and agai
 relates_to: [Keld, Keldish, Keld Keep, the Rim, the Rim Road, the Warden of the Rim, the Warden's hall, the mine-reeve, the mine-reeve's room, number before name, the number, the measure, embers, the shaft mouth, the Descent, the First Seam, the Duelling Floor, the Order of the Tenth Clamp, Hald Iron, the clamp, cold iron, the first way, the trial of hot iron, the Ninth Gallery, warm-stone, the Sweating, hot lead, under-vessed, eleven months, the Listening Stones, the Vorr, the rim-seam, the survey of the rim-seam, the Cold Pass, Karric VII, the survey post, Greybank, the factor at Greybank, Sill, the Ilm, the Clay Road, Grath, iron, lead, coal, silver, bit, mark, crown, Ledgerhand, Grathic, the Warm Court, the Hearth, the Hearthseat, the Weighing, the Return, thin return, the Ash, the Long Cold, the Thin Year, frost, tallow, oiled cloth, no Last Day]
 ---
 
-I weigh iron at Greybank. A man brings a bar off the Clay Road, I set it on the beam and call the figure, the factor writes it down, and the bar goes into a granary that has never wanted for a guard. That is my trade: to put a number to a thing and stand by it. I went up the Rim Road in the Thin Year with silver in a belt, a letter sealed in my boot, and a beam-weight wrapped in wool, because the factor wanted to know why Keldish iron costs half a mark at the Keep and two at our gate, and a figure learned at a desk has never answered that.
+I weigh iron at Greybank. A man brings a bar off the Clay Road, I set it on the beam and call the figure, the factor writes it down, and the bar goes into a granary that has never wanted for a guard. My trade is to put a number to a thing and stand by it. I went up the Rim Road in the Thin Year with silver in a belt, a letter sealed in my boot, and a beam-weight wrapped in wool, because the factor wanted to know why Keldish iron costs half a mark at the Keep and two at our gate, which no figure learned at a desk has answered.
 
-I came back with a half-mark axe, a shaving of warm-stone given and not sold, a bead the colour of a bad tooth, a red point against one of my figures, a song, and a number in my book which I did not put there and have not struck out. A weigher who cannot strike a figure is a weigher who cannot work. I have kept it. Where I weighed one thing and was shown another I have set both down, as a beam keeps the lighter pan in view.
+I came back with a half-mark axe, a shaving of warm-stone given and not sold, a bead the colour of a bad tooth, a red point against one of my figures, a song, and a number in my book which I did not put there and have not struck out. A weigher who cannot strike a figure cannot work. I have kept it. Where I weighed one thing and was shown another I have set both down, as a beam keeps the lighter pan in view.
 
 # The road, and the weather that went before it
 
@@ -15,7 +15,7 @@ Eighteen leagues of Clay Road and then the Rim Road, a hundred and twenty more o
 
 At Greybank I bought a warm-stone the length of two fingers and paid six marks, which is a great deal of iron. The seller said it had come up out of the Ninth and had kept a fire since before his father, but did not say whose. A warm-stone is a piece of somebody's account you can hold, and the seller will tell you the price and not the debt.
 
-Frost came up out of the paper on the fourth day and was gone by noon. I have left the place where it was and not entered it as weather; a weigher who writes weather into a book has begun a diary, and there is no column for a diary in the factor's house.
+Frost came up out of the paper on the fourth day and was gone by noon. I have left the place where it was and not entered it as weather; a weigher who writes weather has begun a diary, and there is no column for one.
 
 The Keep shows at a bend as a grey wall against a greyer hill. At the gate a man asked my measure before my name, which is their custom and I am told not a rudeness, and he wrote the figure first and asked the name second, as though a name were a thing a man might keep back and use again.
 
@@ -49,13 +49,13 @@ At the shaft mouth the rope goes down and the boy after it. He is thirteen, give
 
 A man who comes up thin has the old numbers cut out and new put in, and is given the keys instead of the pick, which is called a kindness. He keeps the keys all his days, knows what they open, and never opens it. I asked the key-keeper what lay behind his door. He said the deep seam, and at the deep seam he said the mountain keeps its own, and went on counting the rope.
 
-In the deep the Warm comes up through the stone in a lethal flood, and the only warning is the smell of hot lead, ahead of the heat. They stopped the shift while I was there. The reeve counted the lives going up against the iron coming down and the two did not agree, and he wrote down the iron, because the lives had not been entered in the first place. Under-vessed men, condemned and bought breath, are reckoned at eleven months. Nobody enters the twelfth and nobody has found it. A new man asks what happens at the end of the eleventh and is told to finish his cut.
+In the deep the Warm comes up through the stone in a lethal flood; the only warning is the smell of hot lead, ahead of the heat. They stopped the shift while I was there. The reeve counted the lives going up against the iron coming down and the two did not agree, and he wrote down the iron, because the lives had not been entered. Under-vessed men, condemned and bought breath, are reckoned at eleven months. Nobody enters the twelfth and nobody has found it. A new man asks what happens at the end of the eleventh and is told to finish his cut.
 
 # The Floor, and the nine clamps
 
 Below the mouth is the Duelling Floor: nine clamps on a board, a tenth on a nail behind it, hanging there since before the under-master came down. A boy asks which is the tenth and is told: the one that goes to the stone. He asks what it does there. Nobody answers twice, because the answer is a number and he will have it soon enough.
 
-The first man to open a way in his own forearm usually wins, because the other is busy bleeding. This is not taught as a trick and is not one. I watched a trial of hot iron put to a palm. The man held the clamp and answered true; the answer went on the roll and the hand did not, and the hand is dead. There have been a great many honest men under this Keep and not one lied, and nine in ten cannot lift a cup. The master cleaned his clamp while the answer was entered and did not look up.
+The first man to open a way in his forearm wins, because the other is busy bleeding. This is not taught as a trick. I watched a trial of hot iron put to a palm. The man held the clamp and answered true; the answer went on the roll and the hand did not, and the hand is dead. There have been a great many honest men under this Keep and not one lied, and nine in ten cannot lift a cup. The master cleaned his clamp while the answer was entered and did not look up.
 
 # The mouth-song
 
@@ -93,14 +93,14 @@ The Vorr do not undergo the Return. When one dies the others seat the body uprig
 
 Two hands have been at these leaves besides mine.
 
-- A survey-clerk of the Court, in the narrow upright hand of the College, took the verbs out. Where I wrote *a mother counted twice and said once* he wrote *return verified, discrepancy not entered*; where I wrote *the reeve stopped the shift* he wrote *exposure curtailed on caution*; where I wrote *a man answered true and the hand died* he wrote *trial completed, satisfactory*. He has taken the hand clean out and left the trial standing, which is the readiest correction I know. I have put my words back underneath.
-- The mine-reeve set his red point against the number in my book. I asked which figure he was checking and he said the figure that did not agree, which is every figure in Keld and most at Greybank. I have not crossed it out. A point made in red is a point somebody was willing to make in public.
+- A survey-clerk of the Court, in the narrow upright hand of the College, took the verbs out. Where I wrote *a mother counted twice and said once* he wrote *return verified, discrepancy not entered*; where I wrote *the reeve stopped the shift* he wrote *exposure curtailed on caution*; where I wrote *a man answered true and the hand died* he wrote *trial completed, satisfactory*. He has taken the hand clean out and left the trial standing. I have put my words back underneath.
+- The mine-reeve set his red point against the number in my book. I asked which figure he was checking and he said the one that did not agree, which is every figure in Keld and most at Greybank. I have not crossed it out. A point made in red is one somebody was willing to make in public.
 
 There is no Last Day beneath this Keep and the dust has nowhere to go.
 
 # At the head and in the gutter
 
-The iron-red at the head came off the reeve's point and will not come out of the grain, which is why I sign with a thumb and not with ink. The coal is mine, worked in from four mornings at the mouth. The shaving in the second fold is warm on the coldest morning; it has been asked for twice and never lent, and when it goes cold I shall not know who paid for the warmth. The bead was given by a man who would not name his gallery, which is the honest way to give a gift in Keld. The filing along the gutter came out of the clamp-rack and I have left it where it fell. The frost came up out of the paper on the climb and entered itself, which is more than I can say for any figure in the factor's book. The scraped square is a word I took out with a knife and have not put back. The grey on the outer fold I did not make and have not swept.
+The iron-red at the head came off the reeve's point and will not come out of the grain, which is why I sign with a thumb and not with ink. The coal is mine, off the mouth. The shaving in the second fold is warm on the coldest morning; it has been asked for twice and never lent, and when it goes cold I shall not know who paid for the warmth. The bead was given by a man who would not name his gallery, which is the honest way to give a gift in Keld. The filing along the gutter came out of the clamp-rack and I have left it where it fell. The frost came up out of the paper on the climb and entered itself, which is more than I can say for any figure in the factor's book. The scraped square is a word I took out with a knife and have not put back. The grey on the outer fold I did not make and have not swept.
 
 # At the foot, in a hand nobody will own
 
