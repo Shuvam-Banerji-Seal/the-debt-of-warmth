@@ -14,7 +14,7 @@
   ],
   "chapter": 137,
   "step": "scene",
-  "scene": 1,
+  "scene": 2,
   "consolidated_through": 130,
   "built": {
     "1": 20,
@@ -25,12 +25,12 @@
     "6": 120,
     "7": 136
   },
-  "calls": 1452,
+  "calls": 1453,
   "failures_in_row": 0,
   "started": "2026-11-24T16:12:18.947325",
-  "words_total": 2571089,
-  "tokens_in": 267938041,
-  "tokens_out": 34106659,
+  "words_total": 2574446,
+  "tokens_in": 268054013,
+  "tokens_out": 34123717,
   "restarts": [
     {
       "at": "2026-11-24",
