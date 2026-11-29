@@ -112,10 +112,10 @@ There is a space before the last refrain, the length of a hand laid flat on the 
 
 # What the factor's clerk did
 
-He came up from Greybank on an Account-day, with a cuff soft from washing and ink in two fingers of it. He borrowed the leaf while the bell was going and set his hand above mine, taking the verbs out as though a verb were a thing a man could carry off in a cuff.
+He came up from Greybank on an Account-day, with a cuff soft from washing and ink in two fingers of it. He borrowed the leaf while the bell was going and set his hand above mine, taking the verbs out as though a verb were a thing to carry off in a cuff.
 
 - At *a stone off somebody's fire* he wrote *warming appliance transferred by consent; cost to district, nil*. It is true in the figure and false at the door, where a stone goes cold in a child's back at the same rate as in anybody else's.
-- At *a name no slate has ever held* he wrote *designation pending*, and put a figure against the row that was not in my song. The dust-name is not pending. It is kept, which is a different thing and has no column.
+- At *a name no slate has ever held* he wrote *designation pending*, and put a figure against the row that was not in my song. The dust-name is not pending but kept, which is a different thing and has no column.
 - At *do not lay the one over the other* he set *two instruments, comparative reading not entered*, which is a true thing in an office and leaves the note under the bridge standing with nobody to hear it.
 - At *the Cross keeps twelve and the mill keeps none* he wrote *valuation current; no charge arising at point of foundry*, and underlined it twice. He has entered the number and let the foundling stand outside it.
 - At the kept verse he wrote *name not recorded; vacancy*. A name stopped at the teeth is not a vacancy. It is a place a woman can feel with her tongue and cannot put down.
@@ -129,7 +129,7 @@ The thick charcoal belongs to a man who brings sacks down off the ridge and will
 
 At *the road writes on them before the mill does*: I have carried a sack from Cold Acre with the frost an inch in at the seam and been asked at the Cross what it would fetch, and answered with the weather, the only figure the sack and I agree on.
 
-At *I can tell your mother what the road took*: There was a woman left a child at this door in Silt and went back up the ridge without him. She asked me what he would be called. I told her what the mill called him and she said that was not what she had asked. I have never told her the other, and I have carried her sacks three winters since.
+At *I can tell your mother what the road took*: A woman left a child at this door in Silt and went back up the ridge without him. She asked what he would be called. I told her what the mill called him and she said that was not what she had asked. I have never told her the other, and I have carried her sacks three winters since.
 
 At the space: I put my hand there when the clerk wrote his nought. It was the width of my hand then and it is the width of my hand now, which is more than can be said for his word.
 
@@ -137,13 +137,13 @@ At the space: I put my hand there when the clerk wrote his nought. It was the wi
 
 The small charcoal is my father's, off the point he dresses stones with. He would not read the verses over and set these two lines below them.
 
-> At *the hand-stone gives one note*: He kept his palm on it two and thirty years and never once set a figure to what came back. When the note came early he set the mill by it, and the town set its clock by the mill, and neither asked the stone what it counted.
+> At *the hand-stone gives one note*: He kept his palm on it two and thirty years and never set a figure to what came back. When the note came early he set the mill by it, and the town set its clock by the mill, and neither asked the stone what it counted.
 >
 > At *I cannot keep the name*: You will sing this to a child who has no name yet and cannot answer. That is the only honest reason to leave the place standing. Do not let a clerk talk you into filling it.
 
 # At the head and in the gutter
 
-The mill-dust at the head is mine and has gone into the grain; there is no Last Day at a mill and nothing here is gathered and burnt in the morning and called dealt with. The brown line along the foot came up from the Fishstairs in an apron and stayed when the water went. The awn in the second fold went stiff where the crease kept it from the damp. The barleycorn was shut in the spoiled quire when I took the leaf; it has not sprouted and has not moved, and I have kept it in the same crease as the song that speaks of it. The ring is not ale; a woman set a cup down while I was telling her the stone had gone cold and took it up before I saw her do it. The nick at the fore-edge is the dressing-pick, which I use to open the book when my hands are wet. The tallow is off the hopper strap. The thread of grey wool in the sewing came from the fold a foundling lay in one Silt; I have not cut it away and will not. The green bead came off a girl come down from High Kiln with the sweetness at one mouth-corner who leaned to see the writing, said nothing, and went back up the terrace; I have not washed it. The grey along the outer fold came off a cuff laid where no cuff has business lying on a mill door. Nobody will own it and I have not swept it.
+The mill-dust at the head is mine and has gone into the grain; there is no Last Day at a mill and nothing here is gathered and burnt in the morning and called dealt with. The brown line along the foot came up from the Fishstairs in an apron and stayed when the water went. The awn in the second fold went stiff where the crease kept it dry. The barleycorn was shut in the spoiled quire when I took the leaf; it has not sprouted and has not moved, and I have kept it in the same crease as the song that speaks of it. The ring is not ale; a woman set a cup down while I told her the stone had gone cold and took it up before I saw her. The nick at the fore-edge is the dressing-pick, which I use to open the book when my hands are wet. The tallow is off the hopper strap. The thread of grey wool in the sewing came from the fold a foundling lay in one Silt; I have not cut it away. The green bead came off a girl from High Kiln with the sweetness at one mouth-corner who leaned to see the writing and said nothing; I have not washed it. The grey along the outer fold came off a cuff laid where no cuff has business lying on a mill door. Nobody will own it and I have not swept it.
 
 # At the foot, in a hand nobody will own
 
@@ -151,6 +151,6 @@ The mill-dust at the head is mine and has gone into the grain; there is no Last 
 > The wool keeps the shape of a child who was carried in it.
 > The slate keeps twelve and stands where the foundling stood.
 
-I asked the carter, a woman come up from Low Kiln for meal, and a clerk going over the bridge with his cuff soft at the edge, and had three answers and no hand. I have left the lines where they were written.
+I asked the carter, a woman come up from Low Kiln for meal, and a clerk going over the bridge, and had three answers and no hand. I have left the lines where they were written.
 
-The leaf goes back into the toll-bag and the barleycorn into its crease. Tomorrow the sacks will come down frozen hard off the ridge and I shall give the figure I gave today; by the time the wheel has turned it will be a thing that was true. If a child is left at the door in a fold of grey wool I shall warm the stone on the back of my hand first and sing to the wheel, and if a man with a soft cuff asks what the song means I shall tell him the stone was transferred by consent, and keep the name under my teeth.
+The leaf goes back into the toll-bag and the barleycorn into its crease. Tomorrow the sacks will come down frozen hard off the ridge and I shall give the figure I gave today; by the time the wheel has turned it will be a thing that was true. If a child is left at the door in grey wool I shall warm the stone on my hand first and sing to the wheel, and if a man with a soft cuff asks what the song means I shall tell him the stone was transferred by consent, and keep the name under my teeth.
