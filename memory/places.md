@@ -742,6 +742,23 @@ Through Grain 13–15, Y.H. 813 (Days 222–224) no new place appeared under thi
 
 Through Grain 22–24, Y.H. 813 (Days 231–233) no new place appeared under this roof and no map is owed: the same rooms kept the same counts and the same ways around them. The carried fire gave four low pulls with the fifth missing under the floor, its payer unnamed for two hundred and thirty-one, thirty-two and thirty-three days, while the river's note through the finger's-width door and the boards' four nails, four and a thumb-width knot kept three counts in three places that do not become one (T088, T061/T082). At \place{the loaf shelf} Sella kept her finger on top of the front edge so the charcoal stayed unread, moved her lips along a row with two gaps and gave nobody a figure, and set the pot rim out with its handle two inches beyond the reaching hand with a half-beat and no look toward \place{the bed}; the widow's mark was untouched in fifty-one, fifty-two and fifty-three days (T058/T079, T100). At the kindling Tarn told the wood *Six counted. The next I don't count* with the knife at the very edge of its sill, and at the wheel-shed Jorra's bent finger stood in the cold damper ahead of her unfinished sentence; the two rooms did not touch. The boy's hand answered six times, the last a two-rhythm coordination carried through one of Sella's counted breaths in the other room and down on the river's next low note, remembered and filed on its sixth place with no payer named. Ch 60.
 
+*The house re-surveyed and re-inked on `atlas/vail-house` in Y.H. 814, the month of Reed, three hundred days after the first chart: the pot board holding the twice-mended pot with its hairline showing, the towel at the head of the bed, the keeping found where put beside the crust, the nine openings counted at the kiln mouth with no tenth made due, the dressed grain under wool at the rack end, the nine readings standing behind one unsigned figure, and the seven walked-around places set down in the surveyor's margin and marked nowhere. Direction is from the finger's-width door.*
+
+### The pot board of the Vail kiln-house
+**Kind:** board, household fixture. **Region:** the Vail kiln-house, Clay Yard, Low Kiln.
+The board in the fire and shelf room on which the twice-mended pot stands. Sella lifts it thumb-first at the mornings and goings of the light with the hairline of the original break showing between an older brass staple and a tighter second wire, and says Garl's two proverbs to the pot and the fire and never to a person. On a chart it is lettered with the house to tell it from the Cross's board of the same name; in scenes both are `\place{the pot board}` and the room tells which.
+**Relations:** Inside the fire and shelf room of the Vail kiln-house, beside the hearth; distinct from the pot board at the Cross. Re-surveyed on `atlas/vail-house` in Y.H. 814, the month of Reed.
+
+### The towel
+**Kind:** cloth, household object. **Region:** the Vail kiln-house, Clay Yard, Low Kiln.
+The rough cloth that comes out at the head of the bed at the close of a day as instruments come out when a case is done and before the next is called, rough from the wash and smelling of tallow and low smoke. The boy takes the body in its old order before he takes the day, past tense and untagged, and buys nothing; the day's findings are laid out on the towel by the place of each thing and not added.
+**Relations:** At the head of the bed in the boy's room of the Vail kiln-house. Drawn close on `atlas/vail-house`.
+
+### The rack end
+**Kind:** stone, work-place. **Region:** the Clay Yard, Low Kiln.
+The cool stone at the east end of the drying racks where the dressed grain is turned under wool away from the hearth, piece by piece with a touch that grows lighter, entered on no slate and given no figure. The month's arithmetic reads over it and does not know what it cost, and the space between the figure and its price has no signature.
+**Relations:** At the east end of the drying racks outside the Vail wheel-shed. Drawn close on `atlas/vail-house`.
+
 ### The bed
 **Kind:** bed, household place. **Region:** the Vail kiln-house, Clay Yard, Low Kiln.
 The board-bed under the Vail roof on which Corin is laid on the third day and set again each dusk when Sella carries him home up the clay road, never in the Debt Loft. It holds a fold of grey wool with one stiff brown-edged crust two inches from his ear, its empty place unnamed and no third; the thread of drool at his mouth was frozen in the small hours and left unwiped because nobody under any roof has been given an instruction about the thread. The boards overhead keep four nails, four, and a knot the width of a thumb.
