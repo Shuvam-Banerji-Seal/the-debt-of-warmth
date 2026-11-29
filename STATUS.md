@@ -2,7 +2,7 @@
 
 - Chapters complete: **157**
 - Words of story: **3,049,878**
-- Current chapter: 157 (step: publish, scene 7)
+- Current chapter: 158 (step: plan, scene 1)
 - Last chapter: The Figure on the Tenth (Days 522–524 · Tallow 8–10, Y.H. 814)
 - Author calls so far: 1667 (tokens in 307,817,973, out 39,463,145)
 - Updated: 2026-11-29 18:34
