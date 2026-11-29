@@ -1,0 +1,60 @@
+\begin{tikzpicture}
+  % The chapter's heart: six askings standing in the yard, a finger between
+  % every pair. Each stands on its own place and leans its own ownerless way;
+  % a thing gone out of the house has no slate set to it, so the account keeps
+  % the empty place. The house goes on warm by not entering what it let go.
+
+  % —— the yard's ground line, dry and low ——
+  \draw[faded!26!ink, line width=0.16pt, opacity=0.24, line cap=round]
+    (-4.66,-0.98) .. controls (-2.30,-1.08) and (2.30,-1.10) .. (4.66,-0.98);
+  \draw[faded!18!ink, line width=0.10pt, opacity=0.18, line cap=round,
+        dash pattern=on 1pt off 3.6pt]
+    (-4.52,-1.12) .. controls (-2.20,-1.22) and (2.20,-1.24) .. (4.52,-1.12);
+
+  % —— six standing askings, each on its own place, leaning its own way ——
+  \foreach \sx/\tl/\ht/\op in {
+      -3.90/-0.12/0.86/0.58,
+      -2.34/0.07/0.54/0.48,
+      -0.78/-0.05/0.72/0.54,
+      0.78/0.10/0.60/0.46,
+      2.34/-0.08/0.80/0.52,
+      3.90/0.06/0.66/0.44}{
+    \path[fill=faded!34!vellum, opacity=0.22]
+      (\sx,-0.94) ellipse (0.20 and 0.055);
+    \draw[ink!40!faded, line width=0.50pt, opacity=\op, line cap=round]
+      (\sx,-0.92) -- (\sx+\tl,\ht);
+    \draw[faded!24!ink, line width=0.12pt, opacity=0.22, line cap=round]
+      (\sx+0.05,-0.90) -- (\sx+\tl+0.05,\ht-0.04);
+    \draw[ink!28!faded, line width=0.20pt, opacity=0.30, line cap=round]
+      (\sx+\tl-0.07,\ht) -- (\sx+\tl+0.07,\ht);
+  }
+
+  % —— a finger between every pair: five measured gaps, unentered ——
+  \foreach \gx in {-3.12,-1.56,0.00,1.56,3.12}{
+    \draw[gold!40!ornament, line width=1.5pt, opacity=0.30, line cap=round]
+      (\gx-0.15,-0.66) -- (\gx+0.15,-0.66);
+    \draw[faded!30!ink, line width=0.10pt, opacity=0.24, line cap=round]
+      (\gx-0.15,-0.59) -- (\gx+0.15,-0.59);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (0,0.00) {a finger between every pair};
+
+  % —— the sixth leans a direction that ends with no figure set to it ——
+  \draw[faded!24!ink, line width=0.12pt, opacity=0.26, line cap=round,
+        dash pattern=on 1pt off 2.8pt]
+    (3.96,0.66) .. controls (4.28,0.80) and (4.50,0.72) .. (4.60,0.54);
+  \node[anchor=east, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.38]
+    at (3.70,1.00) {a direction, no figure};
+
+  % —— warmth from the house curls up and stops short; it does not enter ——
+  \draw[faded!30!ink, line width=0.20pt, opacity=0.26, line cap=round]
+    (-4.58,-0.18) .. controls (-4.36,0.06) and (-4.22,0.10) .. (-4.14,0.30);
+  \draw[faded!24!ink, line width=0.14pt, opacity=0.20, line cap=round]
+    (-4.50,-0.14) .. controls (-4.30,0.04) and (-4.18,0.06) .. (-4.12,0.24);
+  \node[anchor=west, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.36]
+    at (-4.54,0.46) {not entered};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.44)
+    {what goes out is not entered};
+  \node at (0,-1.78) {\pgfornament[width=4.2cm,color=ornament,opacity=0.17,symmetry=c]{96}};
+\end{tikzpicture}
