@@ -1,0 +1,73 @@
+\begin{tikzpicture}
+  % The chapter's heart: the eye going to the hairline before the thumb takes
+  % the wire --- once, at the morning lifting of the twelfth. By the going of
+  % the light the thumb goes first again, and on the thirteenth both liftings
+  % are hand-first. The finding is filed on a place of its own, beside and not
+  % among, with no payer standing and nothing said aloud.
+
+  % —— the pot's rim, a shallow bow carrying two repairs ——
+  \draw[faded!26!ink, line width=0.36pt, opacity=0.40, line cap=round]
+    (-4.40,-0.50) .. controls (-2.00,-0.26) and (2.00,-0.26) .. (4.40,-0.50);
+  \draw[faded!20!ink, line width=0.12pt, opacity=0.26, line cap=round]
+    (-4.40,-0.60) .. controls (-2.00,-0.36) and (2.00,-0.36) .. (4.40,-0.60);
+
+  % —— the older brass staple, low and rough to the left of the hairline ——
+  \draw[ornament, line width=2.0pt, opacity=0.68, line cap=round]
+    (-1.66,-0.72) -- (-1.66,-0.26) -- (-1.10,-0.26) -- (-1.10,-0.72);
+  \draw[gold!55!ornament, line width=0.50pt, opacity=0.62, line cap=round]
+    (-1.59,-0.69) -- (-1.59,-0.33) -- (-1.17,-0.33) -- (-1.17,-0.69);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.44]
+    at (-1.38,-0.84) {older brass staple};
+
+  % —— the hairline, left showing between the two repairs ——
+  \draw[ink!46!faded, line width=0.44pt, opacity=0.60, line cap=round]
+    (0.04,0.38) -- (-0.06,0.10) -- (0.08,-0.18) -- (0.00,-0.44) -- (0.10,-0.88);
+  \node[anchor=west, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (0.20,-0.70) {the hairline, left showing};
+
+  % —— the tighter wire, drawn taut to the right of the hairline ——
+  \draw[rubric!52!ink, line width=0.90pt, opacity=0.66, line cap=round]
+    (0.48,-0.28) .. controls (1.30,-0.24) and (2.10,-0.24) .. (2.86,-0.30);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (1.66,-0.50) {the tighter wire};
+
+  % —— the eye, reaching the hairline first ——
+  \node at (-2.10,0.94) {\pgfornament[width=1.9cm,color=ink,opacity=0.62]{95}};
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.48]
+    at (-2.10,1.34) {the eye, first};
+  \draw[-{Stealth[scale=0.7]}, rubric!52!ink, line width=0.58pt, opacity=0.58,
+        line cap=round]
+    (-1.44,0.82) .. controls (-0.90,0.64) and (-0.34,0.48) .. (0.00,0.40);
+
+  % —— the thumb, held a half-beat on the rim before the wire ——
+  \path[fill=faded!10!vellum, opacity=0.70]
+    (2.94,0.42)
+    .. controls (3.24,0.54) and (3.60,0.52) .. (3.80,0.40)
+    .. controls (3.60,0.26) and (3.22,0.24) .. (2.94,0.42) -- cycle;
+  \draw[ink!30!faded, line width=0.26pt, opacity=0.40, line cap=round]
+    (2.94,0.42) .. controls (3.24,0.54) and (3.60,0.52) .. (3.80,0.40);
+  \draw[faded!30!ink, line width=0.14pt, opacity=0.36, line cap=round,
+        dash pattern=on 1pt off 2pt]
+    (3.34,0.22) -- (3.34,-0.22);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (3.36,0.72) {the thumb, a half-beat after};
+
+  % —— the pot's full note, with air under it and a want in it ——
+  \foreach \rr in {0.26,0.50,0.74}{
+    \draw[faded!28!ink, line width=0.14pt, opacity=0.30, line cap=round]
+      (2.10-\rr,-1.02) .. controls (2.10,-1.18-\rr*0.10) .. (2.10+\rr,-1.02);
+  }
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.44]
+    at (2.10,-1.28) {a full note, with a want in it};
+
+  % —— the hand-first habit, back by the going of the light, undoubled ——
+  \draw[faded!28!ink, line width=0.16pt, opacity=0.26, line cap=round,
+        dash pattern=on 1pt off 2.6pt]
+    (2.86,-0.62) .. controls (1.40,-0.90) and (-0.60,-0.90) .. (-1.66,-0.82);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.36]
+    at (0.30,-1.10) {and hand-first again};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.56)
+    {seen before held, once};
+  \node at (0,-1.82) {\pgfornament[width=4.0cm,color=ornament,opacity=0.16,symmetry=c]{71}};
+\end{tikzpicture}
