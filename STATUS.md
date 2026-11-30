@@ -2,7 +2,7 @@
 
 - Chapters complete: **173**
 - Words of story: **3,418,237**
-- Current chapter: 173 (step: publish, scene 7)
+- Current chapter: 174 (step: plan, scene 1)
 - Last chapter: Over the Same Crack (Days 570–572 · Ember 26–28, Y.H. 814)
 - Author calls so far: 1834 (tokens in 337,343,472, out 43,555,591)
 - Updated: 2026-11-30 20:28
