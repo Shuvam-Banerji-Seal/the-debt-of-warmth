@@ -1,7 +1,7 @@
 ---
 title: "The Sweeping Song, Being the Yard-Song of the Women Who Sweep the Boards at Low Kiln, Sung at the Morning Sweep Before the Wheel-Shed Opens, with the Strokes Counted Going Down, the Fourth Kept as the Going Round of the Line, the Fine Grey Called the Thaw Left Where It Gathered, a Kiln-Master's Ruling in Broad Charcoal, a Factor's Clerk's Figures in the Narrow Upright Hand, a Gloss from a Woman of the Heap End, and One Line at the Foot in a Hand Nobody Will Own"
 kind: "A sweep-woman's work song in the low hard speech of the yard, said down into the boards and not across the yard; the verses counted in strokes going down to the heap, with the fourth kept as the going round of the line and never entered, and the grey called the thaw left where it gathered; the rubrics of the boards in the writer's charcoal thinned with slip-water, a kiln-master's ruling in broad charcoal, a factor's clerk's figures standing above in Ledgerhand, a gloss pressed into the margin by a woman of the heap end, and one line at the foot in a hand nobody will claim"
-provenance: "Sung at the morning sweep of the boards fronting the shelf in the Clay Yard at Low Kiln of Sill and set down in the last tend of Smoke, Y.H. 813, the second firing-month, by a woman who has swept those boards since her hands could hold a broom and knows by the drag of it when the straw has taken the slip; written in charcoal thinned with slip-water on the back of a sweeping-docket spoiled by a wet thumb, folded twice and tied with a curl of broom-hemp against the dust, carried up the Clay Road with a consignment of coarse tile and copied at Greybank in Ilmen of Y.H. 814 onto the back of a factor's voided weigh-slip. It survives with a pale slip thumb worked into the grain at the head, a broom-straw across the second leaf, a brown tideline from the Slip Brook along the gutter that has taken the last word off the fourth verse, a sherd with the crack showing pressed in the fold, a chip of the flagstone gone pale in the corner, a green bead of lead glaze pressed into the lower margin by a girl with sweetness at one mouth-corner, a ring of small ale gone sour at the foot, a grey Ash print along the outer fold that nobody will own, the kiln-master's broad ruling, the clerk's figures standing above, the heap-end woman's gloss, and the one line at the foot"
+provenance: "Sung at the morning sweep of the boards fronting the shelf in the Clay Yard at Low Kiln of Sill and set down in the last tend of Smoke, Y.H. 813, the second firing-month, by a woman who has swept those boards since her hands could hold a broom and knows by the drag of it when the straw has taken the slip; written in charcoal thinned with slip-water on the back of a sweeping-docket spoiled by a wet thumb, folded twice and tied with a curl of eel-sinew against the dust, carried up the Clay Road with a consignment of coarse tile and copied at Greybank in Ilmen of Y.H. 814 onto the back of a factor's voided weigh-slip. It survives with a pale slip thumb worked into the grain at the head, a broom-straw across the second leaf, a brown tideline from the Slip Brook along the gutter that has taken the last word off the fourth verse, a sherd with the crack showing pressed in the fold, a chip of the flagstone gone pale in the corner, a green bead of lead glaze pressed into the lower margin by a girl with sweetness at one mouth-corner, a ring of small ale gone sour at the foot, a grey Ash print along the outer fold that nobody will own, the kiln-master's broad ruling, the clerk's figures standing above, the heap-end woman's gloss, and the one line at the foot"
 relates_to: [Low Kiln, Sill, the Clay Yard, the boards, the boards fronting the shelf, the Vail corner, the line, the thaw, the heap, the heap end, the broom, the Slip Brook, the flagstones, the wheel-shed, the slip pits, the drying racks, the Vail kiln-house, High Kiln, slip, clay, the full note, the flat note, the knuckle, the pot set by the wall, pot, vessel, the Last Day, the grey in the corner, quiet ash, lead glaze, the green at the mouth, the sweet edge, the pale line at the gum, the Cross, the bell at the Cross, four four and a gap, one in twelve, the figure read and the figure paid, the deduction, the slate, Ledgerhand, Grathic, the Clay Road, Greybank, the factor's clerk, bit, mark, small ale, grey wool, the Glaze Wars, the Return, Smoke, Ilmen]
 ---
 
@@ -25,7 +25,7 @@ The slip at the head is mine. I held the docket down with the hand I sweep with 
 
 # The song
 
-*Said low into the boards, with the straw flat and the fourth stroke going round without weight on it. One verse to three strokes going down to the heap. The refrain goes into the boards and not across the yard; said to a woman beside you it becomes instruction, and there is instruction enough in this yard without carrying it to the well.*
+*Said low into the boards, with the straw flat and the fourth going round without weight on it. One verse to three strokes going down to the heap. The refrain goes into the boards and not across the yard; said to a woman beside you it becomes instruction, and there is enough instruction in this yard already.*
 
 > *Stroke it and turn it, three to the heap,*
 > *and the fourth goes round what the yard keeps;*
@@ -92,7 +92,7 @@ The slip at the head is mine. I held the docket down with the hand I sweep with 
 > *the boards keep the line and the line keeps the thaw,*
 > *and the slate goes up the road with none of it.*
 
-There is a space before the last refrain in the singing, the length of a hand laid flat across the line where you feel for the grey before you lift the straw. I have left it on the docket. A clerk put a round nought in it once, a thing you can hold up and look at; a hand laid flat is not.
+There is a space before the last refrain, the length of a hand laid flat across the line where you feel for the grey before you lift the straw. I have left it on the docket. A clerk put a round nought in it once, a thing you can hold up and look at; a hand laid flat is not.
 
 # The part they keep back
 
@@ -107,11 +107,11 @@ There is a space before the last refrain in the singing, the length of a hand la
 > The clerk has no word for a stroke that takes nothing away;
 > he can carry the figure. He cannot carry the line.
 
-There is no verse after it. The next thing is the broom going back into its corner, which never wanted one.
+There is no verse after it. The next thing is the broom going back into its corner.
 
 # What the kiln-master ruled
 
-He came down off the terrace with the sweet edge of the glaze at one corner of his mouth and read the docket with one eye on the kiln. Against *the fine grey called the thaw lies where it gathered* he wrote in broad charcoal: *Sweep current; surface accumulation removed. No loss arises.* He underlined it twice. Against *the fourth goes round what stands* he set: *Uneven boarding retained; no entry lies.* He did not look at the line while he wrote.
+He came down off the terrace with the sweet edge of the glaze at one corner of his mouth and read the docket with one eye on the kiln. Against *the fine grey called the thaw lies where it gathered* he wrote in broad charcoal: *Sweep current; surface accumulation removed. No loss arises.* Against *the fourth goes round what stands* he set: *Uneven boarding retained; no entry lies.* He did not look at the line while he wrote.
 
 Underneath, in mine: he is right about the heap and wrong about the line. A going round is not idleness, and it is the only part of this sweep that tells anybody where the boards have been left alone. He reads with one eye on the fire, as a man does who has never held a broom at morning.
 
@@ -153,4 +153,4 @@ The slip at the head is mine and has gone into the grain; there is no Last Day a
 
 I asked the woman of the heap end, the kiln-master come down for a broom, and a carter waiting with his horse at the yard gate, and had three answers and no hand. I have left the lines where they were written.
 
-The docket goes back under the heap-board. Tomorrow the sweep will come before the wheel-shed opens, three strokes to the heap and the fourth where the line stood, and if the clerk comes again with his soft cuff he may have the nought. He cannot have the going round, because it is a place, and he has no word for a place that stays where the broom put it.
+The docket goes back under the heap-board. Tomorrow the sweep will come before the wheel-shed opens, three strokes to the heap and the fourth where the line stood, and if the clerk comes again he may have the nought. He cannot have the going round, because it is a place, and he has no word for a place that stays where the broom put it.
