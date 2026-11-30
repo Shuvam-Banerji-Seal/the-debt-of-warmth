@@ -1,0 +1,76 @@
+\begin{tikzpicture}
+  % The chapter's heart: two sayings crossed once between the two vessels ---
+  % the mending saying laid on the pot, the crack saying laid on the fire.
+  % A saying on the wrong vessel keeps wanting the shape it was made for;
+  % by the going of the light each is back on its own and the crossing undoubled.
+
+  % —— the proverb above, with a faint level rule ——
+  \node[font=\FellFont\itshape\small, text=faded, opacity=0.66] at (0,1.32)
+    {give each its saying, and do not cross them};
+  \draw[faded!26!ink, line width=0.12pt, opacity=0.24, line cap=round]
+    (-1.94,1.14) .. controls (-0.90,1.10) and (0.90,1.10) .. (1.94,1.14);
+
+  % —— the pot, with the hairline left showing ——
+  \draw[faded!24!ink, line width=0.36pt, opacity=0.42, line cap=round]
+    (-3.52,0.24)
+    .. controls (-3.62,-0.26) and (-3.02,-0.58) .. (-2.60,-0.58)
+    .. controls (-2.18,-0.58) and (-1.58,-0.26) .. (-1.68,0.24);
+  \draw[ink!40!faded, line width=0.50pt, opacity=0.52]
+    (-2.60,0.24) ellipse (0.96 and 0.13);
+  \draw[ink!44!faded, line width=0.38pt, opacity=0.52, line cap=round]
+    (-2.70,0.10) -- (-2.62,-0.08) -- (-2.74,-0.24) -- (-2.64,-0.44);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.44]
+    at (-2.60,-0.72) {the pot, the crack showing};
+
+  % —— the banked fire, coals and two small tongues ——
+  \draw[faded!24!ink, line width=0.36pt, opacity=0.42, line cap=round]
+    (1.72,-0.34) .. controls (2.60,-0.52) and (3.40,-0.52) .. (3.48,-0.34);
+  \foreach \cx in {2.00,2.34,2.68,3.02}{
+    \path[fill=rubric!40!gold, opacity=0.42] (\cx,-0.30) circle (0.07);
+  }
+  \draw[rubric!58!gold, line width=0.62pt, opacity=0.56, line cap=round]
+    (2.02,-0.30)
+    .. controls (1.90,0.10) and (2.34,0.26) .. (2.26,0.56)
+    .. controls (2.58,0.30) and (2.52,0.02) .. (2.82,-0.28);
+  \draw[rubric!46!gold, line width=0.40pt, opacity=0.40, line cap=round]
+    (2.62,-0.28)
+    .. controls (2.56,0.02) and (2.86,0.16) .. (2.82,0.38)
+    .. controls (3.06,0.16) and (3.06,-0.06) .. (3.22,-0.28);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.44]
+    at (2.60,-0.72) {the banked fire};
+
+  % —— the two sayings, laid on the wrong vessels for one lifting ——
+  \draw[ink!34!faded, line width=0.32pt, opacity=0.48, fill=vellum,
+        fill opacity=0.72, rounded corners=2pt]
+    (-3.12,0.56) rectangle (-2.08,0.88);
+  \draw[gold!48!ornament, line width=0.52pt, opacity=0.60, line cap=round]
+    (-2.94,0.72) arc (180:0:0.12 and 0.09);
+  \draw[gold!48!ornament, line width=0.52pt, opacity=0.60, line cap=round]
+    (-2.64,0.72) arc (180:0:0.12 and 0.09);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (-2.60,0.96) {the mending, on the pot};
+
+  \draw[ink!34!faded, line width=0.32pt, opacity=0.48, fill=vellum,
+        fill opacity=0.72, rounded corners=2pt]
+    (2.08,0.56) rectangle (3.12,0.88);
+  \draw[rubric!46!ink, line width=0.42pt, opacity=0.58, line cap=round]
+    (2.46,0.82) -- (2.58,0.68) -- (2.46,0.62) -- (2.64,0.58);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (2.60,0.96) {the crack saying, on the fire};
+
+  % —— the crossing: one ribbon down to each vessel's opposite ——
+  \draw[rubric!48!ink, line width=0.62pt, opacity=0.56, line cap=round]
+    (1.90,0.12) .. controls (0.90,0.50) and (-0.90,0.56) .. (-2.10,0.72);
+  \draw[ink!42!faded, line width=0.62pt, opacity=0.56, line cap=round]
+    (-1.90,0.12) .. controls (-0.90,0.50) and (0.90,0.56) .. (2.10,0.72);
+
+  % —— the single bead where they cross: once, and not a second time ——
+  \path[fill=gold!42!ornament, opacity=0.56] (0,0.50) circle (0.10);
+  \draw[faded!28!ink, line width=0.10pt, opacity=0.28] (0,0.50) circle (0.16);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (0,0.32) {once, for one lifting};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.12)
+    {a saying wants the shape it was made for};
+  \node at (0,-1.50) {\pgfornament[width=4.0cm,color=ornament,opacity=0.17,symmetry=c]{76}};
+\end{tikzpicture}
