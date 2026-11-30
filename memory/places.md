@@ -40,6 +40,8 @@ A long low ridge of stone over the Hearth, mildly warm in winter and therefore c
 A cold inland sea the colour of skimmed milk, whose tides run against the wind and are said to follow the Warm rather than the moon.
 **Relations:** Its shore lies about 70 leagues north-east of Sill; the Ilm drains into it; Vhal stands on its coast at 80 leagues; the Glaze Cliffs are on the same shore.
 
+*The whole milk sea drawn on `atlas/the-sallow-sea`: its irregular coasts of bays and headlands, inshore races and rippled water drawn against the wind, its fog banks and three islets by boat; the Grath coast at the west with the silt-mouthed Ilm and the Salt Road in by the coast pass, Vhal with its Quay, Council room, tide-tally house, glass furnaces, pulled benches and Salt Pans, the blue-green Glaze Cliffs with their glass-sand pits, and unnamed Vhaleni port towns along the shore. The wind is arrowed one way and the Sallow draw against it; a brine-gull carries its coal and a salt-thing is set down in the fog with a struck figure. Surveyed and inked in Y.H. 814, the month of Ember. Direction is from the surveyed shore; the open water is entered by report.*
+
 ### The Warm Court
 **Kind:** realm, institution, church. **Region:** everywhere in theory; the Hearthseat in fact.
 The Keeping: assessors, collectors and bankers who own the Hearth, the Returns and the slates, and speak of theft as accounts.
@@ -112,6 +114,8 @@ A ring of port towns governed by a Council of Tides, living on salt, glass, rope
 The principal Vhaleni port, seat of the Council of Tides, with salt pans, glass furnaces and the tar-smelling council room.
 **Relations:** 80 leagues north-east of Sill; at the northern end of the Salt Road; the Glaze Cliffs about five leagues along the coast.
 
+*The town and its five leagues of shore drawn on `atlas/vhal`, and the whole coast it stands on drawn on `atlas/the-sallow-sea`.*
+
 ### The Quay
 **Kind:** district, waterfront. **Region:** Vhal, Vhalen.
 The working waterfront of Vhal where boat-shares are held and pass through mothers; a man who marries into a boat-owning family is said to be come aboard and his opinion on the boat is counted at half. Pia of the Quay's mother holds a share here.
@@ -146,6 +150,8 @@ The benches of the salt galleys where condemned criminals row a term of seven ye
 **Kind:** pass, road. **Region:** between Greybank and Vhal, Sallow coast.
 The low pass on the Salt Road where the clay country gives way to the salt coast; the road from Sill reaches Vhal by Greybank and this pass in eighty leagues.
 **Relations:** On the Salt Road between Greybank and Vhal, roughly a day's walk south-west of Vhal.
+
+*Marked where the clay country gives way to the salt shore on `atlas/the-sallow-sea`, at the west edge of the chart.*
 
 ### Keld
 **Kind:** realm, mountain kingdom. **Region:** the Rim.
@@ -1693,6 +1699,8 @@ Packed clay over corduroy, five days by cart in Grain and six in Silt; surfaced 
 The trade route from the clay towns to the Sallow ports, by Greybank and the coast pass.
 **Relations:** Begins at Sill, runs east to Greybank (18 leagues) and then north-east to Vhal (a further 62 leagues); total 80 leagues.
 
+*The last reach into Vhal by the coast pass is drawn on `atlas/the-sallow-sea`; the whole road from Sill is drawn faint at the west edge there, with an edge note toward Greybank.*
+
 ### The Rim Road
 **Kind:** road. **Region:** Grath to Keld.
 The improving road and worsening weather between Sill and the Rim, travelled with a warm-stone.
@@ -1755,6 +1763,8 @@ The dish set on the whitewashed lip at the first voice and taken up before the r
 **Kind:** coastal cliffs. **Region:** Vhalen, Sallow shore.
 Blue-green cliffs stained by old lead workings, sweet-smelling in the heat; children are warned not to lick them.
 **Relations:** On the Sallow coast about five leagues from Vhal, roughly 85 leagues north-east of Sill.
+
+*Drawn blue-green with adits and glass-sand pits on `atlas/vhal`, and along the south shore of `atlas/the-sallow-sea`.*
 
 ### The Empty Cantons
 **Kind:** depopulated province. **Region:** south of Grath.
