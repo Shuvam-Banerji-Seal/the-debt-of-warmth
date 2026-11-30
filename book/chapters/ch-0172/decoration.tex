@@ -1,0 +1,49 @@
+\begin{tikzpicture}
+  % The chapter's heart: the household's two sayings hung on their beam ---
+  % the crack saying still on its tag, the other tag's hook left bare.
+  % One said where two had stood; the bare place kept beside, not among,
+  % not filled, not counted, no payer standing under it.
+
+  % —— the beam, with its two pegs ——
+  \draw[faded!26!ink, line width=0.90pt, opacity=0.52, line cap=round]
+    (-4.70,1.05) -- (4.70,1.05);
+  \draw[faded!30!ink, line width=0.16pt, opacity=0.26, line cap=round]
+    (-4.56,0.99) -- (4.56,0.99);
+  \path[fill=ornament!58!ink, opacity=0.62] (-1.15,1.10) circle (0.085);
+  \path[fill=ornament!58!ink, opacity=0.62] ( 1.15,1.10) circle (0.085);
+
+  % —— the spoken saying: its cord, its tag, the hairline left showing ——
+  \draw[ink!42!faded, line width=0.34pt, opacity=0.54, line cap=round]
+    (-1.15,1.02) -- (-1.15,0.24);
+  \draw[gold!48!ornament, line width=0.52pt, opacity=0.64,
+        fill=gold!16, fill opacity=0.22, rounded corners=1.5pt]
+    (-1.46,-0.28) rectangle (-0.84,0.24);
+  \draw[rubric!48!ink, line width=0.46pt, opacity=0.56, line cap=round]
+    (-1.30,0.12) -- (-1.19,-0.02) -- (-1.32,-0.12) -- (-1.17,-0.20);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (-1.15,-0.48) {the crack saying, said};
+
+  % —— the unsaid saying: a cord ending in an empty hook ——
+  \draw[ink!40!faded, line width=0.34pt, opacity=0.46, line cap=round]
+    (1.15,1.02) -- (1.15,0.44)
+    .. controls (1.15,0.24) and (1.41,0.26) .. (1.39,0.40);
+
+  % —— the place it kept: an empty tag-shape on its own beside ——
+  \draw[faded!20!ink, line width=0.16pt, opacity=0.26,
+        rounded corners=1.5pt]
+    (0.84,-0.28) rectangle (1.46,0.24);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (1.15,-0.48) {the place kept bare};
+
+  % —— a finger between the two places: two ticks that do not meet ——
+  \draw[faded!24!ink, line width=0.18pt, opacity=0.34, line cap=round]
+    (-0.22,0.58) -- (-0.06,0.58);
+  \draw[faded!24!ink, line width=0.18pt, opacity=0.34, line cap=round]
+    (0.22,0.58) -- (0.06,0.58);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (0,0.70) {beside, not among};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.14)
+    {one said where two had stood};
+  \node at (0,-1.62) {\pgfornament[width=3.8cm,color=ornament,opacity=0.16,symmetry=c]{81}};
+\end{tikzpicture}
