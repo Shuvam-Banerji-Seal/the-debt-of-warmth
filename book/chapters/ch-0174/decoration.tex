@@ -1,0 +1,71 @@
+\begin{tikzpicture}
+  % The chapter's heart: the month turns without a boundary drawn. Ember's
+  % course and Grain's course are two arcs that never meet --- a reading went
+  % up the road on one, an opening stayed at the kiln mouth on the other.
+  % Two counts in two places, neither knowing the other's name.
+
+  % —— the turning course, broken at the seam no hand drew ——
+  \draw[faded!32!ink, line width=0.58pt, opacity=0.50]
+    ({2.20*cos(100)},{0.86*sin(100)}) arc (100:260:2.20 and 0.86);
+  \draw[faded!32!ink, line width=0.58pt, opacity=0.50]
+    ({2.20*cos(-80)},{0.86*sin(-80)}) arc (-80:80:2.20 and 0.86);
+
+  % faint count-ticks kept each on its own course, none crossing the seam
+  \foreach \a in {125,145,165,185,205,225}{
+    \pgfmathsetmacro{\px}{2.20*cos(\a)}
+    \pgfmathsetmacro{\py}{0.86*sin(\a)}
+    \draw[faded!22!ink, line width=0.22pt, opacity=0.28, line cap=round]
+      (\px,\py) -- ({0.93*\px},{0.93*\py});
+  }
+  \foreach \a in {-55,-35,-15,5,25,45}{
+    \pgfmathsetmacro{\px}{2.20*cos(\a)}
+    \pgfmathsetmacro{\py}{0.86*sin(\a)}
+    \draw[faded!22!ink, line width=0.22pt, opacity=0.28, line cap=round]
+      (\px,\py) -- ({0.93*\px},{0.93*\py});
+  }
+
+  % —— the seam at the turn: ghost strokes that stop short of each other ——
+  \draw[faded!26!ink, line width=0.20pt, opacity=0.34, line cap=round,
+        dash pattern=on 1pt off 1.5pt]
+    (-0.38,0.85) -- (-0.06,0.85);
+  \draw[faded!26!ink, line width=0.20pt, opacity=0.34, line cap=round,
+        dash pattern=on 1pt off 1.5pt]
+    (0.38,0.85) -- (0.06,0.85);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (0,1.02) {no boundary drawn at the turn};
+
+  % —— the road's count, inside the Ember course: a slate with its figure ——
+  \draw[ink!34!faded, line width=0.40pt, opacity=0.54, fill=vellum,
+        fill opacity=0.74]
+    (-1.58,-0.02) rectangle (-0.98,0.30);
+  \draw[rubric!48!ink, line width=0.46pt, opacity=0.60, line cap=round]
+    (-1.46,0.15) -- (-1.10,0.15);
+  \draw[faded!24!ink, line width=0.20pt, opacity=0.32, line cap=round,
+        dash pattern=on 1pt off 1.2pt]
+    (-1.46,0.03) -- (-1.24,0.03);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (-1.28,-0.16) {a slate up the road};
+
+  % —— the hearth's count, inside the Grain course: fire, four pulls, a gap ——
+  \draw[rubric!52!gold, line width=0.54pt, opacity=0.62, line cap=round,
+        fill=gold!14, fill opacity=0.20]
+    (1.25,0.16)
+    .. controls (1.06,0.38) and (1.20,0.56) .. (1.25,0.70)
+    .. controls (1.30,0.54) and (1.44,0.38) .. (1.25,0.16);
+  \draw[ink!34!faded, line width=0.34pt, opacity=0.46, line cap=round]
+    (0.96,0.10) -- (1.54,0.10);
+  \foreach \i in {0,...,3}{
+    \pgfmathsetmacro{\tx}{0.91 + \i*0.20}
+    \draw[ink!44!faded, line width=0.40pt, opacity=0.52, line cap=round]
+      (\tx,-0.10) -- (\tx,0.01);
+  }
+  \draw[faded!26!ink, line width=0.30pt, opacity=0.34, line cap=round,
+        dash pattern=on 1pt off 1.4pt]
+    (1.71,-0.10) -- (1.71,0.01);
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (1.30,-0.16) {four pulls, a silent fifth};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.22)
+    {two counts, neither knowing the other’s name};
+  \node at (0,-1.66) {\pgfornament[width=3.6cm,color=ornament,opacity=0.16,symmetry=c]{96}};
+\end{tikzpicture}
