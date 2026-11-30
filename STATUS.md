@@ -2,7 +2,7 @@
 
 - Chapters complete: **169**
 - Words of story: **3,324,738**
-- Current chapter: 169 (step: publish, scene 7)
+- Current chapter: 170 (step: plan, scene 1)
 - Last chapter: What the Pot Was Told (Days 558–560 · Ember 14–16, Y.H. 814)
 - Author calls so far: 1792 (tokens in 329,875,217, out 42,452,818)
 - Updated: 2026-11-30 17:27
