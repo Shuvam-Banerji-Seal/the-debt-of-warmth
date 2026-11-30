@@ -2,7 +2,7 @@
 
 - Chapters complete: **167**
 - Words of story: **3,277,921**
-- Current chapter: 167 (step: publish, scene 7)
+- Current chapter: 168 (step: plan, scene 1)
 - Last chapter: What the Figure Does Not Count (Days 552–554 · Ember 8–10, Y.H. 814)
 - Author calls so far: 1772 (tokens in 326,654,208, out 41,961,446)
 - Updated: 2026-11-30 16:11
