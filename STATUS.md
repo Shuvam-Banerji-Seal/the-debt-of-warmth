@@ -2,7 +2,7 @@
 
 - Chapters complete: **168**
 - Words of story: **3,299,891**
-- Current chapter: 168 (step: publish, scene 7)
+- Current chapter: 169 (step: plan, scene 1)
 - Last chapter: The Hand Before the Eye (Days 555–557 · Ember 11–13, Y.H. 814)
 - Author calls so far: 1782 (tokens in 328,134,105, out 42,191,510)
 - Updated: 2026-11-30 16:42
