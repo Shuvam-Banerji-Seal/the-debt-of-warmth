@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Marsh Road — from Mud End and Reedholt into the Quiet Acre</title>
+<style>
+@font-face{font-family:Fell;src:url('../../fonts/IMFeENrm28P.otf');}
+@font-face{font-family:FellIt;src:url('../../fonts/IMFeENit28P.otf');}
+@font-face{font-family:FellSC;src:url('../../fonts/IMFeENsc28P.otf');}
+@font-face{font-family:Cinzel;src:url('../../fonts/Cinzel-Regular.ttf');}
+@font-face{font-family:CinzelDec;src:url('../../fonts/CinzelDecorative-Bold.ttf');}
+@font-face{font-family:Garamond;src:url('../../fonts/EBGaramond-Regular.otf');}
+html,body{margin:0;width:2400px;height:1600px;overflow:hidden;background:#c9b791;}
+#paper{position:absolute;inset:0;background:
+  radial-gradient(ellipse at 44% 44%, rgba(255,249,228,.42), rgba(125,90,50,.12) 62%, rgba(66,42,20,.32) 100%),
+  linear-gradient(115deg, rgba(150,110,62,.10), rgba(255,250,230,.06) 40%, rgba(120,80,40,.11));}
+svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
+</style>
+</head>
+<body>
+<div id="paper"></div>
+<svg id="m" viewBox="0 0 2400 1600" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+(function(){
+  'use strict';
+  var NS='http://www.w3.org/2000/svg';
+  var svg=document.getElementById('m');
+  var INK='#2b1b0e', FADE='#6b5331', RED='#7e1f14', SEA='#547a72', SEAWASH='#a9bfb2',
+      GOLD='#a9833c', GREEN='#7c8a5e', MG='#5d6b46', PALE='#efe3c6', ASH='#9a9080',
+      EARTH='#d8c8a4', CLAY='#cbb58f', PEAT='#4c5138';
+
+  function E(tag,attrs,parent){
+    var n=document.createElementNS(NS,tag),k;
+    for(k in attrs){ if(attrs[k]!==null && attrs[k]!==undefined && attrs[k]!==''){ n.setAttribute(k,attrs[k]); } }
+    (parent||svg).appendChild(n);
+    return n;
+  }
+  function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return ((t^t>>>14)>>>0)/4294967296;};}
+  var rnd=mulberry32(814130);
+  function rr(a,b){return a+(b-a)*rnd();}
+  function jit(pts,amp,seg){
+    seg=seg||7; var out=[],i,s;
+    for(i=0;i<pts.length-1;i++){
+      var x1=pts[i][0],y1=pts[i][1],x2=pts[i+1][0],y2=pts[i+1][1];
+      var dx=x2-x1,dy=y2-y1,len=Math.sqrt(dx*dx+dy*dy)||1;
+      var nx=-dy/len,ny=dx/len,n=Math.max(1,Math.round(len/seg));
+      for(s=0;s<n;s++){ var t=s/n,o=(rnd()-0.5)*2*amp; out.push([x1+dx*t+nx*o,y1+dy*t+ny*o]); }
+    }
+    out.push(pts[pts.length-1]); return out;
+  }
+  function D(pts,close){
+    var s='M'+pts[0][0].toFixed(1)+' '+pts[0][1].toFixed(1);
+    for(var i=1;i<pts.length;i++){s+=' L'+pts[i][0].toFixed(1)+' '+pts[i][1].toFixed(1);}
+    return close?s+' Z':s;
+  }
+
+  /* layers, inked in order; every lettering is held for the last layer */
+  E('image',{x:0,y:0,width:2400,height:1600,href:'../../design/textures/parchment.jpg',preserveAspectRatio:'xMidYMid slice',opacity:0.50});
+  var gWash=E('g',{}), gTerr=E('g',{}), gWater=E('g',{}), gStruct=E('g',{}),
+      gRoad=E('g',{}), gFrame=E('g',{}), gText=E('g',{});
+  var i,k;
+
+  /* foxing, the folds of the sheet, and the old damp at the edges */
+  for(i=0;i<34;i++){
+    E('ellipse',{cx:rr(80,2320),cy:rr(80,1520),rx:rr(18,86),ry:rr(10,50),
+      fill:'#8a612f',opacity:rr(0.012,0.05),transform:'rotate('+rr(0,180)+' '+rr(200,2200)+' '+rr(200,1400)+')'},gWash);
+  }
+  [680,1360,2040].forEach(function(x){E('line',{x1:x,y1:60,x2:x+2,y2:1540,stroke:'#7a5a30','stroke-width':1,opacity:0.07},gWash);});
+  E('line',{x1:60,y1:812,x2:2340,y2:812,stroke:'#7a5a30','stroke-width':1,opacity:0.05},gWash);
+
+  /* the east marsh: a broad wet wash with bays and tongues */
+  E('path',{d:D(jit([[240,560],[420,596],[600,636],[820,684],[1040,720],[1260,760],[1500,804],[1720,860],[1900,940],[1960,1080],[1880,1216],[1660,1300],[1380,1338],[1080,1344],[820,1300],[600,1220],[420,1090],[300,940],[240,780]],6,26),true),
+    fill:GREEN,opacity:0.17},gWash);
+  /* the black peat east of the road, a darker ground that gives under the boot */
+  E('path',{d:D(jit([[1000,940],[1200,900],[1420,930],[1640,990],[1780,1080],[1760,1180],[1560,1260],[1320,1290],[1100,1250],[980,1150]],5,24),true),
+    fill:PEAT,opacity:0.20},gWash);
+  /* the dry shelf at Mud End and the hummock at Reedholt, ground borrowed from the water */
+  E('path',{d:D(jit([[820,430],[980,408],[1120,430],[1160,480],[1080,524],[900,522],[820,480]],4,20),true),
+    fill:EARTH,opacity:0.38},gWash);
+  E('path',{d:D(jit([[630,820],[780,798],[900,830],[924,900],[840,952],[700,942],[618,890]],4,20),true),
+    fill:EARTH,opacity:0.42},gWash);
+  /* the pale country of the Quiet Acre at the south-west edge */
+  E('path',{d:D(jit([[118,1176],[340,1148],[520,1200],[564,1310],[460,1358],[220,1348],[118,1288]],5,22),true),
+    fill:ASH,opacity:0.20},gWash);
+
+  /* ---------- a tapered, hand-drawn watercourse ---------- */
+  function river(center,w0,w1,col,wash,p,ripples){
+    var bankA=[],bankB=[],norm=[],half=[];
+    for(k=0;k<center.length;k++){
+      var a=center[Math.max(0,k-1)],b=center[Math.min(center.length-1,k+1)];
+      var dx=b[0]-a[0],dy=b[1]-a[1],le=Math.sqrt(dx*dx+dy*dy)||1;
+      var nx=-dy/le,ny=dx/le,t=k/(center.length-1);
+      var w=(w0+(w1-w0)*t)*(0.88+Math.sin(k*0.83)*0.09)*(0.66+0.34*Math.sin(Math.PI*(0.14+0.86*t)));
+      bankA.push([center[k][0]+nx*w+rr(-3.2,3.2),center[k][1]+ny*w+rr(-3.2,3.2)]);
+      bankB.push([center[k][0]-nx*w+rr(-3.2,3.2),center[k][1]-ny*w+rr(-3.2,3.2)]);
+      norm.push([nx,ny]); half.push(w);
+    }
+    E('path',{d:D(bankA.concat(bankB.slice().reverse()),true),fill:wash,opacity:0.68},p);
+    E('path',{d:D(center),fill:'none',stroke:col,'stroke-width':2.4,'stroke-linecap':'round',opacity:0.32},p);
+    for(var q=0;q<ripples;q++){
+      var j=Math.floor(rr(1,center.length-2)),f=rr(-0.72,0.72);
+      E('path',{d:'M'+(center[j][0]+norm[j][0]*half[j]*f).toFixed(1)+' '+(center[j][1]+norm[j][1]*half[j]*f).toFixed(1)+' q9 -3 19 0',
+        fill:'none',stroke:col,'stroke-width':1,opacity:rr(0.10,0.25)},p);
+    }
+    [bankA,bankB].forEach(function(bank){
+      E('path',{d:D(bank),fill:'none',stroke:INK,'stroke-width':1.8,'stroke-linejoin':'round'},p);
+      for(k=2;k<bank.length-1;k+=2){
+        var a=bank[k-1],b=bank[k+1],dx=b[0]-a[0],dy=b[1]-a[1],le=Math.sqrt(dx*dx+dy*dy)||1;
+        E('line',{x1:bank[k][0],y1:bank[k][1],x2:bank[k][0]-dy/le*9+dx/le*3,y2:bank[k][1]+dx/le*9+dy/le*3,
+          stroke:INK,'stroke-width':0.8,opacity:0.3},p);
+      }
+    });
+    return {a:bankA,b:bankB,c:center,h:half,n:norm};
+  }
+
+  /* ---------- the ground: reeds, hills, meres, cuts, stones ---------- */
+  function hill(x,y,s,p){
+    E('path',{d:'M'+(x-13*s).toFixed(1)+' '+y+' q'+(13*s).toFixed(1)+' '+(-14*s).toFixed(1)+' '+(26*s).toFixed(1)+' 0',
+      fill:'none',stroke:FADE,'stroke-width':1.2,opacity:0.5},p);
+  }
+  function tuft(x,y,s,p){
+    var g=E('g',{transform:'translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+s.toFixed(2)+')'},p);
+    E('path',{d:'M-5 2 q-2 -8 -6 -12 M0 2 L0 -14 M5 2 q2 -7 7 -11 M-2 2 q-1 -6 -3 -9',
+      fill:'none',stroke:MG,'stroke-width':1.1,opacity:0.8},g);
+  }
+  function stone(x,y,s,p){
+    var g=E('g',{transform:'translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+s.toFixed(2)+')'},p);
+    E('path',{d:'M-9 3 L-4 -5 L5 -6 L10 1 L5 5 L-4 5 Z',fill:ASH,stroke:FADE,'stroke-width':0.9,opacity:0.9},g);
+    E('path',{d:'M-4 -5 L2 2 L10 1',fill:'none',stroke:INK,'stroke-width':0.6,opacity:0.5},g);
+  }
+  for(i=0;i<15;i++){hill(rr(280,2200),rr(232,318),rr(0.4,0.8),gTerr);}
+  for(i=0;i<132;i++){tuft(rr(320,1930),rr(650,1330),rr(0.4,0.92),gTerr);}
+  for(i=0;i<26;i++){stone(rr(360,1860),rr(600,1300),rr(0.5,0.94),gTerr);}
+  /* meres with ripples, and the drainage cuts that run off them */
+  [[1080,700,34,17],[1510,762,30,15],[1720,900,26,13],[700,1080,28,14],[1320,1170,32,16]].forEach(function(m){
+    E('path',{d:D(jit([[m[0]-m[2],m[1]],[m[0]-m[2]*0.4,m[1]-m[3]],[m[0]+m[2]*0.5,m[1]-m[3]*0.8],[m[0]+m[2],m[1]+m[3]*0.2],[m[0]+m[2]*0.2,m[1]+m[3]],[m[0]-m[2]*0.6,m[1]+m[3]*0.7]],2.4,10),true),
+      fill:SEAWASH,opacity:0.55},gWater);
+    for(var r=0;r<3;r++){
+      E('path',{d:'M'+(m[0]-12+r*3)+' '+(m[1]-3+r*4)+' q9 -2 18 0',fill:'none',stroke:SEA,'stroke-width':1,opacity:0.28},gWater);
+    }
+  });
+  [[1080,716],[1510,776],[1720,914],[700,1094],[1320,1186]].forEach(function(m,j){
+    var end=[[1010,900],[1460,940],[1660,1050],[790,960],[1250,1290]][j];
+    E('path',{d:D(jit([m,[(m[0]+end[0])/2+rr(-20,20),(m[1]+end[1])/2],end],2,14)),
+      fill:'none',stroke:SEA,'stroke-width':2.4,'stroke-linecap':'round',opacity:0.42},gWater);
+  });
+
+  /* ---------- the waters ---------- */
+  /* the Ilm, upriver to Sill and the Weir and downriver to Greybank */
+  river(jit([[40,350],[200,372],[380,396],[560,420],[740,446],[920,470],[1100,494],[1300,520],
+             [1500,548],[1700,574],[1900,598],[2100,620],[2360,640]],3.0,15),
+        8,34,SEA,SEAWASH,gWater,74);
+  /* the marsh drain that carries a landing up from Reedholt to the river */
+  river(jit([[884,996],[950,930],[1030,850],[1100,760],[1150,660],[1158,506]],2.2,12),
+        1.5,5,SEA,SEAWASH,gWater,16);
+
+  /* ---------- buildings, works and the signs of the road ---------- */
+  function house(x,y,s,p){
+    var g=E('g',{transform:'translate('+x+' '+y+') scale('+s+')'},p);
+    E('rect',{x:-16,y:-14,width:32,height:20,fill:'#e2d3ad',stroke:INK,'stroke-width':1.5},g);
+    E('path',{d:'M-20 -14 L0 -26 L20 -14 Z',fill:CLAY,stroke:INK,'stroke-width':1.5},g);
+    E('rect',{x:-4,y:-5,width:8,height:11,fill:'#6b5331',stroke:INK,'stroke-width':0.9},g);
+  }
+  function huthouse(x,y,s,p){
+    var g=E('g',{transform:'translate('+x+' '+y+') scale('+s+')'},p);
+    E('line',{x1:-13,y1:2,x2:-13,y2:14,stroke:INK,'stroke-width':1.2},g);
+    E('line',{x1:13,y1:2,x2:13,y2:14,stroke:INK,'stroke-width':1.2},g);
+    E('rect',{x:-16,y:-12,width:32,height:16,fill:'#e2d3ad',stroke:INK,'stroke-width':1.3},g);
+    E('path',{d:'M-20 -12 L0 -23 L20 -12 Z',fill:CLAY,stroke:INK,'stroke-width':1.3},g);
+    E('rect',{x:-3,y:-5,width:7,height:9,fill:'#6b5331',stroke:INK,'stroke-width':0.8},g);
+  }
+  function peatstack(x,y,s,p){
+    var g=E('g',{transform:'translate('+x+' '+y+') scale('+s+')'},p);
+    E('path',{d:'M-12 8 L-9 -7 L11 -7 L14 8 Z',fill:'#6c6350',stroke:INK,'stroke-width':1},g);
+    E('path',{d:'M-9 -7 L-6 8 M0 -7 L1 8 M8 -7 L9 8',fill:'none',stroke:INK,'stroke-width':0.5,opacity:0.55},g);
+    E('path',{d:'M-12 8 L14 8',stroke:INK,'stroke-width':1.3},g);
+  }
+  function punt(x,y,p){
+    var g=E('g',{transform:'translate('+x+' '+y+')'},p);
+    E('path',{d:'M-22 0 q22 9 44 0 l-6 6 q-16 5 -32 0 z',fill:CLAY,stroke:INK,'stroke-width':1.1},g);
+  }
+  function stick(x,y,s,p){
+    var g=E('g',{transform:'translate('+x+' '+y+') scale('+s+')'},p);
+    E('path',{d:'M0 0 L0 -22',stroke:INK,'stroke-width':1.6},g);
+    E('path',{d:'M-4 -4 L4 -4 M-4 -10 L4 -10 M-4 -16 L4 -16',stroke:INK,'stroke-width':0.9},g);
+    E('path',{d:'M-3 -20 q3 6 6 0',fill:'none',stroke:FADE,'stroke-width':0.8},g);
+  }
+  /* Sill, faint at the north-west edge, for neighbourhood only */
+  var faint=E('g',{opacity:0.40},gStruct);
+  [[330,348],[368,342],[404,352],[346,376],[388,380],[424,372]].forEach(function(h){house(h[0],h[1],0.56,faint);});
+  E('path',{d:D(jit([[318,408],[360,414],[408,420],[452,428]],1.2,8)),fill:'none',stroke:INK,'stroke-width':2.4},faint);
+  for(i=0;i<8;i++){E('line',{x1:314+i*6,y1:402+i*6,x2:322+i*6,y2:410+i*6,stroke:FADE,'stroke-width':0.8,opacity:0.6},faint);}
+  /* Mud End on its dry shelf: nine houses, the byre of the moot, peat and sods */
+  [[860,452],[900,446],[940,452],[980,446],[1020,452],[878,486],[920,482],[962,486],[1004,482]].forEach(function(h){house(h[0],h[1],0.58,gStruct);});
+  var byre=E('g',{},gStruct);
+  E('rect',{x:1054,y:452,width:52,height:34,fill:'#e2d3ad',stroke:INK,'stroke-width':1.5},byre);
+  E('path',{d:'M1048 452 L1080 432 L1112 452 Z',fill:CLAY,stroke:INK,'stroke-width':1.5},byre);
+  E('line',{x1:1084,y1:486,x2:1084,y2:456,stroke:INK,'stroke-width':2},byre);
+  E('path',{d:'M1078 456 L1090 456',stroke:INK,'stroke-width':2},byre);
+  peatstack(848,500,0.8,gStruct); peatstack(872,504,0.7,gStruct); peatstack(1032,506,0.72,gStruct);
+  for(i=0;i<11;i++){
+    E('rect',{x:930+(i%6)*17,y:512+Math.floor(i/6)*11,width:13,height:7,fill:'#b7a17c',stroke:FADE,'stroke-width':0.7,opacity:0.9},gStruct);
+  }
+  E('rect',{x:938,y:496,width:44,height:7,fill:CLAY,stroke:INK,'stroke-width':1.1},gStruct);
+  E('line',{x1:944,y1:503,x2:944,y2:514,stroke:INK,'stroke-width':1},gStruct);
+  E('line',{x1:976,y1:503,x2:976,y2:514,stroke:INK,'stroke-width':1},gStruct);
+  punt(952,528,gStruct);
+  /* Reedholt: huts on posts, the mud-wife's hut, the peat-dry, the boardwalk with a plank gone */
+  [[736,872],[774,868],[812,874],[748,908],[790,906],[826,910]].forEach(function(h){huthouse(h[0],h[1],0.62,gStruct);});
+  huthouse(648,902,0.66,gStruct);
+  E('path',{d:'M640 890 q8 -10 16 0',fill:'none',stroke:FADE,'stroke-width':1,opacity:0.6},gStruct);
+  /* the peat-dry and its lifted tally board */
+  E('path',{d:D(jit([[928,880],[968,872],[1000,884],[996,912],[956,916],[926,902]],2,10),true),
+    fill:'#b7a17c',stroke:FADE,'stroke-width':0.9,opacity:0.85},gStruct);
+  E('line',{x1:966,y1:892,x2:966,y2:864,stroke:INK,'stroke-width':1.4},gStruct);
+  E('path',{d:'M954 864 L978 864 L978 856 L954 856 Z',fill:'#e7d9b7',stroke:INK,'stroke-width':1},gStruct);
+  peatstack(936,930,0.72,gStruct); peatstack(966,934,0.66,gStruct); peatstack(996,932,0.62,gStruct);
+  /* the boardwalk across a cut, one plank gone */
+  [[880,936],[890,950],[910,964]].forEach(function(yy,j){
+    if(j===1){
+      E('line',{x1:860,y1:yy[1],x2:904,y2:yy[1],stroke:INK,'stroke-width':2.6},gStruct);
+      E('line',{x1:938,y1:yy[1],x2:982,y2:yy[1],stroke:INK,'stroke-width':2.6},gStruct);
+    } else {
+      E('line',{x1:860,y1:yy[1],x2:982,y2:yy[1],stroke:INK,'stroke-width':2.6},gStruct);
+    }
+  });
+  E('line',{x1:860,y1:932,x2:860,y2:968,stroke:INK,'stroke-width':1.2},gStruct);
+  E('line',{x1:982,y1:932,x2:982,y2:968,stroke:INK,'stroke-width':1.2},gStruct);
+  /* the Reed Cut, bundles left where they fell */
+  for(i=0;i<7;i++){
+    E('path',{d:'M'+(596+i*11)+' 1024 q3 -12 8 -12 q5 0 8 12 z',fill:'#b7a17c',stroke:INK,'stroke-width':0.9,opacity:0.9},gStruct);
+  }
+  /* the peat-hut in the black peat, with its pot-fire and a smoke-wisp going downwind */
+  var ph=E('g',{},gStruct);
+  E('rect',{x:1212,y:1064,width:56,height:32,fill:'#c7b894',stroke:INK,'stroke-width':1.4},ph);
+  E('path',{d:'M1206 1064 L1240 1044 L1274 1064 Z',fill:'#8d8172',stroke:INK,'stroke-width':1.4},ph);
+  E('rect',{x:1232,y:1076,width:12,height:20,fill:'#3f3830'},ph);
+  E('ellipse',{cx:1256,cy:1098,rx:9,ry:4,fill:'#3f3830',opacity:0.7},ph);
+  E('path',{d:'M1246 1044 q-10 -10 0 -20 q9 -8 2 -16',fill:'none',stroke:FADE,'stroke-width':1.2,opacity:0.55},ph);
+  punt(884,984,gStruct);
+  /* marker sticks set along the way: the dues are cut in sticks and tied in knots */
+  [[1010,588],[936,676],[868,760],[820,846],[740,940],[650,1036],[556,1128],[452,1220]].forEach(function(s){
+    stick(s[0],s[1],0.9,gStruct);
+  });
+  /* the Quiet Acre: doorways and dry wells standing faint at the edge of the chart */
+  var qa=E('g',{opacity:0.5},gStruct);
+  [[180,1232],[252,1226],[326,1238],[400,1230],[214,1290],[292,1284],[368,1294],[244,1340],[334,1336]].forEach(function(d,j){
+    E('rect',{x:d[0],y:d[1]-30,width:22,height:30,fill:'none',stroke:FADE,'stroke-width':1.4},qa);
+    if(j===0||j===3||j===6){E('rect',{x:d[0]-3,y:d[1]-40,width:28,height:9,fill:'none',stroke:FADE,'stroke-width':1,opacity:0.8},qa);}
+  });
+  [[476,1252],[456,1320]].forEach(function(w){
+    E('ellipse',{cx:w[0],cy:w[1],rx:12,ry:7,fill:'none',stroke:INK,'stroke-width':1.3},qa);
+    E('ellipse',{cx:w[0],cy:w[1],rx:6,ry:3,fill:'#3f3830',opacity:0.5},qa);
+  });
+  E('path',{d:'M438 1310 l5 -5 M448 1310 l-5 -5',stroke:RED,'stroke-width':1.4,opacity:0.7},qa);
+
+  /* ---------- roads and ways ---------- */
+  function edgeArrow(x,y,dir,p){
+    E('path',{d:'M'+x+' '+y+' L'+(x+dir*50)+' '+y+' M'+(x+dir*50)+' '+y+' l'+(dir*-10)+' -6 M'+(x+dir*50)+' '+y+' l'+(dir*-10)+' 6',
+      fill:'none',stroke:INK,'stroke-width':1.7},p);
+  }
+  /* the marsh road from Mud End down through Reedholt into the Quiet Acre */
+  E('path',{d:D(jit([[984,506],[946,594],[896,676],[846,760],[802,846],[774,906],[706,992],[626,1084],[538,1172],[438,1250],[342,1314],[280,1352]],2.4,18)),
+    fill:'none',stroke:INK,'stroke-width':2.6,'stroke-dasharray':'8 6','stroke-linecap':'round',opacity:0.88},gRoad);
+  /* the spur east into the black peat toward the peat-hut */
+  E('path',{d:D(jit([[800,848],[920,928],[1040,996],[1160,1054],[1210,1068]],2,18)),
+    fill:'none',stroke:INK,'stroke-width':1.5,'stroke-dasharray':'5 6','stroke-linecap':'round',opacity:0.52},gRoad);
+  /* the river road above the marsh toward Sill and Greybank */
+  E('path',{d:D(jit([[320,410],[560,448],[820,486],[1100,520],[1380,552],[1660,588],[1940,618],[2200,646],[2340,660]],2.4,24)),
+    fill:'none',stroke:INK,'stroke-width':2.0,'stroke-dasharray':'8 6','stroke-linecap':'round',opacity:0.68},gRoad);
+  edgeArrow(116,352,-1,gRoad);
+  edgeArrow(2340,660,1,gRoad);
+  edgeArrow(280,1352,-1,gRoad);
+
+  /* ---------- all lettering, last and above everything ---------- */
+  function T(x,y,text,o,p){
+    var t=E('text',{x:x,y:y,'font-family':(o&&o.font)||'Cinzel','font-size':(o&&o.size)||20,
+      fill:(o&&o.fill)||INK,'letter-spacing':(o&&o.ls)||0,
+      'text-anchor':(o&&o.anchor)||'start',opacity:(o&&o.opacity)||1,
+      'font-weight':(o&&o.weight)||null,
+      'stroke':(o&&o.halo)?PALE:null,'stroke-width':(o&&o.halo)?3.2:null,'paint-order':(o&&o.halo)?'stroke':null,
+      transform:(o&&o.rot)?('rotate('+o.rot+' '+x+' '+y+')'):null},p||gText);
+    t.textContent=text; return t;
+  }
+  function note(x,y,lines,o){
+    o=o||{};var lh=o.lh||23;
+    lines.forEach(function(ln,j){T(x,y+j*lh,ln,{font:'FellIt',size:o.size||16,fill:o.fill||'#574226',opacity:o.opacity||0.92});});
+  }
+  /* the waters and the country */
+  T(1340,494,'THE ILM',{font:'FellSC',size:24,ls:5,fill:SEA,rot:8,anchor:'middle',halo:true,opacity:0.82});
+  T(1024,760,'the drain to the river',{font:'FellIt',size:13,fill:SEA,rot:-56,anchor:'middle',halo:true});
+  T(1560,714,'the east marsh',{font:'FellSC',size:18,ls:3,fill:MG,rot:-7,anchor:'middle',halo:true});
+  T(330,1164,'the Quiet Acre',{font:'FellSC',size:15,ls:2,fill:FADE,anchor:'middle',halo:true});
+  /* settled places and their works */
+  T(388,304,'SILL',{font:'FellSC',size:18,ls:2,opacity:0.8,anchor:'middle',halo:true});
+  T(978,418,'MUD END',{font:'FellSC',size:18,ls:2,anchor:'middle',halo:true});
+  T(1092,464,'the byre where the moot meets',{font:'FellIt',size:12,fill:FADE,anchor:'end',halo:true});
+  T(900,548,'the landing and peat stacks',{font:'FellIt',size:12,fill:FADE,anchor:'middle',halo:true});
+  T(790,830,'REEDHOLT',{font:'FellSC',size:18,ls:2,anchor:'middle',halo:true});
+  T(642,882,'the mud-wife\'s hut',{font:'FellIt',size:12,fill:FADE,anchor:'end',halo:true});
+  T(966,852,'the peat-dry',{font:'FellIt',size:12,fill:FADE,anchor:'middle',halo:true});
+  T(638,1010,'the Reed Cut',{font:'FellIt',size:12,fill:FADE,anchor:'end',halo:true});
+  T(1242,1036,'the peat-hut',{font:'FellIt',size:12,fill:FADE,anchor:'middle',halo:true});
+  T(908,946,'the boardwalk, one plank gone',{font:'FellIt',size:11,fill:FADE,anchor:'middle',halo:true});
+  /* the roads and directions */
+  T(782,706,'the marsh road',{font:'FellIt',size:15,fill:INK,rot:-54,anchor:'middle',halo:true});
+  T(1658,612,'the river road',{font:'FellIt',size:13,fill:FADE,rot:7,anchor:'middle',halo:true});
+  T(116,332,'up the Ilm to the Weir',{font:'FellIt',size:13,fill:FADE,halo:true});
+  T(2330,674,'down the Ilm to Greybank',{font:'FellIt',size:13,fill:FADE,anchor:'end',halo:true});
+  T(230,1340,'toward the Standing Post',{font:'FellIt',size:12,fill:RED,rot:-18,anchor:'end',halo:true});
+
+  /* marginal notes in the surveyor's voice */
+  note(110,112,[
+    'The marsh road goes east out of Sill by Mud End and Reedholt,',
+    'then south-west into the Quiet Acre and on toward the Standing Post.',
+    'Dry ground here is a loan from the water, called in when the water',
+    'pleases. No surveyor sets a figure against a loan.'
+  ]);
+  note(1806,288,[
+    'Fen Cant is not written here. What must be kept is cut in sticks'
+  ],{fill:RED});
+  note(1806,330,[
+    'or tied in knots. A traveller pays a bit for the ground and'
+  ],{fill:RED});
+  note(1806,372,[
+    'nothing for the crossing, for the crossing is not counted.'
+  ],{fill:RED});
+  note(700,1330,[
+    'The arm knows a bundle\'s weight and no slate its price. Wolves'
+  ]);
+  note(700,1360,[
+    'come into the reedbeds in the hunting month.'
+  ]);
+  note(112,1244,[
+    'At Mud End the moot meets in a byre and the winter peat decides'
+  ]);
+  note(112,1272,[
+    'who stays warm. A man was taken quiet there in his sleep and'
+  ]);
+  note(112,1300,[
+    'called merciful; no figure stands against the name.'
+  ]);
+  note(1520,1190,[
+    'Past the peat-hut the way goes by report. No honest survey goes'
+  ],{fill:RED});
+  note(1520,1218,[
+    'into the Quiet Acre, and the distance to the Post is set down here'
+  ],{fill:RED});
+  note(1520,1246,[
+    'as a struck figure and nowhere on the road.'
+  ],{fill:RED});
+  T(2246,1214,'90',{font:'CinzelDec',size:34,fill:RED,anchor:'middle',opacity:0.8});
+  E('path',{d:'M2224 1206 L2268 1222 M2268 1206 L2224 1222',stroke:RED,'stroke-width':1.8,opacity:0.8},gFrame);
+  T(2246,1252,'leagues, by report',{font:'FellIt',size:13,fill:RED,anchor:'middle'});
+
+  /* title cartouche */
+  E('path',{d:'M690 58 L1710 58 L1730 78 L1730 194 L1710 214 L690 214 L670 194 L670 78 Z',
+    fill:'#e7d9b7',stroke:INK,'stroke-width':3,opacity:0.94},gFrame);
+  E('path',{d:'M696 68 L1704 68 L1720 84 L1720 188 L1704 204 L696 204 L680 188 L680 84 Z',
+    fill:'none',stroke:INK,'stroke-width':1.2,opacity:0.8},gFrame);
+  E('path',{d:'M634 136 q30 -22 54 0 q-24 22 -54 0 z M1766 136 q-30 -22 -54 0 q24 22 54 0 z',
+    fill:'#e7d9b7',stroke:INK,'stroke-width':1.6},gFrame);
+  T(1200,112,'THE MARSH ROAD',{font:'CinzelDec',size:38,ls:6,anchor:'middle',fill:INK});
+  T(1200,150,'from Mud End and Reedholt into the Quiet Acre',{font:'FellIt',size:18,anchor:'middle',fill:FADE});
+  T(1200,186,'surveyed and inked in Y.H. 814 — the month of Ember',{font:'FellSC',size:13,ls:2,anchor:'middle',fill:RED});
+  for(i=0;i<26;i++){
+    var sx=692+i*39.2;
+    E('path',{d:'M'+sx+' 72 l2.5 5 l5 0 l-4 3.5 l1.5 5 l-5 -3 l-5 3 l1.5 -5 l-4 -3.5 l5 0 z',
+      fill:GOLD,stroke:INK,'stroke-width':0.4,opacity:0.6},gFrame);
+    E('path',{d:'M'+sx+' 200 l2.5 -5 l5 0 l-4 -3.5 l1.5 -5 l-5 3 l-5 -3 l1.5 5 l-4 3.5 l5 0 z',
+      fill:GOLD,stroke:INK,'stroke-width':0.4,opacity:0.6},gFrame);
+  }
+
+  /* compass rose */
+  var rx=2190,ry=214;
+  E('circle',{cx:rx,cy:ry,r:44,fill:'none',stroke:INK,'stroke-width':1.1,opacity:0.6},gFrame);
+  E('circle',{cx:rx,cy:ry,r:35,fill:'none',stroke:INK,'stroke-width':0.7,opacity:0.4},gFrame);
+  for(i=0;i<16;i++){
+    var a=i*Math.PI/8,len=(i%2===0)?38:22;
+    E('path',{d:'M'+rx+' '+ry+' L'+(rx+Math.sin(a)*len).toFixed(1)+' '+(ry-Math.cos(a)*len).toFixed(1),
+      stroke:INK,'stroke-width':i%2===0?1.4:0.8,opacity:i%2===0?0.85:0.5},gFrame);
+  }
+  E('path',{d:'M'+rx+' '+(ry-38)+' L'+(rx-9)+' '+ry+' L'+rx+' '+(ry+38)+' L'+(rx+9)+' '+ry+' Z',
+    fill:'#efe3c6',stroke:INK,'stroke-width':1.2},gFrame);
+  E('path',{d:'M'+rx+' '+(ry-38)+' L'+rx+' '+ry+' L'+(rx+9)+' '+ry+' Z',fill:RED,opacity:0.8},gFrame);
+  T(rx,ry-50,'N',{size:20,anchor:'middle',fill:RED});
+  ['E','S','W'].forEach(function(cdir,j){
+    var ca=[Math.PI/2,Math.PI,3*Math.PI/2][j];
+    T(rx+Math.sin(ca)*56+3,ry-Math.cos(ca)*56+6,cdir,{font:'FellSC',size:15,anchor:'middle',fill:FADE});
+  });
+
+  /* convention of signs */
+  E('rect',{x:110,y:1388,width:540,height:152,fill:'#e7d9b7',stroke:INK,'stroke-width':2.4,opacity:0.95},gFrame);
+  E('rect',{x:118,y:1396,width:524,height:136,fill:'none',stroke:INK,'stroke-width':0.9,opacity:0.7},gFrame);
+  T(380,1420,'CONVENTION OF SIGNS',{font:'FellSC',size:17,ls:3,anchor:'middle'});
+  E('line',{x1:140,y1:1428,x2:620,y2:1428,stroke:INK,'stroke-width':1,opacity:0.6},gFrame);
+  E('path',{d:'M142 1448 q8 -3 16 0',fill:'none',stroke:SEA,'stroke-width':3},gFrame);
+  T(202,1452,'the Ilm, tapering',{font:'Fell',size:13});
+  E('line',{x1:140,y1:1470,x2:178,y2:1470,stroke:INK,'stroke-width':1.6,'stroke-dasharray':'7 5'},gFrame);
+  T(202,1474,'the marsh road',{font:'Fell',size:13});
+  stick(158,1496,0.85,gFrame); T(202,1498,'a stick set for the dues',{font:'Fell',size:13});
+  huthouse(158,1530,0.55,gFrame); T(202,1522,'a hut on posts in the marsh',{font:'Fell',size:13});
+
+  /* scale in leagues */
+  T(1180,1400,'LEAGUES',{font:'FellSC',size:13,ls:1.4,fill:FADE});
+  E('rect',{x:1180,y:1410,width:400,height:13,fill:'#e7d9b7',stroke:INK,'stroke-width':1.6},gFrame);
+  for(i=0;i<4;i++){
+    E('rect',{x:1180+i*100,y:1410,width:100,height:13,fill:(i%2===0)?INK:'#e7d9b7',stroke:INK,'stroke-width':1.2},gFrame);
+    T(1180+i*100,1444,[0,1,2,3][i]+'',{font:'Fell',size:15,anchor:'middle',fill:INK});
+  }
+  T(1600,1424,'leagues',{font:'FellIt',size:16,fill:FADE});
+  T(1180,1468,'The nearer reach keeps a league; past the peat-hut the way is entered by report.',{font:'FellIt',size:13,fill:RED});
+
+  /* an engraved count-stick and a knot of wool, from the dues of the road */
+  var engr=E('g',{transform:'translate(2154 1332)'},gFrame);
+  E('path',{d:'M0 28 L0 -46',stroke:INK,'stroke-width':2.2},engr);
+  for(i=0;i<4;i++){E('path',{d:'M-7 '+(-4-i*9)+' L7 '+(-4-i*9),stroke:INK,'stroke-width':1.2},engr);}
+  E('path',{d:'M-9 -38 q9 11 18 0 q-9 11 18 0',fill:'none',stroke:FADE,'stroke-width':1.1},engr);
+  E('path',{d:'M-10 -26 q10 8 20 0',fill:'none',stroke:RED,'stroke-width':1.2,opacity:0.8},engr);
+  T(2154,1388,'the dues are cut in sticks',{font:'FellIt',size:13,fill:FADE,anchor:'middle'});
+  T(2154,1410,'and tied in knots; Fen Cant',{font:'FellIt',size:13,fill:FADE,anchor:'middle'});
+  T(2154,1432,'is not written on any board',{font:'FellIt',size:13,fill:FADE,anchor:'middle'});
+
+  /* the ruled border and its hatch */
+  E('rect',{x:34,y:34,width:2332,height:1532,fill:'none',stroke:INK,'stroke-width':7},gFrame);
+  E('rect',{x:52,y:52,width:2296,height:1496,fill:'none',stroke:INK,'stroke-width':1.8},gFrame);
+  for(i=0;i<116;i++){
+    var bx=56+i*19.7;
+    E('line',{x1:bx,y1:34,x2:bx,y2:52,stroke:INK,'stroke-width':1,opacity:0.5},gFrame);
+    E('line',{x1:bx,y1:1548,x2:bx,y2:1566,stroke:INK,'stroke-width':1,opacity:0.5},gFrame);
+  }
+  for(i=0;i<76;i++){
+    var by=56+i*19.6;
+    E('line',{x1:34,y1:by,x2:52,y2:by,stroke:INK,'stroke-width':1,opacity:0.5},gFrame);
+    E('line',{x1:2348,y1:by,x2:2366,y2:by,stroke:INK,'stroke-width':1,opacity:0.5},gFrame);
+  }
+  [[52,52,1,1],[2348,52,-1,1],[52,1548,1,-1],[2348,1548,-1,-1]].forEach(function(c){
+    E('path',{d:'M'+(c[0]+c[2]*8)+' '+(c[1]+c[3]*44)+' q'+(c[2]*30)+' '+(c[3]*4)+' '+(c[2]*44)+' '+(c[3]*34)
+      +' M'+(c[0]+c[2]*44)+' '+(c[1]+c[3]*8)+' q'+(c[2]*4)+' '+(c[3]*30)+' '+(c[2]*34)+' '+(c[3]*44),
+      fill:'none',stroke:INK,'stroke-width':1.6,opacity:0.8},gFrame);
+  });
+})();
+</script>
+</body>
+</html>
