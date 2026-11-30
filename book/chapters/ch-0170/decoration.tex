@@ -1,0 +1,52 @@
+\begin{tikzpicture}
+  % The chapter's heart: the empty note held on the ear's tray as one interval,
+  % and the full note set back on the same place by the going of the light.
+  % Not a hearing, not a rule; nothing doubled, no payer standing under it.
+
+  % —— the tray's thin edge, with older intervals each on its own place ——
+  \draw[faded!22!ink, line width=0.16pt, opacity=0.34, line cap=round]
+    (-4.86,-0.48) -- (4.86,-0.48);
+  \foreach \tx in {-4.30,-3.40,-2.50,2.50,3.40,4.30}{
+    \draw[faded!30!ink, line width=0.40pt, opacity=0.38, line cap=round]
+      (\tx-0.07,-0.48) -- (\tx-0.07,-0.18);
+    \draw[faded!30!ink, line width=0.40pt, opacity=0.38, line cap=round]
+      (\tx+0.07,-0.48) -- (\tx+0.07,-0.18);
+  }
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (-3.40,-0.62) {older intervals, each on its place};
+
+  % —— the one interval of the eighteenth: two uprights and a measured gap ——
+  \draw[ink!48!faded, line width=0.66pt, opacity=0.60, line cap=round]
+    (-0.42,-0.48) -- (-0.42,0.24);
+  \draw[ink!48!faded, line width=0.66pt, opacity=0.60, line cap=round]
+    (0.42,-0.48) -- (0.42,0.24);
+  \draw[faded!30!ink, line width=0.20pt, opacity=0.42, line cap=round]
+    (-0.42,0.32) -- (-0.42,0.40) -- (0.42,0.40) -- (0.42,0.32);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (0,0.52) {one interval, not a hearing};
+
+  % —— where the note stood and gave nothing: an empty dashed ring ——
+  \draw[faded!26!ink, line width=0.34pt, opacity=0.40, line cap=round,
+        dash pattern=on 1.6pt off 2pt]
+    (0,0.98) circle (0.28);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (0,1.38) {where the note should have stood};
+  \draw[faded!24!ink, line width=0.10pt, opacity=0.28, line cap=round,
+        dash pattern=on 1pt off 2pt]
+    (0,0.70) -- (0,0.44);
+
+  % —— the full note back on the same place: air under it, a want in it ——
+  \draw[gold!48!ornament, line width=0.70pt, opacity=0.62, line cap=round]
+    (0,-1.02) arc (300:240:0.24);
+  \draw[faded!26!ink, line width=0.12pt, opacity=0.30, line cap=round]
+    (-0.13,-1.32) -- (0.13,-1.32);
+  \draw[faded!24!ink, line width=0.10pt, opacity=0.26, line cap=round,
+        dash pattern=on 1pt off 2pt]
+    (0,-0.48) -- (0,-0.78);
+  \node[anchor=west, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (0.62,-1.02) {the note returned, once};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.55)
+    {the note a pot gave is not a promise};
+  \node at (0,-1.90) {\pgfornament[width=3.6cm,color=ornament,opacity=0.16,symmetry=c]{84}};
+\end{tikzpicture}
