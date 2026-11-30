@@ -80,7 +80,7 @@ There is a doctrine, not taught anywhere in this keep, that this is not the firs
 > the lamp goes out against the stone --- [gap]
 > and the stone keeps what the lamp kept.
 
-He would not fill either gap. He said a gap was where a person stood when the survey was read, and a person was not a thing to put into a survey chronicle. I have kept the length of his breath and put no word in it. A man who fills a gap in a shaft-song has begun a sermon, and the mountain will pay for it before the winter is out.
+He would not fill either gap. He said a gap was where a person stood when the survey was read, and a person was not a thing to put into a survey chronicle. I have kept the length of his breath and put no word in it. A man who fills a gap in a shaft-song has begun a sermon.
 
 # The hands that are not mine
 
