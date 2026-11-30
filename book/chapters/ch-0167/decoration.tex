@@ -1,0 +1,68 @@
+\begin{tikzpicture}
+  % The chapter's heart: a figure gone up in a clean hand and come down in a
+  % loud one, with sixteen readings standing behind it and adding to nothing.
+  % The figure read is not the figure paid; no signature closes the space.
+  % Under the roof the river keeps water over water under its winter skin,
+  % and a hand comes up an inch toward the note and lies flat again. Nothing
+  % is joined, and no hand stands under either count.
+
+  % —— sixteen readings, each on its own place with a finger between ——
+  \foreach \i in {0,1,...,15}{
+    \pgfmathsetmacro{\sx}{-4.28 + \i*0.195}
+    \pgfmathsetmacro{\h}{0.24 + 0.04*mod(\i,3)}
+    \draw[ink!40!faded, line width=0.40pt, opacity=0.48, line cap=round]
+      (\sx,0.04) -- (\sx,0.04+\h);
+    \draw[faded!22!ink, line width=0.10pt, opacity=0.24, line cap=round]
+      (\sx+0.055,0.04) -- (\sx+0.055,0.04+\h*0.82);
+  }
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (-2.80,0.62) {sixteen, and sixteen only};
+
+  % —— a finger's width left unbridged between the counts ——
+  \draw[faded!28!ink, line width=0.14pt, opacity=0.32, line cap=round]
+    (-1.06,0.14) -- (-0.96,0.14);
+  \draw[faded!28!ink, line width=0.14pt, opacity=0.32, line cap=round]
+    (-0.56,0.14) -- (-0.46,0.14);
+  \node[anchor=south, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.40]
+    at (-0.76,0.44) {a finger between};
+
+  % —— the reading slate, tilted, with one figure scratched on it ——
+  \path[fill=faded!8!vellum, opacity=0.74]
+    (-0.30,0.86) -- (1.10,0.98) -- (1.18,-0.06) -- (-0.22,-0.16) -- cycle;
+  \draw[ink!38!faded, line width=0.44pt, opacity=0.58, line cap=round]
+    (-0.30,0.86) -- (1.10,0.98) -- (1.18,-0.06) -- (-0.22,-0.16) -- cycle;
+  \draw[ink!46!faded, line width=0.62pt, opacity=0.66, line cap=round]
+    (0.12,0.76) -- (0.20,0.38) -- (0.02,0.34);
+  \draw[faded!26!ink, line width=0.12pt, opacity=0.28, line cap=round,
+        dash pattern=on 1pt off 1.8pt]
+    (0.52,0.10) -- (0.96,0.12) -- (0.98,-0.02) -- (0.54,-0.04) -- cycle;
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.46]
+    at (0.44,-0.32) {one figure, unsigned};
+
+  % —— the river's note under its winter skin, ending where it ends ——
+  \draw[ink!40!faded, line width=0.30pt, opacity=0.46, line cap=round]
+    (2.10,0.62) .. controls (3.00,0.66) and (3.80,0.60) .. (4.56,0.62);
+  \foreach \wy/\xend in {0.40/4.30,0.18/4.46,-0.04/4.14}{
+    \draw[faded!30!ink, line width=0.14pt, opacity=0.34, line cap=round]
+      (2.16,\wy) .. controls (2.90,\wy+0.05) and (3.60,\wy-0.05) .. (\xend,\wy);
+  }
+  \node[anchor=north, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.42]
+    at (3.32,-0.16) {water over water, under skin};
+
+  % —— the hand outside the wool: up an inch, then straight down flat ——
+  \path[fill=faded!10!vellum, opacity=0.52]
+    (2.52,0.96)
+    .. controls (2.98,1.04) and (3.62,1.02) .. (4.02,0.94)
+    .. controls (3.62,0.90) and (2.98,0.90) .. (2.52,0.96) -- cycle;
+  \draw[ink!30!faded, line width=0.24pt, opacity=0.34, line cap=round]
+    (2.52,0.96) .. controls (2.98,1.04) and (3.62,1.02) .. (4.02,0.94);
+  \draw[faded!26!ink, line width=0.12pt, opacity=0.30, line cap=round,
+        dash pattern=on 1pt off 2pt]
+    (3.30,0.90) -- (3.30,0.63);
+  \node[anchor=east, font=\FellFont\itshape\scriptsize, text=faded, opacity=0.44]
+    at (4.52,1.30) {up an inch, laid flat};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (0,-1.02)
+    {the figure read is still not the figure paid};
+  \node at (0,-1.48) {\pgfornament[width=4.0cm,color=ornament,opacity=0.17,symmetry=c]{81}};
+\end{tikzpicture}
