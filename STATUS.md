@@ -2,7 +2,7 @@
 
 - Chapters complete: **171**
 - Words of story: **3,374,997**
-- Current chapter: 171 (step: publish, scene 7)
+- Current chapter: 172 (step: plan, scene 1)
 - Last chapter: What the Road Carried Up (Days 564–566 · Ember 20–22, Y.H. 814)
 - Author calls so far: 1814 (tokens in 334,464,015, out 43,073,306)
 - Updated: 2026-11-30 19:15
