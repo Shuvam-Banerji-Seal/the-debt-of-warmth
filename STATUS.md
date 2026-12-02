@@ -2,7 +2,7 @@
 
 - Chapters complete: **179**
 - Words of story: **3,542,147**
-- Current chapter: 179 (step: publish, scene 7)
+- Current chapter: 180 (step: plan, scene 1)
 - Last chapter: The Price of a Load (Days 588–590 · Grain 14–16, Y.H. 814)
 - Author calls so far: 1974 (tokens in 348,824,010, out 45,561,796)
 - Updated: 2026-12-03 02:10
