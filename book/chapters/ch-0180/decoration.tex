@@ -1,0 +1,235 @@
+\begin{tikzpicture}
+  % The chapter's heart: the mouth of the kiln. Four low pulls crowd the left of
+  % it, small and stubborn; the whole right of the mouth stays dark, which is
+  % where the fifth should have stood. The lid has been drawn off and set down
+  % leaning, and not put back. The yard before it is rimed, and bare in one strip.
+
+  % —— the paved yard, course above course ——
+  \draw[faded!32!ink, line width=0.44pt, opacity=0.34, line cap=round]
+    (-4.94,-0.500) .. controls (-2.60,-0.520) and (1.40,-0.485) .. (4.94,-0.510);
+  \draw[faded!28!ink, line width=0.32pt, opacity=0.24, line cap=round]
+    (-4.94,-0.800) .. controls (-2.20,-0.822) and (1.60,-0.782) .. (4.94,-0.806);
+  \draw[faded!26!ink, line width=0.28pt, opacity=0.19, line cap=round]
+    (-4.94,-1.060) .. controls (-2.40,-1.084) and (1.50,-1.042) .. (4.94,-1.068);
+  \foreach \jx in {-4.30,-3.42,-2.55,-1.68,-0.72,0.28,1.30,2.30,3.30,4.32}{
+    \draw[faded!26!ink, line width=0.22pt, opacity=0.14, line cap=round]
+      (\jx,-0.500) -- ({\jx+0.05},-0.800);
+  }
+  \foreach \jx in {-3.90,-2.98,-2.10,-1.18,-0.24,0.76,1.78,2.82,3.86}{
+    \draw[faded!24!ink, line width=0.20pt, opacity=0.12, line cap=round]
+      (\jx,-0.800) -- ({\jx+0.06},-1.060);
+  }
+
+  % —— the flags the heat bared: no rime in a strip before the mouth ——
+  \foreach \k in {0,1,2}{
+    \pgfmathsetmacro{\gy}{-0.552-0.140*\k}
+    \draw[gold!54!faded, line width=0.30pt, opacity=0.19, line cap=round]
+      (-3.42,\gy) .. controls (-2.60,{\gy-0.016}) and (-1.50,{\gy+0.012})
+      .. (-0.78,\gy);
+  }
+  \draw[gold!48!faded, line width=0.24pt, opacity=0.13, line cap=round]
+    (-3.24,-0.905) .. controls (-2.50,-0.922) and (-1.50,-0.888) .. (-0.96,-0.902);
+
+  % —— the wall of the kiln, hunch-backed, its right shoulder lower ——
+  \fill[ornament!16!vellum, opacity=0.55]
+    (-4.90,-0.500) -- (-4.86,0.240)
+    .. controls (-4.80,0.560) and (-4.36,0.800) .. (-3.60,0.880)
+    .. controls (-2.60,0.980) and (-1.30,0.970) .. (-0.50,0.880)
+    .. controls (0.60,0.780) and (1.62,0.700) .. (2.12,0.440)
+    -- (2.12,-0.500) -- cycle;
+  \draw[ink!40!faded, line width=0.66pt, opacity=0.52, line join=round]
+    (-4.90,-0.500) -- (-4.86,0.240)
+    .. controls (-4.80,0.560) and (-4.36,0.800) .. (-3.60,0.880)
+    .. controls (-2.60,0.980) and (-1.30,0.970) .. (-0.50,0.880)
+    .. controls (0.60,0.780) and (1.62,0.700) .. (2.12,0.440)
+    -- (2.12,-0.500);
+
+  % —— its courses, laid in and broken around the mouth ——
+  \draw[ink!30!faded, line width=0.28pt, opacity=0.26, line cap=round]
+    (-4.87,-0.230) .. controls (-4.30,-0.255) .. (-3.30,-0.238);
+  \draw[ink!30!faded, line width=0.28pt, opacity=0.26, line cap=round]
+    (-0.52,-0.238) .. controls (0.60,-0.262) and (1.60,-0.232) .. (2.10,-0.245);
+  \draw[ink!30!faded, line width=0.28pt, opacity=0.23, line cap=round]
+    (-4.84,0.090) .. controls (-4.10,0.070) .. (-3.10,0.082);
+  \draw[ink!30!faded, line width=0.28pt, opacity=0.23, line cap=round]
+    (-0.86,0.082) .. controls (0.30,0.068) and (1.30,0.088) .. (2.02,0.072);
+  \draw[ink!30!faded, line width=0.26pt, opacity=0.19, line cap=round]
+    (-4.56,0.380) .. controls (-3.90,0.402) and (-3.00,0.382) .. (-2.30,0.398)
+    .. controls (-1.30,0.418) and (-0.20,0.400) .. (0.72,0.410)
+    .. controls (1.24,0.414) and (1.62,0.404) .. (1.84,0.398);
+  \draw[ink!30!faded, line width=0.24pt, opacity=0.14, line cap=round]
+    (-4.06,0.660) .. controls (-3.30,0.680) and (-2.20,0.664) .. (-1.30,0.678)
+    .. controls (-0.70,0.687) and (-0.10,0.672) .. (0.40,0.680);
+
+  % —— the joints, staggered, course by course ——
+  \foreach \jx/\ja/\jb in {%
+    -4.55/-0.500/-0.230, -3.92/-0.500/-0.230, -3.30/-0.500/-0.230,
+    -4.26/-0.230/0.090, -3.64/-0.230/0.090, -3.06/-0.230/0.090,
+    -4.62/0.090/0.380, -4.00/0.090/0.380, -3.36/0.090/0.380}{
+    \draw[ink!28!faded, line width=0.22pt, opacity=0.17, line cap=round]
+      (\jx,\ja) -- (\jx,\jb);
+  }
+  \foreach \jx/\ja/\jb in {%
+    -0.18/-0.500/-0.230, 0.50/-0.500/-0.230, 1.18/-0.500/-0.230, 1.78/-0.500/-0.230,
+    0.08/-0.230/0.090, 0.82/-0.230/0.090, 1.52/-0.230/0.090,
+    -0.34/0.090/0.380, 0.52/0.090/0.380, 1.24/0.090/0.380,
+    -2.10/0.380/0.660, -1.10/0.380/0.660, -3.10/0.380/0.660,
+    -2.60/0.660/0.880, -0.60/0.660/0.880}{
+    \draw[ink!28!faded, line width=0.22pt, opacity=0.15, line cap=round]
+      (\jx,\ja) -- (\jx,\jb);
+  }
+
+  % —— the mouth: dark, and wide as two men lying down ——
+  \fill[night!80!ink]
+    (-3.15,-0.480) -- (-3.15,-0.020) arc (180:0:1.20 and 0.520)
+    -- (-0.75,-0.480) -- cycle;
+  \draw[ink!48!faded, line width=0.72pt, opacity=0.64, line join=round]
+    (-3.15,-0.480) -- (-3.15,-0.020) arc (180:0:1.20 and 0.520)
+    -- (-0.75,-0.480);
+
+  % —— the ring of stones set round the mouth, and their joints ——
+  \draw[ink!40!faded, line width=0.58pt, opacity=0.48, line join=round]
+    (-3.29,-0.470) -- (-3.29,-0.020) arc (180:0:1.34 and 0.620)
+    -- (-0.61,-0.470);
+  \foreach \a in {156,132,108,84,60,36,12}{
+    \pgfmathsetmacro{\ix}{-1.95+1.20*cos(\a)}
+    \pgfmathsetmacro{\iy}{-0.020+0.520*sin(\a)}
+    \pgfmathsetmacro{\oxx}{-1.95+1.34*cos(\a)}
+    \pgfmathsetmacro{\oyy}{-0.020+0.620*sin(\a)}
+    \draw[ink!32!faded, line width=0.22pt, opacity=0.22, line cap=round]
+      (\ix,\iy) -- (\oxx,\oyy);
+  }
+
+  % —— the years on the stone above it, and three places worn smooth ——
+  \draw[gold!40!faded, line width=0.30pt, opacity=0.10]
+    (-3.02,0.320) .. controls (-2.30,0.430) and (-1.60,0.420) .. (-1.00,0.330);
+  \fill[ink!40!faded, opacity=0.14]
+    (-4.10,0.520) ellipse [x radius=0.070, y radius=0.022];
+  \fill[ink!40!faded, opacity=0.11]
+    (-3.30,0.020) ellipse [x radius=0.055, y radius=0.018];
+  \fill[ink!40!faded, opacity=0.10]
+    (1.30,0.240) ellipse [x radius=0.060, y radius=0.020];
+
+  % —— the bed, and the four low pulls that are all it gives ——
+  \begin{scope}
+    \clip (-3.15,-0.480) -- (-3.15,-0.020) arc (180:0:1.20 and 0.520)
+      -- (-0.75,-0.480) -- cycle;
+    \shade[inner color=gold!72!rubric, outer color=night!80!ink]
+      (-2.62,-0.448) ellipse [x radius=0.88, y radius=0.360];
+  \end{scope}
+  \fill[rubric!50!ink, opacity=0.42]
+    (-3.10,-0.472) .. controls (-2.70,-0.436) and (-2.30,-0.446) .. (-1.98,-0.468)
+    -- (-1.98,-0.492) -- (-3.10,-0.492) -- cycle;
+  % four, and no fifth bed made ready
+  \foreach \cx in {-3.02,-2.72,-2.42,-2.12}{
+    \draw[gold!84!vellum, line width=0.98pt, opacity=0.78, line cap=round]
+      (\cx-0.058,-0.438) -- (\cx+0.058,-0.426);
+    \draw[gold!98!vellum, line width=0.40pt, opacity=0.68, line cap=round]
+      (\cx-0.040,-0.434) -- (\cx+0.040,-0.428);
+    \draw[gold!88!vellum, line width=0.34pt, opacity=0.50, line cap=round]
+      (\cx+0.014,-0.416) .. controls (\cx+0.034,-0.386)
+      and (\cx+0.014,-0.362) .. (\cx+0.024,-0.332);
+    \draw[gold!70!faded, line width=0.22pt, opacity=0.24, line cap=round]
+      (\cx-0.026,-0.410) .. controls (\cx-0.034,-0.392)
+      and (\cx-0.030,-0.378) .. (\cx-0.034,-0.364);
+  }
+  % what the four throw on the left wall of the mouth
+  \draw[gold!54!faded, line width=0.30pt, opacity=0.26, line cap=round]
+    (-3.20,-0.250) -- (-3.26,-0.300);
+  \draw[gold!54!faded, line width=0.28pt, opacity=0.19, line cap=round]
+    (-2.92,-0.210) -- (-2.98,-0.256);
+  \draw[gold!54!faded, line width=0.26pt, opacity=0.15, line cap=round]
+    (-2.64,-0.256) -- (-2.70,-0.300);
+
+  % —— the lid, drawn off and set down leaning, not put back ——
+  \fill[ink!40!faded, opacity=0.10]
+    (1.14,-0.860) ellipse [x radius=0.40, y radius=0.062];
+  \begin{scope}[rotate around={12:(1.02,-0.880)}]
+    % its shadow thrown back on the wall it leans on
+    \fill[ink!36!faded, opacity=0.05]
+      (1.13,-0.400) ellipse [x radius=0.33, y radius=0.450];
+    % the disc itself, standing on its rim
+    \filldraw[draw=ink!55!faded, fill=rubric!22!ornament, draw opacity=0.62,
+              fill opacity=0.40, line width=0.70pt]
+      (1.02,-0.400) ellipse [x radius=0.300, y radius=0.452];
+    \draw[ink!40!faded, line width=0.40pt, opacity=0.34]
+      (1.02,-0.400) ellipse [x radius=0.262, y radius=0.412];
+    % the thickness of it, a hand's width of daub on the near edge
+    \draw[ink!42!faded, line width=0.42pt, opacity=0.34]
+      (0.74,-0.402) arc (178:284:0.300 and 0.452);
+    \draw[ink!38!faded, line width=0.30pt, opacity=0.26]
+      (1.02,-0.400) ellipse [x radius=0.238, y radius=0.382];
+    % straw in the daub, and the drying seams
+    \draw[ink!36!faded, line width=0.22pt, opacity=0.20, line cap=round]
+      (0.88,-0.140) .. controls (0.82,-0.300) and (0.84,-0.520) .. (0.92,-0.660);
+    \draw[ink!36!faded, line width=0.20pt, opacity=0.17, line cap=round]
+      (1.14,-0.220) .. controls (1.20,-0.370) and (1.16,-0.540) .. (1.10,-0.700);
+    \foreach \sx/\sy/\sa in {0.92/-0.480/28, 1.06/-0.600/14, 1.12/-0.320/-22,
+                             0.96/-0.240/-16, 1.02/-0.740/8}{
+      \draw[ornament!60!faded, line width=0.16pt, opacity=0.24, line cap=round]
+        (\sx,\sy) -- ++(\sa:0.058);
+    }
+    % a chip gone from its edge
+    \fill[vellum] (1.28,-0.250) -- (1.22,-0.312) -- (1.17,-0.238) -- cycle;
+    \draw[ink!40!faded, line width=0.26pt, opacity=0.30, line join=round]
+      (1.28,-0.250) -- (1.22,-0.312) -- (1.17,-0.238);
+  \end{scope}
+  % the daub that came off it, and stayed where it fell
+  \fill[ink!38!faded, opacity=0.22] (1.60,-0.930) circle (0.026);
+  \fill[ink!38!faded, opacity=0.18] (1.74,-0.966) circle (0.019);
+  \fill[ink!38!faded, opacity=0.16] (1.51,-0.982) circle (0.014);
+  \draw[ink!34!faded, line width=0.22pt, opacity=0.17, line join=round]
+    (1.84,-0.952) -- (1.92,-0.926) -- (2.02,-0.944);
+
+  % —— the rime: left of the bare strip, coarse on the stones ——
+  \foreach \i in {0,...,6}{
+    \pgfmathsetmacro{\rx}{-4.76+0.215*\i}
+    \pgfmathsetmacro{\ry}{-0.640-0.055*sin(97*\i)}
+    \foreach \a in {20,92,164,256,318}{
+      \draw[faded!58!ink, line width=0.20pt, opacity=0.32, line cap=round]
+        (\rx,\ry) -- ++(\a:{0.060+0.014*sin(37*\i)});
+    }
+    \fill[faded!52!ink, opacity=0.26] (\rx,\ry) circle (0.009);
+  }
+  \foreach \i in {0,...,5}{
+    \pgfmathsetmacro{\rx}{-4.62+0.225*\i}
+    \pgfmathsetmacro{\ry}{-0.930-0.048*sin(71*\i+30)}
+    \foreach \a in {16,88,160,250,322}{
+      \draw[faded!54!ink, line width=0.20pt, opacity=0.28, line cap=round]
+        (\rx,\ry) -- ++(\a:{0.052+0.012*sin(43*\i)});
+    }
+  }
+  % —— and right of it, down the yard ——
+  \foreach \i in {0,...,7}{
+    \pgfmathsetmacro{\rx}{1.66+0.212*\i}
+    \pgfmathsetmacro{\ry}{-0.632-0.052*sin(61*\i+15)}
+    \foreach \a in {18,90,162,254,326}{
+      \draw[faded!56!ink, line width=0.20pt, opacity=0.30, line cap=round]
+        (\rx,\ry) -- ++(\a:{0.056+0.014*sin(47*\i)});
+    }
+    \fill[faded!50!ink, opacity=0.22] (\rx,\ry) circle (0.008);
+  }
+  \foreach \i in {0,...,8}{
+    \pgfmathsetmacro{\rx}{1.72+0.208*\i}
+    \pgfmathsetmacro{\ry}{-0.938-0.044*sin(83*\i+25)}
+    \foreach \a in {14,86,158,252,324}{
+      \draw[faded!52!ink, line width=0.19pt, opacity=0.26, line cap=round]
+        (\rx,\ry) -- ++(\a:{0.048+0.012*sin(31*\i)});
+    }
+  }
+
+  % —— the smoke, going straight up, because the wind is off ——
+  \draw[faded!34!ink, line width=0.30pt, opacity=0.22, line cap=round]
+    (-2.10,0.930) .. controls (-2.06,1.070) and (-2.12,1.180) .. (-2.06,1.290);
+  \draw[faded!30!ink, line width=0.24pt, opacity=0.16, line cap=round]
+    (-1.98,0.918) .. controls (-1.93,1.050) and (-1.99,1.160) .. (-1.94,1.260);
+  \draw[faded!26!ink, line width=0.20pt, opacity=0.12, line cap=round]
+    (-2.20,0.904) .. controls (-2.17,1.010) and (-2.22,1.100) .. (-2.18,1.180);
+
+  \node[font=\FellFont\itshape\small, text=faded, opacity=0.60]
+    at (0.10,-1.300) {the fire does not know the difference};
+  \node at (-3.05,-1.305)
+    {\pgfornament[width=0.64cm,color=ornament,opacity=0.28]{11}};
+  \node at (3.25,-1.305)
+    {\pgfornament[width=0.64cm,color=ornament,opacity=0.28,symmetry=v]{11}};
+\end{tikzpicture}

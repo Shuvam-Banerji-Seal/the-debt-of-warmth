@@ -1,11 +1,11 @@
 # The Debt of Warmth: press status
 
-- Chapters complete: **179**
-- Words of story: **3,542,147**
-- Current chapter: 180 (step: plan, scene 1)
-- Last chapter: The Price of a Load (Days 588–590 · Grain 14–16, Y.H. 814)
-- Author calls so far: 1974 (tokens in 348,824,010, out 45,561,796)
-- Updated: 2026-12-03 02:10
+- Chapters complete: **180**
+- Words of story: **3,560,798**
+- Current chapter: 180 (step: publish, scene 7)
+- Last chapter: A Fire Fed on Bread (Days 591–593 · Grain 17–19, Y.H. 814)
+- Author calls so far: 1984 (tokens in 351,372,422, out 46,027,466)
+- Updated: 2026-12-03 05:22
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also
