@@ -1,11 +1,11 @@
 # The Debt of Warmth: press status
 
-- Chapters complete: **175**
-- Words of story: **3,465,731**
-- Current chapter: 176 (step: plan, scene 1)
-- Last chapter: Under the Wool (Days 576–578 · Grain 2–4, Y.H. 814)
-- Author calls so far: 1932 (tokens in 341,468,565, out 44,187,282)
-- Updated: 2026-12-02 12:36
+- Chapters complete: **176**
+- Words of story: **3,483,660**
+- Current chapter: 176 (step: publish, scene 7)
+- Last chapter: The Question Put to the Pot (Days 579–581 · Grain 5–7, Y.H. 814)
+- Author calls so far: 1942 (tokens in 342,903,234, out 44,510,111)
+- Updated: 2026-12-02 15:54
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also
