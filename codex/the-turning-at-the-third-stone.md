@@ -11,17 +11,17 @@ The mill at the third stone is a round house of mud brick the colour of a crust,
 
 The cough is what I was sent for. A person returned thin and set to the stone takes the dust into the lung and coughs it out for a year or two, and then does not cough it out, and the mill road takes what the mill is done with. I counted fifty-three at the third stone in the first tend. The priest came down from the fire-shrine at the third hour with a bowl of warm wine and poured a little into the flour, and said the Spending, and the mill did not sing while he said it. The stone turned. The mouths stopped. He did not ask to be shown the cough.
 
-The song was here before I came. The warder says it came with the stones, which is how a mill says a thing has no maker. It is sung to the stone and not to the room. A mill that is sung to grinds even, and a mill that is not sung to takes the flour in patches, and the warder's stick finds the patches. That is the whole of the use of it, and the whole of the reason the warder suffers it.
+The song was here before I came. The warder says it came with the stones, which is how a mill says a thing has no maker. It is sung to the stone and not to the room. A mill that is sung to grinds even; one that is not takes the flour in patches, and the warder's stick finds the patches. That is the whole use of it, and the whole reason the warder suffers it.
 
-On the fourth day a man at the far bar took the second line before I had it, and he took it in Grath speech, in the Low Kiln way, with the *the* before a word that did not need it. I answered him in the same before I had decided to. The warder's stick came down on the bar between us, and that was the end of it. The man was gone to the second mill before the next turning. I have not written his name. I do not have it.
+On the fourth day a man at the far bar took the second line before I had it, and he took it in Grath speech, in the Low Kiln way, with the *the* before a word that did not need it. I answered him in the same before I had decided to. The warder's stick came down between us, and that was the end of it. The man was gone to the second mill before the next turning. I have not written his name. I do not have it.
 
 # The manner of it
 
 *Set down as the mill keeps it, not as a counting house would have it.*
 
-- The song is not started. It is taken up. The near bar begins at the second line, and the rest come in when they hear it. A mill that waits for a first line waits all day, and the warder has no patience for a mill that waits.
-- One verse to one round of the stone. The refrain belongs to the bar that is not pushing, and is said while the hands change. A bar that sings the refrain and pushes at the same time loses the beat and the stone tells on it.
-- No new verses. The rule is chalked in red on the beam, and the warder reads it aloud on the first turning of every tend. A verse that is not in the mill's count is not to be sung. The beam has seven notches for the seven verses and one place planed smooth where an eighth was cut out. The warder does not say who planed it.
+- The song is not started. It is taken up. The near bar begins at the second line, and the rest come in when they hear it. A mill that waits for a first line waits all day.
+- One verse to one round of the stone. The refrain belongs to the bar that is not pushing, and is said while the hands change. A bar that sings the refrain and pushes at the same time loses the beat, and the stone tells on it.
+- No new verses. The rule is chalked in red on the beam, and the warder reads it aloud at the first turning of every tend. The beam has seven notches for the seven verses and one place planed smooth where an eighth was cut out. The warder does not say who planed it.
 - A name is not sung. If a name comes into a verse, the bar takes it and the dust covers it. The mill has no names. The warder has a tally and the priest has a blessing, and neither of them will ask a person what they were called before.
 - The cup goes down the line at the meal and not at the turning. The last to drink rinses the cup and pours the rinse into the flour, so that the flour carries what the mouth could not.
 - When a singer is taken off the bar, the verse is picked up by the next without a gap. The stone does not stop for a person. A mill that stops for a person is a mill with a name in it, and the warder will have the name out before the next tend.
@@ -126,13 +126,13 @@ On the fourth day a man at the far bar took the second line before I had it, and
 
 > A NEW VERSE IS A PERSON COMING BACK. THE MILL DOES NOT WANT THEM BACK. SING WHAT IS ON THE BEAM.
 
-The red is the same red the warder uses on the tally when a turning is short. He cuts the notches with a peat-knife and rubs the cut with the chalk so it will not close. I have seen him do it to the tally and I have seen him do it to the beam, and he does not look at either while he does it. The place where the eighth notch was planed smooth is at the far end, past the seventh, and the grain of the wood there is paler than the rest, the way a floor is paler where a bed has stood.
+The red is the same red the warder uses on the tally when a turning is short. He cuts the notches with a short knife and rubs the cut with the chalk so it will not close. I have seen him do it to the tally and I have seen him do it to the beam, and he does not look at either while he does it. The place where the eighth notch was planed smooth is at the far end, past the seventh, and the grain of the wood there is paler than the rest, the way a floor is paler where a bed has stood.
 
 # What the bowl-priest wrote above
 
 *In gold ink, in the warm sloped hand of the fire-shrine, above the fourth verse:*
 
-> The thin are the generous. What they gave was not lost; it was spent. A vessel emptied in the Hearth's service is not a broken vessel. Do not count their cough as a cost.
+> The thin are the generous. What they gave was not lost; it was spent. A vessel emptied in the fire's service is not a broken vessel. Do not count their cough as a cost.
 
 He wrote it while the mill was at its meal and the stone was still. He used the wet of his thumb to thin the gold, and the grain of the leaf has taken the mark of the thumb at the end of the last word. The grain of myrrh in the fold came off his sleeve when he reached across. It smells of the fire-shrine and not of the mill, and it has stayed in the fold through the carrying.
 
