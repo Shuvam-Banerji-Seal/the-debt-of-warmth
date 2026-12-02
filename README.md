@@ -61,7 +61,7 @@ systemctl --user stop storyforge        # pause (it resumes exactly where it sto
 systemctl --user start storyforge
 python3 forge/orchestrator.py status    # progress.json
 ```
-The model is set with `CHRONICLE_MODEL` (default `opencode-go/hy4-flash-free`). Per-call logs, including every prompt, are written to `.forge/logs/`.
+The model is set with `CHRONICLE_MODEL` (default `tokenrouter/deepseek/deepseek-v4.1-flash-1017-free`). Per-call logs, including every prompt, are written to `.forge/logs/`.
 
 ## Building by hand
 ```bash

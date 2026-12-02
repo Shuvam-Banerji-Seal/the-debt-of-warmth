@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The press: drives the author model (OpenCode, hy4-flash-free) forever.
+"""The press: drives the author model (via OpenCode) forever.
 
 The orchestrator never writes story text. It:
   * hands the author one well-scoped task at a time (genesis, plan, scene,
@@ -36,7 +36,7 @@ FORGE = ROOT / ".forge"
 LOGS = FORGE / "logs"
 PROGRESS = ROOT / "progress.json"
 PROMPTS = ROOT / "forge" / "prompts"
-MODEL = os.environ.get("CHRONICLE_MODEL", "opencode-go/hy4-flash-free")
+MODEL = os.environ.get("CHRONICLE_MODEL", "tokenrouter/deepseek/deepseek-v4.1-flash-1017-free")
 OPENCODE = shutil.which("opencode") or "/usr/bin/opencode"
 CALL_TIMEOUT = int(os.environ.get("CHRONICLE_CALL_TIMEOUT", "5400"))
 BUILD_EVERY = int(os.environ.get("CHRONICLE_BUILD_EVERY", "5"))
