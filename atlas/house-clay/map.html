@@ -505,6 +505,18 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
     E('rect',{x:-4,y:-5,width:8,height:11,fill:'#6b5331',stroke:INK,'stroke-width':1},g);
   }
   terraceKiln(1556,296,0.72,faint);
+  /* the Glaze Room, east of the house, drawn faint: it has a chart of its own */
+  E('rect',{x:1548,y:646,width:190,height:272,fill:'#e2d2ab',stroke:'none',opacity:0.5},faint);
+  E('rect',{x:1548,y:646,width:190,height:272,fill:'none',stroke:INK,'stroke-width':8,opacity:0.5},faint);
+  E('rect',{x:1548,y:646,width:190,height:272,fill:'none',stroke:'#e8d9b6','stroke-width':3,opacity:0.6},faint);
+  for(i=0;i<4;i++){
+    E('circle',{cx:1582+i*44,cy:700,r:15,fill:'#b9b2a1',stroke:INK,'stroke-width':1.4,opacity:0.6},faint);
+    E('circle',{cx:1582+i*44,cy:700,r:7,fill:'none',stroke:FADE,'stroke-width':0.9,opacity:0.7},faint);
+  }
+  E('line',{x1:1564,y1:748,x2:1726,y2:746,stroke:INK,'stroke-width':2.4,opacity:0.5},faint);
+  E('circle',{cx:1704,cy:868,r:12,fill:'#bcae8b',stroke:INK,'stroke-width':1.4,opacity:0.6},faint);
+  E('path',{d:'M1548 780 l-30 4',stroke:INK,'stroke-width':1.6,opacity:0.5},faint);
+  terraceKiln(1618,952,0.6,faint);
   smallHouse(1010,1122,0.9,faint);
   smallHouse(1116,1152,0.8,faint);
   smallHouse(880,1134,0.82,faint);
@@ -546,18 +558,18 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   /* room names */
   T(1014,716,'THE HALL',{font:'FellSC',size:19,ls:4,fill:FADE,anchor:'middle',halo:true});
   T(1266,704,'THE STAIR',{font:'FellSC',size:10,ls:1.4,fill:INK,anchor:'middle',halo:true});
-  T(1400,616,'THE COUNTING CLOSET',{font:'FellSC',size:11,ls:2,fill:INK,anchor:'middle',halo:true});
+  T(1392,616,'THE COUNTING CLOSET',{font:'FellSC',size:11,ls:2,fill:INK,anchor:'middle',halo:true});
   T(952,774,'THE KITCHEN',{font:'FellSC',size:18,ls:3.4,fill:FADE,anchor:'middle',halo:true});
   T(1290,778,'THE GOOD ROOM',{font:'FellSC',size:18,ls:3.4,fill:FADE,anchor:'middle',halo:true});
-  T(1150,376,'THE PAVED COURT',{font:'FellSC',size:18,ls:3.4,fill:FADE,anchor:'middle',halo:true});
+  T(1150,376,'THE COURT',{font:'FellSC',size:18,ls:3.4,fill:FADE,anchor:'middle',halo:true});
 
   /* objects */
   T(924,586,'the notice: one in twelve',{font:'FellIt',size:13,fill:INK,anchor:'middle',halo:true});
   leader(924,578,924,560);
   T(1338,590,'the cupboard, and the box',{font:'FellIt',size:12,fill:INK,anchor:'start',halo:true});
   leader(1390,582,1390,576);
-  T(1416,648,'the cord, folded',{font:'FellIt',size:11,fill:RED,anchor:'middle',halo:true});
-  leader(1404,654,1382,676);
+  T(1418,642,'the cord, folded',{font:'FellIt',size:11,fill:RED,anchor:'middle',halo:true});
+  leader(1400,648,1382,674);
   T(1156,796,'her name on a slate',{font:'FellIt',size:12,fill:INK,anchor:'middle',halo:true});
   leader(1156,788,1156,760);
   T(868,806,'the hearth',{font:'FellIt',size:12,fill:INK,anchor:'start',halo:true});
@@ -581,9 +593,9 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   T(1252,1092,'the Vail roof',{font:'FellIt',size:11,fill:FADE,opacity:0.95,anchor:'middle',halo:true});
   T(640,1300,'the Ilm',{font:'FellIt',size:19,fill:SEA,anchor:'start',halo:true});
   T(1556,286,'a master potter’s kiln',{font:'FellIt',size:11,fill:FADE,opacity:0.9,anchor:'middle',halo:true});
-  T(1522,748,'east to the Glaze Room',{font:'FellIt',size:11,fill:FADE,anchor:'start',halo:true});
-  T(1522,764,'and the terrace kilns',{font:'FellIt',size:11,fill:FADE,anchor:'start',halo:true});
-  leader(1506,722,1518,742);
+  T(1612,600,'the Glaze Room, east',{font:'FellIt',size:12,fill:FADE,anchor:'middle',halo:true});
+  T(1612,618,'charted elsewhere',{font:'FellIt',size:11,fill:FADE,anchor:'middle',halo:true});
+  leader(1540,724,1516,722);
 
   /* ---------- marginal notes in the surveyor’s voice ---------- */
   note(108,292,[
