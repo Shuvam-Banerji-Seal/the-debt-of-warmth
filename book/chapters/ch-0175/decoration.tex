@@ -1,0 +1,86 @@
+\begin{tikzpicture}
+  % The chapter's heart: one dressed head from the row, taken up and turned
+  % over in the hand --- and at its core a darkness that was not the wet of the
+  % turning. It is laid back where it lay, not cut out, not given a word or a
+  % figure. A study of the thing itself, as the register would keep it.
+
+  \begin{scope}[shift={(-0.20,0.10)}, rotate=12]
+    \pgfmathsetmacro{\EL}{4.60}
+    \pgfmathsetmacro{\EW}{0.560}
+
+    % the head: kernels swelling it, the edge scalloped by them
+    \draw[faded!44!ink, line width=0.54pt, opacity=0.66, line join=round]
+      plot[domain=0:1, samples=110, smooth]
+        ({-\EL/2+\EL*\x},{\EW*sin(180*\x)^0.46*(1+0.070*sin(360*11*\x)
+          +0.030*sin(360*5*\x+70))})
+      -- plot[domain=1:0, samples=110, smooth]
+        ({-\EL/2+\EL*\x},{-\EW*sin(180*\x)^0.46*(1+0.070*sin(360*11*\x)
+          +0.030*sin(360*5*\x+70))})
+      -- cycle;
+
+    % the rachis, and the kernels set short along it, row over row
+    \draw[faded!38!ink, line width=0.26pt, opacity=0.34, line cap=round]
+      ({-\EL/2},0) -- (-0.16,0);
+    \draw[faded!38!ink, line width=0.26pt, opacity=0.34, line cap=round]
+      (0.16,0) -- ({\EL/2},0);
+    \foreach \k in {0.055,0.105,0.155,0.205,0.255,0.305,0.355,0.405,
+                    0.455,0.505,0.545,0.595,0.645,0.695,0.745,0.795,0.845,0.895}{
+      \pgfmathsetmacro{\kx}{-\EL/2+\EL*\k}
+      \pgfmathsetmacro{\kh}{\EW*sin(180*\k)^0.46*0.60}
+      \draw[faded!50!ink, line width=0.28pt, opacity=0.56, line cap=round]
+        ({\kx},0) -- ({\kx-0.15},{\kh});
+      \draw[faded!50!ink, line width=0.28pt, opacity=0.56, line cap=round]
+        ({\kx},0) -- ({\kx-0.15},{-\kh});
+    }
+
+    % the awns at the point, long, as barley carries them
+    \draw[faded!52!ink, line width=0.22pt, opacity=0.52, line cap=round]
+      ({-\EL/2},0) -- ({-\EL/2-1.74},0.00);
+    \draw[faded!52!ink, line width=0.22pt, opacity=0.46, line cap=round]
+      ({-\EL/2},0) -- ({-\EL/2-1.64},0.32);
+    \draw[faded!52!ink, line width=0.22pt, opacity=0.46, line cap=round]
+      ({-\EL/2},0) -- ({-\EL/2-1.68},-0.26);
+    \draw[faded!46!ink, line width=0.20pt, opacity=0.38, line cap=round]
+      ({-\EL/2},0) -- ({-\EL/2-1.34},-0.50);
+
+    % the butt: a dressed stub, the stalk cut short
+    \draw[faded!44!ink, line width=0.30pt, opacity=0.44, line cap=round]
+      ({\EL/2},0) -- ({\EL/2+0.30},0.06);
+    \draw[faded!44!ink, line width=0.24pt, opacity=0.38, line cap=round]
+      ({\EL/2-0.12},0.06) -- ({\EL/2+0.24},0.19);
+    \draw[faded!44!ink, line width=0.24pt, opacity=0.38, line cap=round]
+      ({\EL/2-0.12},-0.06) -- ({\EL/2+0.24},-0.15);
+
+    % —— the heart: gone dark inward, the kernels there eaten away ——
+    \fill[ink!70!rubric, opacity=0.16]
+      (0.12,0.11) .. controls (0.02,0.15) and (-0.13,0.05) .. (-0.13,-0.04)
+      .. controls (-0.12,-0.13) and (0.02,-0.13) .. (0.10,-0.09)
+      .. controls (0.16,-0.04) and (0.16,0.06) .. (0.12,0.11) -- cycle;
+    \draw[ink!74!rubric, line width=0.30pt, opacity=0.40, line cap=round]
+      (0.12,0.11) .. controls (0.02,0.15) and (-0.13,0.05) .. (-0.13,-0.04)
+      .. controls (-0.12,-0.13) and (0.02,-0.13) .. (0.10,-0.09)
+      .. controls (0.16,-0.04) and (0.16,0.06) .. (0.12,0.11) -- cycle;
+    \foreach \i in {0,...,11}{
+      \pgfmathsetmacro{\jx}{-0.10+0.020*\i}
+      \pgfmathsetmacro{\jy}{0.06-0.014*\i}
+      \draw[ink!78!rubric, line width=0.36pt, opacity=0.42, line cap=round]
+        ({\jx},{\jy}) -- ({\jx+0.045},{\jy+0.035});
+    }
+    \draw[ink!78!rubric, line width=0.34pt, opacity=0.32, line cap=round]
+      (-0.09,0.03) -- (0.05,-0.04);
+    \draw[ink!78!rubric, line width=0.34pt, opacity=0.32, line cap=round]
+      (-0.08,-0.02) -- (0.06,0.04);
+  \end{scope}
+
+  % the heart marked, as a study marks the place it cannot mend
+  \draw[faded!30!ink, line width=0.20pt, opacity=0.32, line cap=round,
+        dash pattern=on 1.4pt off 1.8pt]
+    (0.16,-0.02) .. controls (0.90,-0.10) and (1.50,-0.32) .. (2.10,-0.52);
+  \node[anchor=west, font=\FellFont\itshape\scriptsize, text=faded,
+        opacity=0.52] at (2.16,-0.54) {the heart, gone dark};
+
+  \node[font=\FellFont\itshape\small, text=faded] at (-0.40,-1.34)
+    {laid back, and the wool drawn over};
+  \node at (-0.40,-1.80)
+    {\pgfornament[width=3.2cm,color=ornament,opacity=0.14,symmetry=c]{84}};
+\end{tikzpicture}
