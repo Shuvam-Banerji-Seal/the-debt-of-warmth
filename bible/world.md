@@ -239,6 +239,9 @@ Grath's trades are clay-digging, slip-mixing, throwing, glazing, firing, peat-cu
 | Quart of small ale | 1 bit |
 | Sour milk, a quart | 1 bit |
 | Salt herring | 2 bits |
+| A peck of barley | 3 bits |
+| A load of firing wood, bid before the harvest | 9 bits |
+| The bottom of a wood stack, sold as a remainder | 5 bits, or two bits and a sack of barley |
 | Smoked eel | 3 bits |
 | Turnips, two | 1 bit |
 | Sheepskin coat | 3 marks |
@@ -250,6 +253,8 @@ Grath's trades are clay-digging, slip-mixing, throwing, glazing, firing, peat-cu
 | A thin return, paid by the district | 30 marks |
 | A phial of quiet ash | 60 marks |
 | A whole return, booked by the Court | 1,200 marks and forty unspent measures |
+
+Wood is sold by the **load**, which is a cart's roped stack cut to a measure and bid for before the harvest by the houses that fire for a living; a barrow of offcut, crooked end-cuts and short birch left after the good of a load has gone is **not a load** and has a price of its own, and a district will not read the two the same way. Barley is sold by the **peck** and the half-peck, and a sack is weighed in the lifting where the seller can see it and not in a yard.
 
 ### The dangers
 
