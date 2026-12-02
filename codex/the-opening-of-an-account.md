@@ -39,7 +39,7 @@ Two articles are new. The third question and the half-slate came in with the Thi
 
 6. The third: *What will you do when the cold comes?* The answer is entered as it is given. It is not corrected.
 
-> *Margin:* The article came in with the Thin Year, when the roads were full of men the districts would not lodge and the Court wished to know what it would be asked to carry. The assessor calls the column *conduct foreseen*. I call it the answer. A woman said she would stand in the peat until it was ordinary. A Wasteling answered with a question of his own, *Will you be warm?*, and I entered it under the third, because the article says as given. The assessor struck it and wrote *no answer*. I put it back. It is the only answer a Wasteling has given me.
+> *Margin:* The article came in with the Thin Year, when the roads were full of men the districts would not lodge and the Court wished to know what it would be asked to carry. The assessor calls the column *conduct foreseen*. I call it the answer. A woman said she would go down into the peat and stay until it was ordinary. A Wasteling answered with a question of his own, *Will you be warm?*, and I entered it under the third, because the article says as given. The assessor struck it and wrote *no answer*. I put it back. It is the only answer a Wasteling has given me.
 
 ## III. Of the twelve and the drawing
 
@@ -83,7 +83,7 @@ Two articles are new. The third question and the half-slate came in with the Thi
 
 # The opening-song
 
-*Said low while the ink dries, never in the factor's hearing. It came up the river with the salt and has a shore in it that Greybank has not got; I have not mended it.*
+*Said low while the ink dries, never in the factor's hearing. It came up the river with the salt and has a Vhaleni turn in it; I have not mended it.*
 
 What will you do when the cold comes?
 Say it as you please;
