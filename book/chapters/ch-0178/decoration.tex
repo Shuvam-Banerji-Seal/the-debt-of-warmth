@@ -1,0 +1,154 @@
+\begin{tikzpicture}
+  % The chapter's heart: the shed board and the two the house no longer counts.
+  % Six are asleep under the cloth at the left, out of the frame's way. Apart,
+  % in bare light, stands the seventh, footless, its base closed with a pale
+  % ring where the foot parted; and the eighth, with its own foot folded into
+  % its mouth. Between them, on a nest of straw, the foot itself, laid down
+  % before the bowl like a coin beside a purse. A length of empty board between
+  % the two, because a gap is a thing the house keeps as carefully as a bowl.
+
+  % —— straw: a loose nest, the drift on the board, a little spilled off the edge ——
+  \foreach \i in {0,...,9}{
+    \pgfmathsetmacro{\sx}{-0.28+0.12*\i}
+    \pgfmathsetmacro{\sa}{-14+6*\i}
+    \pgfmathsetmacro{\sl}{0.56+0.10*sin(47*\i)}
+    \draw[ornament!70!faded, line width=0.22pt, opacity=0.28, line cap=round]
+      (\sx,{-0.06-0.030*sin(31*\i)}) -- ++(\sa:\sl);
+  }
+  \foreach \i in {0,...,13}{
+    \pgfmathsetmacro{\sx}{-0.66+0.245*\i}
+    \pgfmathsetmacro{\sy}{0.13-0.05*sin(53*\i)}
+    \pgfmathsetmacro{\sa}{-22+30*sin(71*\i)}
+    \pgfmathsetmacro{\sl}{0.20+0.12*sin(37*\i)}
+    \draw[ornament!56!faded, line width=0.20pt, opacity=0.22, line cap=round]
+      (\sx,\sy) -- ++(\sa:\sl);
+  }
+  \foreach \i in {0,...,9}{
+    \pgfmathsetmacro{\sx}{-4.30+0.94*\i}
+    \pgfmathsetmacro{\sy}{-0.14-0.04*sin(43*\i)}
+    \pgfmathsetmacro{\sa}{14+26*sin(59*\i)}
+    \draw[ornament!44!faded, line width=0.18pt, opacity=0.15, line cap=round]
+      (\sx,\sy) -- ++(\sa:{0.16+0.08*sin(29*\i)});
+  }
+
+  % —— the board's edge, worn and a little out of true ——
+  \draw[faded!32!ink, line width=0.52pt, opacity=0.42, line cap=round]
+    (-4.80,0.00) .. controls (-2.20,0.05) and (0.70,-0.02) .. (2.20,0.01);
+  \draw[faded!32!ink, line width=0.52pt, opacity=0.42, line cap=round]
+    (2.34,0.01) .. controls (3.30,0.04) and (4.10,-0.01) .. (4.80,0.02);
+
+  % —— the cloth at the left, holding six: a low ridge, a hem ——
+  \fill[faded!24!ink, opacity=0.08]
+    (-4.90,0.00) .. controls (-4.82,0.50) and (-4.48,0.62) .. (-4.20,0.48)
+    .. controls (-4.00,0.38) and (-3.74,0.46) .. (-3.56,0.38)
+    .. controls (-3.40,0.31) and (-3.32,0.16) .. (-3.26,0.00) -- cycle;
+  \draw[faded!46!ink, line width=0.56pt, opacity=0.38, line join=round]
+    (-4.90,0.00) .. controls (-4.82,0.50) and (-4.48,0.62) .. (-4.20,0.48)
+    .. controls (-4.00,0.38) and (-3.74,0.46) .. (-3.56,0.38)
+    .. controls (-3.40,0.31) and (-3.32,0.16) .. (-3.26,0.00);
+  \draw[faded!42!ink, line width=0.40pt, opacity=0.30, line cap=round]
+    (-3.26,0.00) .. controls (-3.34,-0.07) and (-3.52,-0.05) .. (-3.72,-0.09)
+    .. controls (-4.06,-0.13) and (-4.52,-0.06) .. (-4.90,-0.05);
+  % the hem band, and the stitches along it
+  \draw[faded!38!ink, line width=0.28pt, opacity=0.24, line cap=round,
+        dash pattern=on 2.4pt off 2.2pt]
+    (-4.90,0.028) .. controls (-4.52,-0.012) and (-4.06,-0.055)
+    .. (-3.72,-0.030) .. controls (-3.56,-0.018) and (-3.36,0.020)
+    .. (-3.28,0.048);
+  \draw[faded!38!ink, line width=0.30pt, opacity=0.24, line cap=round]
+    (-4.44,0.12) .. controls (-4.36,0.30) and (-4.28,0.42) .. (-4.24,0.47);
+  \draw[faded!36!ink, line width=0.28pt, opacity=0.20, line cap=round]
+    (-3.78,0.06) .. controls (-3.74,0.22) and (-3.68,0.34) .. (-3.62,0.40);
+  \draw[faded!34!ink, line width=0.24pt, opacity=0.16, line cap=round,
+        dash pattern=on 1.4pt off 1.8pt]
+    (-3.48,0.15) .. controls (-3.54,0.10) and (-3.62,0.04) .. (-3.68,-0.02);
+
+  % —— the seventh: standing on nothing, leaned a little ——
+  \begin{scope}[rotate around={-2.5:(-1.75,0.10)}]
+    \fill[ink!40!faded, opacity=0.035]
+      (-1.75,1.08) ellipse [x radius=1.06, y radius=0.235];
+    \fill[gold!34!faded, opacity=0.06]
+      (-1.75,1.01) ellipse [x radius=0.92, y radius=0.17];
+    \draw[ink!42!faded, line width=0.38pt, opacity=0.32]
+      (-1.75,1.08) ellipse [x radius=1.06, y radius=0.235];
+    \draw[ink!50!faded, line width=0.80pt, opacity=0.72]
+      (-1.75,1.10) ellipse [x radius=1.20, y radius=0.30];
+    \draw[ink!50!faded, line width=0.76pt, opacity=0.68, line cap=round,
+          line join=round]
+      (-2.95,1.10) .. controls (-2.86,0.70) and (-2.44,0.28) .. (-2.12,0.10);
+    \draw[ink!50!faded, line width=0.76pt, opacity=0.68, line cap=round,
+          line join=round]
+      (-0.55,1.10) .. controls (-0.64,0.70) and (-1.06,0.28) .. (-1.38,0.10);
+    % the base, flat, and nothing under it
+    \draw[ink!44!faded, line width=0.56pt, opacity=0.54, line cap=round]
+      (-2.12,0.10) -- (-1.38,0.10);
+    % the pale ring on the floor of it, clean at both edges
+    \draw[gold!56!faded, line width=0.46pt, opacity=0.56]
+      (-1.75,0.95) ellipse [x radius=0.42, y radius=0.098];
+    \draw[gold!34!faded, line width=0.24pt, opacity=0.28]
+      (-1.75,0.95) ellipse [x radius=0.318, y radius=0.072];
+    % the wheel's turning, faint across the wall
+    \draw[ink!26!faded, line width=0.20pt, opacity=0.13, line cap=round]
+      (-2.32,0.30) -- (-1.16,0.30);
+    \draw[ink!26!faded, line width=0.20pt, opacity=0.13, line cap=round]
+      (-2.48,0.46) -- (-1.02,0.46);
+    \draw[ink!26!faded, line width=0.20pt, opacity=0.13, line cap=round]
+      (-2.60,0.62) -- (-0.90,0.62);
+    \draw[ink!26!faded, line width=0.20pt, opacity=0.14, line cap=round]
+      (-2.71,0.78) -- (-0.79,0.78);
+  \end{scope}
+  \draw[faded!30!ink, line width=0.28pt, opacity=0.15, line cap=round,
+        dash pattern=on 2.4pt off 2pt]
+    (-2.30,-0.13) .. controls (-1.70,-0.19) and (-1.10,-0.16) .. (-0.86,-0.09);
+
+  % —— its foot, set down in the straw before it ——
+  \fill[ink!32!faded, opacity=0.12]
+    (0.30,0.10) ellipse [x radius=0.46, y radius=0.155];
+  \draw[ink!50!faded, line width=0.68pt, opacity=0.64]
+    (0.30,0.10) ellipse [x radius=0.46, y radius=0.155];
+  \draw[ink!42!faded, line width=0.44pt, opacity=0.46]
+    (0.30,0.10) ellipse [x radius=0.335, y radius=0.108];
+  \draw[gold!48!faded, line width=0.28pt, opacity=0.44]
+    (0.30,0.10) ellipse [x radius=0.396, y radius=0.132];
+  \draw[faded!34!ink, line width=0.24pt, opacity=0.15, line cap=round,
+        dash pattern=on 1.8pt off 1.8pt]
+    (-0.22,-0.02) -- (0.80,-0.03);
+
+  % —— the eighth: shallower, older, its own foot folded in its mouth ——
+  \fill[ink!38!faded, opacity=0.035]
+    (3.55,0.84) ellipse [x radius=0.70, y radius=0.175];
+  \draw[ink!40!faded, line width=0.34pt, opacity=0.28]
+    (3.55,0.84) ellipse [x radius=0.70, y radius=0.175];
+  \draw[ink!46!faded, line width=0.70pt, opacity=0.58]
+    (3.55,0.86) ellipse [x radius=0.78, y radius=0.225];
+  \draw[ink!46!faded, line width=0.68pt, opacity=0.56, line cap=round,
+        line join=round]
+    (2.77,0.86) .. controls (2.86,0.50) and (3.02,0.20) .. (3.16,0.04);
+  \draw[ink!46!faded, line width=0.68pt, opacity=0.56, line cap=round,
+        line join=round]
+    (4.33,0.86) .. controls (4.24,0.50) and (4.08,0.20) .. (3.94,0.04);
+  \draw[ink!42!faded, line width=0.52pt, opacity=0.44, line cap=round]
+    (3.16,0.04) -- (3.94,0.04);
+  % its foot, lying folded in the mouth, pale ring up
+  \draw[ink!42!faded, line width=0.44pt, opacity=0.44]
+    (3.52,0.68) ellipse [x radius=0.305, y radius=0.082];
+  \draw[ink!36!faded, line width=0.26pt, opacity=0.26]
+    (3.52,0.68) ellipse [x radius=0.225, y radius=0.060];
+  \draw[gold!48!faded, line width=0.26pt, opacity=0.38]
+    (3.52,0.68) ellipse [x radius=0.265, y radius=0.071];
+  % the old seam down its wall, and the lip it crosses
+  \draw[ink!54!rubric, line width=0.40pt, opacity=0.38, line join=round,
+        line cap=round]
+    (3.18,0.94) -- (3.13,0.78) -- (3.22,0.62) -- (3.15,0.42) -- (3.24,0.24)
+    -- (3.19,0.06);
+  \draw[ink!54!rubric, line width=0.32pt, opacity=0.30, line cap=round]
+    (3.22,0.62) -- (3.33,0.57);
+  \draw[faded!30!ink, line width=0.28pt, opacity=0.14, line cap=round,
+        dash pattern=on 2.4pt off 2pt]
+    (2.84,-0.10) .. controls (3.40,-0.17) and (4.10,-0.15) .. (4.42,-0.08);
+
+  \node[font=\FellFont\itshape\small, text=faded, opacity=0.58] at (0.20,-0.68)
+    {and no figure for either};
+  \node at (0.20,-1.06)
+    {\pgfornament[width=3.3cm,color=ornament,opacity=0.14,symmetry=c]{81}};
+\end{tikzpicture}
