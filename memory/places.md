@@ -976,8 +976,70 @@ The lower bridge, carrying the Clay Road and the river road out east of the town
 
 ### House Clay
 **Kind:** house, holding. **Region:** High Kiln, Sill.
-The kiln-master's house of Berr Clay, Thane of Clay, above the terrace. The red wool cord is folded away in a drawer here, and a locked box kept in the house has never been destroyed.
-**Relations:** In High Kiln, above Low Kiln and west of the Glaze Room.
+The kiln-master's house of Berr Clay, Thane of Clay, above the terrace: the old glaze-mixers' house of four generations, its domestic range built about a paved court and the Glaze Room standing east of it. The red wool cord of the office is folded away in a drawer here, and a locked box kept in the house has never been destroyed --- the box the true subtraction goes up the clay road in after every reading at the Cross, twelve of the Thin Year and eighteen of this one and thirty in all, with the key gone up in a coat pocket that never comes back down and no key under any other roof.
+**Relations:** In High Kiln, above Low Kiln and west of the Glaze Room; the steep street passes its door and the clay road lies below the terrace.
+
+*The close ground of the house is on `atlas/house-clay`: the hall and its long table, the counting closet, the stair, the kitchen, the good room, the paved court and the way east to the Glaze Room, drawn at the scale of the house's own long table. Surveyed and inked in Y.H. 814, the month of Grain. Direction is from the street door.*
+
+### The hall of House Clay
+**Kind:** hall, room. **Region:** House Clay, High Kiln.
+The room behind the street door where the household and the masters sit: a long table with a bench, the Thane's chair at its head, a coat on a peg by the door and a dish with the green of tasted lead glaze at its rim. A printed notice of one in twelve is nailed on the north wall; the narrow slate Berr carries up from the Cross is set face down on the table with its writing inward, and a daughter's name is kept on a slate on the same wall. No figure is read aloud in this room; the reading belongs to the Cross, and the difference comes home here.
+**Relations:** Inside House Clay, behind the street door at the head of the steep street; the counting closet opens off the stair passage to its east and the kitchen lies beyond the long wall to the south.
+
+### The counting closet
+**Kind:** counting room, closet. **Region:** House Clay, High Kiln.
+The small dry room off the stair passage where the district's arithmetic is kept at home: the cupboard with the locked box in it, a desk with one drawer open a hand's width on the red cord, and a shelf of tallies with the factor's letters in their oiled wrap. It is swept, cold, and entered by nobody but the household; the surveyor was shown the cupboard and not the lock opened.
+**Relations:** Inside House Clay, east of the stair; the box goes from here down the clay road to the Cross on every Account-day and comes back up locked.
+
+### The cupboard of the box
+**Kind:** cupboard. **Region:** the counting closet, House Clay.
+The cupboard against the north wall of the counting closet in which the locked box stands, one leaf left standing open on a dark interior. Nothing else is kept in it, and the box has never been destroyed.
+**Relations:** In the counting closet of House Clay; the desk with the cord below it, the tallies and the factor's letters on the east wall.
+
+### The locked box
+**Kind:** box, keeping. **Region:** House Clay, High Kiln.
+The iron-banded box with a lock plate and a keyhole in which Berr Clay has read the difference between the figure read and the figure paid: twelve subtractions of the Thin Year and eighteen of Y.H. 814, thirty in all, each entered as the true levy went up from one in three while one in twelve was announced. It has never been destroyed. The key went up the clay road in a coat pocket that never comes back down, and no key hangs under the Vail roof.
+**Relations:** Kept in the cupboard of the counting closet of House Clay, above the terrace; the figure read aloud at the Cross is not the figure paid until it reaches this box.
+
+### The red wool cord
+**Kind:** cord, office. **Region:** House Clay, High Kiln.
+The cord of red wool Berr Clay wears across his chest when he sits as Thane, and takes off before he goes home, folding it square into the drawer of the desk in the counting closet. The bench does not follow him, and the drawer is left open a hand's width.
+**Relations:** Kept in the drawer in the counting closet of House Clay; worn at the Cross on Account-days and folded away under the same roof the district's arithmetic goes to.
+
+### The printed notice of House Clay
+**Kind:** notice, board. **Region:** the hall of House Clay.
+The printed notice of one in twelve nailed on the north wall of the hall, the same figure that stands at the Cross: *as the notice says*. It is what a man can be seen reading, and it has never been corrected.
+**Relations:** In the hall of House Clay; the Weighing notice at the Hearthseat is its parent, and the reading block at the Cross is where it is spoken aloud.
+
+### The daughter's slate
+**Kind:** slate, keeping. **Region:** the hall of House Clay.
+The narrow slate on which a daughter's name is kept, hung on the north wall of the hall beside the notice. The girl came back thin in Y.H. 800 and does not remember her father; the deduction on her return has never been corrected, because a household does not look a gift in the mouth, and the gift was bought whole out of Low Kiln and called a kindness from the Hearth. Nobody reads the writing aloud.
+**Relations:** In the hall of House Clay, High Kiln; the boy has never entered the house and knows it only by what the district says of it.
+
+### The kitchen of House Clay
+**Kind:** kitchen. **Region:** House Clay, High Kiln.
+The working room at the south-west of the house: a hearth in the west wall with a chimney breast beyond it, a pot on the fire, a bread board with the day's loaves and a knife, a meal bin and a pail. Its smoke goes down the terrace with everybody else's.
+**Relations:** Inside House Clay, south of the hall and west of the good room.
+
+### The good room
+**Kind:** room. **Region:** House Clay, High Kiln.
+The dry, swept room at the south-east of the house, with a window in the south wall over the broken lip of the terrace and a chair set at the light, a cupboard on the east wall and a chest with a folded quilt. The daughter's slate hangs on its north wall. It is the one room in the house with nothing in it that the district pays for.
+**Relations:** Inside House Clay, east of the kitchen and west of the door out to the Glaze Room.
+
+### The paved court
+**Kind:** court, yard. **Region:** House Clay, High Kiln.
+The walled court between the house and the barley strip: a stone wall with a gate standing open on the steep street, cart ruts to the back door, a cart with the lead cask and a carter at the gate, a kitchen garden in a dug bed, a woodpile, a bench, a dog asleep and the ash pit at the east wall. The lead comes up in a cask; the ash goes out.
+**Relations:** North of House Clay, inside its wall; the barley strip of High Kiln lies above it and the steep street below.
+
+### The broken lip of the terrace
+**Kind:** terrace edge, broken ground. **Region:** High Kiln, Sill.
+The broken edge where the High Kiln terrace falls away to Low Kiln, hatched on the charts and unsafe in the dark: the Vail roof, the yard well and the Clay Yard lie below it, and the steep street comes up past its foot.
+**Relations:** South of House Clay and the Glaze Room, above Low Kiln.
+
+### the barley strip of High Kiln
+**Kind:** field. **Region:** High Kiln, Sill.
+The narrow barley strip along the top of the terrace above the kilns and the houses, furrowed and walked to by the ridge; the sweet edge of lead glaze crosses it when the wind comes wrong off the Glaze Room.
+**Relations:** Above the paved court of House Clay and the master potters' kilns; the ridge and the north road lie beyond.
 
 ### House Silt
 **Kind:** house, holding. **Region:** Low Kiln, Sill.
