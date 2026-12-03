@@ -1,0 +1,222 @@
+\begin{tikzpicture}
+  % The chapter's heart: one length of split wood lying across clay that is not
+  % yet a board. The plate is the clay; at the top the yard's far lip stands,
+  % with rime along it. The wood is cut dark against it — bark, split face and
+  % sawn end — and lies over the scored square where the board will be cut, the
+  % billet's shadow crossing the seats nobody has thrown for. Out of the right
+  % edge the cut end of another billet comes in, so that what is offered is more
+  % than the picture holds: a load that could warm a house, laid on clay that
+  % does not yet exist, with no paper, no slate and no witness under either.
+
+  % —— the yard beyond the clay: a hand's breadth of flags and their rime ——
+  \fill[ornament!12!vellum, opacity=0.46] (-5.20,1.20) rectangle (5.20,1.48);
+  \draw[faded!44!ink, line width=0.42pt, opacity=0.30, line cap=round]
+    (-5.20,1.20) .. controls (-3.60,1.23) and (-1.80,1.17) .. (0.20,1.20)
+    .. controls (2.10,1.23) and (3.80,1.17) .. (5.20,1.20);
+  \draw[faded!30!ink, line width=0.22pt, opacity=0.14, line cap=round]
+    (-5.20,1.40) .. controls (-3.20,1.43) and (-0.60,1.37) .. (1.60,1.40)
+    .. controls (3.20,1.42) and (4.40,1.38) .. (5.20,1.40);
+  \foreach \jx in {-4.30,-3.10,-1.90,-0.60,0.70,2.00,3.30,4.60}{
+    \draw[faded!28!ink, line width=0.22pt, opacity=0.13, line cap=round]
+      (\jx,1.20) -- (\jx,1.47);
+  }
+
+  % —— the clay: one plate of it, kept damp under the frost ——
+  \fill[rubric!13!vellum, opacity=0.60] (-5.20,-1.48) rectangle (5.20,1.20);
+  \fill[rubric!34!ink, opacity=0.10]
+    (-5.20,1.14) .. controls (-3.60,1.17) and (-1.80,1.11) .. (0.20,1.14)
+    .. controls (2.10,1.17) and (3.80,1.11) .. (5.20,1.14)
+    -- (5.20,1.02) .. controls (3.80,0.99) and (2.10,1.05) .. (0.20,1.02)
+    .. controls (-1.80,0.99) and (-3.60,1.05) .. (-5.20,1.02) -- cycle;
+  % —— the spade's drags, before the yard left it alone ——
+  \draw[rubric!32!ink, line width=0.24pt, opacity=0.15, line cap=round]
+    (-4.90,0.92) .. controls (-2.80,1.00) and (-0.20,0.86) .. (2.10,0.94)
+    .. controls (3.60,0.99) and (4.60,0.91) .. (5.15,0.95);
+  \draw[rubric!30!ink, line width=0.22pt, opacity=0.12, line cap=round]
+    (-4.60,-1.06) .. controls (-2.20,-0.98) and (0.60,-1.12) .. (2.80,-1.04)
+    .. controls (4.10,-1.00) and (4.80,-1.05) .. (5.15,-1.03);
+  \draw[rubric!28!ink, line width=0.20pt, opacity=0.10, line cap=round]
+    (-3.40,0.66) .. controls (-1.60,0.70) and (0.80,0.60) .. (2.60,0.64);
+  % —— the wet still standing in the low ground of it ——
+  \fill[rubric!7!vellum, opacity=0.38]
+    (-2.60,0.66) .. controls (0.60,0.74) and (2.40,0.62) .. (3.80,0.68)
+    .. controls (2.40,0.46) and (0.60,0.40) .. (-2.60,0.54) -- cycle;
+
+  % —— the score: the square of a board cut in clay that is not cut ——
+  \draw[rubric!54!ink, line width=0.46pt, opacity=0.46,
+        dash pattern=on 4.6pt off 2.8pt, line join=round]
+    (-3.30,-0.10) -- (3.30,-0.10) -- (3.30,-0.98) -- (-3.30,-0.98) -- cycle;
+  \draw[rubric!38!ink, line width=0.22pt, opacity=0.17]
+    (-3.30,-0.20) -- (3.30,-0.20);
+  \draw[rubric!38!ink, line width=0.22pt, opacity=0.15]
+    (-3.40,-0.10) -- (-3.40,-0.98);
+  \draw[rubric!38!ink, line width=0.22pt, opacity=0.15]
+    (3.40,-0.10) -- (3.40,-0.98);
+
+  % —— six seats pressed in the score, and not one pot standing in any ——
+  \foreach \cx/\cy/\rx/\ry in {%
+    -2.16/-0.33/0.430/0.132, 0.00/-0.35/0.448/0.138, 2.16/-0.32/0.424/0.130,
+    -2.24/-0.72/0.456/0.142, 0.00/-0.74/0.472/0.148, 2.24/-0.71/0.450/0.140}{
+    \fill[rubric!6!vellum, opacity=0.55]
+      (\cx,\cy) ellipse [x radius=\rx, y radius=\ry];
+    \fill[rubric!34!ink, opacity=0.14]
+      (\cx,\cy) ellipse [x radius=\rx, y radius=\ry];
+    \draw[rubric!56!ink, line width=0.42pt, opacity=0.46]
+      (\cx,\cy) ellipse [x radius=\rx, y radius=\ry];
+    \draw[rubric!40!ink, line width=0.22pt, opacity=0.20]
+      (\cx,\cy) ellipse [x radius={\rx*0.70}, y radius={\ry*0.64}];
+    \draw[vellum, line width=1.0pt, opacity=0.40, line cap=round]
+      ({\cx-\rx*0.70},{\cy+\ry*0.26})
+      .. controls ({\cx-\rx*0.24},{\cy+\ry*0.96}) and ({\cx+\rx*0.24},{\cy+\ry*0.96})
+      .. ({\cx+\rx*0.70},{\cy+\ry*0.22});
+  }
+  % the near seat at the right end, with a hairline through its clay
+  \draw[rubric!58!ink, line width=0.34pt, opacity=0.54, line cap=round]
+    (2.02,-0.66) .. controls (2.24,-0.78) and (2.44,-0.63) .. (2.70,-0.75);
+
+  % —— the cut end of another billet, coming in out of the right edge ——
+  \fill[ink!44!faded, opacity=0.10]
+    (3.06,0.60) .. controls (4.20,0.62) and (5.00,0.56) .. (5.20,0.58)
+    -- (5.20,0.44) -- (3.06,0.44) -- cycle;
+  \fill[ink!58!faded, opacity=0.70] (3.10,0.92) rectangle (5.20,0.26);
+  \fill[ink, opacity=0.34] (3.10,0.92) rectangle (5.20,0.74);
+  \fill[vellum, opacity=0.34] (3.10,0.70) rectangle (5.20,0.50);
+  \draw[ink, line width=0.56pt, opacity=0.62, line join=round]
+    (3.10,0.92) -- (5.20,0.92) -- (5.20,0.26) -- (3.10,0.26);
+  \draw[gold!56!faded, line width=0.24pt, opacity=0.34, line cap=round]
+    (3.30,0.62) -- (5.12,0.618);
+  \draw[gold!50!faded, line width=0.20pt, opacity=0.22, line cap=round]
+    (3.28,0.36) .. controls (4.00,0.38) and (4.70,0.34) .. (5.14,0.36);
+  \fill[gold!42!vellum, opacity=0.92]
+    (3.10,0.59) ellipse [x radius=0.090, y radius=0.330];
+  \draw[ink, line width=0.50pt, opacity=0.60]
+    (3.10,0.59) ellipse [x radius=0.090, y radius=0.330];
+  \draw[ink!46!faded, line width=0.22pt, opacity=0.34]
+    (3.10,0.59) ellipse [x radius=0.052, y radius=0.196];
+  \draw[ink!40!faded, line width=0.18pt, opacity=0.22]
+    (3.10,0.59) ellipse [x radius=0.026, y radius=0.100];
+  \draw[ink, line width=0.26pt, opacity=0.42, line cap=round]
+    (3.10,0.61) -- (3.17,0.80);
+  \draw[ink!70!faded, line width=0.30pt, opacity=0.40, line cap=round]
+    (3.04,0.48) arc (250:110:0.092 and 0.320);
+
+  % —— the shadow the wood throws, going down across the score ——
+  \begin{scope}[rotate=8, shift={(-1.00,0.11)}]
+    \fill[ink!44!faded, opacity=0.13]
+      (-0.70,-0.06) ellipse [x radius=3.80, y radius=0.340];
+    \fill[ink!44!faded, opacity=0.09]
+      (-0.70,-0.12) ellipse [x radius=3.20, y radius=0.250];
+  \end{scope}
+
+  % —— the load: one length of split wood, laid across the clay ——
+  \begin{scope}[rotate=8, shift={(-1.05,0.24)}]
+    \begin{scope}
+      \clip (-4.40,0.42)
+        .. controls (-3.80,0.35) and (-3.50,0.45) .. (-2.90,0.38)
+        .. controls (-2.40,0.32) and (-2.00,0.45) .. (-1.40,0.38)
+        .. controls (-0.90,0.32) and (-0.40,0.44) .. (0.20,0.37)
+        .. controls (0.80,0.31) and (1.40,0.43) .. (2.00,0.38)
+        -- (2.90,0.36) -- (2.90,-0.36) -- (2.30,-0.40)
+        .. controls (1.80,-0.45) and (1.30,-0.33) .. (0.70,-0.40)
+        .. controls (0.10,-0.46) and (-0.40,-0.34) .. (-1.00,-0.41)
+        .. controls (-1.60,-0.47) and (-2.10,-0.35) .. (-2.70,-0.42)
+        .. controls (-3.20,-0.47) and (-3.70,-0.36) .. (-4.40,-0.42)
+        -- cycle;
+      % the body of it, dark against the clay
+      \fill[ink!66!faded, opacity=0.80] (-4.60,-0.50) rectangle (3.00,0.50);
+      % the split face, paler than the bark, lying along the upper side
+      \fill[vellum, opacity=0.42]
+        (-4.60,0.36) -- (3.00,0.33) -- (3.00,-0.06)
+        .. controls (1.90,-0.02) and (1.30,-0.12) .. (0.20,-0.08)
+        .. controls (-0.90,-0.04) and (-1.70,-0.14) .. (-2.80,-0.10)
+        .. controls (-3.60,-0.07) and (-4.10,-0.12) .. (-4.60,-0.08) -- cycle;
+      % the bark: one strip along the crown, and the shade under the belly
+      \fill[ink, opacity=0.44]
+        (-4.60,0.50) -- (3.00,0.50) -- (3.00,0.37)
+        .. controls (2.00,0.41) and (1.40,0.31) .. (0.60,0.36)
+        .. controls (-0.20,0.41) and (-1.00,0.31) .. (-1.90,0.36)
+        .. controls (-2.80,0.41) and (-3.60,0.32) .. (-4.60,0.36) -- cycle;
+      \fill[ink, opacity=0.30]
+        (-4.60,-0.20)
+        .. controls (-3.60,-0.14) and (-2.80,-0.23) .. (-1.90,-0.18)
+        .. controls (-1.00,-0.13) and (-0.20,-0.23) .. (0.60,-0.18)
+        .. controls (1.40,-0.13) and (2.00,-0.23) .. (3.00,-0.19)
+        -- (3.00,-0.50) -- (-4.60,-0.50) -- cycle;
+      % —— the grain, drawn out pale along the split, and one knot ——
+      \draw[vellum, line width=1.2pt, opacity=0.30, line cap=round]
+        (-4.40,0.24) .. controls (-2.20,0.28) and (0.60,0.18) .. (2.86,0.23);
+      \draw[vellum, line width=0.9pt, opacity=0.22, line cap=round]
+        (-4.40,0.12) .. controls (-2.60,0.06) and (0.20,0.16) .. (2.84,0.09);
+      \draw[vellum, line width=0.7pt, opacity=0.16, line cap=round]
+        (-4.40,0.16) .. controls (-2.00,0.22) and (1.00,0.10) .. (2.84,0.15);
+      \draw[ink, line width=0.30pt, opacity=0.40]
+        (-1.40,0.16) ellipse [x radius=0.104, y radius=0.044];
+      \draw[vellum, line width=0.8pt, opacity=0.26]
+        (-1.40,0.16) ellipse [x radius=0.052, y radius=0.020];
+      % a rusted nail once driven in, and drawn out again
+      \fill[ink, opacity=0.34, rotate=16]
+        (1.30,0.14) ellipse [x radius=0.024, y radius=0.014];
+    \end{scope}
+    % —— the outline, struck hard, bark and split and all ——
+    \draw[ink, line width=0.70pt, opacity=0.66, line join=round]
+      (-4.40,0.42)
+      .. controls (-3.80,0.35) and (-3.50,0.45) .. (-2.90,0.38)
+      .. controls (-2.40,0.32) and (-2.00,0.45) .. (-1.40,0.38)
+      .. controls (-0.90,0.32) and (-0.40,0.44) .. (0.20,0.37)
+      .. controls (0.80,0.31) and (1.40,0.43) .. (2.00,0.38)
+      -- (2.90,0.36) -- (2.90,-0.36) -- (2.30,-0.40)
+      .. controls (1.80,-0.45) and (1.30,-0.33) .. (0.70,-0.40)
+      .. controls (0.10,-0.46) and (-0.40,-0.34) .. (-1.00,-0.41)
+      .. controls (-1.60,-0.47) and (-2.10,-0.35) .. (-2.70,-0.42)
+      .. controls (-3.20,-0.47) and (-3.70,-0.36) .. (-4.40,-0.42);
+    % —— the sawn end, turned out to the weather ——
+    \fill[gold!44!vellum, opacity=0.95]
+      (2.88,0.00) ellipse [x radius=0.106, y radius=0.362];
+    \draw[ink, line width=0.60pt, opacity=0.62]
+      (2.88,0.00) ellipse [x radius=0.106, y radius=0.362];
+    \draw[ink!52!faded, line width=0.26pt, opacity=0.40]
+      (2.88,0.00) ellipse [x radius=0.062, y radius=0.222];
+    \draw[ink!46!faded, line width=0.20pt, opacity=0.26]
+      (2.88,0.00) ellipse [x radius=0.030, y radius=0.112];
+    \draw[ink, line width=0.26pt, opacity=0.44, line cap=round]
+      (2.88,0.02) -- (2.95,0.23);
+    \draw[ink!70!faded, line width=0.34pt, opacity=0.44, line cap=round]
+      (2.78,0.06) arc (110:250:0.108 and 0.352);
+  \end{scope}
+  % —— the pale line its edge leaves on the clay, where light gets under it ——
+  \begin{scope}[rotate=8, shift={(-1.05,0.24)}]
+    \clip (-4.50,-0.30)
+      .. controls (-2.20,-0.40) and (0.60,-0.28) .. (2.92,-0.32)
+      -- (2.92,-0.62)
+      .. controls (0.60,-0.58) and (-2.20,-0.68) .. (-4.50,-0.58) -- cycle;
+    \fill[vellum, opacity=0.34]
+      (-4.50,-0.40) .. controls (-2.20,-0.48) and (0.60,-0.36) .. (2.92,-0.40)
+      -- (2.92,-0.50) .. controls (0.60,-0.46) and (-2.20,-0.58) .. (-4.50,-0.50)
+      -- cycle;
+  \end{scope}
+
+  % —— rime lying pale in the grain, where no hand has been ——
+  \foreach \i in {0,...,8}{
+    \pgfmathsetmacro{\fx}{-4.10+0.700*\i}
+    \pgfmathsetmacro{\fy}{0.75+0.122*\fx+0.010*sin(67*\i+12)}
+    \foreach \a in {62,150,238,326}{
+      \draw[vellum, line width=0.9pt, opacity=0.44, line cap=round]
+        (\fx,\fy) -- ++({\a+7*sin(37*\i)}:{0.038+0.010*sin(43*\i)});
+    }
+  }
+  \foreach \i in {0,...,11}{
+    \pgfmathsetmacro{\fx}{-5.06+0.900*\i}
+    \pgfmathsetmacro{\fy}{1.220+0.008*sin(71*\i+18)}
+    \foreach \a in {76,164,252}{
+      \draw[gold!56!faded, line width=0.19pt, opacity=0.32, line cap=round]
+        (\fx,\fy) -- ++({\a+5*sin(29*\i)}:{0.036+0.009*sin(37*\i)});
+    }
+    \fill[faded!52!ink, opacity=0.18] (\fx,\fy) circle (0.007);
+  }
+
+  % —— and nothing under it: no paper, no slate, no witness ——
+  \node[font=\FellFont\itshape\small, text=faded, opacity=0.76]
+    at (-0.55,-1.28) {eleven bits, and no paper under it};
+  \node at (4.62,-1.28)
+    {\pgfornament[width=0.52cm,color=ornament,opacity=0.32]{11}};
+\end{tikzpicture}

@@ -927,9 +927,41 @@ On Reed 21, Y.H. 813 three or four unnamed men came up with their collars high b
 
 **Relations:** Inside the Vail kiln-house; the Debt Loft is above it; the drying racks stand outside to the east.
 
+*The close ground of the shed drawn on `atlas/the-vail-wheel-shed`: the wheel and its hollow seat, the bench and the run of cups under sacking, the shed shelf with six places empty and three bowls at the end, the cracked cup, the bat, the pale oblong, the Debt Loft above, the cold damper, the back room and its finger's-width door, the doorstone and the yard beyond. Surveyed and inked in Y.H. 814, the month of Smoke.*
+
 On Reed 11, Y.H. 813, before first grey, three or four unnamed men with their collars high went low-voiced into the finger's-width-open room off the shed; Jorra gave the house no name for them and did not say the room was cold. He came through with fine grey slate dust ground small as meal into both forearms past the bent little finger, not bone-coloured slip, kept dusty forearms and clean ones on one tray, spoke to the wheel before anyone (*It doesn't care whose hands. It cares if they're steady*), told a pot *You'll do*, knew its full note before it left the wheel and withheld it from a High Kiln kiln-master who would have called it early. He put his bent finger into the cold damper ahead of Sella's unfinished sentence, moved the tongue a hair's breadth and left it standing, and the household straightened around his silence; the boy read the iron again as the bite that holds and the bite that can take the hand off a man, with no Grathic word for both mercies, filed as an object joined to no kiln (T035/T031/T062). Tarn took the broom only after its instruction and his stroke went on over the flagstones without the half-check while the stones kept the shallow bright patch where it had stopped; neither man named the other's silence (T036/T076). The broken birth-slates stayed under the lowest rack, entered by nobody. Ch 30.
 
 On Tallow 22, Y.H. 813 three or four unnamed men came up the clay road with their collars high before first grey and went low into the finger's-width-open \place{the back room}; Sella carried past at the half-pace, turned no head, gave the house no name for them and did not say the room was cold, and a second day of men going low brought no third telling of the counting room shut in the war (T035/T031, T065/T095). Jorra came through with fine grey slate dust ground small as meal into both forearms past the bent finger and under the nails, not bone-coloured slip, kept dusty forearms and clean ones on one tray and asked neither which slate was broken nor whether it was a birth-slate; the broken birth-slates stayed under \place[the drying racks]{the lowest rack}, entered by nobody. He spoke to the wheel before anyone (*It doesn't care whose hands. It cares if they're steady*), told a pot *You'll do*, knew its full note and withheld it from a High Kiln kiln-master who said a pot singing before its time generally sings itself out early; the knowing went to the near-full tray and not among the hearings, and no pot was lost (T061/T082). His bent finger then went to the cold iron of \lore{the damper} and held until Sella's sentence finished, the fraction remembered in the holding and not in a word (T062). Ch 41.
+
+### the shed shelf
+**Kind:** shelf, work. **Region:** the Vail wheel-shed, Low Kiln, Sill.
+The long board at the back of the wheel-shed where the house keeps the places for a firing's cups and bowls. On Smoke 1, Y.H. 814 six places stood empty with a hand's width between each, and three bowls stood together at the end: the one whose mouth was an egg and not a circle, the eighth with its foot folded in under it, and the seventh footless with its own foot lying beside its mouth. The shelf is what the house has; the bench is where the work is. Drawn on `atlas/the-vail-wheel-shed`.
+**Relations:** Against the north wall of the Vail wheel-shed, above the bench; the run of cups lies on the bench below and the Debt Loft is above the eastern half of the room.
+
+### the bench
+**Kind:** bench, work. **Region:** the Vail wheel-shed, Low Kiln, Sill.
+The long work-bench along the west wall of the shed, where a pot is set down to give its note and the run of cups is turned a quarter so the air gets at the feet. The bat lies along it, and at its south end the cracked cup stands with its mouth to the wall. Its boards are scored, its legs set on the flags, and the dust of dried slip lies in the seams. Drawn on `atlas/the-vail-wheel-shed`.
+**Relations:** Along the west wall of the Vail wheel-shed, under the shelf and beside the wheel; the door is south and the back room east.
+
+### the wheel
+**Kind:** wheel, works. **Region:** the Vail wheel-shed, Low Kiln, Sill.
+Garl Vail's kick wheel at the centre of the shed, its head grey with dried slip and its seat worn hollow on the left side from twenty years of leaning. Sella will not let anyone fill the hollow, though she permits her son to sit there; Jorra throws here, speaks to the wheel before he speaks to a person, and has known a pot's full note before it left the head. Drawn on `atlas/the-vail-wheel-shed`.
+**Relations:** At the centre of the Vail wheel-shed; the bench is west, the door south, the damper and back room east, and the Debt Loft above.
+
+### the run of cups
+**Kind:** cups, work. **Region:** the Vail wheel-shed, Low Kiln, Sill.
+The run of plain cups under sacking on the bench, dry since Grain 28, Y.H. 814, one short of six and none of them fired. The gap where the fifth cup should have stood shows like a tooth gone from a jaw; the cracked cup is kept apart from it at the bench end, and a fire would have saved the run if there had been one. Drawn on `atlas/the-vail-wheel-shed`.
+**Relations:** On the bench in the Vail wheel-shed, under the shelf; the cracked cup stands at the bench's south end.
+
+### the cracked cup
+**Kind:** cup, work. **Region:** the Vail wheel-shed, Low Kiln, Sill.
+The cup whose hairline opened in the drying on Grain 28, Y.H. 814: a clean line a finger's width down from the lip, the clay round it sound, the thumbnail's click dry, the note small and true, the crack not through and going through. Jorra lifted it three times in three days, clicked it, said *You'd have held* and set it back with its mouth to the wall, mending nothing and pricing nothing; the house has no column for a cup lost to the air. Drawn on `atlas/the-vail-wheel-shed`.
+**Relations:** At the south end of the bench in the Vail wheel-shed, its mouth to the wall, apart from the three bowls on the shelf.
+
+### the doorstone
+**Kind:** stone, threshold. **Region:** the Vail kiln-house, Low Kiln, Sill.
+The flat stone before the Vail door where the wicker is set down and the day is taken at its close. On Grain 29, Y.H. 814 a child's jug stood on it and was gone by morning; on Grain 30 the middle-yard woman's cloth stood there in the frost and left a ring the frost stood off in a round, and the round of the jug went with the thaw. Drawn on `atlas/the-vail-wheel-shed` and, at yard scale, on `atlas/the-clay-yard`.
+**Relations:** At the foot of the Vail door in the Clay Yard, Low Kiln; the flagstones run south from it to the trough and the well.
 
 ### The drying racks
 **Kind:** racks, work-place. **Region:** the Clay Yard, Low Kiln, Sill.
