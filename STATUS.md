@@ -2,10 +2,10 @@
 
 - Chapters complete: **181**
 - Words of story: **3,580,787**
-- Current chapter: 181 (step: publish, scene 8)
+- Current chapter: 182 (step: plan, scene 1)
 - Last chapter: A Kind Number (Days 594–596 · Grain 20–22, Y.H. 814)
 - Author calls so far: 1997 (tokens in 354,894,814, out 46,751,044)
-- Updated: 2026-12-03 12:10
+- Updated: 2026-12-03 12:11
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also
