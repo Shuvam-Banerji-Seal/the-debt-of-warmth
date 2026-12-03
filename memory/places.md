@@ -341,6 +341,8 @@ The wet frontier where Sere's northern advance stopped in Y.H. 634 and where the
 A soft country of clay towns, peat bog and river valleys, under a Thane of Clay confirmed by the Court's factor at Greybank.
 **Relations:** The Rim lies to the west and north-west; the Sallow Sea to the north-east; Sill is its principal town; Greybank its eastern gate.
 
+*The country about Sill, drawn on `atlas/home-region`: the Ilm from Nine Pots and the Ferr through Stonemouth and the Weir to Sill and the two Kilns, then on past Mud End, the east marsh and Reedholt to a faint Greybank; the Rim and the Rim Road at the west edge, the north ridge with Cold Acre, the Bone Orchard, the Tallow Works and the well that never freezes; the Lead Run, the Slip Brook, the Breaking, the Old Kiln and the marsh road out toward the Quiet Acre. First surveyed in Y.H. 812, the Thin Year; re-surveyed and re-inked in Y.H. 814, the month of Grain. Direction is from the Cross.*
+
 ### the burned kilns
 **Kind:** burned ruins, war-sign. **Region:** High Kiln and Nine Pots, Grath.
 Kilns fired and then broken in the measure-wars, blackened in the chart with a red cross and a smoke-wisp gone grey; the ground of burned kilns and poisoned wells that the Glaze Wars left along the eastern border, where there were no great battles. Drawn on `atlas/war-of-measures`.
