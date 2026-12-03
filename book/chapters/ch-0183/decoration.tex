@@ -1,0 +1,328 @@
+\begin{tikzpicture}
+  % The chapter's heart, laid out as a doorstep is seen from above: the house's
+  % sill runs the height of the plate and the door stands open no wider than a
+  % finger. Outside, on the doorstone, the damp ring a strange pot's foot left,
+  % all but eaten by frost. Inside, in the shed's dusk, one cloth over two pots,
+  % the cord tied in the saddle between them and its ends turned in — pots that
+  % were never on the board, never priced, never carried, only sheltered.
+  % Shelter is not carriage.
+
+  % —— the yard's flags outside, and the frost standing in the ruts ——
+  \draw[faded!34!ink, line width=0.30pt, opacity=0.22, line cap=round]
+    (-5.08,0.52) .. controls (-4.30,0.58) and (-3.20,0.44) .. (-2.02,0.50);
+  \draw[faded!32!ink, line width=0.28pt, opacity=0.19, line cap=round]
+    (-5.08,-0.34) .. controls (-4.20,-0.28) and (-3.10,-0.42) .. (-2.02,-0.36);
+  \draw[faded!28!ink, line width=0.26pt, opacity=0.15, line cap=round]
+    (-5.08,1.02) .. controls (-4.40,1.06) and (-3.60,0.98) .. (-2.02,1.02);
+  \draw[faded!26!ink, line width=0.24pt, opacity=0.12, line cap=round]
+    (-5.08,-1.00) .. controls (-4.20,-0.94) and (-3.00,-1.06) .. (-2.02,-1.02);
+  \foreach \jx/\ja/\jb in {%
+    -4.24/1.24/0.52, -3.46/0.52/-0.34, -4.66/-0.34/-1.32,
+    -3.02/-0.34/-1.32, -2.60/1.24/0.50, -2.14/0.50/-0.34}{
+    \draw[faded!30!ink, line width=0.24pt, opacity=0.17, line cap=round]
+      (\jx,\ja) -- (\jx,\jb);
+  }
+
+  % —— the doorstone: one slab, worn hollow where the feet turn ——
+  \fill[gold!16!vellum, opacity=0.36]
+    (-2.00,-1.32) -- (-2.00,1.24)
+    .. controls (-1.30,1.18) and (-0.70,1.24) .. (-0.18,1.20)
+    -- (-0.18,-1.32) -- cycle;
+  \draw[faded!44!ink, line width=0.44pt, opacity=0.32, line cap=round]
+    (-2.00,-1.32) -- (-2.00,1.24);
+  \draw[faded!36!ink, line width=0.30pt, opacity=0.19, line cap=round]
+    (-2.00,1.24) .. controls (-1.30,1.18) and (-0.70,1.24) .. (-0.18,1.20);
+  \draw[faded!32!ink, line width=0.26pt, opacity=0.16, line cap=round]
+    (-1.44,-1.32) -- (-1.48,-0.52);
+  \draw[faded!30!ink, line width=0.24pt, opacity=0.13, line cap=round]
+    (-1.48,-0.52) .. controls (-1.10,-0.48) and (-0.66,-0.56) .. (-0.20,-0.50);
+  \fill[gold!26!vellum, opacity=0.22]
+    (-1.04,-0.08) .. controls (-1.06,0.42) and (-0.62,0.60) .. (-0.44,0.22)
+    .. controls (-0.32,-0.08) and (-0.76,-0.42) .. (-1.04,-0.08) -- cycle;
+
+  % —— the damp ring of a pot's foot, near to nothing now ——
+  \fill[faded!30!ink, opacity=0.055] (-0.94,-0.06) circle (0.600);
+  \draw[faded!52!ink, line width=0.42pt, opacity=0.25, line cap=round]
+    (-0.94,-0.06) ++(24:0.615) arc (24:130:0.615);
+  \draw[faded!50!ink, line width=0.32pt, opacity=0.18, line cap=round]
+    (-0.94,-0.06) ++(146:0.615) arc (146:238:0.615);
+  \draw[faded!46!ink, line width=0.26pt, opacity=0.12, line cap=round]
+    (-0.94,-0.06) ++(258:0.615) arc (258:344:0.615);
+  \draw[faded!44!ink, line width=0.22pt, opacity=0.11, line cap=round]
+    (-0.94,-0.06) ++(70:0.470) arc (70:186:0.470);
+  \draw[faded!44!ink, line width=0.20pt, opacity=0.08, line cap=round]
+    (-0.94,-0.06) ++(208:0.470) arc (208:318:0.470);
+
+  % —— rime, a tuft at a time, where no foot goes ——
+  \foreach \i in {0,...,9}{
+    \pgfmathsetmacro{\fx}{-4.98+0.300*\i}
+    \pgfmathsetmacro{\fy}{-1.14-0.050*sin(61*\i+18)}
+    \foreach \a in {-18,6,32}{
+      \draw[faded!54!ink, line width=0.20pt, opacity=0.28, line cap=round]
+        (\fx,\fy) -- ++({\a+6*sin(29*\i)}:{0.050+0.012*sin(47*\i)});
+    }
+    \fill[faded!50!ink, opacity=0.20] (\fx,\fy) circle (0.008);
+  }
+  \foreach \i in {0,...,7}{
+    \pgfmathsetmacro{\fx}{-4.92+0.300*\i}
+    \pgfmathsetmacro{\fy}{1.04+0.048*sin(53*\i+30)}
+    \foreach \a in {-24,2,28}{
+      \draw[faded!52!ink, line width=0.19pt, opacity=0.24, line cap=round]
+        (\fx,\fy) -- ++({\a+5*sin(41*\i)}:{0.046+0.011*sin(37*\i)});
+    }
+    \fill[faded!48!ink, opacity=0.17] (\fx,\fy) circle (0.007);
+  }
+  % —— and the frost crossing the ring where it lies open ——
+  \foreach \a in {42,56,170,184,300,316}{
+    \pgfmathsetmacro{\rx}{-0.94+0.615*cos(\a)}
+    \pgfmathsetmacro{\ry}{-0.06+0.615*sin(\a)}
+    \draw[faded!56!ink, line width=0.20pt, opacity=0.30, line cap=round]
+      (\rx,\ry) -- ++({\a-14}:{0.070+0.010*sin(29*\a)});
+    \draw[faded!52!ink, line width=0.18pt, opacity=0.22, line cap=round]
+      (\rx,\ry) -- ++({\a+26}:{0.048+0.010*cos(23*\a)});
+  }
+
+  % —— the sill: the house's one line between the two weathers ——
+  \fill[ornament!18!vellum, opacity=0.52]
+    (-0.16,-1.32) -- (-0.16,1.20) -- (0.22,1.22) -- (0.22,-1.32) -- cycle;
+  \draw[faded!48!ink, line width=0.46pt, opacity=0.38, line cap=round]
+    (-0.16,-1.32) -- (-0.16,1.20);
+  \draw[faded!42!ink, line width=0.38pt, opacity=0.30, line cap=round]
+    (0.22,-1.32) -- (0.22,1.22);
+  \draw[faded!34!ink, line width=0.24pt, opacity=0.18, line cap=round]
+    (-0.16,0.46) -- (0.22,0.48);
+  \draw[faded!34!ink, line width=0.24pt, opacity=0.16, line cap=round]
+    (-0.16,-0.64) -- (0.22,-0.62);
+
+  % —— the door, standing open a finger's width and no wider ——
+  \fill[gold!38!faded, opacity=0.42] (0.34,-1.30) rectangle (0.62,1.18);
+  \draw[ink!52!faded, line width=0.70pt, opacity=0.62, line join=round]
+    (0.34,-1.30) -- (0.34,1.18) -- (0.62,1.18) -- (0.62,-1.30);
+  \draw[ink!40!faded, line width=0.26pt, opacity=0.26, line cap=round]
+    (0.44,-1.30) -- (0.44,1.18);
+  \draw[faded!42!ink, line width=0.22pt, opacity=0.22, line cap=round]
+    (0.36,0.42) -- (0.60,0.44);
+  \draw[faded!40!ink, line width=0.22pt, opacity=0.19, line cap=round]
+    (0.36,-0.58) -- (0.60,-0.56);
+  \foreach \wy in {0.94,0.20,-0.22,-0.92}{
+    \draw[ornament!58!faded, line width=0.18pt, opacity=0.24, line cap=round]
+      (0.48,\wy) .. controls (0.53,{\wy+0.10}) and (0.51,{\wy+0.20}) .. (0.49,{\wy+0.30});
+  }
+  \draw[ink!52!faded, line width=0.38pt, opacity=0.54]
+    (0.54,-0.12) circle (0.050);
+  \fill[ink!48!faded, opacity=0.42] (0.40,-1.22) circle (0.028);
+  \fill[ink!48!faded, opacity=0.42] (0.40,1.10) circle (0.028);
+
+  % —— the finger's width of daylight, and what it lays on the floor ——
+  \fill[vellum, opacity=0.92]
+    (0.22,-1.32) -- (0.22,1.20) -- (0.34,1.18) -- (0.34,-1.30) -- cycle;
+  \draw[gold!90!vellum, line width=0.80pt, opacity=0.80, line cap=round]
+    (0.28,-1.30) -- (0.28,1.18);
+  \fill[gold!28!vellum, opacity=0.11]
+    (0.34,-0.62) -- (0.34,0.60) -- (1.30,0.38) -- (1.30,-0.44) -- cycle;
+
+  % —— the shed's dusk: it keeps no warmth and gives none back ——
+  \shade[left color=vellum, right color=night!46!ink, opacity=0.075]
+    (0.62,-1.32) rectangle (4.58,1.22);
+  \draw[faded!34!ink, line width=0.28pt, opacity=0.20, line cap=round]
+    (0.62,0.58) .. controls (1.80,0.64) and (3.30,0.48) .. (4.58,0.56);
+  \draw[faded!32!ink, line width=0.28pt, opacity=0.18, line cap=round]
+    (0.62,-0.44) .. controls (1.80,-0.38) and (3.40,-0.52) .. (4.58,-0.46);
+  \draw[faded!28!ink, line width=0.26pt, opacity=0.13, line cap=round]
+    (0.62,1.04) .. controls (2.00,1.08) and (3.40,0.98) .. (4.58,1.04);
+  \draw[faded!28!ink, line width=0.26pt, opacity=0.11, line cap=round]
+    (0.62,-1.04) .. controls (2.10,-1.10) and (3.60,-0.98) .. (4.58,-1.06);
+  \foreach \jx/\ja/\jb in {%
+    1.18/1.22/0.58, 1.22/0.58/-0.44, 1.16/-0.44/-1.32,
+    3.44/1.22/0.58, 3.48/0.58/-0.44}{
+    \draw[faded!28!ink, line width=0.22pt, opacity=0.14, line cap=round]
+      (\jx,\ja) -- (\jx,\jb);
+  }
+
+  % —— the far wall of the shed, where the dusk gives out ——
+  \fill[night!48!ink, opacity=0.11] (4.58,-1.32) rectangle (5.08,1.22);
+  \draw[faded!38!ink, line width=0.44pt, opacity=0.28, line cap=round]
+    (4.58,-1.32) -- (4.58,1.22);
+  \foreach \wy in {0.82,0.18,-0.52,-1.14}{
+    \draw[faded!32!ink, line width=0.20pt, opacity=0.14, line cap=round]
+      (4.70,\wy) -- (5.02,\wy);
+  }
+
+  % —— the bundle: two pots under one cloth, gathered and tied ——
+  \fill[ink!40!faded, opacity=0.045, shift={(0.12,-0.07)}]
+    (1.32,0.10)
+    .. controls (1.28,0.32) and (1.40,0.52) .. (1.66,0.64)
+    .. controls (1.88,0.73) and (2.06,0.77) .. (2.22,0.74)
+    .. controls (2.34,0.72) and (2.38,0.62) .. (2.48,0.62)
+    .. controls (2.58,0.62) and (2.64,0.72) .. (2.80,0.75)
+    .. controls (3.06,0.77) and (3.36,0.58) .. (3.46,0.30)
+    .. controls (3.54,0.08) and (3.46,-0.14) .. (3.30,-0.24)
+    .. controls (3.22,-0.19) and (3.16,-0.23) .. (3.10,-0.30)
+    .. controls (3.04,-0.35) and (3.00,-0.37) .. (2.94,-0.41)
+    .. controls (2.88,-0.36) and (2.84,-0.34) .. (2.78,-0.38)
+    .. controls (2.70,-0.42) and (2.64,-0.43) .. (2.58,-0.46)
+    .. controls (2.50,-0.42) and (2.44,-0.40) .. (2.38,-0.42)
+    .. controls (2.28,-0.45) and (2.20,-0.45) .. (2.12,-0.47)
+    .. controls (2.00,-0.43) and (1.88,-0.41) .. (1.78,-0.43)
+    .. controls (1.56,-0.38) and (1.38,-0.16) .. (1.32,0.10) -- cycle;
+  \fill[gold!22!vellum, opacity=0.90]
+    (1.32,0.10)
+    .. controls (1.28,0.32) and (1.40,0.52) .. (1.66,0.64)
+    .. controls (1.88,0.73) and (2.06,0.77) .. (2.22,0.74)
+    .. controls (2.34,0.72) and (2.38,0.62) .. (2.48,0.62)
+    .. controls (2.58,0.62) and (2.64,0.72) .. (2.80,0.75)
+    .. controls (3.06,0.77) and (3.36,0.58) .. (3.46,0.30)
+    .. controls (3.54,0.08) and (3.46,-0.14) .. (3.30,-0.24)
+    .. controls (3.22,-0.19) and (3.16,-0.23) .. (3.10,-0.30)
+    .. controls (3.04,-0.35) and (3.00,-0.37) .. (2.94,-0.41)
+    .. controls (2.88,-0.36) and (2.84,-0.34) .. (2.78,-0.38)
+    .. controls (2.70,-0.42) and (2.64,-0.43) .. (2.58,-0.46)
+    .. controls (2.50,-0.42) and (2.44,-0.40) .. (2.38,-0.42)
+    .. controls (2.28,-0.45) and (2.20,-0.45) .. (2.12,-0.47)
+    .. controls (2.00,-0.43) and (1.88,-0.41) .. (1.78,-0.43)
+    .. controls (1.56,-0.38) and (1.38,-0.16) .. (1.32,0.10) -- cycle;
+  \begin{scope}
+    \clip
+      (1.32,0.10)
+      .. controls (1.28,0.32) and (1.40,0.52) .. (1.66,0.64)
+      .. controls (1.88,0.73) and (2.06,0.77) .. (2.22,0.74)
+      .. controls (2.34,0.72) and (2.38,0.62) .. (2.48,0.62)
+      .. controls (2.58,0.62) and (2.64,0.72) .. (2.80,0.75)
+      .. controls (3.06,0.77) and (3.36,0.58) .. (3.46,0.30)
+      .. controls (3.54,0.08) and (3.46,-0.14) .. (3.30,-0.24)
+      .. controls (3.22,-0.19) and (3.16,-0.23) .. (3.10,-0.30)
+      .. controls (3.04,-0.35) and (3.00,-0.37) .. (2.94,-0.41)
+      .. controls (2.88,-0.36) and (2.84,-0.34) .. (2.78,-0.38)
+      .. controls (2.70,-0.42) and (2.64,-0.43) .. (2.58,-0.46)
+      .. controls (2.50,-0.42) and (2.44,-0.40) .. (2.38,-0.42)
+      .. controls (2.28,-0.45) and (2.20,-0.45) .. (2.12,-0.47)
+      .. controls (2.00,-0.43) and (1.88,-0.41) .. (1.78,-0.43)
+      .. controls (1.56,-0.38) and (1.38,-0.16) .. (1.32,0.10) -- cycle;
+    \shade[top color=gold!42!faded, bottom color=ink!44!faded, opacity=0.15]
+      (1.20,0.90) rectangle (3.70,-0.76);
+    \fill[ink!40!faded, opacity=0.06]
+      (1.32,0.10) .. controls (1.36,-0.18) and (1.52,-0.44) .. (1.68,-0.54)
+      .. controls (1.54,-0.34) and (1.40,-0.08) .. (1.46,0.14) -- cycle;
+  \end{scope}
+  \draw[ink!58!faded, line width=0.70pt, opacity=0.62, line join=round]
+    (1.32,0.10)
+    .. controls (1.28,0.32) and (1.40,0.52) .. (1.66,0.64)
+    .. controls (1.88,0.73) and (2.06,0.77) .. (2.22,0.74)
+    .. controls (2.34,0.72) and (2.38,0.62) .. (2.48,0.62)
+    .. controls (2.58,0.62) and (2.64,0.72) .. (2.80,0.75)
+    .. controls (3.06,0.77) and (3.36,0.58) .. (3.46,0.30)
+    .. controls (3.54,0.08) and (3.46,-0.14) .. (3.30,-0.24)
+    .. controls (3.22,-0.19) and (3.16,-0.23) .. (3.10,-0.30)
+    .. controls (3.04,-0.35) and (3.00,-0.37) .. (2.94,-0.41)
+    .. controls (2.88,-0.36) and (2.84,-0.34) .. (2.78,-0.38)
+    .. controls (2.70,-0.42) and (2.64,-0.43) .. (2.58,-0.46)
+    .. controls (2.50,-0.42) and (2.44,-0.40) .. (2.38,-0.42)
+    .. controls (2.28,-0.45) and (2.20,-0.45) .. (2.12,-0.47)
+    .. controls (2.00,-0.43) and (1.88,-0.41) .. (1.78,-0.43)
+    .. controls (1.56,-0.38) and (1.38,-0.16) .. (1.32,0.10);
+
+  % —— the creases: everything pulled in to the one knot ——
+  \foreach \a in {10,58,106,154,202,250,298}{
+    \pgfmathsetmacro{\ax}{2.44+0.17*cos(\a)}
+    \pgfmathsetmacro{\ay}{0.04+0.13*sin(\a)}
+    \pgfmathsetmacro{\bx}{2.44+0.62*cos(\a+13)}
+    \pgfmathsetmacro{\by}{0.04+0.38*sin(\a+13)}
+    \pgfmathsetmacro{\cx}{2.44+1.02*cos(\a+24)}
+    \pgfmathsetmacro{\cy}{0.04+0.56*sin(\a+24)}
+    \pgfmathsetmacro{\op}{0.13+0.14*abs(sin(2*\a))}
+    \draw[ink!40!faded, line width=0.24pt, opacity=\op, line cap=round]
+      (\ax,\ay) .. controls (\bx,\by) .. (\cx,\cy);
+  }
+  % the cloth pooled at its hem, pleat by pleat
+  \foreach \px/\py/\pa in {%
+    2.16/0.75/-92, 2.82/0.73/-86, 3.32/-0.26/-28,
+    2.94/-0.41/-6, 2.42/-0.44/12, 1.82/-0.43/34}{
+    \draw[gold!48!faded, line width=0.18pt, opacity=0.24, line cap=round]
+      (\px,\py) -- ++(\pa:0.11);
+  }
+  % a fold of it lying over itself at the low shoulder
+  \fill[gold!30!faded, opacity=0.30]
+    (1.40,-0.22) .. controls (1.52,-0.38) and (1.70,-0.44) .. (1.88,-0.42)
+    .. controls (1.74,-0.34) and (1.56,-0.26) .. (1.46,-0.14) -- cycle;
+  \draw[ink!44!faded, line width=0.26pt, opacity=0.30, line cap=round]
+    (1.40,-0.22) .. controls (1.52,-0.38) and (1.70,-0.44) .. (1.88,-0.42);
+
+  % —— the two pots under it, the only two things here not this house's ——
+  \fill[gold!26!vellum, opacity=0.36] (1.98,0.14) circle (0.290);
+  \draw[ink!50!faded, line width=0.44pt, opacity=0.46] (1.98,0.14) circle (0.290);
+  \draw[ink!38!faded, line width=0.24pt, opacity=0.26] (1.98,0.14) circle (0.196);
+  \draw[gold!54!faded, line width=0.22pt, opacity=0.26] (1.98,0.14) circle (0.242);
+  \fill[ink!44!faded, opacity=0.09] (1.90,0.16) ellipse [x radius=0.062, y radius=0.040];
+  \foreach \a in {24,110,202,300}{
+    \draw[gold!48!faded, line width=0.20pt, opacity=0.20, line cap=round]
+      ($(1.98,0.14)+(\a:0.322)$) -- ($(1.98,0.14)+(\a:0.470)$);
+  }
+  \begin{scope}
+    \clip (1.98,0.14) circle (0.290);
+    \fill[ink!44!faded, opacity=0.07]
+      ($(1.98,0.14)+(0.10,-0.12)$) circle (0.282);
+  \end{scope}
+  \draw[gold!82!vellum, line width=0.50pt, opacity=0.55, line cap=round]
+    (1.98,0.14) ++(118:0.244) arc (118:206:0.244);
+  % the second, greyer, with a hairline where its clay was not true
+  \fill[ash!38!vellum, opacity=0.36] (2.94,-0.08) circle (0.262);
+  \draw[ash!66!ink, line width=0.44pt, opacity=0.46]
+    (2.94,-0.08) ++(30:0.262) arc (30:150:0.262);
+  \draw[ash!58!ink, line width=0.40pt, opacity=0.42]
+    (2.94,-0.08) ++(163:0.262) arc (163:388:0.262);
+  \draw[ash!50!ink, line width=0.22pt, opacity=0.24] (2.94,-0.08) circle (0.168);
+  \draw[rubric!44!ink, line width=0.18pt, opacity=0.34, line cap=round]
+    ($(2.94,-0.08)+(153:0.216)$) -- ($(2.94,-0.08)+(160:0.306)$);
+  \foreach \a in {46,138,226,316}{
+    \draw[ash!42!faded, line width=0.20pt, opacity=0.18, line cap=round]
+      ($(2.94,-0.08)+(\a:0.294)$) -- ($(2.94,-0.08)+(\a:0.442)$);
+  }
+  \begin{scope}
+    \clip (2.94,-0.08) circle (0.262);
+    \fill[ink!44!faded, opacity=0.07]
+      ($(2.94,-0.08)+(0.09,-0.11)$) circle (0.256);
+  \end{scope}
+  \draw[ash!60!vellum, line width=0.46pt, opacity=0.50, line cap=round]
+    (2.94,-0.08) ++(122:0.220) arc (122:204:0.220);
+
+  % —— the cord: one turn of it through the saddle, tied there ——
+  \fill[rubric!44!faded, opacity=0.38]
+    (1.40,0.48) .. controls (1.90,0.32) and (2.16,0.18) .. (2.40,0.02)
+    .. controls (2.64,-0.12) and (2.92,-0.22) .. (3.18,-0.26)
+    .. controls (2.86,-0.34) and (2.60,-0.24) .. (2.36,-0.09)
+    .. controls (2.12,0.05) and (1.86,0.21) .. (1.36,0.39) -- cycle;
+  \draw[ink!46!faded, line width=0.24pt, opacity=0.34, line join=round]
+    (1.40,0.48) .. controls (1.90,0.32) and (2.16,0.18) .. (2.40,0.02)
+    .. controls (2.64,-0.12) and (2.92,-0.22) .. (3.18,-0.26)
+    .. controls (2.86,-0.34) and (2.60,-0.24) .. (2.36,-0.09)
+    .. controls (2.12,0.05) and (1.86,0.21) .. (1.36,0.39) -- cycle;
+
+  % —— the knot, and the ends turned in under it ——
+  \draw[ink!46!faded, line width=0.40pt, opacity=0.42]
+    (2.40,0.02) circle (0.084);
+  \fill[gold!26!vellum, opacity=0.92] (2.40,0.02) circle (0.076);
+  \draw[rubric!62!ink, line width=0.54pt, opacity=0.60, line cap=round]
+    (2.34,0.09) .. controls (2.40,0.16) and (2.50,0.12) .. (2.50,0.02)
+    .. controls (2.50,-0.08) and (2.38,-0.10) .. (2.34,-0.02)
+    .. controls (2.31,0.03) and (2.35,0.06) .. (2.39,0.06);
+  \draw[rubric!50!ink, line width=0.34pt, opacity=0.46, line cap=round]
+    (2.50,0.02) .. controls (2.58,0.02) and (2.64,-0.02) .. (2.68,-0.07);
+  \draw[rubric!46!ink, line width=0.32pt, opacity=0.40, line cap=round]
+    (2.32,-0.02) .. controls (2.24,-0.06) and (2.18,-0.10) .. (2.14,-0.16);
+  \fill[ink!40!faded, opacity=0.10] (2.40,0.02) circle (0.020);
+
+  % —— the cold at the foot of the bench, and the light not reaching it ——
+  \foreach \i in {0,...,5}{
+    \pgfmathsetmacro{\fx}{0.98+0.72*\i}
+    \pgfmathsetmacro{\fy}{-1.18-0.040*sin(71*\i+12)}
+    \foreach \a in {-20,4,30}{
+      \draw[faded!46!ink, line width=0.18pt, opacity=0.20, line cap=round]
+        (\fx,\fy) -- ++({\a+5*sin(37*\i)}:{0.044+0.010*sin(29*\i)});
+    }
+  }
+
+  \node[font=\FellFont\itshape\small, text=faded, opacity=0.70]
+    at (0.30,-1.58) {shelter is not carriage};
+  \node at (4.24,-1.57)
+    {\pgfornament[width=0.60cm,color=ornament,opacity=0.30]{11}};
+\end{tikzpicture}
