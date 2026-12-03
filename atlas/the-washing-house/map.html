@@ -88,6 +88,8 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   /* inset and legend are pasted pale grounds, laid before any inking */
   E('rect',{x:96,y:236,width:564,height:384,fill:'#e8dab8',opacity:0.97},gWash);
   E('rect',{x:1778,y:1160,width:532,height:338,fill:'#e7d9b7',opacity:0.97},gWash);
+  E('rect',{x:1892,y:806,width:430,height:344,fill:'#e7d9b7',opacity:0.95},gWash);
+  E('rect',{x:1594,y:1032,width:216,height:124,fill:'#e7d9b7',opacity:0.92},gWash);
 
   /* ---------- little things of the ground ---------- */
   function tuft(x,y,s,p){
@@ -289,8 +291,16 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   wallRun(1320,442,2100,434,faint);
 
   /* ---------- the Clay Yard and the lower town, below ---------- */
-  /* a row of yard houses west */
-  for(i=0;i<4;i++){house(520+i*74,1042+((i%2)?6:0),0.72,faint,false);}
+  /* a small lower-town cluster west of the street */
+  house(332,1122,0.72,gStruct,false);
+  house(404,1114,0.66,gStruct,false);
+  house(476,1130,0.7,gStruct,true);
+  garden(320,1140,110,52,gStruct);
+  tree(470,1090,0.7,gStruct);
+  E('path',{d:D(jit([[490,1120],[530,1124],[566,1134]],1.2,12)),fill:'none',stroke:FADE,'stroke-width':1.1,'stroke-dasharray':'4 5',opacity:0.5},gStruct);
+  /* two houses east of the street, below the shelf */
+  house(706,1042,0.7,gStruct,false);
+  house(774,1034,0.64,gStruct,false);
   /* the Vail kiln-house, its kiln and wheel-shed */
   house(864,1148,1.02,gStruct,false);
   E('path',{d:'M786 1062 q-15 -20 0 -40 q12 -18 30 -2 q7 8 3 20 q-3 12 -13 22 Z',
@@ -304,8 +314,8 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   pits(622,1172,1.1,faint);
   pits(690,1216,0.8,faint);
   /* the lower town roofs along the edges */
-  for(i=0;i<5;i++){roofOnly(330+i*62,948+((i%2)?7:0),0.8,faint);}
-  for(i=0;i<4;i++){roofOnly(360+i*56,1270,0.7,faint);}
+  for(i=0;i<5;i++){roofOnly(300+i*62,948+((i%2)?7:0),0.8,faint);}
+  for(i=0;i<4;i++){roofOnly(282+i*54,1272,0.7,faint);}
   for(i=0;i<5;i++){roofOnly(1740+i*58,1004+((i%2)?6:0),0.75,faint);}
   for(i=0;i<5;i++){roofOnly(1720+i*64,1214,0.8,faint);}
   for(i=0;i<5;i++){roofOnly(620+i*60,1310,0.65,faint);}
@@ -613,6 +623,10 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   E('rect',{x:1778,y:1160,width:532,height:338,fill:'none',stroke:INK,'stroke-width':2.4},gFrame);
   E('rect',{x:1786,y:1168,width:516,height:322,fill:'none',stroke:INK,'stroke-width':0.9,opacity:0.7},gFrame);
 
+  /* the pasted slips at the right margin */
+  E('rect',{x:1892,y:806,width:430,height:344,fill:'none',stroke:FADE,'stroke-width':1,opacity:0.55},gFrame);
+  E('rect',{x:1594,y:1032,width:216,height:124,fill:'none',stroke:FADE,'stroke-width':0.9,opacity:0.4},gFrame);
+
   /* compass rose */
   var rx=2190,ry=254;
   E('circle',{cx:rx,cy:ry,r:44,fill:'#e7d9b7',fillOpacity:0.5,stroke:INK,'stroke-width':1.1,opacity:0.7},gFrame);
@@ -655,14 +669,13 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   T(1200,180,'surveyed and inked in Y.H. 814 — the month of Smoke',{font:'FellSC',size:14,ls:1.6,anchor:'middle',fill:RED});
 
   /* the terrace */
-  T(520,516,'T H E   T E R R A C E',{font:'FellSC',size:21,ls:2,fill:FADE,opacity:0.8});
-  T(520,542,'the ground above Low Kiln, where the work is carried up and sold',{font:'FellIt',size:13,fill:FADE,opacity:0.8});
+  T(760,432,'T H E   T E R R A C E',{font:'FellSC',size:21,ls:2,fill:FADE,opacity:0.8});
+  T(760,456,'the ground above Low Kiln, where the work is carried up and sold',{font:'FellIt',size:13,fill:FADE,opacity:0.8});
 
   /* the washing-house and its green */
-  T(1224,604,'the washing-house',{size:19,fill:INK,anchor:'end',halo:true});
-  T(1224,626,'stone floor, six cups, a girl with a tray of three',{font:'FellIt',size:12.5,fill:FADE,anchor:'end',halo:true});
-  leader(1230,598,1264,638);
-  T(1456,500,'the drying green',{font:'FellIt',size:13,fill:FADE,anchor:'middle',halo:true});
+  T(1450,696,'the washing-house',{size:19,fill:INK,anchor:'middle',halo:true});
+  T(1450,718,'stone floor, six cups, a girl with a tray of three',{font:'FellIt',size:12.5,fill:FADE,anchor:'middle',halo:true});
+  T(1450,452,'the drying green',{font:'FellIt',size:13,fill:FADE,anchor:'middle',halo:true});
 
   /* the terrace houses and the buyer's saying */
   T(1888,548,'a true foot and a true mouth goes up the terrace quicker',{font:'FellIt',size:12.5,fill:RED,anchor:'middle',halo:true});
@@ -674,23 +687,25 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   T(2194,560,'up to High Kiln',{font:'FellIt',size:12.5,fill:FADE,anchor:'end',opacity:0.85});
 
   /* the lip, the drain, the climb */
-  T(2016,866,'the broken lip of the terrace',{font:'FellIt',size:12.5,fill:FADE,anchor:'middle',halo:true});
-  leader(1940,860,1830,842);
+  T(1852,872,'the broken lip of the terrace',{font:'FellIt',size:12.5,fill:FADE,anchor:'end',halo:true});
+  leader(1858,866,1826,846);
   T(1706,884,'the wash drain',{font:'FellIt',size:12,fill:SEA,anchor:'start',halo:true});
-  leader(1702,878,1688,846);
+  leader(1702,878,1688,852);
   T(1298,964,'the nineteen steps',{size:15.5,fill:INK,halo:true});
   T(1298,984,'counted by the yard, entered on no slate',{font:'FellIt',size:12,fill:FADE,halo:true});
   leader(1294,958,1160,906);
   T(1038,1008,'the barrow ramp',{font:'FellIt',size:12.5,fill:FADE,anchor:'end',halo:true});
-  leader(1042,1002,1100,986);
-  T(1134,860,'the upper yard',{font:'FellIt',size:12.5,fill:FADE,anchor:'middle',halo:true});
-  T(924,886,'the middle yard',{font:'FellIt',size:12.5,fill:FADE,anchor:'end',halo:true});
-  leader(930,888,954,910);
+  leader(1042,1002,1100,1000);
+  T(1122,858,'the upper yard',{font:'FellIt',size:12.5,fill:FADE,anchor:'middle',halo:true});
+  T(930,962,'the middle yard',{font:'FellIt',size:12.5,fill:FADE,anchor:'end',halo:true});
+  leader(936,960,954,956);
 
   /* the yard below */
   T(704,954,'T H E   C L A Y   Y A R D',{font:'FellSC',size:17,ls:3,fill:FADE,opacity:0.75});
   T(902,1198,'the Vail kiln-house',{font:'FellIt',size:12.5,fill:FADE,anchor:'middle',opacity:0.92,halo:true});
-  T(902,1218,'the kiln stands cold',{font:'FellIt',size:11.5,fill:RED,anchor:'middle',opacity:0.85,halo:true});
+  leader(902,1192,890,1152);
+  T(786,1004,'the kiln stands cold',{font:'FellIt',size:11.5,fill:RED,anchor:'middle',opacity:0.9,halo:true});
+  leader(786,1010,786,1024);
   T(1136,1238,'the yard well',{font:'FellIt',size:12,fill:FADE,anchor:'middle',opacity:0.85,halo:true});
   T(1268,1198,'the drying racks',{font:'FellIt',size:12,fill:FADE,anchor:'middle',opacity:0.85,halo:true});
   T(622,1222,'the slip pits',{font:'FellIt',size:12,fill:FADE,anchor:'middle',opacity:0.85,halo:true});
@@ -698,7 +713,7 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   T(460,1512,'the Ilm',{font:'FellIt',size:14,fill:SEA});
 
   /* the street, the Cross, the Clay Road */
-  T(584,1262,'the steep street',{font:'FellIt',size:14,fill:FADE,rot:-58,halo:true});
+  T(360,1210,'the steep street',{font:'FellIt',size:14,fill:FADE,rot:-72,halo:true});
   T(424,1364,'the Cross, below',{font:'FellIt',size:12.5,fill:FADE,anchor:'middle',opacity:0.85});
   T(1520,1364,'the Clay Road — east the fifteen leagues to Greybank',{font:'FellIt',size:13,fill:FADE,anchor:'middle'});
 
@@ -707,9 +722,9 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   T(378,288,'at the scale of a cup set down',{font:'FellIt',size:12,anchor:'middle',fill:FADE});
   T(330,336,'the cup shelf',{font:'FellIt',size:11,fill:INK,anchor:'start',halo:true});
   T(322,446,'the stone floor',{font:'FellIt',size:13,fill:INK,anchor:'middle',halo:true});
-  T(468,524,'the tray of threes',{font:'FellIt',size:10.5,fill:INK,anchor:'middle',halo:true});
+  T(468,530,'the tray of threes',{font:'FellIt',size:10.5,fill:INK,anchor:'middle',halo:true});
   T(256,520,'the wash drain',{font:'FellIt',size:10.5,fill:SEA,anchor:'middle',halo:true});
-  T(408,556,'a cup no more',{font:'FellIt',size:10.5,fill:RED,anchor:'middle',halo:true});
+  T(446,552,'a cup no more',{font:'FellIt',size:10.5,fill:RED,anchor:'start',halo:true});
   T(500,394,'her shawl',{font:'FellIt',size:10.5,fill:FADE,anchor:'middle',halo:true});
   T(378,600,'out to the nineteen steps',{font:'FellIt',size:11,fill:FADE,anchor:'middle'});
   T(378,614,'set down as its keeper gave it at the Vail door',{font:'FellIt',size:10,fill:FADE,anchor:'middle',opacity:0.85});
@@ -733,29 +748,29 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
     'who has come down nineteen steps in the cold will not say so, and',
     'the surveyor does not count her breath.'
   ],{size:14,lh:20});
-  note(112,1040,[
-    'The keeper came down with her own chipped cup in both hands and named',
-    'her figure before the house had spoken: a bit and a half for six. A',
-    'woman who has carried a cup down nineteen steps to show what she means',
-    'will come back for six, and the house has nothing fired to meet her.'
-  ],{size:14,lh:20});
 
-  /* surveyor's notes, right */
-  note(1958,828,[
+  /* surveyor's notes, right, on a pasted slip */
+  note(1912,832,[
     'The terrace houses are the yards that own the boards. A bowl bought',
     'at the Cross for three bits for five is a bit and a half up here, and',
     'the man who carried it up is a fair man who must live.'
-  ],{size:13.5,lh:19});
-  note(1958,906,[
+  ],{size:13,lh:18});
+  note(1912,906,[
     'Six plain cups were ordered at this door at a bit and a half, and the',
     'figure stands on a second date. Nobody up here has counted the cups',
     'in the house with four Vail bowls; a rumour is not a figure.'
-  ],{size:13.5,lh:19});
-  note(1958,984,[
+  ],{size:13,lh:18});
+  note(1912,980,[
     'The keeper has been to two houses with no fire. She came down the',
     'steps anyway, and went up with her hands empty, and the district',
     'watched her go. The next turn is the tenth.'
-  ],{size:13.5,lh:19});
+  ],{size:13,lh:18});
+  note(1912,1060,[
+    'The keeper came down with her own chipped cup in both hands and',
+    'named her figure before the house had spoken: a bit and a half for',
+    'six. A woman who has carried a cup down nineteen steps to show what',
+    'she means will come back for six, and the house has nothing fired.'
+  ],{size:13,lh:18});
 
   /* legend */
   T(2044,1204,'CONVENTION OF SIGNS',{font:'FellSC',size:18,ls:2.6,anchor:'middle',fill:INK});
@@ -784,15 +799,15 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   T(2252,1482,'paces',{font:'FellIt',size:12,fill:FADE});
 
   /* engraved ornament: the bone pin */
-  var og=E('g',{transform:'translate(1652 1122)'},gFrame);
+  var og=E('g',{transform:'translate(1652 1064)'},gFrame);
   E('path',{d:'M-10 56 q-8 -4 -8 -14 q0 -22 18 -38 q6 -6 10 0 q4 7 -3 12 q-12 8 -14 24 q-1 8 5 12',
     fill:'none',stroke:INK,'stroke-width':5,'stroke-linecap':'round'},og);
   E('path',{d:'M-10 56 q-8 -4 -8 -14 q0 -22 18 -38 q6 -6 10 0 q4 7 -3 12 q-12 8 -14 24 q-1 8 5 12',
     fill:'none',stroke:'#8a857b','stroke-width':1.2,opacity:0.85},og);
   E('ellipse',{cx:-9,cy:44,rx:3,ry:8,fill:'none',stroke:RED,'stroke-width':1,opacity:0.8,transform:'rotate(-24 -9 44)'},og);
   E('path',{d:'M-26 22 q10 4 18 14',fill:'none',stroke:FADE,'stroke-width':0.8,opacity:0.6},og);
-  T(1652,1206,'the shawl is pinned with a bone pin',{font:'FellIt',size:12,fill:FADE,anchor:'middle'});
-  T(1652,1224,'and the red stops where the water stops',{font:'FellIt',size:12,fill:FADE,anchor:'middle',opacity:0.85});
+  T(1652,1172,'the shawl is pinned with a bone pin',{font:'FellIt',size:12,fill:FADE,anchor:'middle',halo:true});
+  T(1652,1190,'and the red stops where the water stops',{font:'FellIt',size:12,fill:FADE,anchor:'middle',opacity:0.85,halo:true});
 
   /* ---------- the ruled border and its hatch ---------- */
   E('rect',{x:34,y:34,width:2332,height:1532,fill:'none',stroke:INK,'stroke-width':7},gFrame);
