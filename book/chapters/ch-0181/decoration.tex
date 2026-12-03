@@ -1,0 +1,125 @@
+\begin{tikzpicture}
+  % The chapter's heart: a bowl seen from above, its mouth gone out of true —
+  % broad at the left, drawn in at the right — so the wall stands thick on one
+  % side and thin on the other, and the foot sits off its own centre. The foot
+  % itself is ring within ring and never wavers, because the foot was not the
+  % thing that failed. Three bits lie to the right, counted into a palm and not
+  % haggled over. On the lip, a pale lentil: the potter's own flaw, which the
+  % market did not price at all.
+
+  % —— what the mouth holds: the clay's ground, the far wall in shade ——
+  \begin{scope}
+    \clip (-4.26,0.34)
+      .. controls (-4.28,0.98) and (-3.46,1.30) .. (-2.28,1.26)
+      .. controls (-1.10,1.22) and (-0.70,0.84) .. (-0.52,0.36)
+      .. controls (-0.70,-0.16) and (-1.10,-0.46) .. (-2.20,-0.52)
+      .. controls (-3.46,-0.56) and (-4.24,-0.18) .. (-4.26,0.34) -- cycle;
+    \fill[gold!50!faded, opacity=0.10] (-4.40,-0.70) rectangle (0.20,1.40);
+    \shade[top color=ink!52!faded, bottom color=gold!28!vellum, opacity=0.26]
+      (-4.40,-0.70) rectangle (0.20,1.40);
+  \end{scope}
+
+  % —— the outer wall, seen below the near lip ——
+  \shade[top color=gold!38!faded, bottom color=gold!36!ink, opacity=0.32]
+    (-4.26,0.34)
+    .. controls (-4.24,-0.18) and (-3.46,-0.56) .. (-2.20,-0.52)
+    .. controls (-1.10,-0.46) and (-0.70,-0.16) .. (-0.52,0.36)
+    .. controls (-0.68,-0.40) and (-1.16,-0.78) .. (-2.24,-0.84)
+    .. controls (-3.52,-0.88) and (-4.28,-0.48) .. (-4.26,0.34) -- cycle;
+  \draw[ink!50!faded, line width=0.58pt, opacity=0.56, line join=round]
+    (-0.52,0.36)
+    .. controls (-0.68,-0.40) and (-1.16,-0.78) .. (-2.24,-0.84)
+    .. controls (-3.52,-0.88) and (-4.28,-0.48) .. (-4.26,0.34);
+  \begin{scope}
+    \clip (-4.26,0.34)
+      .. controls (-4.24,-0.18) and (-3.46,-0.56) .. (-2.20,-0.52)
+      .. controls (-1.10,-0.46) and (-0.70,-0.16) .. (-0.52,0.36)
+      .. controls (-0.68,-0.40) and (-1.16,-0.78) .. (-2.24,-0.84)
+      .. controls (-3.52,-0.88) and (-4.28,-0.48) .. (-4.26,0.34) -- cycle;
+    \draw[gold!58!faded, line width=0.30pt, opacity=0.36, line cap=round]
+      (-1.66,-0.78) .. controls (-2.10,-0.82) and (-2.66,-0.79) .. (-3.24,-0.63);
+    \draw[ink!42!faded, line width=0.28pt, opacity=0.24, line cap=round]
+      (-4.14,0.02) .. controls (-4.04,-0.38) and (-3.58,-0.62) .. (-3.08,-0.72);
+  \end{scope}
+
+  % —— the rim, drawn out of true, and heavy with glaze ——
+  \draw[ink!64!faded, line width=1.10pt, opacity=0.86, line join=round]
+    (-4.26,0.34)
+    .. controls (-4.28,0.98) and (-3.46,1.30) .. (-2.28,1.26)
+    .. controls (-1.10,1.22) and (-0.70,0.84) .. (-0.52,0.36)
+    .. controls (-0.70,-0.16) and (-1.10,-0.46) .. (-2.20,-0.52)
+    .. controls (-3.46,-0.56) and (-4.24,-0.18) .. (-4.26,0.34);
+
+  % —— the foot: ring within ring, true, and the wheel's own circles ——
+  \draw[ink!58!faded, line width=0.74pt, opacity=0.70]
+    (-2.16,0.26) ellipse [x radius=1.00, y radius=0.42];
+  \draw[ink!50!faded, line width=0.46pt, opacity=0.48]
+    (-2.16,0.26) ellipse [x radius=0.88, y radius=0.370];
+  \foreach \r in {0.72,0.58,0.44}{
+    \draw[ink!40!faded, line width=0.24pt, opacity=0.24]
+      (-2.16,0.26) ellipse [x radius=\r, y radius={0.42*\r}];
+  }
+  \draw[gold!60!faded, line width=0.30pt, opacity=0.46]
+    (-2.16,0.26) ellipse [x radius=0.94, y radius=0.395];
+  \fill[ink!52!faded, opacity=0.48] (-2.16,0.26) circle (0.030);
+  % a thumb's dark print on the true foot
+  \fill[ink!44!faded, opacity=0.16]
+    (-1.48,0.04) ellipse [x radius=0.072, y radius=0.027];
+
+  % —— the lentil at the lip: the flaw a potter names first ——
+  \begin{scope}[rotate around={-20:(-1.24,1.12)}]
+    \fill[gold!26!vellum] (-1.24,1.12) ellipse [x radius=0.078, y radius=0.025];
+    \draw[ink!50!faded, line width=0.22pt, opacity=0.50]
+      (-1.24,1.12) ellipse [x radius=0.078, y radius=0.025];
+    \draw[ink!40!faded, line width=0.18pt, opacity=0.30, line cap=round]
+      (-1.15,1.11) -- (-1.04,1.09);
+  \end{scope}
+
+  % —— the bowl's shadow on the board, going the one way light goes ——
+  \fill[ink!40!faded, opacity=0.05]
+    (-1.98,-0.92) ellipse [x radius=1.80, y radius=0.13];
+
+  % —— the chaff, a little heap of it, spilled where the sack was set down ——
+  \foreach \i in {0,...,7}{
+    \pgfmathsetmacro{\sx}{-3.46+0.145*\i}
+    \pgfmathsetmacro{\sy}{-1.04-0.065*sin(67*\i+20)}
+    \pgfmathsetmacro{\sa}{-20+26*sin(53*\i)}
+    \draw[ornament!64!faded, line width=0.22pt, opacity=0.34, line cap=round]
+      (\sx,\sy) -- ++(\sa:{0.072+0.026*sin(31*\i)});
+  }
+  \foreach \i in {0,...,4}{
+    \pgfmathsetmacro{\sx}{-2.80+0.215*\i}
+    \pgfmathsetmacro{\sy}{-1.00-0.05*sin(83*\i+40)}
+    \draw[ornament!58!faded, line width=0.20pt, opacity=0.26, line cap=round]
+      (\sx,\sy) -- ++({152-24*\i}:{0.058+0.018*sin(47*\i)});
+  }
+  \draw[ornament!54!faded, line width=0.20pt, opacity=0.22, line cap=round]
+    (-1.28,-1.10) -- ++(-22:0.075);
+  \draw[ornament!54!faded, line width=0.18pt, opacity=0.18, line cap=round]
+    (-0.52,-1.06) -- ++(16:0.062);
+  \fill[ornament!54!faded, opacity=0.24] (-3.02,-0.99) circle (0.011);
+  \fill[ornament!54!faded, opacity=0.20] (-2.34,-1.09) circle (0.009);
+
+  % —— the three bits, counted into a palm, no word over them ——
+  \foreach \cx/\cy in {2.58/-0.30, 3.36/-0.02, 4.10/-0.36}{
+    \fill[ink!40!faded, opacity=0.055]
+      (\cx+0.05,\cy-0.10) ellipse [x radius=0.225, y radius=0.070];
+    \fill[vellum] (\cx,\cy) circle (0.232);
+    \draw[ornament!74!faded, line width=0.66pt, opacity=0.86]
+      (\cx,\cy) circle (0.232);
+    \draw[ornament!58!faded, line width=0.28pt, opacity=0.50]
+      (\cx,\cy) circle (0.176);
+    \foreach \a in {0,30,...,330}{
+      \draw[ornament!52!faded, line width=0.20pt, opacity=0.48, line cap=round]
+        ($(\cx,\cy)+(\a:0.190)$) -- ($(\cx,\cy)+(\a:0.233)$);
+    }
+    \draw[gold!70!vellum, line width=0.46pt, opacity=0.60, line cap=round]
+      ($(\cx,\cy)+(126:0.142)$) arc (126:198:0.142);
+  }
+
+  % —— the words the buyer gave the bowl, and a small seal of it ——
+  \node[font=\FellFont\itshape\small, text=faded, opacity=0.78]
+    at (0.38,-1.32) {the foot was true};
+  \node at (4.42,-1.31)
+    {\pgfornament[width=0.64cm,color=ornament,opacity=0.36]{3}};
+\end{tikzpicture}
