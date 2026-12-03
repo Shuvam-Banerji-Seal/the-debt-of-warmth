@@ -9,14 +9,14 @@ I keep the fire and the slate in a low house at the end of the Clay Yard, three 
 
 The man of this house went into the Ilm at the end of Stone. The water had him, and then the Court had him, and for four days no house named him. On the fourth day I went up to the Court's room in Slate Row and said the word *mine*, and the finding was struck and the death was entered, and a collector with a cuff gone soft from washing set a cold tube to his mouth in a room with a pot on the bench, and took what was left of him.
 
-The Temple's order has a bed in it. Ours had a bank under an alder and a pair of boots standing in the water. So we made an order of our own, and said it at the door, because there was no bed to say it at.
+The Temple's order has a bed in it. Ours had a bank under an alder and a pair of boots in the water. So we made an order of our own and said it at the door, because there was no bed.
 
 # The manner of it
 
 - The door stands open a hand's width. The litany is said out of the house and not into it. A prayer said into a house is a prayer the house must answer, and this house had nothing to answer with for four days.
-- The slate lies face down on the step, weighted with a stone. It has heard enough of the Court's reading.
-- A cup of water stands beside the slate. It is not drunk and it is not poured. What the water had, the water is given, and no one says it is a kindness.
-- The boots stand outside the door, toes to the road. A boot with its toe to the water is a boot that is waiting, and nobody in this yard can afford to wait.
+- The slate lies face down on the step, weighted with a stone. It has heard enough of the Court.
+- A cup of water stands beside the slate. It is not drunk and it is not poured. What the water had, the water is given, and nobody says it is a kindness.
+- The boot stands outside the door, toe to the road. A boot with its toe to the water is a boot that waits, and nobody here can afford to wait.
 - The pipe stays in the hand of whoever is speaking. The name is said into it at the fourth station.
 - The days are counted on the fingers of the left hand, one finger to a day, and the hand is not closed. A closed hand is a figure, and a figure can be entered.
 - The answer belongs to the yard. The house keeps its mouth for the fifth station, when the yard has gone in.
@@ -36,7 +36,7 @@ The Temple's order has a bed in it. Ours had a bank under an alder and a pair of
 > with a cloth that was not ours,
 > and did not ask whose he was,
 > for a finder is not asked and no slate is opened.
-> He lay under the alder with his boots on.
+> He lay under the alder with one boot on.
 > The alder does not know what it kept.
 
 **The yard answers:** Count the day. The slate did not.
@@ -69,8 +69,8 @@ The Temple's order has a bed in it. Ours had a bank under an alder and a pair of
 > at the Slate Row end of the Cross,
 > forty marks, the figure a labourer books,
 > and the clerk put his hand on the slate before he looked up
-> and said, *It is entered as it stands.
-> There is nothing in it the household need correct.*
+> and said, “It is entered as it stands.
+> There is nothing in it the household need correct.”
 > Then the pigs went over the block
 > and came to a better figure than he did.
 > One in twelve is kept for the fire.
@@ -105,7 +105,7 @@ The Temple's order has a bed in it. Ours had a bank under an alder and a pair of
 
 *Here the pot is broken at the door, on the threshold and not across it, and the sherd is kept in the meal-box. The order says no pot is broken over a found body, because there is no house door. There is a door now. I am standing in it.*
 
-*Here also the name is said once, into the bowl of the pipe. It is not said into the air, because the air over a river belongs to the river. A name said twice into a pipe is a name the water hears at both ends. The pipe goes into the chest with the coat, and the chest is not opened for a year.*
+*Here the name is said once, into the bowl of the pipe. It is not said into the air, because the air over a river belongs to the river. A name said twice into a pipe is a name the water hears at both ends. The pipe goes into the chest with the coat, and the chest is not opened for a year.*
 
 > *In the small neat hand:* A name spoken over a finding is entered as a return.
 >
@@ -115,7 +115,7 @@ The Temple's order has a bed in it. Ours had a bank under an alder and a pair of
 
 > There is no fifth day on the notice.
 > The Five are kept for the year's end,
-> and the year's end is a month off,
+> and that is a month off,
 > and a house cannot stand a month with the grey in the corner.
 > So the bread is baked and the grey is left where it lies,
 > and in the morning the grey is swept and burned
@@ -123,6 +123,8 @@ The Temple's order has a bed in it. Ours had a bank under an alder and a pair of
 > He is not dealt with. He is in the water,
 > and the water is in the ground,
 > and the ground keeps what no slate will take.
+> Ask the Hearth for him. Ask once.
+> The Hearth has had stranger things out of the cold.
 > Burn the grey. Call it what the Court calls it.
 > We keep the pipe.
 
@@ -140,9 +142,9 @@ The Temple's order has a bed in it. Ours had a bank under an alder and a pair of
 | Stone 6 | A house named | Finding struck. Death entered. |
 | Figure | Forty marks, a labourer's | Deduction, three marks four bits. |
 | Paid | Thirty-six marks eight bits, on the fourth day | Nothing outstanding. |
-| Held | One pipe, one copper, one boot | Returned: the pipe. |
+| Held | One pipe, one copper, one boot | The pipe and the boot, to the house. |
 
-*Underneath, in mine:* Nothing outstanding. That is the whole of it and it is true, and a true account can leave a man out. He has put the copper in a column and the pipe in a column and the man in neither, and the columns add up. I have checked them twice, which is once more than he did.
+*Underneath, in mine:* Nothing outstanding. That is the whole of it, and a true account can leave a man out. He has put the copper in a column and the pipe in a column and the man in neither, and the columns add up. I have checked them twice.
 
 # What the stone-reader wrote
 
@@ -165,7 +167,7 @@ The Temple's order has a bed in it. Ours had a bank under an alder and a pair of
 
 # At the head and in the gutter
 
-The tallow at the head is mine; I held the leaf down in the draught and did not know I had marked it. The ring is barley-water, set down at the third station and not lifted until the fourth had been said, and it went dark in one afternoon. The grey is Ash off the collector's cuff, and he has not asked for it back. The pale round is the pipe's bowl, set down wet while I found the word for what the water had done. The green is lead glaze, from a girl of the glaze room who leaned over to hear what we were saying and went home with the sweetness still at her mouth. The chip of the stem came out of the gutter when I unfolded the leaf, and I have folded it back in, because a pipe that is kept should be kept whole or kept in pieces and not divided between a chest and a leaf.
+The tallow at the head is mine; I held the leaf down in the draught and did not know I had marked it. The ring is barley-water, set down at the third station and not lifted until the fourth had been said, and it went dark in one afternoon. The grey is Ash off the collector's cuff, and he has not asked for it back. The pale round is the pipe's bowl, set down wet. The green is lead glaze, from a girl of the glaze room who leaned over to hear what we were saying and went home with the sweetness still at her mouth. The chip of the stem came out of the gutter when I unfolded it, and I have folded it back in, because a pipe that is kept should be kept whole or kept in pieces and not divided between a chest and a leaf.
 
 The square is mine, and the knife was the one I bone fish with. The name was written there at the fourth station and I cut it out before the leaf went down the road, because a name written into a leaf is a name a clerk can enter, and a clerk who enters a name in the wrong column has made a figure, and a figure is a thing that travels. The name is not lost and it is not a vacancy. It is in the pipe, and the pipe is stopped with bread, and the bread was the end of the loaf.
 
