@@ -435,7 +435,7 @@ On Tallow 22, Y.H. 813 a kiln-master come up from this terrace on the wrong wind
 ### The terrace
 **Kind:** street, terrace. **Region:** High Kiln and the upper town, Sill.
 The steep paved street and its terraces climbing north from the Cross and the Clay Yard up to High Kiln and the glaze houses, with the better-kept houses of the yard-owning families set along it. It is the ground the district's work is carried up to and sold on: a bowl bought at the Cross for three bits for five can be sold here for a bit and a half, and the man who carried it up is a fair man who must live.
-**Relations:** Runs north and uphill from \place{the Cross} past \place{the Clay Yard} to \place{High Kiln}; roughly 200 paces from the Cross to the top of the terrace; already drawn on `atlas/the-clay-yard`, `atlas/high-kiln` and `atlas/home-settlement`.
+**Relations:** Runs north and uphill from \place{the Cross} past \place{the Clay Yard} to \place{High Kiln}; roughly 200 paces from the Cross to the top of the terrace; already drawn on `atlas/the-clay-yard`, `atlas/high-kiln` and `atlas/home-settlement`. The close ground of its upper reach — the washing-house, the upper and middle yards, the terrace houses, the broken lip and the two flights of nineteen — is drawn on `atlas/the-washing-house`.
 
 ### The Glaze Room
 **Kind:** workshop. **Region:** High Kiln, Sill.
@@ -680,9 +680,61 @@ Shallow pans worn in the clay of the yard where slip is mixed and spent slip is 
 *The close ground of the Clay Yard drawn on `atlas/the-clay-yard`: the yard, the Vail kiln-house and wheel-shed, the drying racks, the houses of the row and the Slip Brook behind them. Direction is from the Vail kiln-house.*
 
 ### the nineteen steps
-**Kind:** walk, counted way. **Region:** the Clay Yard, Low Kiln, Sill.
-The walk from the slip pits east to the drying rack, counted in nineteen steps by the women of the yard and never set on a slate. A woman's walk from House Silt to the Vail kiln-house was counted against Dessa's nineteen out and nineteen back; on Ilmen 9, Y.H. 813 the clay-heavy brook came up behind the drying racks in the night and took Dessa from the end of these steps, and no collector was called. Nineteen is the yard's own count and no figure stands over it.
-**Relations:** From the slip pits across the Clay Yard to the drying racks; the Slip Brook runs behind the racks at its east end. Drawn on `atlas/the-slip-brook` as a dotted walk set down without a figure.
+**Kind:** walk, counted way. **Region:** the Clay Yard and the terrace, Low Kiln, Sill.
+The yard counts two flights of nineteen and enters neither on a slate. The first is the walk from the slip pits east to the drying rack, counted by the women of the yard; a woman's walk from House Silt to the Vail kiln-house was counted against Dessa's nineteen out and nineteen back, and on Ilmen 9, Y.H. 813 the clay-heavy brook came up behind the drying racks in the night and took Dessa from the end of these steps, and no collector was called. The second is the flight down from the terrace to the Vail yard, the one the washing-house keeper came down with her shawl against the cold and a chipped cup in her two hands on Grain 24, Y.H. 814, and came down again empty-handed on Smoke 1 with the district watching her go up. A barrow does not use the steps but goes round by the ramp. Nineteen is the yard's own count in both places and no figure stands over either.
+**Relations:** The first flight runs from the slip pits across the Clay Yard to the drying racks, the Slip Brook behind the racks at its east end. The second runs from the terrace at the washing-house court down to the yard's edge beside the Vail kiln-house, with the barrow ramp to the east of it. Both are drawn on `atlas/the-washing-house`; the first is also drawn on `atlas/the-slip-brook` as a dotted walk set down without a figure.
+
+### the washing-house
+**Kind:** washing house, works. **Region:** the terrace, Sill, above Low Kiln.
+The house of hot water up the terrace at the head of the nineteen steps, its floor of stone that breaks a cup a week, its keeper a woman with a shawl pinned at the throat with a bone pin and forearms red to the wrist in a line where the water stops. It is known in the yard by its stone floor, by its weekly broken cup, and by a girl who carries the cups in threes because a tray of six wants two hands and a shoulder. On Grain 24, Y.H. 814 its keeper came down the nineteen steps with her boy and a hand-barrow she did not need, saw Vail bowls on the terrace and ordered six plain cups — no flower on them and nothing at the lip to go green — naming her own figure before the house spoke, a bit and a half for the six or a bit for four, and her own date, by the turn of the month. On Smoke 1 (Day 605) she came down again, looked at the six empty places, the run under the sacking, the cracked cup, the one stack and the cold kiln, lifted nothing, and did not withdraw the order: the next turn, the tenth, the figure stands. She went up with her hands empty and the district watched her go. The date is Smoke 10 (Day 614), the year's twenty-second reading.
+**Relations:** On the terrace above Low Kiln, at the head of the nineteen steps and east of the upper yard; the middle yard and the Vail kiln-house lie below it at the foot of the steps; High Kiln and the glaze houses stand above along the steep street.
+
+*The climb and the house drawn on `atlas/the-washing-house`: the nineteen steps and the barrow ramp, the washing-house with its court, drying green and wash drain, the upper and middle yards, the terrace houses and the broken lip, with the wash-room set down in an inset as its keeper gave it. Surveyed and inked in Y.H. 814, the month of Smoke.*
+
+### the wash-room
+**Kind:** room, works. **Region:** the washing-house, the terrace, Sill.
+The room of the washing-house with the stone floor, entered from the court by a door whose threshold takes the wash water out. It holds the tubs, the bench, the cup shelf and the drain, and it is the room in which the keeper's cups are broken and counted by the week and not by the cup. It has not been entered in the story; it is drawn on `atlas/the-washing-house` as its keeper gave it at the Vail door, with the stone floor and the cups and the girl with the tray, and not as any surveyor has seen it.
+**Relations:** Inside the washing-house, on the terrace above Low Kiln, at the head of the nineteen steps.
+
+### the stone floor
+**Kind:** floor, works. **Region:** the wash-room, the washing-house, Sill.
+The flagged floor of the wash-room, laid in stones that are not level and were never meant to be; a cup set down on it is a cup no more. The keeper reckons the breakage by the week and not by the cup, which is why she buys six at a time and why a quarter-bit a cup is an honest figure. Drawn on `atlas/the-washing-house`, in the wash-room inset.
+**Relations:** Inside the wash-room of the washing-house, on the terrace above Low Kiln.
+
+### the cup shelf
+**Kind:** shelf, works. **Region:** the wash-room, the washing-house, Sill.
+The shelf against the wall of the wash-room where the keeper's cups stand, one short of its places in an ordinary week. A girl carries them down from it in threes, and the shelf is never counted aloud. Drawn on `atlas/the-washing-house`, in the wash-room inset.
+**Relations:** Inside the wash-room of the washing-house, on the terrace above Low Kiln.
+
+### the tray of threes
+**Kind:** tray, works. **Region:** the wash-room, the washing-house, Sill.
+The shallow tray in which the washing-house's girl carries the cups three at a time, because a tray of six wants two hands and a shoulder and a stone stair wants one hand left for the wall. The count of three is the girl's own and no slate holds it. Drawn on `atlas/the-washing-house`, in the wash-room inset.
+**Relations:** Inside the wash-room of the washing-house, on the terrace above Low Kiln.
+
+### the drying green
+**Kind:** drying ground. **Region:** the washing-house, the terrace, Sill.
+The grass behind the wash-room where the washing is pegged on two lines and the wind off High Kiln does the rest; the ground is trodden bare at the door and green at the ends of the lines. Drawn on `atlas/the-washing-house`.
+**Relations:** Behind the wash-room of the washing-house, on the terrace above Low Kiln.
+
+### the wash drain
+**Kind:** channel, works. **Region:** the washing-house, the terrace, Sill.
+The stone channel that takes the wash water out of the wash-room and down the terrace to the broken lip, where it goes over in a thin fall and is lost in the clay below. It runs all year and is the reason the flags before the door are never dry. Drawn on `atlas/the-washing-house`.
+**Relations:** From the court of the washing-house across the terrace to the broken lip, above the Clay Yard.
+
+### the upper yard
+**Kind:** work yard, a neighbour's ground. **Region:** the Clay Yard and terrace, Low Kiln, Sill.
+The yard above the middle yard, between it and the foot of the nineteen steps, walled with a gate that stands open in the working day; its household keeps a woodstack and a cart and is never entered in the story. The middle yard's smoke goes up with the upper yard's and with the terrace's.
+**Relations:** Inside the Clay Yard, above the middle yard and below the nineteen steps; the washing-house stands at the head of the steps.
+
+### the barrow ramp
+**Kind:** ramp, way. **Region:** the Clay Yard, Low Kiln, Sill.
+The ramp beside the nineteen steps by which a hand-barrow goes up to the terrace, since no wheel will take the steps. A boy with the washing-house barrow took it round to the ramp on Grain 24 while his mother went up on foot. Drawn on `atlas/the-washing-house`.
+**Relations:** Runs from the Vail yard east of the nineteen steps up to the washing-house court.
+
+### the terrace houses
+**Kind:** houses, quarter. **Region:** the terrace, Sill.
+The better-kept houses of the yard-owning families along the terrace between the washing-house and the steep street, walled yards, tiled roofs and a cart or two; a bowl bought at the Cross for three bits for five can be sold here for a bit and a half, and the man who carried it up is a fair man who must live. One of these houses is said to hold four Vail bowls, and nobody has counted them twice. Drawn on `atlas/the-washing-house` as a row, without any house named.
+**Relations:** On the terrace east of the washing-house and west of the steep street, above Low Kiln and below High Kiln.
 
 ### The flagstones
 **Kind:** yard paving. **Region:** the Clay Yard, the Vail kiln-house, Low Kiln.
