@@ -5,7 +5,7 @@ provenance: "Written at Sill in the Weighing of Y.H. 811, the Long Cold, and cop
 relates_to: [Sill, Low Kiln, the lower row, Slate Row, the assessor's house, the Cross, the board at the Cross, the tin of levy pages, Greybank, the factor at Greybank, the Warm Court, the assessor, the levy clerk, the levy, the deduction, one in twelve, one in three, the measure, embers, the roll, slate-name, the Weighing, the Opening of the Slates, Account-day, the Long Cold, Y.H. 811, the kiln's breath, the thin return, the Ash, the Weir, the Fishstairs, the drying racks, Grathic]
 ---
 
-I keep the levy at Sill. In the Five the assessor comes up from Slate Row with the tin under his arm and sets it on the table between us, and I take out the page of the lower row and copy it twice: once for the board at the Cross, where it is read on Account-day, and once for the tin, where it is not read at all. Both are in my hand. A man who looked only at the writing would not know which page he held, and that is the whole of my trade.
+I keep the levy at Sill. In the Five the assessor comes over from Slate Row with the tin under his arm and sets it on the table between us, and I take out the page of the lower row and copy it twice: once for the board at the Cross, where it is read on Account-day, and once for the tin, where it is not read at all. Both are in my hand. A man who looked only at the writing would not know which page he held, and that is the whole of my trade.
 
 Nineteen houses stand on the lower row, being the houses between the yard's edge and the brook. At the Weighing of Y.H. 811 eighteen of them opened their doors. The nineteenth did not, and the figure stands.
 
@@ -39,17 +39,17 @@ I have set the figures of the Long Cold as they stand. The odd embers are the He
 | 18 | *Ash* | 3 | 92 | 7 | The kiln's breath took the man in Stone. Two souls and a hand. Boots by the door; not souls. |
 | 19 | The corner house, two rooms | — | 118 carried | 9 | Not opened. Knocked three times. Nothing answered. The figure stands. |
 
-Houses on the row: nineteen. Opened: eighteen. Souls answered: seventy-four. Souls counted: seventy-six. Embers counted: two thousand six hundred and fifty-two. Figure read: two hundred and fourteen, and eighty-four odd embers to the Hearth.
+Houses on the row: nineteen. Opened: eighteen. Souls answered: seventy-four. Souls counted: seventy-six, the two not answered standing at the corner house and carried. Embers counted: two thousand six hundred and fifty-two. Figure read: two hundred and fourteen, and eighty-four odd embers to the Hearth.
 
 # The figures under the rule
 
 The column closes. I have added it twice and had one answer both times, which is more than most columns give me.
 
-Two hundred and fourteen embers is the figure the row will hear. At the Court's own booking of five marks to the ember it is one thousand and seventy marks, and no house on this row has held a thousand marks at once, not in a good year, not in Grain with the pots sold and the wood already bought.
+Two hundred and fourteen embers is the figure the row will hear. At the Court's own booking of five marks to the ember it is one thousand and seventy marks, and the row has never held a thousand marks at once, not in a good year, not in Grain with the pots sold and the wood already bought.
 
 The figure the tin carries is eight hundred and eighty-four. It divides by three and leaves nothing. The figure that is read divides by twelve and leaves eighty-four, and the eighty-four are the Hearth's, which is to say they are nobody's and no column holds them. The Court's arithmetic is exact when it is not being read aloud.
 
-The difference is six hundred and seventy embers. At five marks it is three thousand three hundred and fifty marks. I have set that figure on the second leaf and folded the leaf into the tin, and it is not the figure I shall read at the Cross on Account-day, and both of them are the levy.
+The difference is six hundred and seventy embers. At five marks it is three thousand three hundred and fifty marks. I have set that figure on the second leaf, folded it into the tin, and it is not the figure I shall read at the Cross on Account-day, and both of them are the levy.
 
 > *Set above the rule in a tall leaning hand, the ink gone brown at the edges:* Taken at one in three, by instruction of the factor at Greybank, Stone of Y.H. 811. Read at one in twelve, as the notice says. *Underneath, in mine:* The instruction and the notice are two leaves in one tin. The tin is not read.
 
@@ -65,7 +65,7 @@ The difference is six hundred and seventy embers. At five marks it is three thou
 > One in twelve for the stone at the Cross,
 > one in three for the ash at the skirt;
 > the odd embers ride on the Hearth's own wind
-> and the row goes out in its shirt.
+> and the row pays the rest in its shirt.
 >
 > Count me, carry me, knock again,
 > the tin keeps a page that the Cross has not read;
@@ -84,7 +84,7 @@ Against *Crust*: the other name is Bett. The house has not written it and neithe
 
 Against *Nineteen*: the hand is a boy's, entered to the kiln and again to the house. The assessor struck the house entry. A hand entered once is fed once, and the boy eats at the kiln, and the house has one mouth fewer at its table than it had in the morning.
 
-Against *Barrow*: the man was at the Weir. I saw his boots by the door and said nothing, and the assessor counted the boots and not the man, because a boot is not a measure.
+Against *Barrow*: the man was at the Weir in the morning and at his own door by noon. The assessor counted him once and wrote the woman's word twice, and both are true, and the figure is one man.
 
 Against *Nail*: there is a man. He has no measure on this roll, and no slate-name, and the assessor counted the house and left him out, which is the kindest thing on this page and the reason the figure is low.
 
@@ -98,7 +98,7 @@ He came down from Greybank in the Five with a cuff gone soft and a little gold i
 
 Against the odd embers he set: *No ember is odd. The Hearth takes one in twelve and no remainder.* I have left the eighty-four standing at the foot in charcoal, where they can be rubbed out by a thumb.
 
-Against *Reed* he set: *The threshold is not a vessel.* The assessor had counted the eels out of the door and the men out of the light, and the clerk is right that a threshold holds nothing. I have left the remark and his correction over it.
+Against *Reed* he set: *The threshold is not a vessel.* The assessor had counted the eels out of the door and the men out of the light. A threshold holds nothing, and I have left his correction above the remark.
 
 Against *Blackbird* he set: *The figure is read once.* The woman asked twice, and the second asking is not on the page, and the page is what the row hears.
 
@@ -110,7 +110,7 @@ The grey at the head is not Ash. It is the dust of the slate the figures were co
 
 The tallow ring at the fourth line is mine, from a candle set down while I copied *Slip* by a window that gave no light.
 
-The bead of white salt is from the shawl of the woman of *Salt*, who leaned over the page to find her house and put her finger on the wrong line first, and left the bead there when she straightened.
+The bead of white salt is from the shawl of the woman of *Salt*, who found her house on the page and left the bead there when she straightened.
 
 The window is at the eighteenth line. A house stood there once; it was struck from the roll in Y.H. 809 and its figure was scraped out through the paper with a knife. *Ash* is written over the hole, and the hole is the shape of a figure, and it has never been filled.
 
