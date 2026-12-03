@@ -24,6 +24,7 @@ Fast, warm, profane, generous. He makes jokes instead of asking questions, and t
 - “He told me once, 'I'm fine.' I said, 'Sure, and I'm the Pope.'”
 - “I told her you were working late. What was I supposed to say, Nina? That your father was doing what he always does?”
 - “Ten minutes. Then we talk about nothing. That's the whole deal.”
+- “Same box, Danny. They just started counting what's in it.” --- in the ambulance bay, a coffee in one hand and somebody else's invoice in the other, reading a clarified counting method the way a man reads a parking ticket; remembered unbidden at the Vail yard well on Grain 27, Y.H. 814, over nine bits that had changed what they counted.
 
 ## History
 
@@ -57,6 +58,7 @@ He arrives in Chapter 2 as a remembered laugh and a car-park silence, a `\memory
 
 - Ch 1: Does not appear; the car park is held for Chapter 2.
 - Ch 2: Came back unbidden on Day 2 in the birth room: car park, bad pizza, ten minutes of silence, the gold tooth in the lamplight, the diesel-and-lemon smell of the rig. Said \memory{You look like shit, Marchetti. Sit down. Ten minutes.} and laughed for the space of the eleventh minute and then for one minute on the radio after the expressway. Vanished with the car park; did not know he had been heard.
+- Ch 183: Came back unbidden at the Vail yard well on Grain 27, Y.H. 814 (Day 601) — ambulance bay, a coffee in one hand and somebody else's invoice in the other, reading a clarified counting method the way a man reads a parking ticket — and said \memory{Same box, Danny. They just started counting what's in it.} The remembered sentence arrived beside the boy's own arithmetic over nine bits that had once been the price of a load and were now the price of a pot: the figure had changed what it counted and no hand had signed it. Vanished; did not know he had been heard.
 
 ## Secrets (private)
 
