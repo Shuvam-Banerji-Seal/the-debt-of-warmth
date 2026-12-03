@@ -1,0 +1,233 @@
+\begin{tikzpicture}
+  % The chapter's heart: the yard's edge, seen from above, where the flags give
+  % out and the clay road begins. One boot-print stands in the rime — the heel
+  % set down hard on the stone, the toe turned a little out onto the road — and
+  % no second print anywhere behind it, and no body above it. A date is a place
+  % where a payment is expected to stand; this is the place, and nothing stands
+  % in it.
+
+  % —— the clay beyond the flags, and the road's two ruts going up ——
+  \fill[ornament!16!vellum, opacity=0.34]
+    (-5.25,-0.34)
+    .. controls (-3.30,-0.27) and (-1.50,-0.23) .. (0.06,-0.15)
+    .. controls (1.70,-0.07) and (3.60,0.22) .. (5.25,0.44)
+    -- (5.25,-1.75) -- (-5.25,-1.75) -- cycle;
+  \draw[faded!36!ink, line width=0.34pt, opacity=0.15, line cap=round]
+    (-5.25,-0.88) .. controls (-2.90,-0.82) and (-0.60,-0.74) .. (1.90,-0.62)
+    .. controls (3.30,-0.54) and (4.40,-0.42) .. (5.25,-0.32);
+  \draw[faded!32!ink, line width=0.30pt, opacity=0.12, line cap=round]
+    (-5.25,-1.28) .. controls (-2.70,-1.21) and (0.10,-1.10) .. (2.60,-0.95)
+    .. controls (3.80,-0.87) and (4.70,-0.79) .. (5.25,-0.71);
+  \draw[faded!28!ink, line width=0.24pt, opacity=0.09, line cap=round]
+    (-1.90,-0.44) .. controls (0.40,-0.40) and (2.60,-0.26) .. (5.25,-0.02);
+
+  % —— the flags: their joints, worn open by weather and feet ——
+  \foreach \jx/\jy/\jt in {%
+    -4.60/-0.31/0.72, -3.28/-0.26/0.70, -2.06/-0.22/0.64,
+    -0.62/-0.11/0.62, 0.92/-0.01/0.64, 2.50/0.10/0.62, 3.98/0.26/0.60}{
+    \pgfmathsetmacro{\tx}{\jx+0.10}
+    \pgfmathsetmacro{\ty}{\jy+\jt}
+    \draw[faded!30!ink, line width=0.26pt, opacity=0.16, line cap=round]
+      (\jx,\jy) -- (\tx,\ty);
+  }
+  \draw[faded!28!ink, line width=0.24pt, opacity=0.13, line cap=round]
+    (-5.25,0.48) .. controls (-3.60,0.54) and (-2.70,0.58) .. (-2.02,0.60);
+  \draw[faded!28!ink, line width=0.24pt, opacity=0.13, line cap=round]
+    (-0.86,0.70) .. controls (1.20,0.76) and (3.40,0.96) .. (5.25,1.12);
+  \draw[faded!26!ink, line width=0.22pt, opacity=0.11, line cap=round]
+    (-5.25,1.16) .. controls (-3.90,1.20) and (-3.00,1.22) .. (-2.14,1.24);
+  \draw[faded!26!ink, line width=0.22pt, opacity=0.11, line cap=round]
+    (-0.90,1.34) .. controls (1.10,1.38) and (3.20,1.52) .. (5.25,1.62);
+
+  % —— the edge itself: the one line the house does not cross ——
+  \draw[faded!52!ink, line width=0.60pt, opacity=0.36, line cap=round]
+    (-5.25,-0.34)
+    .. controls (-3.30,-0.27) and (-1.50,-0.23) .. (0.06,-0.15)
+    .. controls (1.70,-0.07) and (3.60,0.22) .. (5.25,0.44);
+  \draw[faded!44!ink, line width=0.30pt, opacity=0.20, line cap=round]
+    (2.94,0.14) -- (3.00,0.20) -- (3.08,0.15);
+  \draw[faded!44!ink, line width=0.30pt, opacity=0.18, line cap=round]
+    (-2.42,-0.25) -- (-2.37,-0.20) -- (-2.30,-0.24);
+
+  % —— small stones at the edge, and frost gathered against them ——
+  \fill[ash!40!vellum, opacity=0.30]
+    (3.18,0.16) ellipse [x radius=0.10, y radius=0.045];
+  \draw[ash!58!ink, line width=0.22pt, opacity=0.26]
+    (3.18,0.16) ellipse [x radius=0.10, y radius=0.045];
+  \fill[ash!36!vellum, opacity=0.24]
+    (3.44,0.24) ellipse [x radius=0.06, y radius=0.030];
+  \fill[ash!36!vellum, opacity=0.22]
+    (-3.62,-0.30) ellipse [x radius=0.07, y radius=0.032];
+
+  % —— the rime: a field of it, thin where a body has stood ——
+  \foreach \i in {0,...,13}{
+    \pgfmathsetmacro{\fx}{-4.92+0.755*\i+0.06*sin(73*\i)}
+    \pgfmathsetmacro{\fy}{1.45+0.10*sin(59*\i+14)+0.05*cos(37*\i)}
+    \foreach \a in {12,102,216}{
+      \draw[gold!55!faded, line width=0.22pt, opacity=0.34, line cap=round]
+        (\fx,\fy) -- ++({\a+9*sin(31*\i)}:{0.052+0.012*sin(41*\i+\a)});
+    }
+    \fill[faded!52!ink, opacity=0.20] (\fx,\fy) circle (0.010);
+  }
+  \foreach \i in {0,...,4}{
+    \pgfmathsetmacro{\fx}{-4.92+0.72*\i}
+    \pgfmathsetmacro{\fy}{1.02+0.09*sin(61*\i+40)+0.04*cos(43*\i)}
+    \foreach \a in {18,110,228}{
+      \draw[gold!52!faded, line width=0.21pt, opacity=0.31, line cap=round]
+        (\fx,\fy) -- ++({\a+8*sin(37*\i)}:{0.048+0.010*cos(29*\i+\a)});
+    }
+    \fill[faded!50!ink, opacity=0.18] (\fx,\fy) circle (0.009);
+  }
+  \foreach \i in {0,...,8}{
+    \pgfmathsetmacro{\fx}{-0.62+0.700*\i}
+    \pgfmathsetmacro{\fy}{1.04+0.09*sin(53*\i+12)+0.04*cos(47*\i)}
+    \foreach \a in {8,98,210}{
+      \draw[gold!52!faded, line width=0.21pt, opacity=0.31, line cap=round]
+        (\fx,\fy) -- ++({\a+8*sin(43*\i)}:{0.050+0.011*sin(31*\i)});
+    }
+    \fill[faded!50!ink, opacity=0.18] (\fx,\fy) circle (0.009);
+  }
+  \foreach \i in {0,...,4}{
+    \pgfmathsetmacro{\fx}{-4.92+0.70*\i}
+    \pgfmathsetmacro{\fy}{0.60+0.09*sin(67*\i+22)+0.04*cos(53*\i)}
+    \foreach \a in {22,118,236}{
+      \draw[gold!50!faded, line width=0.20pt, opacity=0.28, line cap=round]
+        (\fx,\fy) -- ++({\a+7*sin(29*\i)}:{0.044+0.010*sin(37*\i)});
+    }
+    \fill[faded!48!ink, opacity=0.16] (\fx,\fy) circle (0.008);
+  }
+  \foreach \i in {0,...,8}{
+    \pgfmathsetmacro{\fx}{-0.54+0.690*\i}
+    \pgfmathsetmacro{\fy}{0.62+0.09*sin(47*\i+30)+0.04*cos(59*\i)}
+    \foreach \a in {14,104,222}{
+      \draw[gold!50!faded, line width=0.20pt, opacity=0.27, line cap=round]
+        (\fx,\fy) -- ++({\a+7*sin(41*\i)}:{0.046+0.010*cos(33*\i)});
+    }
+    \fill[faded!48!ink, opacity=0.16] (\fx,\fy) circle (0.008);
+  }
+  % —— and the frost along the ruts, where no foot has broken it ——
+  \foreach \i in {0,...,8}{
+    \pgfmathsetmacro{\fx}{-4.70+1.10*\i}
+    \pgfmathsetmacro{\fy}{-0.92+0.09*sin(43*\i+18)+0.04*cos(51*\i)}
+    \foreach \a in {6,94,206}{
+      \draw[gold!46!faded, line width=0.19pt, opacity=0.24, line cap=round]
+        (\fx,\fy) -- ++({\a+6*sin(37*\i)}:{0.042+0.010*sin(29*\i)});
+    }
+    \fill[faded!44!ink, opacity=0.13] (\fx,\fy) circle (0.007);
+  }
+  \foreach \i in {0,...,7}{
+    \pgfmathsetmacro{\fx}{-4.10+1.18*\i}
+    \pgfmathsetmacro{\fy}{-1.32+0.08*sin(53*\i+36)+0.04*cos(41*\i)}
+    \foreach \a in {26,122,242}{
+      \draw[gold!44!faded, line width=0.19pt, opacity=0.22, line cap=round]
+        (\fx,\fy) -- ++({\a+6*sin(31*\i)}:{0.040+0.009*cos(37*\i)});
+    }
+    \fill[faded!42!ink, opacity=0.12] (\fx,\fy) circle (0.007);
+  }
+
+  % —— the print: a hole in the rime, right at the edge ——
+  \begin{scope}[shift={(-1.30,0.20)}]
+    % the light going from the left, and the shadow it leaves
+    \fill[ink!40!faded, opacity=0.032]
+      (0.06,0.76) ellipse [x radius=0.30, y radius=0.20];
+    \fill[ink!40!faded, opacity=0.030]
+      (0.06,-0.30) ellipse [x radius=0.34, y radius=0.32];
+
+    % the crust broken all round: a pale fringe before the dark
+    \draw[gold!50!vellum, line width=2.5pt, opacity=0.30, line join=round]
+      (-0.34,0.78) .. controls (-0.36,0.83) and (-0.31,0.87) .. (-0.22,0.87)
+      .. controls (-0.08,0.88) and (0.03,0.86) .. (0.07,0.80)
+      .. controls (0.09,0.74) and (0.07,0.66) .. (0.05,0.60)
+      .. controls (0.03,0.54) and (-0.02,0.52) .. (-0.12,0.52)
+      .. controls (-0.24,0.52) and (-0.30,0.56) .. (-0.32,0.62)
+      .. controls (-0.35,0.68) and (-0.34,0.74) .. (-0.34,0.78) -- cycle;
+    \draw[gold!50!vellum, line width=2.6pt, opacity=0.28, line join=round]
+      (-0.33,0.44) .. controls (-0.39,0.32) and (-0.40,0.20) .. (-0.39,0.08)
+      .. controls (-0.42,-0.10) and (-0.48,-0.26) .. (-0.47,-0.40)
+      .. controls (-0.46,-0.56) and (-0.36,-0.72) .. (-0.20,-0.78)
+      .. controls (-0.02,-0.81) and (0.12,-0.68) .. (0.13,-0.52)
+      .. controls (0.13,-0.34) and (0.06,-0.18) .. (0.04,-0.02)
+      .. controls (0.02,0.16) and (0.03,0.30) .. (0.01,0.42)
+      .. controls (-0.04,0.48) and (-0.28,0.48) .. (-0.33,0.44) -- cycle;
+
+    % the pressed earth showing through
+    \fill[ink!44!faded, opacity=0.20]
+      (-0.34,0.78) .. controls (-0.36,0.83) and (-0.31,0.87) .. (-0.22,0.87)
+      .. controls (-0.08,0.88) and (0.03,0.86) .. (0.07,0.80)
+      .. controls (0.09,0.74) and (0.07,0.66) .. (0.05,0.60)
+      .. controls (0.03,0.54) and (-0.02,0.52) .. (-0.12,0.52)
+      .. controls (-0.24,0.52) and (-0.30,0.56) .. (-0.32,0.62)
+      .. controls (-0.35,0.68) and (-0.34,0.74) .. (-0.34,0.78) -- cycle;
+    \fill[ink!44!faded, opacity=0.21]
+      (-0.33,0.44) .. controls (-0.39,0.32) and (-0.40,0.20) .. (-0.39,0.08)
+      .. controls (-0.42,-0.10) and (-0.48,-0.26) .. (-0.47,-0.40)
+      .. controls (-0.46,-0.56) and (-0.36,-0.72) .. (-0.20,-0.78)
+      .. controls (-0.02,-0.81) and (0.12,-0.68) .. (0.13,-0.52)
+      .. controls (0.13,-0.34) and (0.06,-0.18) .. (0.04,-0.02)
+      .. controls (0.02,0.16) and (0.03,0.30) .. (0.01,0.42)
+      .. controls (-0.04,0.48) and (-0.28,0.48) .. (-0.33,0.44) -- cycle;
+    % deeper where the heel came down, and at the ball
+    \fill[ink!50!faded, opacity=0.10]
+      (-0.14,0.78) ellipse [x radius=0.15, y radius=0.055];
+    \fill[ink!50!faded, opacity=0.09]
+      (-0.18,-0.42) ellipse [x radius=0.20, y radius=0.11];
+
+    % the rim of it, hard against the crust
+    \draw[ink!62!faded, line width=0.90pt, opacity=0.76, line join=round]
+      (-0.34,0.78) .. controls (-0.36,0.83) and (-0.31,0.87) .. (-0.22,0.87)
+      .. controls (-0.08,0.88) and (0.03,0.86) .. (0.07,0.80)
+      .. controls (0.09,0.74) and (0.07,0.66) .. (0.05,0.60)
+      .. controls (0.03,0.54) and (-0.02,0.52) .. (-0.12,0.52)
+      .. controls (-0.24,0.52) and (-0.30,0.56) .. (-0.32,0.62)
+      .. controls (-0.35,0.68) and (-0.34,0.74) .. (-0.34,0.78) -- cycle;
+    \draw[ink!62!faded, line width=0.90pt, opacity=0.76, line join=round]
+      (-0.33,0.44) .. controls (-0.39,0.32) and (-0.40,0.20) .. (-0.39,0.08)
+      .. controls (-0.42,-0.10) and (-0.48,-0.26) .. (-0.47,-0.40)
+      .. controls (-0.46,-0.56) and (-0.36,-0.72) .. (-0.20,-0.78)
+      .. controls (-0.02,-0.81) and (0.12,-0.68) .. (0.13,-0.52)
+      .. controls (0.13,-0.34) and (0.06,-0.18) .. (0.04,-0.02)
+      .. controls (0.02,0.16) and (0.03,0.30) .. (0.01,0.42)
+      .. controls (-0.04,0.48) and (-0.28,0.48) .. (-0.33,0.44) -- cycle;
+
+    % the tread, worn plain at the arch and cut deep under the ball
+    \draw[ink!46!faded, line width=0.28pt, opacity=0.34, line cap=round]
+      (-0.28,0.80) .. controls (-0.16,0.815) and (-0.04,0.805) .. (0.02,0.79);
+    \draw[ink!46!faded, line width=0.28pt, opacity=0.34, line cap=round]
+      (-0.30,0.72) .. controls (-0.18,0.735) and (-0.04,0.725) .. (0.03,0.71);
+    \draw[ink!46!faded, line width=0.26pt, opacity=0.30, line cap=round]
+      (-0.30,0.64) .. controls (-0.18,0.655) and (-0.04,0.645) .. (0.03,0.63);
+    \draw[ink!44!faded, line width=0.26pt, opacity=0.28, line cap=round]
+      (-0.38,-0.20) .. controls (-0.22,-0.16) and (-0.08,-0.17) .. (0.06,-0.22);
+    \draw[ink!44!faded, line width=0.26pt, opacity=0.28, line cap=round]
+      (-0.42,-0.30) .. controls (-0.24,-0.26) and (-0.08,-0.27) .. (0.08,-0.33);
+    \draw[ink!44!faded, line width=0.24pt, opacity=0.24, line cap=round]
+      (-0.40,-0.42) .. controls (-0.26,-0.40) and (-0.12,-0.42) .. (0.03,-0.46);
+    \draw[gold!46!faded, line width=0.22pt, opacity=0.20, line cap=round]
+      (-0.30,0.16) .. controls (-0.16,0.20) and (-0.02,0.18) .. (0.02,0.12);
+
+    % the crust cracking away from the heel, and at the toe's turning
+    \foreach \ax/\ay/\bx/\by in {%
+      -0.34/0.82/-0.47/0.89, -0.22/0.87/-0.20/0.97, 0.07/0.81/0.21/0.88,
+      -0.40/-0.32/-0.56/-0.36, -0.47/-0.44/-0.60/-0.52,
+      0.11/-0.48/0.26/-0.55, -0.44/-0.62/-0.57/-0.70,
+      -0.20/-0.75/-0.17/-0.88}{
+      \pgfmathsetmacro{\cx}{\ax+0.06}
+      \pgfmathsetmacro{\cy}{\ay+0.45*(\by-\ay)}
+      \draw[gold!46!faded, line width=0.22pt, opacity=0.38, line cap=round]
+        (\ax,\ay) .. controls (\cx,\cy) .. (\bx,\by);
+    }
+    % the toe's little skid, where it turned out
+    \draw[faded!46!ink, line width=0.24pt, opacity=0.24, line cap=round]
+      (0.10,-0.60) .. controls (0.24,-0.64) and (0.32,-0.72) .. (0.34,-0.84);
+    % chips of it, crushed and cast aside
+    \fill[gold!60!vellum, opacity=0.50] (-0.46,0.90) circle (0.016);
+    \fill[gold!60!vellum, opacity=0.44] (0.20,0.90) circle (0.013);
+    \fill[gold!60!vellum, opacity=0.40] (-0.58,-0.36) circle (0.012);
+    \fill[gold!60!vellum, opacity=0.38] (0.26,-0.56) circle (0.011);
+    \fill[gold!60!vellum, opacity=0.34] (-0.57,-0.72) circle (0.010);
+  \end{scope}
+
+  % —— and no second print, and nothing above this one ——
+  \node[font=\FellFont\itshape\small, text=faded, opacity=0.72]
+    at (-2.30,-1.48) {no payer stands under it};
+\end{tikzpicture}

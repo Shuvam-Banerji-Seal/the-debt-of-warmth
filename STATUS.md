@@ -1,11 +1,11 @@
 # The Debt of Warmth: press status
 
-- Chapters complete: **183**
-- Words of story: **3,617,229**
-- Current chapter: 184 (step: plan, scene 1)
-- Last chapter: Other People's Pots (Days 600–602 · Grain 26–28, Y.H. 814)
-- Author calls so far: 2024 (tokens in 358,807,654, out 47,504,549)
-- Updated: 2026-12-03 20:39
+- Chapters complete: **184**
+- Words of story: **3,635,834**
+- Current chapter: 184 (step: publish, scene 7)
+- Last chapter: A Second Date (Days 603–605 · Grain 29–Smoke 1, Y.H. 814)
+- Author calls so far: 2034 (tokens in 360,808,746, out 47,876,058)
+- Updated: 2026-12-04 00:23
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also
