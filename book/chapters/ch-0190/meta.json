@@ -1,14 +1,14 @@
 {
   "number": 190,
-  "title": "Twenty-Four Mouths",
+  "title": "The Count at the Yard's Mouth",
   "arc": {
     "number": 1,
     "title": "The Cold Stone",
     "subtitle": "a warm stone, already going cold"
   },
   "epigraph": {
-    "text": "A price can be argued. A count can only be met. That is why a kind man gives you the count and keeps the price in his own mouth.",
-    "attribution": "A saying of the Low Kiln yards"
+    "text": "A count is a kindness while it is in the mouth that brought it. On the boards it is a debt, and the potter's hands are the pledge.",
+    "attribution": "A saying of the Sill pot-yards"
   },
   "days": {
     "start": 621,
@@ -16,7 +16,7 @@
   },
   "when": "Days 621–623 · Smoke 17–19, Y.H. 814",
   "where": "Low Kiln, Sill",
-  "pov": "Daniel Marchetti (Corin), close third-person past tense inside a body of six hundred and twenty-one to six hundred and twenty-three days — six months and four hundred and forty-one to four hundred and forty-three days — carried at a woman's hip to the trough and the well and set at the low angle of the loaf shelf, never in the Debt Loft, never behind the shed door, never up the nineteen steps. The chapter opens in the small hours of Smoke 17 on answer 816 with the count exact at 620 and closes on answer 822 with the count exact at 623, six honest answers 817–822, two to each of Smoke 17, Smoke 18 and Smoke 19. Three lived days of the second firing month's third tend: a north wind that sits where it was told to sit, a buyer's count of twenty-four bowls carried to the yard's mouth by a man with an empty rind barrel, a second cutting of the spent pit that runs out in sand, twenty-four green bowls on a second cloth with no fire in the yard to put under them, a neighbour's claim on the wood that fired the six cups, and the story of the measure taken off a wall told a second time and a little wronger. He cannot roll, sit, stand, speak, reach, close a hand, lift the crust or wipe the thread; no power, no rank, no Warm moved, nothing entered on any slate. What he can do is read the order in which hands reach for things, hold each finding on its own place with a finger between, and refuse the sums that would make a cause of a number.",
+  "pov": "Daniel Marchetti (Corin), close third-person past tense inside a body of six hundred and twenty-one to six hundred and twenty-three days — six months and four hundred and forty-one to four hundred and forty-three days — carried at a woman's hip or set at the low angle of the loaf shelf, never in the Debt Loft, never behind the shed door, never up the nineteen steps. The chapter opens in the small hours of Smoke 17 on answer 816 with the count exact at 620 and closes on answer 822 with the count exact at 623, six honest answers 817–822, two to each of Smoke 17, Smoke 18 and Smoke 19. Three lived days of the second firing month's last tend: the north wind sitting where it was told to sit, a fishwife at the yard's mouth with a count of twenty-four and no price, a second seam cut out of a spent pit, a neighbour's claim on a borrowed barrow, a story of a wall measured a second time and wronger, a cracked pot that cannot take a fire, and a board thrown to another man's number with no fire under it. He cannot roll, sit, stand, speak, reach, close a hand, lift the crust or wipe the thread; no power, no rank, no Warm moved, nothing entered on any slate. What he can do is read the order in which hands reach for things, and hold each finding on its own place with a finger between and no cause written across.",
   "mode": "normal",
   "characters": [
     "dan-marchetti",
@@ -35,12 +35,12 @@
     "the pot board",
     "the loaf shelf",
     "the bed",
-    "the boards",
     "the towel",
     "the cold clay jar",
     "the shed",
     "the wheel-shed",
     "the bench",
+    "the drying boards",
     "the seat",
     "the kiln",
     "the kiln mouth",
@@ -56,57 +56,56 @@
     "the slip pits",
     "the clay road",
     "the terrace",
-    "the nineteen steps",
     "the watch"
   ],
   "scenes": [
     {
       "n": 1,
-      "title": "The Empty Barrel",
+      "title": "Word by a Mouth",
       "day": 621,
       "flashback": false,
-      "synopsis": "First entry, the chapter's only dropcap and its first dated daymark: the small hours to midday of Smoke 17 (Day 621, Seventhday), opening on the hand flat on the fold on answer 816 and the count exact at 620, with no recap of the nine, the twelve, the loaf or the coats. The north wind sits where Tarn said it would sit; the ruts are iron, the trough skinned edge to edge, and the well pail comes up with a rim of ice. The morning grammar goes in its order; the purse is flat, the crock gives dust, the near place is bare, the far loaf stands cut and the row still counts two. Mid-morning the pig man comes down the flags for the rind barrel and finds it empty; he owns no pots, and he carries the buyer's words because he was stopped at the top of the nineteen steps: the next board is twenty-four bowls, and the house will know how to price it. He was told to say it twice and says it twice. Sella asks nothing and gives him the wind, the frost and the trough's skin; Jorra hears it from the bench through the half-door and his hands do not stop; Tarn hears it at the stack and says nothing to it. The boy files the twenty-four on a place of its own, a finger between it and the eleven bits, the eight and the twelve, and refuses the comparison; he understands that a stranger has asked the house to name a figure for the first time, and that a count in the mouth is a kindness and a count in the shed is a weight. Answer 817 at midday; count 621; Smoke 20 three mornings off.",
-      "target_words": 3300
+      "synopsis": "First entry, the chapter's only dropcap and its first dated daymark: the small hours to midday of Smoke 17 (Day 621, Seventhday), opening on the hand flat on the fold on answer 816 and the count exact at 620, with no recap of the refusal, the nine or the twelve. The north wind sits where Tarn said it would sit; the frost is hard, the trough skinned edge to edge, the ruts iron, the pail coming up with a rim of ice. The morning grammar goes in its order; the purse is flat, the crock gives dust, the near place on the shelf is bare and the far loaf stands cut with less than half of it left. Mid-morning a fishwife with a creel of salt fish stops at the yard's mouth — not at the door, and does not knock — and passes the buyer's word: twenty-four bowls for the next board, and the house will know how to price it. She names no sum, no day, no paper. Jorra hears it from the bench and says nothing; Sella gives the mouth the wind, the water and fifteen turns and does not answer the count. The boy files the count on a place of its own, with a finger between it and the eleven bits, the eight and Jorra's twelve — and does not set the two figures side by side. Answer 817 at midday; count 621.",
+      "target_words": 2700
     },
     {
       "n": 2,
-      "title": "Sand Under the Clay",
+      "title": "The Second Cutting",
       "day": 621,
       "flashback": false,
-      "synopsis": "Second entry, no new dated heading: the afternoon to the turn of the night of Smoke 17. Jorra takes the spade to the slip pits for the first time since the fourteenth and breaks the frozen crust; under it the clay is soft and cold, and there is sand at the second foot, and the cut runs out sooner than the last one did. He carries it in in two loads through the dark, wedges it at the bench, and says one practical thing about the sand and one flat thing about the count — twenty-four, once, to the clay, the first figure he has spoken aloud since the twelve. He does not ask what a bowl is worth and nobody under the roof tells him. Tarn counts the half stack with his hands and gives the wood the only true thing available — it is the same stack it was that morning. At the trough a mouth says the buyer has not come down the steps since Smoke and sends his words by other men's mouths now. The evening grammar goes in its order: the mark untouched because there is no kiln, the fire four low pulls and the silence where the fifth should stand, payer unnamed 621 days, Garl Vail's name unspoken the same; the far loaf cut again at dark. Answer 818; count 621.",
-      "target_words": 2900
+      "synopsis": "Second entry, no new dated heading: the afternoon of Smoke 17 to the turn of the night. Jorra takes the spade to the pit and cuts the second seam — the floor of it, wet and short and gritty — and carries the clay in on the spade, a grey load at a time. The wheel turns for the first time since the board of nine; five bowls come off and stand on the long drying boards brought in from the wall, not on the bench where the nine stand under their cloth. He says Twenty-four once, low, to the bench — the first figure he has spoken since twelve — and one practical thing about the floor clay and one about the room the count will want. He does not ask what the bowls are worth. The pit's second cutting is short and nobody says so. Tarn counts the half stack with his hands and the five with his eyes and says no number. The evening grammar goes in its order; the mark is untouched; the fire takes four low pulls and holds its silence; Garl's name is unspoken 621 days; the purse is flat. Answer 818; count 621.",
+      "target_words": 2500
     },
     {
       "n": 3,
-      "title": "What the Barrow Carried",
+      "title": "The Borrowed Barrow",
       "day": 622,
       "flashback": false,
-      "synopsis": "Third entry and second dated daymark: the small hours to midday of Smoke 18 (Eighthday). The wheel has been turning since before first grey; the lamp is lit and the bar of light lies along the bench, and the bowls come off in fives, counted with the bent little finger and never with the mouth. In the middle of the morning the middle-yard woman comes down the flags — no bread this time, no pots — to say that her brother's barrow carried that load up from the bottom of the Clay Yard, that part of the wood that fired the six cups was hers by right, and that she is owed for the firing. She names no sum, no count and no day. Sella answers with the truth and nothing after it: the house burned the wood it was given. The woman waits for the rest of the sentence, says the word given back to her once, takes the weather, looks once at the shed where the wheel is going, and goes up empty-handed. By the trough the story has become that the Vail sold a neighbour's firing to a man in a grey coat; every part of it happened and the order of the parts makes a theft. The boy files the claim apart from the loaf and the count, and does not make the woman a liar. Answer 819; count 622.",
-      "target_words": 3100
+      "synopsis": "Third entry and second dated daymark: the small hours to midday of Smoke 18 (Day 622, Eighthday). The frost is deeper and the wind sits; Jorra is at the wheel before first grey. Mid-morning the middle-yard woman comes down the flags — no bread, no pots — with her brother's worn barrow-rope in her hand and a claim: the wood that fired the six cups came down the road in her brother's barrow, and nobody paid the carriage. She names no sum. Sella answers with the one true sentence — The house burned the wood it was given — and gives her the weather. The woman goes up with the story; by the trough it has become the Vail sold a neighbour's firing to a man in a grey coat. A true event read as a theft for the second time, and the boy files it apart from the first. Answer 819; count 622.",
+      "target_words": 2600
     },
     {
       "n": 4,
-      "title": "The Story Told Wrong",
+      "title": "The Date and the Wall",
       "day": 622,
       "flashback": false,
-      "synopsis": "Fourth entry, no new dated heading: the afternoon to the turn of the night of Smoke 18. At the well the talk is of the reading two mornings off and of the watch's soft voice; a mouth tells the story of the house up the terrace again and gets it a little wronger — a boy with the tube, the measure taken off the door after all, a son who was away — and the boy lets the changes stand and does not correct them. A woman asks Sella plainly whether the house will stand under its name at the reading, and is given the wind, the water and fifteen turns. In the shed the board grows and the clay goes faster than the pit gave; Jorra counts in fives and stops each time at the figure he has, and says nothing to anybody. Tarn counts the half stack and says no number. The evening grammar goes in its order; the fifth is missing, the payer unnamed 622 days and Garl's name unspoken the same; the far loaf is down past its middle, the heel standing, the row still counting two. Answer 820; count 622.",
-      "target_words": 2800
+      "synopsis": "Fourth entry, no new dated heading: the afternoon of Smoke 18 to the turn of the night. At the well the levy's fallen date comes back as a mouth — the leaf read at the last reading, the name and the sum and the bell, nobody stepping forward, the clerk's voice soft and never kind, the reading two mornings off and no collector. The story of the house up the terrace is told a second time, a little wronger: the measure was taken off the wall and left a clean round the size of a bowl. The boy does not correct it; he files the round beside the tube and the wall with a finger between, and does not join it to the leaf, the nine, the buyer or the coats. Sella gives the wind, the water and fifteen turns. In the shed the count reaches fifteen by dusk; the pit's clay is going; Tarn counts the stack and says no number. Answer 820; count 622.",
+      "target_words": 2400
     },
     {
       "n": 5,
-      "title": "The Chip Gone Through",
+      "title": "The Crack Through",
       "day": 623,
       "flashback": false,
-      "synopsis": "Fifth entry and third dated daymark: the small hours to midday of Smoke 19 (Ninthday). The last of the clay goes through the wheel; the board comes off in fives and the last five come hard, and Jorra counts to twenty-four and stops at twenty-four and not before, sets the last bowl down and says nothing. The clay is done again, the bin empty, the coil a print of a hand. In the middle of the morning the woman of the chipped pot comes to the yard's edge with the same pot, the chip now run through into a hairline across the belly, and asks the only question she has — whether a cracked pot can go into a fire at all. Jorra comes to the shed door with clay to the wrist, takes the pot, turns it against the light, and gives her one practical sentence about what a run chip will take and what it will not; he does not take the pot in, does not mend it, does not price it, and she carries it home against her hip with the crack turned to her coat. The boy files the second asking beside the first with a finger between and does not make the pot the board. Answer 821; count 623.",
-      "target_words": 2800
+      "synopsis": "Fifth entry and third dated daymark: the small hours to midday of Smoke 19 (Day 623, Ninthday). Jorra is at the wheel before first grey. The woman of the chipped pot comes to the yard's edge with the same pot, the chip now a crack through the wall, and asks whether a thing with a crack through it can take a fire at all. Jorra answers from the shed door with one practical sentence — a chip takes the fire; a crack through wants the bin — and does not take the pot in. She goes home with it. The boy files the second asking beside the first. By midday the board reaches twenty-four: four rows of five and a row of four, the last clay scraped out of the bin, the coil a print. The count is met and nothing is fired. Answer 821; count 623.",
+      "target_words": 2500
     },
     {
       "n": 6,
-      "title": "Two Cloths",
+      "title": "What the House Will Know",
       "day": 623,
       "flashback": false,
-      "synopsis": "Sixth and final entry, chapter close, no new dated heading: the afternoon to the turn of the night of Smoke 19. The twenty-four stand in two rows of twelve on the long board under a second cloth, the nine stand under the first cloth on the bench, and the ruined bowl stands at the bench's end with its mouth to the wall. Tarn counts the half stack, looks at the two cloths and says the one flat thing he will say — then it is a bigger board — and Sella answers that it is the board he asked for, and he says yes, house, and does not say what the stack will not do. The boy counts the nine and the twenty-four separately and refuses the sum. At the pot board Sella lifts the purse, the crock and the sack, looks at the loaf and counts something on her fingers and stops, and no figure is said aloud anywhere. At the trough the neighbour's claim has worn to one sentence — the Vail sold a neighbour's firing to a man in a grey coat — and Sella gives the mouth the wind. The evening grammar goes in its order: the mark untouched, the fire four and a silence, payer unnamed 623 days, Garl's name unspoken the same; the far loaf down to a heel. The towel takes six answers 817 through 822, two to each of the three days, the seventh place empty at the hem; answer 822; count 623. The close is forward: twenty-four mouths green under one cloth and nine under another, a half stack, a cold kiln, a price unnamed, and Smoke 20, the year's twenty-third reading, one morning off.",
-      "target_words": 3100
+      "synopsis": "Sixth and final entry, chapter close, no new dated heading: the afternoon of Smoke 19 to the turn of the night. The shed holds two boards: the nine under their cloth on the bench, the twenty-four under theirs on the long drying boards, the ruin at the bench's end with its mouth to the wall. Sella comes in and looks at both and lifts neither cloth; Tarn counts the stack and the board with his eyes and says no number. The buyer's mouth said the house would know how to price it; the house does not, and no price is said. The evening grammar goes in its order; the mark is untouched; the fire takes four low pulls and holds its silence, payer unnamed 623 days; Garl's name is unspoken; the far loaf is down to less than half; the purse is flat; the leaf stands at the watch one morning off. Answer 822; count 623 — six months and four hundred and forty-three days, told to nobody. The close is forward: a board counted to another man's number, a price unnamed, no fire in the yard, and the year's twenty-third reading one morning off.",
+      "target_words": 2700
     }
   ]
 }
