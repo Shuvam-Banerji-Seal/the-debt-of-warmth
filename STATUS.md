@@ -2,7 +2,7 @@
 
 - Chapters complete: **189**
 - Words of story: **3,737,765**
-- Current chapter: 189 (step: publish, scene 7)
+- Current chapter: 190 (step: plan, scene 1)
 - Last chapter: The Loan and the Loaf (Days 618–620 · Smoke 14–16, Y.H. 814)
 - Author calls so far: 2088 (tokens in 371,226,190, out 50,296,060)
 - Updated: 2026-12-05 01:22
