@@ -48,7 +48,7 @@ Wash it with water boiled and stood until you can put your finger in. Sew the sk
 
 # Of the crush
 
-A wall came down on a man in the second week. He was pulled out with his arm under a stone, talking. I took the arm off at the elbow because it was dead below the crush, and he died in the night with his water black as ink. I have seen the black water four times, and every man who had it died, and not one died of the wound.
+A wall came down on a man in the second week. He was pulled out with his arm under a stone, talking. I took the arm off at the elbow because it was dead below the crush, and he died in the night with his water black as ink. I have seen the black water three times, and every man who had it died, and not one died of the wound.
 
 Since then I have watched a crushed man two days before I believe him. The ones who die look best on the first day. If he passes water the colour of strong ale, he is gone; save the saw and sit with him.
 
@@ -64,7 +64,7 @@ I bled two.
 
 # Of the arrow and the hole
 
-The arrow: cut the shaft, find the head, cut down on it. Never pull it back the way it came. The head turns, and the way it turns is the way it tears. I pulled one back. It is in the ground at the pass.
+The arrow: cut the shaft, find the head, cut down on it. Never pull it back the way it came. The head turns, and the way it turns is the way it tears. I pulled one back. He is in the ground at the pass.
 
 The hole in the belly: sew it if you can, and give him no drink, and wet his lips with a cloth. He will beg. He will call you a murderer, and you will sit there. I sewed two and buried two. I sewed them because a man will not lie still for his own dying otherwise, and because somebody may be told that something was done.
 
@@ -85,7 +85,7 @@ The book does not count these. A physician will tell you he has never left a man
 
 The Keldishman gave me a number before his name, the way they do. I asked his name and he said, *Nine and twenty*, and I had nothing to put it in. He was polite. They are always polite, and it is worse than cursing.
 
-The one alive at grey: if you leave a man for the black water and he is alive in the morning, do not be glad too soon. But do not tell yourself you knew.
+The one alive at grey: if you leave a man for the flux and he is alive in the morning, do not be glad too soon. But do not tell yourself you knew.
 
 I did not call the collector for the ones I left. Nobody asked me why. The carts were full and the pass was cold, and a man with a slate has his own work.
 
@@ -93,7 +93,7 @@ I did not call the collector for the ones I left. Nobody asked me why. The carts
 
 The mother cooked for six men who are all dead now. The woman who did for the followers had gone down with the flux, and there was no one, and they came for me because I had a knife.
 
-The child came at the second hour with the brazier out. I had a knife, a cord of wool, and a pot of water with a skin of ice on it. I did it by the book, and the book was Sill, and none of it belonged in a tent.
+The child came at the second hour with the brazier out. I had a knife, a cord of wool, and a pot of water with a skin of ice on it. I did it by the book, and the book was Sill's, and none of it belonged in a tent.
 
 The afterbirth came, and then the blood, and there was nothing I put into her that stayed. I put the child inside my coat against my belly because there was nothing else warm, and I held the mother's hand and told her the child was alive, and she said something I did not hear and died before the light.
 
