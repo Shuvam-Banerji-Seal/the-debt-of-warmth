@@ -2,7 +2,7 @@
 
 - Chapters complete: **186**
 - Words of story: **3,675,892**
-- Current chapter: 186 (step: publish, scene 7)
+- Current chapter: 187 (step: plan, scene 1)
 - Last chapter: The House Will Fire (Days 609–611 · Smoke 5–7, Y.H. 814)
 - Author calls so far: 2055 (tokens in 365,244,847, out 48,795,152)
 - Updated: 2026-12-04 11:30
