@@ -1,0 +1,246 @@
+\begin{tikzpicture}
+  % The chapter's heart: the kiln's mouth, opened at first light into a yard of
+  % frost, and what the fire gave back set out on the flags. Five cups answer
+  % round; the sixth, the one that failed, leans. Above the lip, the wet clay
+  % a man laid on in the dark while another counted to twenty. The smoke is
+  % already thinning to a smear. Six were promised and six came.
+
+  % —— the draw-floor: flags, and the frost not yet off them ——
+  \fill[ornament!11!vellum, opacity=0.52] (-5.25,-1.68) rectangle (5.25,-1.13);
+  \draw[faded!46!ink, line width=0.46pt, opacity=0.38, line cap=round]
+    (-5.25,-1.13) .. controls (-3.60,-1.11) and (-1.40,-1.15) .. (0.90,-1.12)
+    .. controls (2.80,-1.10) and (4.20,-1.14) .. (5.25,-1.13);
+  \draw[faded!30!ink, line width=0.24pt, opacity=0.16, line cap=round]
+    (-5.25,-1.40) .. controls (-3.20,-1.38) and (-0.60,-1.42) .. (2.10,-1.39)
+    .. controls (3.60,-1.37) and (4.60,-1.41) .. (5.25,-1.40);
+  \foreach \jx in {-4.62,-3.40,-2.18,-0.96,0.28,1.54,2.82,4.10}{
+    \draw[faded!28!ink, line width=0.22pt, opacity=0.13, line cap=round]
+      (\jx,-1.13) -- (\jx,-1.40);
+    \draw[faded!26!ink, line width=0.20pt, opacity=0.10, line cap=round]
+      (\jx,-1.41) -- (\jx,-1.66);
+  }
+
+  % —— the heat coming out of the mouth and lying low along the floor ——
+  \foreach \ex/\ey/\eo in {%
+    0.20/-0.90/0.16, 1.10/-0.84/0.13, 2.06/-0.80/0.11,
+    3.02/-0.78/0.09, 4.10/-0.74/0.07}{
+    \draw[gold!58!faded, line width=0.22pt, opacity=\eo, line cap=round]
+      (-2.44,-0.98) .. controls (-0.80,-0.94) and (0.10,-0.95) .. (\ex,\ey);
+  }
+  % the shade the dome keeps at its foot
+  \fill[ink!44!faded, opacity=0.09]
+    (-3.06,-1.16) ellipse [x radius=2.05, y radius=0.09];
+  \fill[ink!44!faded, opacity=0.07]
+    (-0.30,-1.20) ellipse [x radius=0.90, y radius=0.10];
+
+  % —— the kiln: one squat dome of daub, cold since the eighteenth of Grain ——
+  \fill[gold!18!vellum, opacity=0.86]
+    (-5.12,-1.13)
+    .. controls (-5.18,0.05) and (-4.62,0.86) .. (-3.06,0.98)
+    .. controls (-1.60,0.92) and (-0.92,0.12) .. (-0.96,-1.13) -- cycle;
+  \begin{scope}
+    \clip
+      (-5.12,-1.13)
+      .. controls (-5.18,0.05) and (-4.62,0.86) .. (-3.06,0.98)
+      .. controls (-1.60,0.92) and (-0.92,0.12) .. (-0.96,-1.13) -- cycle;
+    \shade[left color=vellum, right color=ash!34!vellum, opacity=0.42]
+      (-5.20,-1.20) rectangle (-0.90,1.05);
+    \shade[bottom color=gold!44!vellum, top color=vellum, opacity=0.26]
+      (-3.90,-1.13) rectangle (-2.10,0.30);
+    % straw worked into the clay, and the marks of the smoothing hand
+    \foreach \i in {0,...,23}{
+      \pgfmathsetmacro{\sx}{-5.00+0.176*\i+0.06*sin(53*\i)}
+      \pgfmathsetmacro{\sy}{-0.96+0.082*\i-0.0022*\i*\i+0.05*sin(71*\i+20)}
+      \pgfmathsetmacro{\sa}{14+37*sin(29*\i)}
+      \draw[gold!50!faded, line width=0.18pt, opacity=0.22, line cap=round]
+        (\sx,\sy) -- ++(\sa:{0.046+0.012*sin(43*\i)});
+    }
+    \draw[gold!56!faded, line width=0.32pt, opacity=0.24, line cap=round]
+      (-4.90,0.34) .. controls (-4.30,0.40) and (-3.70,0.30) .. (-3.20,0.38);
+    \draw[gold!52!faded, line width=0.26pt, opacity=0.18, line cap=round]
+      (-1.90,0.56) .. controls (-1.60,0.60) and (-1.30,0.52) .. (-1.06,0.56);
+  \end{scope}
+  \draw[ink!52!faded, line width=0.74pt, opacity=0.56, line join=round]
+    (-5.12,-1.13)
+    .. controls (-5.18,0.05) and (-4.62,0.86) .. (-3.06,0.98)
+    .. controls (-1.60,0.92) and (-0.92,0.12) .. (-0.96,-1.13);
+  \draw[gold!60!faded, line width=0.26pt, opacity=0.22, line cap=round]
+    (-4.94,0.36) .. controls (-4.10,0.62) and (-3.50,0.66) .. (-3.10,0.68);
+
+  % —— the mouth: cold, and the ash still warm across its sill ——
+  \begin{scope}
+    \clip
+      (-3.68,-1.13) -- (-3.68,-0.44)
+      .. controls (-3.68,0.00) and (-2.42,0.00) .. (-2.42,-0.44)
+      -- (-2.42,-1.13) -- cycle;
+    \shade[bottom color=ash!46!gold, top color=night!82!ink, opacity=0.88]
+      (-3.70,-1.14) rectangle (-2.40,0.06);
+    \fill[night!76!ink, opacity=0.22]
+      (-3.70,-0.04) .. controls (-3.40,-0.32) and (-2.70,-0.32) .. (-2.40,-0.04)
+      -- (-2.40,0.10) -- (-3.70,0.10) -- cycle;
+    \fill[rubric!46!gold, opacity=0.16]
+      (-3.05,-0.98) ellipse [x radius=0.64, y radius=0.14];
+    \fill[gold!40!ash, opacity=0.34]
+      (-3.68,-1.13) .. controls (-3.20,-1.06) and (-2.90,-1.10) .. (-2.42,-1.04)
+      -- (-2.42,-1.13) -- cycle;
+    \fill[rubric!70!gold, opacity=0.42] (-3.06,-1.06) circle (0.026);
+    \fill[rubric!64!gold, opacity=0.30] (-3.34,-1.09) circle (0.016);
+    \fill[rubric!58!gold, opacity=0.24] (-2.76,-1.08) circle (0.013);
+  \end{scope}
+  % the lip of daub round it, and the pale ring the fire leaves on it
+  \draw[gold!56!faded, line width=1.30pt, opacity=0.30, line cap=round]
+    (-3.68,-1.13) -- (-3.68,-0.44)
+    .. controls (-3.68,0.02) and (-2.42,0.02) .. (-2.42,-0.44)
+    -- (-2.42,-1.13);
+  \draw[ink!62!faded, line width=0.80pt, opacity=0.58, line join=round]
+    (-3.68,-1.13) -- (-3.68,-0.44)
+    .. controls (-3.68,0.00) and (-2.42,0.00) .. (-2.42,-0.44)
+    -- (-2.42,-1.13);
+
+  % —— the patch: a hand's worth of wet clay laid on in the dark ——
+  \fill[gold!54!vellum, opacity=0.86]
+    (-2.62,0.18) .. controls (-2.46,0.34) and (-2.24,0.36) .. (-2.10,0.22)
+    .. controls (-1.96,0.08) and (-2.02,-0.10) .. (-2.20,-0.16)
+    .. controls (-2.42,-0.22) and (-2.62,-0.08) .. (-2.66,0.04)
+    .. controls (-2.68,0.10) and (-2.66,0.14) .. (-2.62,0.18) -- cycle;
+  \draw[gold!58!faded, line width=0.30pt, opacity=0.44, line join=round]
+    (-2.62,0.18) .. controls (-2.46,0.34) and (-2.24,0.36) .. (-2.10,0.22)
+    .. controls (-1.96,0.08) and (-2.02,-0.10) .. (-2.20,-0.16)
+    .. controls (-2.42,-0.22) and (-2.62,-0.08) .. (-2.66,0.04);
+  \foreach \sx/\sy/\ex/\ey in {%
+    -2.48/0.16/-2.40/0.24, -2.30/0.20/-2.24/0.30,
+    -2.24/0.02/-2.14/0.04, -2.40/-0.08/-2.34/-0.16}{
+    \draw[gold!46!faded, line width=0.20pt, opacity=0.30, line cap=round]
+      (\sx,\sy) -- (\ex,\ey);
+  }
+  % the cracks that ran out from it when the daub let go
+  \draw[ink!40!faded, line width=0.22pt, opacity=0.26, line cap=round]
+    (-2.06,0.24) -- (-1.92,0.34) -- (-1.86,0.30) -- (-1.74,0.40);
+  \draw[ink!36!faded, line width=0.20pt, opacity=0.20, line cap=round]
+    (-2.12,-0.18) -- (-2.02,-0.30) -- (-2.06,-0.38);
+  \draw[ink!34!faded, line width=0.18pt, opacity=0.16, line cap=round]
+    (-3.24,0.06) -- (-3.30,-0.02);
+
+  % —— the lid, leaning where it was set down, its face to the wall ——
+  \fill[ink!44!faded, opacity=0.10]
+    (-1.02,-1.10) ellipse [x radius=0.26, y radius=0.07];
+  \begin{scope}[shift={(-1.02,-0.66)}, rotate=70]
+    \fill[ash!30!vellum, opacity=0.95]
+      (0.02,0) ellipse [x radius=0.34, y radius=0.125];
+    \draw[ink!58!faded, line width=0.46pt, opacity=0.50]
+      (0.02,0) ellipse [x radius=0.34, y radius=0.125];
+    \draw[ink!48!faded, line width=0.30pt, opacity=0.34]
+      (-0.02,0.03) ellipse [x radius=0.33, y radius=0.135];
+    \draw[ink!40!faded, line width=0.22pt, opacity=0.24]
+      (0.02,0) ellipse [x radius=0.21, y radius=0.07];
+  \end{scope}
+
+  % —— the five that answered full under the knuckle ——
+  \foreach \cx/\hh/\ry in {%
+    0.30/0.40/0.050, 1.05/0.42/0.052, 1.80/0.39/0.048,
+    2.55/0.41/0.051, 3.30/0.40/0.049}{
+    \begin{scope}[shift={(\cx,-1.13)}]
+      \fill[ink!44!faded, opacity=0.11]
+        (0.06,-0.01) ellipse [x radius=0.215, y radius=0.046];
+      \fill[gold!24!vellum, opacity=0.94]
+        (-0.150,0) .. controls (-0.150,{0.22*\hh}) and (-0.172,{0.68*\hh})
+        .. (-0.190,\hh) --
+        (0.190,\hh) .. controls (0.172,{0.68*\hh}) and (0.150,{0.22*\hh})
+        .. (0.150,0) -- cycle;
+      \draw[ink!58!faded, line width=0.50pt, opacity=0.52, line join=round]
+        (-0.150,0) .. controls (-0.150,{0.22*\hh}) and (-0.172,{0.68*\hh})
+        .. (-0.190,\hh) --
+        (0.190,\hh) .. controls (0.172,{0.68*\hh}) and (0.150,{0.22*\hh})
+        .. (0.150,0);
+      \fill[ash!22!vellum, opacity=0.86]
+        (0,\hh) ellipse [x radius=0.192, y radius=\ry];
+      \draw[ink!60!faded, line width=0.48pt, opacity=0.52]
+        (0,\hh) ellipse [x radius=0.192, y radius=\ry];
+      \fill[ink!44!faded, opacity=0.10]
+        (0,{\hh+0.008}) ellipse [x radius=0.150, y radius={\ry*0.62}];
+      \draw[vellum, line width=0.9pt, opacity=0.42, line cap=round]
+        (-0.166,{0.10*\hh}) -- (-0.150,{0.70*\hh});
+    \end{scope}
+  }
+
+  % —— and the sixth: the fire shut its hairline and took the round away ——
+  \fill[ink!44!faded, opacity=0.12]
+    (4.30,-1.14) ellipse [x radius=0.225, y radius=0.048];
+  \begin{scope}[shift={(4.22,-1.13)},rotate=16]
+    \fill[gold!22!vellum, opacity=0.94]
+      (-0.150,0) .. controls (-0.158,0.11) and (-0.186,0.30) .. (-0.206,0.44)
+      -- (0.196,0.44) .. controls (0.184,0.30) and (0.156,0.11) .. (0.150,0)
+      -- cycle;
+    \draw[ink!60!faded, line width=0.52pt, opacity=0.56, line join=round]
+      (-0.150,0) .. controls (-0.158,0.11) and (-0.186,0.30) .. (-0.206,0.44)
+      -- (0.196,0.44) .. controls (0.184,0.30) and (0.156,0.11) .. (0.150,0);
+    % the seam where the hairline knit, pale and not straight
+    \draw[gold!86!vellum, line width=0.62pt, opacity=0.62, line cap=round]
+      (-0.192,0.20) .. controls (-0.070,0.24) and (0.060,0.18) .. (0.180,0.23);
+    \draw[faded!52!ink, line width=0.20pt, opacity=0.24, line cap=round]
+      (-0.176,0.17) .. controls (-0.060,0.21) and (0.070,0.15) .. (0.176,0.20);
+    % the mouth, out of true: oval on one side and dipped on the other
+    \fill[ash!24!vellum, opacity=0.88]
+      (-0.006,0.44) ellipse [x radius=0.214, y radius=0.050];
+    \draw[ink!62!faded, line width=0.50pt, opacity=0.56]
+      (-0.006,0.44) ellipse [x radius=0.214, y radius=0.050];
+    \draw[ink!58!faded, line width=0.44pt, opacity=0.50, line cap=round]
+      (-0.186,0.418) .. controls (-0.120,0.400) and (0.060,0.398) .. (0.196,0.418);
+    \fill[ink!44!faded, opacity=0.11]
+      (0.004,0.448) ellipse [x radius=0.166, y radius=0.030];
+  \end{scope}
+
+  % —— rime, holding off where the heat has been ——
+  \foreach \i in {0,...,13}{
+    \pgfmathsetmacro{\fx}{-4.96+0.760*\i+0.05*sin(61*\i)}
+    \pgfmathsetmacro{\fy}{-1.58+0.030*sin(47*\i+13)}
+    \pgfmathsetmacro{\fo}{0.30-0.012*\i}
+    \pgfmathsetmacro{\fp}{0.20-0.008*\i}
+    \foreach \a in {-16,8,34}{
+      \draw[faded!54!ink, line width=0.19pt, opacity=\fo, line cap=round]
+        (\fx,\fy) -- ++({\a+6*sin(31*\i)}:{0.046+\fx*0.0035});
+    }
+    \fill[faded!50!ink, opacity=\fp] (\fx,\fy) circle (0.008);
+  }
+  \foreach \i in {0,...,5}{
+    \pgfmathsetmacro{\fx}{2.62+0.430*\i}
+    \pgfmathsetmacro{\fy}{-1.14+0.026*sin(37*\i+22)}
+    \foreach \a in {-26,2,26}{
+      \draw[gold!50!faded, line width=0.18pt, opacity=0.24, line cap=round]
+        (\fx,\fy) -- ++({\a+7*sin(29*\i)}:{0.040+0.009*sin(41*\i)});
+    }
+  }
+  \foreach \i in {0,...,6}{
+    \pgfmathsetmacro{\fx}{-0.90+0.420*\i}
+    \pgfmathsetmacro{\fy}{-1.12-0.010*sin(31*\i+8)}
+    \draw[gold!46!faded, line width=0.17pt, opacity=0.18, line cap=round]
+      (\fx,\fy) -- ++({92+9*sin(41*\i)}:{0.036+0.008*cos(29*\i)});
+  }
+
+  % —— the smoke, already a smear and going ——
+  \draw[faded!44!ink, line width=0.44pt, opacity=0.34, line cap=round]
+    (-3.06,0.94) .. controls (-3.22,1.20) and (-2.80,1.30) .. (-2.94,1.46);
+  \draw[faded!40!ink, line width=0.34pt, opacity=0.20, line cap=round]
+    (-2.94,1.46) .. controls (-3.04,1.56) and (-2.74,1.60) .. (-2.80,1.64);
+  \draw[faded!36!ink, line width=0.24pt, opacity=0.09, line cap=round]
+    (-2.80,1.64) .. controls (-2.86,1.68) and (-2.66,1.70) .. (-2.70,1.72);
+  \draw[faded!40!ink, line width=0.20pt, opacity=0.10, line cap=round]
+    (-3.02,1.08) .. controls (-3.30,1.16) and (-3.46,1.10) .. (-3.58,1.16);
+  \draw[faded!40!ink, line width=0.18pt, opacity=0.07, line cap=round]
+    (-2.88,1.24) .. controls (-2.62,1.30) and (-2.50,1.26) .. (-2.38,1.32);
+
+  % —— crumbs of the draw, pale on the flags where the mouth was opened ——
+  \foreach \ax/\ay/\ar in {%
+    -2.20/-1.30/0.020, -1.86/-1.24/0.013, -1.52/-1.32/0.010,
+    -0.64/-1.26/0.014, 0.06/-1.31/0.009}{
+    \fill[ash!62!vellum, opacity=0.62] (\ax,\ay) circle (\ar);
+  }
+  \fill[rubric!50!ink, opacity=0.30] (-2.04,-1.27) circle (0.009);
+  \fill[rubric!50!ink, opacity=0.24] (-0.98,-1.33) circle (0.007);
+
+  % —— six were promised and six came ——
+  \node[font=\FellFont\itshape\small, text=faded, opacity=0.72]
+    at (1.72,-1.50) {six were promised and six came};
+  \node at (-4.84,-1.50)
+    {\pgfornament[width=0.56cm,color=ornament,opacity=0.40]{11}};
+\end{tikzpicture}
