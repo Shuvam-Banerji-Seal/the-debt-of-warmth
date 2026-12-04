@@ -1,0 +1,180 @@
+\begin{tikzpicture}
+  % The chapter's heart: three half-bits at the bare end of the loaf shelf —
+  % the first coin the house ever took for an order, and the whole of the coin
+  % it has ever had. Two lie flat; the third stands on its rim between them,
+  % leaning a little, its die worn off to a blank and its rim gone pale and
+  % thin on the near side, because a coin is meant to be a promise with a face
+  % on it and this one has no face left to show. It came in at a wash-house
+  % door and went out to the buyer inside a day and cleared neither the levy
+  % nor one cup of the load. The purse it came in is flat, and is not here.
+
+  % —— the wall behind: lime wash, two hairline cracks ——
+  \fill[ornament!7!vellum, opacity=0.55] (-5.25,0.10) rectangle (5.25,1.70);
+  \draw[faded!38!ink, line width=0.22pt, opacity=0.10, line cap=round]
+    (-4.62,1.68) .. controls (-4.48,1.34) and (-4.64,1.10) .. (-4.52,0.86)
+    .. controls (-4.44,0.62) and (-4.50,0.38) .. (-4.42,0.16);
+  \draw[faded!38!ink, line width=0.18pt, opacity=0.06, line cap=round]
+    (-4.74,1.26) -- (-4.56,1.19) -- (-4.44,1.24);
+  \draw[faded!38!ink, line width=0.20pt, opacity=0.08, line cap=round]
+    (4.40,1.64) .. controls (4.50,1.34) and (4.36,1.14) .. (4.46,0.90)
+    .. controls (4.54,0.68) and (4.46,0.44) .. (4.54,0.22);
+  \draw[faded!38!ink, line width=0.18pt, opacity=0.05, line cap=round]
+    (4.24,1.36) -- (4.08,1.30);
+
+  % —— the shelf-end: one board, warm and worn, its top taking the low light ——
+  \fill[ink!42!faded, opacity=0.08] (-5.25,0.10) rectangle (5.25,0.22);
+  \fill[ornament!26!vellum, opacity=0.62] (-5.25,-1.28) rectangle (5.25,0.10);
+  \fill[ink!42!faded, opacity=0.11] (-5.25,-0.08) rectangle (5.25,0.10);
+  \draw[vellum, line width=1.10pt, opacity=0.40, line cap=round]
+    (-5.25,0.065) .. controls (-2.60,0.08) and (1.40,0.05) .. (5.25,0.065);
+  \draw[faded!52!ink, line width=0.58pt, opacity=0.42, line cap=round]
+    (-5.25,0.10) .. controls (-2.20,0.13) and (0.80,0.07) .. (2.52,0.10)
+    .. controls (3.60,0.12) and (4.60,0.08) .. (5.25,0.10);
+  % —— its front, and the arris the low light lies along ——
+  \draw[vellum, line width=1.30pt, opacity=0.52, line cap=round]
+    (-5.25,-1.275) .. controls (-2.40,-1.29) and (1.60,-1.26) .. (5.25,-1.275);
+  \draw[faded!46!ink, line width=0.64pt, opacity=0.44, line cap=round]
+    (-5.25,-1.28) .. controls (-3.20,-1.29) and (-0.40,-1.27) .. (2.30,-1.28)
+    .. controls (3.80,-1.29) and (4.70,-1.275) .. (5.25,-1.28);
+  \fill[ink!40!faded, opacity=0.22] (-5.25,-1.41) rectangle (5.25,-1.28);
+  \fill[ink!40!faded, opacity=0.10] (-5.25,-1.50) rectangle (5.25,-1.41);
+
+  % —— the grain, running the length of it ——
+  \foreach \i in {0,...,11}{
+    \pgfmathsetmacro{\gy}{-1.16+0.116*\i}
+    \pgfmathsetmacro{\ga}{0.014+0.012*sin(47*\i)}
+    \pgfmathsetmacro{\go}{0.16+0.045*sin(31*\i+9)}
+    \draw[faded!44!ink, line width=0.22pt, opacity=\go, line cap=round]
+      (-5.25,\gy) .. controls (-3.10,\gy+\ga) and (-1.20,\gy-\ga) .. (0.90,\gy+0.3*\ga)
+      .. controls (2.70,\gy-\ga) and (4.10,\gy+\ga) .. (5.25,\gy);
+  }
+  \draw[faded!44!ink, line width=0.18pt, opacity=0.12, line cap=round]
+    (-4.80,-0.10) .. controls (-4.10,-0.06) and (-3.40,-0.12) .. (-2.70,-0.08);
+  \draw[faded!44!ink, line width=0.16pt, opacity=0.09, line cap=round]
+    (1.60,-1.02) .. controls (2.40,-0.98) and (3.30,-1.04) .. (4.40,-1.00);
+  % —— the joint where two lengths were laid together, planed and never shut ——
+  \draw[faded!56!ink, line width=0.36pt, opacity=0.26, line cap=round]
+    (4.28,0.10) .. controls (4.33,-0.24) and (4.24,-0.78) .. (4.29,-1.28);
+  \draw[vellum, line width=0.95pt, opacity=0.44, line cap=round]
+    (4.36,0.10) .. controls (4.41,-0.24) and (4.32,-0.78) .. (4.37,-1.28);
+
+  % —— the two that lie flat: their rims struck deep, their faces worn pale ——
+  \foreach \cx/\cy/\rx/\ry in {-2.96/-0.56/0.470/0.150, 3.10/-0.70/0.425/0.135}{
+    \fill[ink!46!faded, opacity=0.11]
+      (\cx-0.05,\cy-0.055) ellipse [x radius={\rx*1.08}, y radius={\ry*1.14}];
+    \fill[gold!30!vellum, opacity=0.96]
+      (\cx,\cy) ellipse [x radius=\rx, y radius=\ry];
+    \fill[gold!24!vellum, opacity=0.40]
+      (\cx,\cy) ellipse [x radius={\rx*0.76}, y radius={\ry*0.72}];
+    \fill[vellum, opacity=0.30]
+      (\cx-0.10,\cy+0.012) ellipse [x radius={\rx*0.30}, y radius={\ry*0.24}];
+    \draw[ink!64!faded, line width=0.52pt, opacity=0.62]
+      (\cx,\cy) ellipse [x radius=\rx, y radius=\ry];
+    \draw[ink!52!faded, line width=0.24pt, opacity=0.32]
+      (\cx,\cy) ellipse [x radius={\rx*0.855}, y radius={\ry*0.855}];
+    \foreach \a in {0,15,...,345}{
+      \pgfmathsetmacro{\pax}{\cx+\rx*cos(\a)}
+      \pgfmathsetmacro{\pay}{\cy+\ry*sin(\a)}
+      \pgfmathsetmacro{\pbx}{\cx+0.885*\rx*cos(\a)}
+      \pgfmathsetmacro{\pby}{\cy+0.885*\ry*sin(\a)}
+      \draw[ink!52!faded, line width=0.18pt, opacity=0.38, line cap=round]
+        (\pax,\pay) -- (\pbx,\pby);
+    }
+    \draw[vellum, line width=0.90pt, opacity=0.48, line cap=round]
+      (\cx-0.80*\rx,\cy+0.20*\ry)
+      .. controls (\cx-0.84*\rx,\cy+0.60*\ry) and (\cx-0.48*\rx,\cy+0.86*\ry)
+      .. (-0.08*\rx+\cx,\cy+0.88*\ry);
+    \draw[ink!56!faded, line width=0.30pt, opacity=0.32, line cap=round]
+      (\cx+0.90*\rx,\cy-0.22*\ry) -- (\cx+1.02*\rx,\cy-0.26*\ry);
+  }
+
+  % —— the coin's shadow, long on the wood, the light being low ——
+  \fill[ink!48!faded, opacity=0.12]
+    (0.34,-0.664) .. controls (-0.30,-0.676) and (-0.86,-0.700) .. (-1.30,-0.734)
+    .. controls (-0.84,-0.696) and (-0.28,-0.668) .. (0.34,-0.646) -- cycle;
+  \fill[ink!48!faded, opacity=0.08]
+    (-0.44,-0.680) .. controls (-0.86,-0.692) and (-1.20,-0.710) .. (-1.46,-0.734)
+    .. controls (-1.16,-0.716) and (-0.80,-0.706) .. (-0.44,-0.700) -- cycle;
+  \fill[ink!54!faded, opacity=0.22]
+    (0.58,-0.658) ellipse [x radius=0.220, y radius=0.020];
+
+  % —— the third: a bit standing on its rim, leaning, its face worn blank ——
+  \begin{scope}[shift={(0.35,0.18)},rotate=-8]
+    % its thickness, seen a little round the far side
+    \fill[ink!52!faded, opacity=0.72]
+      (-0.075,-0.020) ellipse [x radius=0.500, y radius=0.840];
+    \fill[gold!38!vellum, opacity=0.97] (0,0) ellipse [x radius=0.500, y radius=0.840];
+    \begin{scope}
+      \clip (0,0) ellipse [x radius=0.500, y radius=0.840];
+      % the field a hair below the rim, and the light lying across it
+      \fill[gold!28!vellum, opacity=0.20] (0,0) ellipse [x radius=0.430, y radius=0.740];
+      \fill[vellum, opacity=0.12] (0.20,0.16) ellipse [x radius=0.30, y radius=0.56];
+      \fill[ink!45!faded, opacity=0.09] (-0.26,-0.20) ellipse [x radius=0.28, y radius=0.50];
+      % the die, rubbed off: a ghost of a device, all but gone
+      \draw[faded!52!ink, line width=0.20pt, opacity=0.10]
+        (0,0.02) ellipse [x radius=0.300, y radius=0.520];
+      \draw[faded!52!ink, line width=0.16pt, opacity=0.07]
+        (0,0.02) ellipse [x radius=0.170, y radius=0.300];
+      \draw[faded!52!ink, line width=0.15pt, opacity=0.09, line cap=round]
+        (-0.10,0.20) .. controls (0.02,0.10) and (0.02,0.02) .. (-0.06,-0.06);
+      \draw[faded!52!ink, line width=0.14pt, opacity=0.07, line cap=round]
+        (-0.16,-0.20) .. controls (-0.02,-0.10) and (0.04,-0.16) .. (0.12,-0.28);
+      \foreach \px/\py/\pr in {%
+        -0.08/0.30/0.008, 0.06/0.06/0.007, -0.04/-0.24/0.007, 0.04/-0.42/0.006}{
+        \fill[faded!50!ink, opacity=0.14] (\px,\py) circle (\pr);
+      }
+      % the die gone where the rim is thin: a pale crescent on the far side
+      \fill[vellum, opacity=0.34]
+        (-0.480,0.140) .. controls (-0.470,-0.180) and (-0.390,-0.470) .. (-0.250,-0.690)
+        .. controls (-0.400,-0.440) and (-0.460,-0.160) .. (-0.450,0.140) -- cycle;
+      % light lying along the near rim
+      \draw[vellum, line width=1.40pt, opacity=0.40, line cap=round]
+        (0.160,0.700) .. controls (0.320,0.560) and (0.400,0.360) .. (0.420,0.180);
+    \end{scope}
+    \draw[ink!70!faded, line width=0.86pt, opacity=0.72]
+      (0,0) ellipse [x radius=0.500, y radius=0.840];
+    % —— the edge itself, gone pale where it has worn through ——
+    \draw[vellum, line width=1.30pt, opacity=0.76, line cap=round]
+      (-0.562,0.196) .. controls (-0.590,0.088) and (-0.590,-0.090) .. (-0.558,-0.248);
+    \draw[gold!44!vellum, line width=0.50pt, opacity=0.70, line cap=round]
+      (-0.548,0.230) .. controls (-0.578,0.100) and (-0.578,-0.110) .. (-0.544,-0.268);
+    \draw[ink!55!faded, line width=0.26pt, opacity=0.32]
+      (0,0) ellipse [x radius=0.435, y radius=0.750];
+    % —— the milled rim, and the gap where it has worn through ——
+    \foreach \a in {16,26,...,164}{
+      \pgfmathsetmacro{\rax}{0.502*cos(\a)}
+      \pgfmathsetmacro{\ray}{0.842*sin(\a)}
+      \pgfmathsetmacro{\rbx}{0.440*cos(\a)}
+      \pgfmathsetmacro{\rby}{0.756*sin(\a)}
+      \draw[ink!52!faded, line width=0.20pt, opacity=0.40, line cap=round]
+        (\rax,\ray) -- (\rbx,\rby);
+    }
+    \foreach \a in {196,206,...,344}{
+      \pgfmathsetmacro{\rax}{0.502*cos(\a)}
+      \pgfmathsetmacro{\ray}{0.842*sin(\a)}
+      \pgfmathsetmacro{\rbx}{0.440*cos(\a)}
+      \pgfmathsetmacro{\rby}{0.756*sin(\a)}
+      \draw[ink!52!faded, line width=0.20pt, opacity=0.40, line cap=round]
+        (\rax,\ray) -- (\rbx,\rby);
+    }
+    \draw[ink!58!faded, line width=0.34pt, opacity=0.40, line cap=round]
+      (-0.444,0.180) -- (-0.470,0.120);
+    \draw[ink!58!faded, line width=0.34pt, opacity=0.40, line cap=round]
+      (-0.420,-0.240) -- (-0.452,-0.300);
+  \end{scope}
+
+  % —— a little dust got up where the coins were counted ——
+  \foreach \dx/\dy/\dr/\do in {%
+    -0.12/-0.78/0.012/0.24, 0.34/-0.82/0.009/0.19, 0.76/-0.74/0.010/0.21,
+    1.16/-0.78/0.008/0.15, -0.62/-0.70/0.009/0.17, 0.98/-0.68/0.007/0.13,
+    -1.04/-0.66/0.008/0.14, -1.60/-0.54/0.006/0.11, 1.86/-0.56/0.007/0.12,
+    2.42/-0.86/0.006/0.09, -3.52/-0.74/0.006/0.10}{
+    \fill[faded!50!ink, opacity=\do] (\dx,\dy) circle (\dr);
+  }
+  \fill[vellum, opacity=0.40] (0.26,-0.72) circle (0.030);
+  \fill[vellum, opacity=0.28] (0.82,-0.76) circle (0.022);
+
+  % —— and what it cleared: nothing at the door, nothing at the watch ——
+  \node[font=\FellFont\itshape\small, text=faded, opacity=0.80]
+    at (0.30,-1.62) {not the levy, not the load};
+\end{tikzpicture}
