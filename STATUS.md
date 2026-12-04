@@ -2,7 +2,7 @@
 
 - Chapters complete: **188**
 - Words of story: **3,718,110**
-- Current chapter: 188 (step: publish, scene 7)
+- Current chapter: 189 (step: plan, scene 1)
 - Last chapter: The Board With No Count (Days 615–617 · Smoke 11–13, Y.H. 814)
 - Author calls so far: 2077 (tokens in 369,140,129, out 49,813,967)
 - Updated: 2026-12-04 20:30
