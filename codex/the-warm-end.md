@@ -1,13 +1,13 @@
 ---
 title: "The Warm End, Being the Winter Book of the Slack Measure at Greybank, with Four Tales Told in Ash, the Eyes Counted, the Coal Put On, and the Seat Left Empty"
 kind: "An alehouse winter book, kept by the woman who keeps the room and the fire; the rule in her hand, the tales as they were told, the coal counted, one correction in a factor's clerk's narrow hand, and a grey wool glove pressed in the fold"
-provenance: "Written at the Slack Measure under the granary steps at Greybank on the morning after Ash 14, Y.H. 813, by Kess Barley, who keeps the room, the fire and the barley dish, while the coal she had fed was still warm. Written in coal dust thinned with small ale on the back of a granary tally spoiled by a second count, sewn with wire into a fold of oiled sacking and kept in the winter book behind the barley dish. It survives with coal dust in the grain of every word, a scorch at the head where a coal rolled out of the scuttle, a ring where the quart stood from the first tale to the last, barley grease in the gutter, one correction in the narrow upright hand of the factor's clerk, one gloss in the broad charcoal of a carter, a row of chalk sticks at the foot, and a grey wool glove, thumb worn through, pressed flat in the fold"
+provenance: "Written at the Slack Measure under the granary steps at Greybank the morning after 14 Ash, Y.H. 813, by Ennit Barley, who keeps the room, the fire and the barley dish, while the coal she had fed was still warm. Written in coal dust thinned with small ale on the back of a granary tally spoiled by a second count, sewn with wire into a fold of oiled sacking and kept in the winter book behind the barley dish. It survives with coal dust in the grain of every word, a scorch at the head where a coal rolled out of the scuttle, a ring where the quart stood from the first tale to the last, barley grease in the gutter, one correction in the narrow upright hand of the factor's clerk, one gloss in the broad charcoal of a carter, a row of chalk sticks at the foot, and a grey wool glove, thumb worn through, pressed flat in the fold"
 relates_to: [Greybank, the Slack Measure, the granary steps, the beam, the Clay Road, the factor's table, Ash, the Five, the winter book, the warm end, the chimney, coal, slack, small ale, the quart, the bit, the thin return, the Weighing, the collector, cold iron, the mountain sweating, hot lead, a seam in Keld, the Ash, the Waste]
 ---
 
 I keep the Slack Measure under the granary steps at Greybank, where the Clay Road comes in from Sill and turns uphill before noon to the factor's table. The sign was meant to read the Stacked Measure. The beam clerk's joke got into it first, and a painter is not paid to argue. Slack is the small coal that falls through a measure, and it is what this house burns, and it is what this house is.
 
-In the cold months the beam is idle. The river goes under its skin, the road shuts at the ford, and the carts stand in the yard with their shafts down like cattle. There is nothing of an evening but to count what is left and ask one another for a tale.
+In the cold months the beam is idle. The river runs dark and the road shuts at the ford, and the carts stand in the yard with their shafts down like cattle. There is nothing of an evening but to count what is left and ask one another for a tale.
 
 The room has a rule for it, and the rule is older than me.
 
@@ -21,7 +21,7 @@ The fifth rule is there because a man will feed a fire to make a room agree with
 
 The warm end is the coldest seat in the house. The chimney draws. The heat goes up it, and the cold comes down and sits on the back of the neck. My husband built that fire and knew it, and he used to say the fire keeps the room and the chimney keeps the weather. He is nine years dead and the chimney has not changed. I have never told a winner until he has sat down.
 
-On Ash 14 there were eleven of us and the dog. Nils the carter was in off the Clay Road with his hands wrapped in a sack; Pike the drover had come down off the Keld road and would not go up before the pass opened; Ulda, who sews sacks for the granary, had brought her needle to the fire for the light. The factor's clerk sat in the corner with his slate on his knee, a count owing and nowhere warmer to wait for it. A girl came in with a jug. A child was under the bench with chalk, and I let it.
+On 14 Ash there were twelve of us and the dog. Beda the carter was in off the Clay Road with his hands wrapped in a sack; Pike the drover had come down off the Keld road and would not go up before the pass opened; Hild, who sews sacks for the granary, had brought her needle to the fire for the light. The factor's clerk sat in the corner with his slate on his knee, a count owing and nowhere warmer to wait for it. A girl came in with a jug. A child was under the bench with chalk, and I let it.
 
 The fire was slack and four round coals. The snow was on the step and the wind was off the river.
 
@@ -32,15 +32,15 @@ We sang the coal-song first, because the room will not begin without it. It goes
 > the heat goes up and the cold comes down,
 > and neither asks who has come to town.
 
-# The Load That Went By, told by Nils, a carter of the Clay Road
+# The Load That Went By, told by Beda, a carter of the Clay Road
 
-Nils tells it better than this. I have his words and not his hands.
+Beda tells it better than this. I have his words and not his hands.
 
 “I had a load of coal out of this yard in Stone, the year before the Long Cold, promised to a house up the Clay Road past the ford. The snow came on before I was half way. I could not leave the load and I could not break the rope, because a load is roped to a count and a count is roped to a man's word. So I sat on the coal three days in a shed with the horse and ate what I had. When the road let me I went on and delivered the load and took my bit and came home.
 
 “My own scuttle had been empty since the first night. My wife had burned the bottom of the stack, and the bottom of the stack was green, and the house was full of smoke and no heat. She did not say a word to me. She set the empty scuttle on the table and put the pot on it.”
 
-The room laughed. Nils laughed too, then looked at the fire. Five heads turned with him.
+The room laughed. Beda laughed too, then looked at the fire. Five heads turned with him.
 
 # The Sweating, told by Pike, a drover down off the Keld road
 
@@ -52,9 +52,9 @@ The room laughed. Nils laughed too, then looked at the fire. Five heads turned w
 
 Seven heads turned. The clerk did not lift his own.
 
-# The Tenth Day, told by Ulda, who sews sacks for the granary
+# The Tenth Day, told by Hild, who sews sacks for the granary
 
-“My sister's husband died on the tenth day of Grain, four years back,” Ulda said, and put her needle down. “The district paid thirty marks for his return, which is to say we paid it in labour for three years, and at the Weighing they read out that a return had been made. My sister went up to the bank to see what had come back. It was a boy of two, with his hair and not his colour, and his hands.
+“My sister's husband died on the tenth day of Grain, ten years back,” Hild said, and put her needle down. “The district paid thirty marks for his return, which is to say we paid it in labour for three years, and at the Weighing they read out that a return had been made. My sister went up to the bank to see what had come back. It was a boy of two, with his hair and not his colour, and his hands.
 
 “He had my sister's husband's hands. He held the cup with two fingers on the rim and the little finger standing out, the way a joiner holds a cup when his hands are sore. I said his name to him. He looked at the door.
 
@@ -80,7 +80,7 @@ The room laughed. She did not. She set the sack down and put her hands on the he
 
 “It is called the Warm House,” she said. “It is true. I have not told it before and I will not tell it again.
 
-“There was a house in the row behind the granary, two rooms and a party wall, and the woman in it was called—” and she said a name, and I have not written it, because the woman may have children living. “She had no coal that winter, and no man, and one window that would not shut. I know this now. I did not know it then.
+“There was a house in the row behind the granary, two rooms and one wall between us, and the woman in it was called—” and she said a name, and I have not written it, because the woman may have children living. “She had no coal that winter, and no man, and one window that would not shut. I know this now. I did not know it then.
 
 “All that Stone my house was warm. The pot steamed at the door. The children's hands were pink when they came in. I banked the fire at night and it was still grey in the morning, and I thought it was a good fire, and I said so to my husband, and he said it was a good fire. We did not ask why the scuttle never went down as fast as it should. We did not ask where the coal came from. We were warm.
 
@@ -94,7 +94,7 @@ When she had done, every eye in the room went to the fire. Not one head turned t
 
 # What I did, and what was entered
 
-I stood up. I did not count. I put four coals on the fire and set the poker against the wall.
+I stood up. I did not finish counting. I put four coals on the fire and set the poker against the wall.
 
 The rule says a hand. Mine was the hand. By the rule the tale was forfeit and the teller owed me for the coal.
 
@@ -114,9 +114,9 @@ The quart stood by the fire all night and nobody drank it. In the morning there 
 
 | Tale | Told by | Eyes to the fire | Coal put on |
 |---|---|---|---|
-| The Load That Went By | Nils, carter | five | none |
+| The Load That Went By | Beda, carter | five | none |
 | The Sweating | Pike, drover | seven | none |
-| The Tenth Day | Ulda, sack-sewer | nine | none |
+| The Tenth Day | Hild, sack-sewer | nine | none |
 | The Warm House | the woman at the door | eleven | four, put on by me |
 
 > In the narrow upright hand of the factor's clerk, in the corner of the leaf: *Coal, four. Charity. No figure.*
@@ -129,6 +129,6 @@ The quart stood by the fire all night and nobody drank it. In the morning there 
 
 The child chalked four sticks and a fifth without a head, and I have left it.
 
-The warm end has stood empty since Ash 14. The book says the seat was won. The book does not say by whom, because she would not give me a name and I did not ask for one. The glove lies in the fold with the thumb out of it. In the morning it was cold, as a glove is, and I have not warmed it.
+The warm end has stood empty since 14 Ash. The book says the seat was won. The book does not say by whom, because she would not give me a name and I did not ask for one. The glove lies in the fold with the thumb out of it. In the morning it was cold, as a glove is, and I have not warmed it.
 
 There is a bit in the tin behind the barley dish that is not mine. It will buy four coals for the next tale that turns every eye. Ash is a long month and the road will not open before Ilmen, so I have time to think what I will tell the next man who asks.
