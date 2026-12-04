@@ -833,7 +833,7 @@ The rough cloth that comes out at the head of the bed at the close of a day as i
 ### The rack end
 **Kind:** stone, work-place. **Region:** the Clay Yard, Low Kiln.
 The cool stone at the east end of the drying racks where the dressed grain is turned under wool away from the hearth, piece by piece with a touch that grows lighter, entered on no slate and given no figure. The month's arithmetic reads over it and does not know what it cost, and the space between the figure and its price has no signature.
-**Relations:** At the east end of the drying racks outside the Vail wheel-shed. Drawn close on `atlas/vail-house`.
+**Relations:** At the east end of the drying racks outside the Vail wheel-shed. Drawn close on `atlas/vail-house` and, at rack scale, on `atlas/the-drying-racks`.
 
 ### The bed
 **Kind:** bed, household place. **Region:** the Vail kiln-house, Clay Yard, Low Kiln.
@@ -1036,6 +1036,21 @@ Through Ash 22–24, Y.H. 813 (Days 351–353) no new place appeared in the dist
   Through Ilmen 5–7, Y.H. 814 (Days 399–401) no new place appeared in the district that wants a chart: the new year's first working week used the same \place{the Vail kiln-house} with \place{the hearth}, \place{the pot board} and the twice-mended pot, \place{the loaf shelf} with its charcoal tally unread and its loaves pushed along and the unnamed space at the row's end, \place{the bed} at the shelf's low angle with \place{the boards}, \place{the towel} and \place{the finger's-width door}, \place{the drying racks} and the cool stone at \place{the rack end} where the dressed grain lay covered and unfigured, \place{the Clay Yard} with its seven walked-around places and the returning-line place where the yard went widest, \place{the Vail corner} with its unswept ridge beside the clean dark line, \place{the yard well} and the bare \place{trough}, \place{the kindling} with its knife-sill and Garl's unforged collector sentence beside the seventh notch, \place{the flagstones} with the shallow bright patch, \place{the Vail wheel-shed} with \lore{the damper} and the finger's-width-open \place{the back room}, \place{the Debt Loft} heard only from above, and \place{the clay road}, \place{Greybank}, \place{Cold Acre}, \place{Slate Row} and \place{High Kiln} as directions — all ground already drawn on `atlas/home-settlement`, `atlas/home-region`, `atlas/the-clay-yard`, `atlas/vail-house`, `atlas/high-kiln` and `atlas/the-drawing-house`, and all named in this gazetteer; no new chart is wanted. There was no market, Cross or bell on any of the three days, no collector on the clay road, no runner on any road and no ownerless voice over the boards; Ilmen 10 (Day 404), the new year's first Account-day and market, stood three mornings beyond the close and was not brought into a day that had not earned it. On Ilmen 6, before first grey, three or more men unnamed went low into \place{the back room} off \place{the Vail wheel-shed}, keeping its finger's width of open, and \person{Jorra Vail} came through the finger's-width door with grey slate dust white in a fist-crease; from the basket's low angle as \person{Sella Vail} carried the boy down at the half-pace and went wide around the seven walked-around places, a man from \place{Slate Row} whose name was on no roll stood at \place{the yard's edge} with his hands loose — no loaf passed, no slate shown, no word carrying and no threshold crossed. The edge of the Clay Yard is already-drawn ground and the man a shape given no name, interior or witness; the boy filed his face on a place of its own beside the older record-first hands, never a tenth, never a sale (T080/T090 advanced, not paid). No new room was opened, no Court room brought under the roof as a fifth, no eighth opening made due and the widow's mark untouched. All are changes in household grammar and private keepings, or shapes on ground already charted, and noted in this gazetteer; no new chart is wanted. Ch 116.
 
 **Relations:** Inside the Clay Yard, east of the Vail wheel-shed; the Slip Brook runs behind them; House Silt stands three doors down the yard.
+
+### The lowest rack
+**Kind:** rack, empty space. **Region:** the drying racks, the Clay Yard, Low Kiln.
+The lowest of the three boards on the southern rack, kept clear while the boards above it carry wet pots. Beneath it whole slate should have stood, and the broken birth-slates lie there where they fell, gone around by every broom and every woman working the racks and entered into nothing. The space is gone around as wide as a pail of hot water set where a child might knock it.
+**Relations:** Beneath the southern rack of the drying racks, east of the Vail wheel-shed. Drawn on `atlas/the-drying-racks`.
+
+### The rack space
+**Kind:** work-place, a place gone around. **Region:** the drying racks, the Clay Yard, Low Kiln.
+The ground beneath the lowest rack, where the broken birth-slates lie. It is one of the yard's seven walked-around places: swept up to and swept back from, stepped wide of, counted in glances and never in a figure. No pot is set there, no slate is opened over it and no hand enters it.
+**Relations:** Under the southern rack at the drying racks; the clean dark line and the finer grey called the thaw, the pan's gone ring, the field's empty place and the returning-line place are the others gone around. Drawn on `atlas/the-drying-racks`.
+
+### The broken birth-slates
+**Kind:** slates, broken. **Region:** beneath the lowest rack, the drying racks, the Clay Yard, Low Kiln.
+The fragments of birth-slate that lie under the lowest rack, their cut marks half showing and their flowers cut through. Whole slate should have stood here; what stands is broken, and the yard goes around it. The boy watched Jorra's forearms for the grey dust of the back room and wanted to know which slate was broken and whether it was a birth-slate, and could not ask.
+**Relations:** Beneath the lowest rack at the drying racks. Drawn on `atlas/the-drying-racks`.
 
 ### The Debt Loft
 **Kind:** sleeping loft. **Region:** the Vail kiln-house, Clay Yard, Low Kiln.
