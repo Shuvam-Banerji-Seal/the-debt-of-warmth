@@ -1,0 +1,317 @@
+\begin{tikzpicture}
+  % The chapter's heart: the day's line, ruled and ticked at both ends, sags at
+  % the middle under a knot of barley in a cloth. The cord is tied to nothing
+  % but the line itself; the cloth carries no tag, no price, no day. Beside it
+  % the mended cup stands brimming --- a wire through the lip, a band round the
+  % foot --- and the barley lies spilled where the mouth was opened. Beyond, the
+  % thaw's first smoke goes flat and sideways in the wet air, to a mouth that is
+  % not this house's. The unticked span under the knot is the blank day.
+
+  % —— the air of a kitchen that has had a pot on it ——
+  \fill[ornament!8!vellum, opacity=0.34] (-5.25,-1.80) rectangle (5.25,1.80);
+  \fill[vellum, opacity=0.22] (-5.25,0.62) rectangle (5.25,1.80);
+  \fill[gold!12!vellum, opacity=0.13] (-5.25,-1.34) rectangle (5.25,0.62);
+  \fill[gold!20!vellum, opacity=0.08] (0,-0.20) ellipse [x radius=0.95, y radius=0.80];
+  % a lime seam behind, and one damp streak gone long since dry
+  \draw[faded!38!ink, line width=0.24pt, opacity=0.07, line cap=round]
+    (-5.25,1.42) .. controls (-2.40,1.43) and (1.20,1.41) .. (5.25,1.42);
+  \draw[faded!36!ink, line width=0.20pt, opacity=0.06, line cap=round]
+    (-4.90,1.40) .. controls (-5.02,1.08) and (-4.84,0.86) .. (-4.92,0.64);
+
+  % —— the pot board, edge-on, its grain running long ——
+  \fill[gold!16!vellum, opacity=0.97] (-5.25,-1.34) rectangle (5.25,-0.95);
+  \begin{scope}
+    \clip (-5.25,-1.34) rectangle (5.25,-0.95);
+    \foreach \i in {0,...,7}{
+      \pgfmathsetmacro{\gy}{-1.00-0.045*\i}
+      \pgfmathsetmacro{\go}{0.15+0.05*sin(43*\i+11)}
+      \draw[faded!44!ink, line width=0.20pt, opacity=\go, line cap=round]
+        (-5.25,\gy) .. controls (-2.60,{\gy+0.006}) and (0.80,{\gy-0.005}) .. (5.25,\gy);
+    }
+  \end{scope}
+  \fill[ink!40!faded, opacity=0.10] (-5.25,-1.02) rectangle (5.25,-0.95);
+  \draw[faded!52!ink, line width=0.62pt, opacity=0.46, line cap=round]
+    (-5.25,-0.95) .. controls (-2.20,-0.94) and (1.60,-0.96) .. (5.25,-0.95);
+  \draw[vellum, line width=1.15pt, opacity=0.42, line cap=round]
+    (-5.25,-0.972) .. controls (-2.20,-0.962) and (1.60,-0.982) .. (5.25,-0.972);
+  \draw[faded!46!ink, line width=0.50pt, opacity=0.34, line cap=round]
+    (-5.25,-1.34) .. controls (-2.20,-1.33) and (1.60,-1.35) .. (5.25,-1.34);
+  \fill[ink!44!faded, opacity=0.12] (-5.25,-1.80) rectangle (5.25,-1.34);
+  % the thaw's damp lying along the near edge in one thin gleam
+  \fill[vellum, opacity=0.17] (-2.90,-1.03) ellipse [x radius=2.05, y radius=0.020];
+  \fill[vellum, opacity=0.10] (-4.30,-1.10) ellipse [x radius=0.62, y radius=0.016];
+
+  % —— the smoke over the terrace: flat, sideways, and no one's of the house ——
+  \fill[ash!40!vellum, opacity=0.28]
+    (2.80,1.02) .. controls (3.56,1.09) and (4.30,1.16) .. (5.08,1.19)
+    .. controls (4.38,1.11) and (3.56,1.04) .. (2.80,1.02) -- cycle;
+  \draw[ash!52!vellum, line width=0.30pt, opacity=0.30, line cap=round]
+    (2.94,1.075) .. controls (3.62,1.115) and (4.34,1.165) .. (4.96,1.185);
+  \fill[ash!40!vellum, opacity=0.22]
+    (3.02,1.22) .. controls (3.70,1.29) and (4.34,1.33) .. (4.98,1.35)
+    .. controls (4.32,1.30) and (3.68,1.25) .. (3.02,1.22) -- cycle;
+  \fill[ash!40!vellum, opacity=0.16]
+    (3.32,1.40) .. controls (3.90,1.46) and (4.44,1.49) .. (4.92,1.50)
+    .. controls (4.42,1.46) and (3.86,1.42) .. (3.32,1.40) -- cycle;
+  \fill[ash!40!vellum, opacity=0.11]
+    (3.76,1.57) .. controls (4.16,1.61) and (4.54,1.63) .. (4.86,1.63)
+    .. controls (4.52,1.60) and (4.14,1.58) .. (3.76,1.57) -- cycle;
+  \fill[ash!40!vellum, opacity=0.18] (2.74,1.04) circle (0.020);
+  \fill[ash!40!vellum, opacity=0.14] (2.86,1.20) circle (0.015);
+  \fill[ash!40!vellum, opacity=0.10] (2.66,1.00) circle (0.012);
+
+  % —— the line: ruled, and ruled again, and sagging at its middle ——
+  % the cord's loop over the rule, tied before ever the line was drawn
+  \draw[gold!40!ink, line width=0.45pt, opacity=0.30]
+    (-0.030,0.470) .. controls (-0.036,0.484) and (0.036,0.484) .. (0.030,0.470);
+  \draw[faded!55!ink, line width=0.72pt, opacity=0.55, line cap=round]
+    (-5.25,0.86) .. controls (-2.60,0.86) and (-1.10,0.50) .. (0,0.46)
+    .. controls (1.10,0.50) and (2.60,0.86) .. (5.25,0.86);
+  \draw[faded!48!ink, line width=0.30pt, opacity=0.30, line cap=round]
+    (-5.25,0.805) .. controls (-2.60,0.805) and (-1.10,0.445) .. (0,0.405)
+    .. controls (1.10,0.445) and (2.60,0.805) .. (5.25,0.805);
+  % the ticks of the count, stopping well short of the knot
+  \foreach \tx/\ty in {%
+    -5.06/0.858, -4.54/0.850, -4.02/0.834, -3.50/0.808, -2.98/0.768, -2.46/0.716,
+     2.46/0.716,  2.98/0.768,  3.50/0.808,  4.02/0.834,  4.54/0.850,  5.06/0.858}{
+    \draw[faded!54!ink, line width=0.30pt, opacity=0.40, line cap=round]
+      (\tx,\ty) -- (\tx,{\ty-0.115});
+  }
+  % one entry begun, and not gone on with
+  \draw[faded!54!ink, line width=0.26pt, opacity=0.17, line cap=round]
+    (0.96,0.475) -- (0.96,0.425);
+  \draw[faded!54!ink, line width=0.24pt, opacity=0.06, line cap=round]
+    (0.96,0.425) -- (0.96,0.380);
+
+  % —— the cord: twisted, off the rule, down into the tie ——
+  \draw[gold!34!ink, line width=0.62pt, opacity=0.50, line cap=round]
+    (0.020,0.450) .. controls (0.010,0.414) and (-0.012,0.398) .. (-0.020,0.372)
+    .. controls (-0.010,0.336) and (0.012,0.320) .. (0.020,0.294)
+    .. controls (0.012,0.272) and (0.004,0.258) .. (-0.004,0.242);
+  \draw[gold!28!ink, line width=0.62pt, opacity=0.62, line cap=round]
+    (-0.020,0.450) .. controls (-0.010,0.414) and (0.012,0.398) .. (0.020,0.372)
+    .. controls (0.010,0.336) and (-0.012,0.320) .. (-0.020,0.294)
+    .. controls (-0.012,0.272) and (-0.002,0.258) .. (0.006,0.242);
+  \draw[vellum, line width=0.20pt, opacity=0.30, line cap=round]
+    (-0.024,0.442) .. controls (-0.014,0.410) and (0.008,0.396) .. (0.016,0.374);
+
+  % —— the bundle, hung a hand's breadth under the line ——
+  \begin{scope}[shift={(0,-0.125)}]
+  % one ear of barley, come out at the mouth of the cloth
+  \draw[gold!46!ink, line width=0.32pt, opacity=0.62, line cap=round]
+    (-0.09,0.33) .. controls (-0.17,0.52) and (-0.24,0.66) .. (-0.31,0.82);
+  \foreach \ex/\ey/\ea in {%
+    -0.118/0.425/112, -0.148/0.487/110, -0.177/0.549/108,
+    -0.205/0.612/106, -0.233/0.674/104, -0.259/0.735/102}{
+    \fill[gold!38!ink, opacity=0.70, rotate around={\ea:(\ex,\ey)}]
+      (\ex,\ey) ellipse [x radius=0.034, y radius=0.014];
+    \fill[vellum, opacity=0.30, rotate around={\ea:(\ex,\ey)}]
+      (\ex,\ey-0.002) ellipse [x radius=0.020, y radius=0.006];
+  }
+  \foreach \aa/\alen in {102/0.170, 111/0.150, 94/0.120}{
+    \draw[gold!44!ink, line width=0.18pt, opacity=0.42, line cap=round]
+      (-0.310,0.820) -- ++(\aa:\alen);
+  }
+
+  % —— the cloth, gathered and tied, and heavy with the grain ——
+  \fill[vellum!87!gold, opacity=0.97]
+      (-0.15,0.34)
+      .. controls (-0.31,0.30) and (-0.44,0.20) .. (-0.56,0.06)
+      .. controls (-0.61,-0.04) and (-0.62,-0.14) .. (-0.60,-0.34)
+      .. controls (-0.58,-0.46) and (-0.48,-0.54) .. (-0.26,-0.61)
+      .. controls (-0.10,-0.65) and (0.08,-0.65) .. (0.26,-0.61)
+      .. controls (0.46,-0.54) and (0.58,-0.44) .. (0.60,-0.32)
+      .. controls (0.62,-0.14) and (0.60,-0.02) .. (0.54,0.08)
+      .. controls (0.44,0.22) and (0.26,0.32) .. (0.15,0.34) -- cycle;
+  \begin{scope}
+    \clip
+      (-0.15,0.34)
+      .. controls (-0.31,0.30) and (-0.44,0.20) .. (-0.56,0.06)
+      .. controls (-0.61,-0.04) and (-0.62,-0.14) .. (-0.60,-0.34)
+      .. controls (-0.58,-0.46) and (-0.48,-0.54) .. (-0.26,-0.61)
+      .. controls (-0.10,-0.65) and (0.08,-0.65) .. (0.26,-0.61)
+      .. controls (0.46,-0.54) and (0.58,-0.44) .. (0.60,-0.32)
+      .. controls (0.62,-0.14) and (0.60,-0.02) .. (0.54,0.08)
+      .. controls (0.44,0.22) and (0.26,0.32) .. (0.15,0.34) -- cycle;
+    % the planes of the stuff: a lit left, a turned-away right, a belly
+    \fill[vellum, opacity=0.22]
+      (-0.66,0.40) -- (-0.10,0.40) -- (-0.04,-0.02)
+      .. controls (-0.22,-0.20) and (-0.42,-0.24) .. (-0.66,-0.16) -- cycle;
+    \fill[ink!34!faded, opacity=0.15]
+      (0.26,0.40) -- (0.66,0.40) -- (0.66,-0.66) -- (0.12,-0.66)
+      .. controls (0.18,-0.30) and (0.20,-0.06) .. (0.26,0.40) -- cycle;
+    \fill[ink!32!faded, opacity=0.14]
+      (-0.66,-0.44) .. controls (-0.30,-0.56) and (0.30,-0.56) .. (0.66,-0.44)
+      -- (0.66,-0.68) -- (-0.66,-0.68) -- cycle;
+    \fill[vellum, opacity=0.20]
+      (-0.58,-0.26) .. controls (-0.44,-0.42) and (-0.16,-0.54) .. (0.02,-0.56)
+      .. controls (-0.20,-0.56) and (-0.46,-0.44) .. (-0.58,-0.26) -- cycle;
+    % the weave, and the fold-planes the weight makes
+    \foreach \fy in {-0.44,-0.32,-0.20,-0.08,0.04}{
+      \draw[vellum, line width=0.34pt, opacity=0.11]
+        (-0.62,\fy) -- (0.62,\fy-0.02);
+    }
+    \draw[faded!46!ink, line width=0.32pt, opacity=0.28, line cap=round]
+      (-0.02,0.30) .. controls (-0.14,0.06) and (-0.28,-0.14) .. (-0.30,-0.38);
+    \draw[faded!46!ink, line width=0.28pt, opacity=0.22, line cap=round]
+      (0.04,0.30) .. controls (0.18,0.06) and (0.32,-0.16) .. (0.30,-0.40);
+    \draw[faded!46!ink, line width=0.24pt, opacity=0.18, line cap=round]
+      (-0.18,0.10) .. controls (-0.34,-0.04) and (-0.46,-0.18) .. (-0.50,-0.30);
+    \draw[faded!46!ink, line width=0.24pt, opacity=0.16, line cap=round]
+      (0.18,0.10) .. controls (0.34,-0.04) and (0.46,-0.20) .. (0.50,-0.32);
+    \draw[faded!44!ink, line width=0.24pt, opacity=0.26, line cap=round]
+      (-0.54,-0.26) .. controls (-0.30,-0.34) and (0.28,-0.35) .. (0.52,-0.27);
+    \draw[vellum, line width=0.85pt, opacity=0.34, line cap=round]
+      (-0.44,-0.06) .. controls (-0.52,-0.22) and (-0.48,-0.40) .. (-0.32,-0.50);
+    % the pinch of the gathering, wrinkled close under the cord
+    \foreach \wx/\wy/\wa in {%
+      -0.11/0.30/250, -0.06/0.31/258, 0.00/0.31/266, 0.06/0.31/274, 0.11/0.30/282}{
+      \draw[faded!46!ink, line width=0.20pt, opacity=0.26, line cap=round]
+        (\wx,\wy) -- ++(\wa:0.085);
+    }
+  \end{scope}
+  \draw[faded!46!ink, line width=0.34pt, opacity=0.48, line join=round]
+      (-0.15,0.34)
+      .. controls (-0.31,0.30) and (-0.44,0.20) .. (-0.56,0.06)
+      .. controls (-0.61,-0.04) and (-0.62,-0.14) .. (-0.60,-0.34)
+      .. controls (-0.58,-0.46) and (-0.48,-0.54) .. (-0.26,-0.61)
+      .. controls (-0.10,-0.65) and (0.08,-0.65) .. (0.26,-0.61)
+      .. controls (0.46,-0.54) and (0.58,-0.44) .. (0.60,-0.32)
+      .. controls (0.62,-0.14) and (0.60,-0.02) .. (0.54,0.08)
+      .. controls (0.44,0.22) and (0.26,0.32) .. (0.15,0.34);
+  % the cloth's four corners, come up out of the tie and left to flop
+  \fill[vellum!68!gold, opacity=0.84]
+    (-0.120,0.330) .. controls (-0.170,0.480) and (-0.230,0.560) .. (-0.320,0.594)
+    .. controls (-0.300,0.548) and (-0.286,0.510) .. (-0.292,0.472)
+    .. controls (-0.238,0.442) and (-0.182,0.390) .. (-0.120,0.318) -- cycle;
+  \draw[faded!46!ink, line width=0.26pt, opacity=0.34, line join=round]
+    (-0.120,0.330) .. controls (-0.170,0.480) and (-0.230,0.560) .. (-0.320,0.594)
+    .. controls (-0.300,0.548) and (-0.286,0.510) .. (-0.292,0.472);
+  \fill[vellum!68!gold, opacity=0.84]
+    (0.120,0.326) .. controls (0.176,0.468) and (0.240,0.540) .. (0.330,0.566)
+    .. controls (0.306,0.522) and (0.296,0.486) .. (0.304,0.450)
+    .. controls (0.246,0.428) and (0.186,0.382) .. (0.120,0.314) -- cycle;
+  \draw[faded!46!ink, line width=0.26pt, opacity=0.32, line join=round]
+    (0.120,0.326) .. controls (0.176,0.468) and (0.240,0.540) .. (0.330,0.566)
+    .. controls (0.306,0.522) and (0.296,0.486) .. (0.304,0.450);
+  \fill[vellum!80!gold, opacity=0.92]
+    (-0.135,0.315) .. controls (-0.235,0.420) and (-0.330,0.492) .. (-0.436,0.512)
+    .. controls (-0.420,0.470) and (-0.440,0.432) .. (-0.470,0.404)
+    .. controls (-0.352,0.396) and (-0.238,0.330) .. (-0.135,0.238) -- cycle;
+  \draw[faded!46!ink, line width=0.28pt, opacity=0.44, line join=round]
+    (-0.135,0.315) .. controls (-0.235,0.420) and (-0.330,0.492) .. (-0.436,0.512)
+    .. controls (-0.420,0.470) and (-0.440,0.432) .. (-0.470,0.404)
+    .. controls (-0.352,0.396) and (-0.238,0.330) .. (-0.135,0.238);
+  \draw[faded!44!ink, line width=0.20pt, opacity=0.24, line cap=round]
+    (-0.170,0.300) .. controls (-0.270,0.382) and (-0.362,0.440) .. (-0.452,0.462);
+  \fill[vellum!80!gold, opacity=0.92]
+    (0.135,0.310) .. controls (0.238,0.412) and (0.336,0.480) .. (0.444,0.494)
+    .. controls (0.424,0.452) and (0.444,0.414) .. (0.474,0.388)
+    .. controls (0.356,0.386) and (0.242,0.324) .. (0.135,0.234) -- cycle;
+  \draw[faded!46!ink, line width=0.28pt, opacity=0.42, line join=round]
+    (0.135,0.310) .. controls (0.238,0.412) and (0.336,0.480) .. (0.444,0.494)
+    .. controls (0.424,0.452) and (0.444,0.414) .. (0.474,0.388)
+    .. controls (0.356,0.386) and (0.242,0.324) .. (0.135,0.234);
+  \draw[faded!44!ink, line width=0.20pt, opacity=0.22, line cap=round]
+    (0.170,0.296) .. controls (0.272,0.372) and (0.368,0.428) .. (0.458,0.446);
+  % the tie: three turns of cord, and the knot lying a little left
+  \draw[gold!32!ink, line width=0.80pt, opacity=0.62, line cap=round]
+    (-0.150,0.348) .. controls (-0.05,0.326) and (0.05,0.326) .. (0.150,0.346);
+  \draw[gold!34!ink, line width=0.72pt, opacity=0.56, line cap=round]
+    (-0.148,0.312) .. controls (-0.05,0.290) and (0.05,0.290) .. (0.148,0.310);
+  \draw[gold!36!ink, line width=0.62pt, opacity=0.48, line cap=round]
+    (-0.140,0.278) .. controls (-0.05,0.258) and (0.05,0.258) .. (0.140,0.276);
+  \draw[vellum, line width=0.24pt, opacity=0.40, line cap=round]
+    (-0.144,0.362) .. controls (-0.05,0.340) and (0.05,0.340) .. (0.144,0.360);
+  \fill[gold!30!ink, opacity=0.70] (-0.062,0.306) ellipse [x radius=0.040, y radius=0.026];
+  \draw[gold!42!vellum, line width=0.20pt, opacity=0.46]
+    (-0.082,0.300) .. controls (-0.070,0.314) and (-0.044,0.316) .. (-0.036,0.304);
+  % the cord's two ends, cut short, with nothing written on them
+  \draw[gold!36!ink, line width=0.90pt, opacity=0.58, line cap=round]
+    (-0.148,0.294) .. controls (-0.226,0.248) and (-0.262,0.180) .. (-0.250,0.108)
+    .. controls (-0.246,0.064) and (-0.258,0.022) .. (-0.282,-0.014);
+  \draw[vellum, line width=0.24pt, opacity=0.26, line cap=round]
+    (-0.154,0.298) .. controls (-0.222,0.254) and (-0.252,0.190) .. (-0.242,0.120);
+  \draw[gold!36!ink, line width=0.84pt, opacity=0.52, line cap=round]
+    (0.142,0.290) .. controls (0.216,0.244) and (0.248,0.184) .. (0.234,0.124)
+    .. controls (0.226,0.090) and (0.236,0.058) .. (0.252,0.032);
+  \draw[gold!30!ink, line width=0.18pt, opacity=0.38, line cap=round]
+    (-0.282,-0.014) -- ++(-116:0.062);
+  \draw[gold!30!ink, line width=0.16pt, opacity=0.28, line cap=round]
+    (-0.274,-0.020) -- ++(-100:0.054);
+  \end{scope}
+
+  % —— the mended cup, brimming, that carried water up nineteen steps ——
+  \begin{scope}[shift={(-3.46,-0.95)}, rotate=2.4]
+    \fill[ink!44!faded, opacity=0.13] (0.02,-0.018) ellipse [x radius=0.33, y radius=0.044];
+    \fill[gold!40!vellum, opacity=0.96] (0,0.020) ellipse [x radius=0.250, y radius=0.034];
+    \begin{scope}
+      \clip
+        (-0.245,0.020) .. controls (-0.272,0.36) and (-0.302,0.72) .. (-0.315,0.900)
+        .. controls (-0.16,0.826) and (0.16,0.826) .. (0.315,0.900)
+        .. controls (0.302,0.72) and (0.272,0.36) .. (0.245,0.020)
+        .. controls (0.12,0.052) and (-0.12,0.052) .. (-0.245,0.020) -- cycle;
+      \shade[left color=vellum, right color=gold!38!vellum, opacity=0.44]
+        (-0.34,0.0) rectangle (0.34,0.94);
+      \fill[ink!36!faded, opacity=0.16] (0.19,0.0) rectangle (0.34,0.94);
+      \fill[vellum, opacity=0.40]
+        (-0.240,0.06) .. controls (-0.260,0.36) and (-0.280,0.66) .. (-0.284,0.86)
+        .. controls (-0.236,0.60) and (-0.214,0.30) .. (-0.178,0.06) -- cycle;
+    \end{scope}
+    % the mouth: the far inner wall, and the water standing to the lip
+    \fill[night!52!vellum, opacity=0.90] (0,0.900) ellipse [x radius=0.315, y radius=0.070];
+    \fill[night!30!vellum, opacity=0.92] (0,0.880) ellipse [x radius=0.285, y radius=0.050];
+    \fill[vellum, opacity=0.32] (-0.050,0.876) ellipse [x radius=0.140, y radius=0.018];
+    \draw[faded!52!ink, line width=0.34pt, opacity=0.46]
+      (0,0.900) ellipse [x radius=0.315, y radius=0.070];
+    \draw[vellum, line width=1.05pt, opacity=0.46, line cap=round]
+      (-0.297,0.896) .. controls (-0.15,0.828) and (0.16,0.830) .. (0.307,0.898);
+    \draw[vellum, line width=0.36pt, opacity=0.26]
+      (-0.244,0.836) .. controls (-0.12,0.800) and (0.12,0.802) .. (0.242,0.836);
+    % the rivet through the lip: a wire bridge, two heads, and the old flaw
+    \draw[gold!26!ink, line width=0.55pt, opacity=0.74, line cap=round]
+      (-0.272,0.860) -- (-0.196,0.850) -- (-0.194,0.826);
+    \draw[gold!26!ink, line width=0.55pt, opacity=0.74, line cap=round]
+      (-0.272,0.860) -- (-0.270,0.834);
+    \fill[gold!26!ink, opacity=0.80] (-0.272,0.860) circle (0.013);
+    \fill[gold!26!ink, opacity=0.80] (-0.194,0.828) circle (0.013);
+    \draw[faded!44!ink, line width=0.22pt, opacity=0.30, line join=round]
+      (-0.194,0.826) .. controls (-0.216,0.750) and (-0.208,0.700) .. (-0.196,0.644);
+    % the band round the foot, and its rivet
+    \draw[gold!32!ink, line width=0.70pt, opacity=0.60, line cap=round]
+      (-0.262,0.148) .. controls (-0.13,0.096) and (0.13,0.096) .. (0.262,0.150);
+    \draw[vellum, line width=0.26pt, opacity=0.42, line cap=round]
+      (-0.256,0.166) .. controls (-0.13,0.114) and (0.13,0.114) .. (0.256,0.168);
+    \fill[gold!30!ink, opacity=0.70] (0.184,0.112) circle (0.014);
+    \draw[gold!40!vellum, line width=0.40pt, opacity=0.36, line cap=round]
+      (0.216,0.180) .. controls (0.244,0.440) and (0.264,0.700) .. (0.282,0.878);
+  \end{scope}
+
+  % —— the weight of it, thrown down on the board, soft and wide ——
+  \fill[ink!40!faded, opacity=0.09] (0.02,-0.918) ellipse [x radius=0.78, y radius=0.046];
+  \fill[ink!40!faded, opacity=0.12] (0.00,-0.930) ellipse [x radius=0.56, y radius=0.030];
+
+  % —— the barley spilled where the mouth was opened, and none of it counted ——
+  \foreach \gx/\gy/\ga in {%
+    -0.640/-0.918/20, -0.470/-0.930/66, -0.330/-0.906/36,
+     1.22/-0.902/18,  1.42/-0.918/64,  1.58/-0.896/34,
+     2.00/-0.910/82,  2.26/-0.928/12,  2.38/-0.900/58,
+     2.96/-0.906/40,  3.10/-0.922/74}{
+    \fill[gold!40!vellum, opacity=0.95, rotate around={\ga:(\gx,\gy)}]
+      (\gx,\gy) ellipse [x radius=0.055, y radius=0.023];
+    \draw[faded!42!ink, line width=0.20pt, opacity=0.34, rotate around={\ga:(\gx,\gy)}]
+      (\gx,\gy) ellipse [x radius=0.055, y radius=0.023];
+    \fill[vellum, opacity=0.26, rotate around={\ga:(\gx,\gy)}]
+      (\gx-0.012,\gy-0.006) ellipse [x radius=0.024, y radius=0.006];
+  }
+  \foreach \sx/\sy/\sr/\so in {%
+    -4.20/1.16/0.008/0.12, -3.02/1.44/0.007/0.10, -2.24/1.02/0.006/0.11,
+    -1.36/1.52/0.007/0.09, -0.52/1.20/0.006/0.10, 0.66/0.96/0.007/0.09,
+    1.54/1.36/0.006/0.10, 2.42/0.12/0.007/0.09}{
+    \fill[faded!50!ink, opacity=\so] (\sx,\sy) circle (\sr);
+  }
+
+  % —— a kindness with no day in it ——
+  \node[font=\FellFont\itshape\small, text=faded, opacity=0.82]
+    at (-3.32,1.24) {no day in it};
+\end{tikzpicture}
