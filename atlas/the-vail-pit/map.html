@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Vail Pit and the Second Seam — the Clay Yard's edge, Low Kiln, Sill</title>
+<style>
+@font-face{font-family:Fell;src:url('../../fonts/IMFeENrm28P.otf');}
+@font-face{font-family:FellIt;src:url('../../fonts/IMFeENit28P.otf');}
+@font-face{font-family:FellSC;src:url('../../fonts/IMFeENsc28P.otf');}
+@font-face{font-family:Cinzel;src:url('../../fonts/Cinzel-Regular.ttf');}
+@font-face{font-family:CinzelDec;src:url('../../fonts/CinzelDecorative-Bold.ttf');}
+@font-face{font-family:Garamond;src:url('../../fonts/EBGaramond-Regular.otf');}
+html,body{margin:0;width:2400px;height:1600px;overflow:hidden;background:#c9b791;}
+#paper{position:absolute;inset:0;background:
+  radial-gradient(ellipse at 42% 46%, rgba(255,250,230,.42), rgba(126,92,52,.10) 60%, rgba(62,39,18,.34) 100%),
+  linear-gradient(114deg, rgba(150,110,62,.11), rgba(255,250,232,.07) 40%, rgba(118,78,38,.11));}
+svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
+</style>
+</head>
+<body>
+<div id="paper"></div>
+<svg id="m" viewBox="0 0 2400 1600" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+(function(){
+  'use strict';
+  var NS='http://www.w3.org/2000/svg';
+  var svg=document.getElementById('m');
+  var INK='#2b1b0e', FADE='#6b5331', RED='#7e1f14', SEA='#547a72', SEAWASH='#a9bfb2',
+      GOLD='#a9833c', MG='#5d6b46', PALE='#efe3c6', ASH='#948b77', CLAY='#c1a678',
+      CLAYW='#d8c69a', SAND='#ecdfb6', SLIP='#8d9181', DARK='#3e3327';
+
+  function E(tag,attrs,parent){
+    var n=document.createElementNS(NS,tag),k;
+    for(k in attrs){ if(attrs[k]!==null && attrs[k]!==undefined && attrs[k]!==''){ n.setAttribute(k,attrs[k]); } }
+    (parent||svg).appendChild(n);
+    return n;
+  }
+  function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return ((t^t>>>14)>>>0)/4294967296;};}
+  var rnd=mulberry32(8140621);
+  function rr(a,b){return a+(b-a)*rnd();}
+  function jit(pts,amp,seg){
+    seg=seg||7; var out=[],i,s;
+    for(i=0;i<pts.length-1;i++){
+      var x1=pts[i][0],y1=pts[i][1],x2=pts[i+1][0],y2=pts[i+1][1];
+      var dx=x2-x1,dy=y2-y1,len=Math.sqrt(dx*dx+dy*dy)||1;
+      var nx=-dy/len,ny=dx/len,n=Math.max(1,Math.round(len/seg));
+      for(s=0;s<n;s++){ var t=s/n,o=(rnd()-0.5)*2*amp; out.push([x1+dx*t+nx*o,y1+dy*t+ny*o]); }
+    }
+    out.push(pts[pts.length-1]); return out;
+  }
+  function D(pts,close){
+    var s='M'+pts[0][0].toFixed(1)+' '+pts[0][1].toFixed(1);
+    for(var i=1;i<pts.length;i++){s+=' L'+pts[i][0].toFixed(1)+' '+pts[i][1].toFixed(1);}
+    return close?s+' Z':s;
+  }
+  function S(pts,close){
+    var p=pts.slice(); if(close) p.push(pts[0]);
+    var out='M'+p[0][0].toFixed(1)+' '+p[0][1].toFixed(1);
+    for(var i=0;i<p.length-1;i++){
+      var p0=p[i-1]||p[i], p1=p[i], p2=p[i+1], p3=p[i+2]||p2;
+      var c1x=p1[0]+(p2[0]-p0[0])/6, c1y=p1[1]+(p2[1]-p0[1])/6;
+      var c2x=p2[0]-(p3[0]-p1[0])/6, c2y=p2[1]-(p3[1]-p1[1])/6;
+      out+=' C'+c1x.toFixed(1)+' '+c1y.toFixed(1)+','+c2x.toFixed(1)+' '+c2y.toFixed(1)+','+p2[0].toFixed(1)+' '+p2[1].toFixed(1);
+    }
+    return close?out+' Z':out;
+  }
+  function lerpC(a,b,t){
+    var out=[],i;
+    for(i=0;i<a.length;i++){ out.push([a[i][0]+(b[i][0]-a[i][0])*t, a[i][1]+(b[i][1]-a[i][1])*t]); }
+    return out;
+  }
+
+  /* ---------------------------------------------------------------- layers */
+  var defs=E('defs',{});
+  E('image',{x:0,y:0,width:2400,height:1600,href:'../../design/textures/parchment.jpg',
+    preserveAspectRatio:'xMidYMid slice',opacity:0.5});
+  var gWash=E('g',{}), gPit=E('g',{}), gWater=E('g',{}), gStruct=E('g',{}),
+      gRoad=E('g',{}), gFrame=E('g',{}), gText=E('g',{});
+  var i,k;
+
+  /* foxing, folds, and the damp that lives about a pit of standing clay */
+  for(i=0;i<44;i++){
+    E('ellipse',{cx:rr(70,2330),cy:rr(70,1530),rx:rr(14,94),ry:rr(9,54),
+      fill:'#8a612f',opacity:rr(0.01,0.05),
+      transform:'rotate('+rr(0,180).toFixed(1)+' '+rr(180,2220).toFixed(0)+' '+rr(180,1420).toFixed(0)+')'},gWash);
+  }
+  [590,1180,1900].forEach(function(x){
+    E('line',{x1:x,y1:54,x2:x+3,y2:1546,stroke:'#7a5a30','stroke-width':1,opacity:0.07},gWash);
+  });
+  E('line',{x1:54,y1:935,x2:2346,y2:935,stroke:'#7a5a30','stroke-width':1,opacity:0.04},gWash);
+
+  /* the trodden yard, paler where the feet go and darker at the wet edges */
+  E('path',{d:D(jit([[74,206],[228,196],[392,208],[560,198],[730,210],[900,200],[1070,212],
+    [1240,200],[1410,212],[1580,200],[1750,212],[1920,202],[2090,214],[2260,204],[2326,212],
+    [2328,1300],[2180,1310],[2010,1298],[1840,1310],[1660,1298],[1480,1310],[1300,1298],
+    [1120,1310],[940,1298],[760,1310],[580,1298],[400,1310],[222,1298],[72,1306]],6,44),true),
+    fill:'#e9dcb8',opacity:0.2},gWash);
+  E('path',{d:D(jit([[74,206],[500,196],[900,206],[1300,196],[1700,206],[2100,198],[2326,208],
+    [2328,470],[2100,480],[1700,470],[1300,482],[900,470],[500,480],[72,468]],5,46),true),
+    fill:'#d9c9a2',opacity:0.16},gWash);
+
+  /* coarse ground stipple, stones, straws and the little weatherings of a yard */
+  (function(){
+    var g=E('g',{opacity:0.5},gWash);
+    for(i=0;i<900;i++){
+      var x=rr(90,2310), y=rr(215,1310);
+      if(x>360&&x<1590&&y>380&&y<1180) continue;
+      E('circle',{cx:x,cy:y,r:rr(0.5,1.5),fill:FADE,opacity:rr(0.08,0.3)},g);
+    }
+    for(i=0;i<46;i++){
+      var sx=rr(100,2300), sy=rr(220,1300);
+      if(sx>360&&sx<1590&&sy>380&&sy<1180) continue;
+      E('ellipse',{cx:sx,cy:sy,rx:rr(2,5),ry:rr(1,2.4),fill:'#8b7956',opacity:rr(0.25,0.5),
+        transform:'rotate('+rr(0,180).toFixed(0)+' '+sx.toFixed(0)+' '+sy.toFixed(0)+')'},g);
+    }
+    for(i=0;i<120;i++){
+      var tx=rr(100,2300), ty=rr(220,1310);
+      if(tx>360&&tx<1590&&ty>380&&ty<1180) continue;
+      E('path',{d:'M'+tx.toFixed(0)+' '+ty.toFixed(0)+' q'+rr(-5,5).toFixed(0)+' '+rr(-6,-2).toFixed(0)+' '+rr(-9,9).toFixed(0)+' '+rr(-8,-1).toFixed(0),
+        fill:'none',stroke:MG,'stroke-width':0.8,opacity:rr(0.18,0.4)},g);
+    }
+  })();
+
+  /* ------------------------------------------------------------ the pit lip */
+  var lip=[[404,520],[512,432],[700,392],[940,382],[1180,398],[1372,446],[1500,542],
+    [1570,686],[1564,842],[1494,984],[1372,1098],[1180,1160],[940,1176],[712,1142],
+    [528,1046],[432,908],[382,714]];
+  var lipJ=jit(lip,5,34);
+  E('path',{d:S(lipJ,true),fill:'#cbb88c',opacity:0.34},gPit);
+  E('path',{d:S(lipJ,true),fill:'none',stroke:'#8f7444','stroke-width':1.4,opacity:0.5},gPit);
+  E('path',{d:S(jit(lip,2.2,30),true),fill:'none',stroke:INK,'stroke-width':2.6,opacity:0.9},gPit);
+  /* a lighter inner lip, the tread worn round the edge */
+  E('path',{d:S(jit([[430,540],[540,452],[720,414],[944,404],[1170,420],[1352,466],[1472,556],
+    [1538,692],[1532,834],[1466,968],[1352,1076],[1170,1136],[944,1152],[730,1120],[552,1030],
+    [458,900],[410,714]],3,32),true),fill:'none',stroke:FADE,'stroke-width':1,opacity:0.4},gPit);
+
+  /* the far wall: the first seam, cut back step on step and worked out */
+  var farLip=[[418,632],[524,506],[712,438],[956,424],[1204,444],[1398,504],[1508,610]];
+  var farFloor=[[486,714],[606,592],[790,528],[1006,516],[1208,542],[1362,604],[1442,696]];
+  var farPoly=jit(farLip.concat(farFloor.slice().reverse()),3.2,24);
+  E('path',{d:S(jit(farLip,2.6,26)),fill:'none',stroke:INK,'stroke-width':2.2,opacity:0.9},gPit);
+  E('path',{d:S(farPoly,true),fill:CLAY,opacity:0.9},gPit);
+  (function(){
+    var cp=E('clipPath',{id:'clFar'},defs);
+    E('path',{d:S(farPoly,true)},cp);
+    var g=E('g',{'clip-path':'url(#clFar)'},gPit);
+    for(var x=430;x<1500;x+=5.5){
+      var pts=[[x+rr(-1.4,1.4),650]];
+      for(var y=650;y<740;y+=16){ pts.push([x+rr(-1.6,1.6),y]); }
+      /* vertical wiggle handled below by a full column */
+      pts=[[x+rr(-1.2,1.2),410]];
+      for(var y2=410;y2<760;y2+=15){ pts.push([x+rr(-1.4,1.4),y2]); }
+      E('path',{d:D(pts),fill:'none',stroke:DARK,'stroke-width':rr(0.55,0.95),opacity:rr(0.24,0.5)},g);
+    }
+    /* the step benches of the old cutting */
+    var b1=lerpC(farLip,farFloor,0.36), b2=lerpC(farLip,farFloor,0.7);
+    E('path',{d:S(jit(b1,1.8,26)),fill:'none',stroke:INK,'stroke-width':2,opacity:0.8},g);
+    E('path',{d:S(jit(b2,1.6,24)),fill:'none',stroke:INK,'stroke-width':1.7,opacity:0.65},g);
+    E('path',{d:S(jit(lerpC(farLip,farFloor,0.1),1.4,26)),fill:'none',stroke:FADE,'stroke-width':1,opacity:0.4},g);
+    /* a second, looser pass, so the face is not a comb */
+    for(var x2=434;x2<1500;x2+=8.5){
+      E('path',{d:'M'+x2.toFixed(1)+' '+rr(430,470).toFixed(0)+' L'+(x2+rr(-2,2)).toFixed(1)+' '+rr(650,720).toFixed(0),
+        stroke:DARK,'stroke-width':0.5,opacity:0.16},g);
+    }
+    /* pick marks, little hooked scars left by the point */
+    for(var p=0;p<46;p++){
+      var px=rr(520,1440), py=rr(470,690);
+      E('path',{d:'M'+px.toFixed(0)+' '+py.toFixed(0)+' q'+rr(3,8).toFixed(0)+' '+rr(-6,-1).toFixed(0)+' '+rr(7,14).toFixed(0)+' '+rr(-9,-3).toFixed(0),
+        fill:'none',stroke:INK,'stroke-width':rr(0.7,1.3),opacity:rr(0.35,0.65)},g);
+    }
+    /* shadow under each bench of the old cutting */
+    E('path',{d:S(jit(lerpC(farLip,farFloor,0.38),1.4,24)),fill:'none',stroke:DARK,'stroke-width':3.2,opacity:0.25},g);
+    E('path',{d:S(jit(lerpC(farLip,farFloor,0.72),1.2,22)),fill:'none',stroke:DARK,'stroke-width':3,opacity:0.22},g);
+    /* a few sherds and a broken saggar at the foot of the old face */
+    for(var s=0;s<7;s++){
+      var sx=rr(560,1380), sy=rr(700,760);
+      E('path',{d:D(jit([[sx-7,sy],[sx+2,sy-4],[sx+8,sy+2],[sx-2,sy+5]],1,5),true),
+        fill:'#cdb98f',stroke:FADE,'stroke-width':0.8,opacity:0.7},g);
+    }
+    E('path',{d:D(jit([[842,742],[884,736],[892,754],[852,762]],1.6,6),true),
+      fill:'#b6a077',stroke:INK,'stroke-width':1,opacity:0.8},gPit);
+    E('path',{d:'M850 744 l30 -4',stroke:INK,'stroke-width':0.8,opacity:0.5},gPit);
+  })();
+
+  /* ------------------------------------------------- the near wall, in section
+     t=0 is the trampled lip, t=1 the pit floor four feet below it. */
+  var nearLip=[[530,1044],[700,1128],[940,1164],[1180,1148],[1372,1086],[1494,976]];
+  var nearFloor=[[560,924],[730,1008],[950,1044],[1180,1028],[1350,966],[1450,858]];
+  function band(t0,t1){
+    return jit(lerpC(nearLip,nearFloor,t0),1.2,22).concat(jit(lerpC(nearLip,nearFloor,t1),1.2,22).reverse());
+  }
+  function clipBand(id,t0,t1){
+    var cp=E('clipPath',{id:id},defs);
+    E('path',{d:S(band(t0,t1),true)},cp);
+    return id;
+  }
+  var cTurf=clipBand('cTurf',0,0.045);
+  var cClayA=clipBand('cClayA',0.045,0.44);
+  var cSand=clipBand('cSand',0.43,0.55);
+  var cClayB=clipBand('cClayB',0.55,1);
+  E('path',{d:S(band(0,1),true),fill:'#c9b184',opacity:0.95},gPit);
+  E('path',{d:S(band(0,0.045),true),fill:'#6e6a48',opacity:0.62},gPit);
+  E('path',{d:S(band(0.43,0.55),true),fill:'#f4e6bd',opacity:0.98},gPit);
+  E('path',{d:S(band(0.55,1),true),fill:'#9d7f4f',opacity:0.95},gPit);
+
+  (function(){
+    /* clay hatching, coarser in the lower bed */
+    function hatchBand(clipId,box,step,op,amp){
+      var g=E('g',{'clip-path':'url(#'+clipId+')'},gPit);
+      for(var x=box[0];x<box[2];x+=step){
+        var pts=[[x+rr(-amp,amp),box[1]]];
+        for(var y=box[1];y<=box[3];y+=16){ pts.push([x+rr(-amp,amp),y]); }
+        E('path',{d:D(pts),fill:'none',stroke:DARK,'stroke-width':rr(0.5,0.95),opacity:rr(op*0.55,op)},g);
+      }
+    }
+    hatchBand('cClayA',[400,860,1540,1170],6.5,0.46,1.3);
+    hatchBand('cClayB',[400,840,1540,1170],4.2,0.78,1.1);
+    /* stipple in the sand band */
+    var gs=E('g',{'clip-path':'url(#cSand)'},gPit);
+    for(i=0;i<1300;i++){
+      E('circle',{cx:rr(400,1540),cy:rr(900,1180),r:rr(0.5,1.25),fill:'#6f5b36',opacity:rr(0.18,0.55)},gs);
+    }
+    /* the contacts between beds, inked by hand */
+    [0.045,0.43,0.55].forEach(function(t){
+      E('path',{d:S(jit(lerpC(nearLip,nearFloor,t),1.1,24)),fill:'none',stroke:INK,'stroke-width':1.5,opacity:0.72},gPit);
+    });
+    E('path',{d:S(jit(lerpC(nearLip,nearFloor,0.425),0.8,24)),fill:'none',stroke:'#8a5b2c','stroke-width':1.1,opacity:0.6},gPit);
+    E('path',{d:S(jit(lerpC(nearLip,nearFloor,0.553),0.8,24)),fill:'none',stroke:'#8a5b2c','stroke-width':0.8,opacity:0.4},gPit);
+    /* the turf line on the lip and its tufts */
+    E('path',{d:S(jit(lerpC(nearLip,nearFloor,0.015),1,22)),fill:'none',stroke:DARK,'stroke-width':2.4,opacity:0.6},gPit);
+    for(var tu=0;tu<30;tu++){
+      var u=rr(0,1)*(nearLip.length-1), idx=Math.floor(u), f=u-idx;
+      var q0=nearLip[idx], q1=nearLip[idx+1]||q0;
+      var tx=q0[0]+(q1[0]-q0[0])*f, ty=q0[1]+(q1[1]-q0[1])*f-2;
+      E('path',{d:'M'+tx.toFixed(0)+' '+ty.toFixed(0)+' l-3 -7 M'+tx.toFixed(0)+' '+ty.toFixed(0)+' l1 -9 M'+tx.toFixed(0)+' '+ty.toFixed(0)+' l4 -7',
+        fill:'none',stroke:MG,'stroke-width':1.1,opacity:rr(0.35,0.65)},gPit);
+    }
+  })();
+
+  /* the near lip itself, bold and trampled */
+  E('path',{d:S(jit(nearLip,1.8,26)),fill:'none',stroke:INK,'stroke-width':3.2,opacity:0.92},gPit);
+  E('path',{d:S(jit([[416,916],[566,1030],[768,1112],[982,1156],[1194,1151],[1382,1102],[1516,1010]],2,30)),
+    fill:'none',stroke:'#8f7444','stroke-width':1,opacity:0.4},gPit);
+
+  /* ------------------------------------------------------------------ floor */
+  var floorPoly=farFloor.concat(nearFloor.slice().reverse());
+  E('path',{d:S(jit(floorPoly,2.4,26),true),fill:'#dcc99e',opacity:0.92},gPit);
+  (function(){
+    var g=E('g',{opacity:0.55},gPit);
+    for(i=0;i<26;i++){
+      E('ellipse',{cx:rr(500,1440),cy:rr(620,1080),rx:rr(20,80),ry:rr(8,28),
+        fill:rnd()>0.5?'#c7b183':'#e7d8ae',opacity:rr(0.08,0.2),
+        transform:'rotate('+rr(0,180).toFixed(0)+' '+rr(500,1400).toFixed(0)+' '+rr(640,1040).toFixed(0)+')'},g);
+    }
+    /* spent slip set to settle in grey islands */
+    function island(pts){
+      var q=jit(pts,2,18);
+      E('path',{d:S(q,true),fill:SLIP,opacity:0.55},gPit);
+      E('path',{d:S(q,true),fill:'none',stroke:'#5f6255','stroke-width':1,opacity:0.5},gPit);
+      var cp=E('clipPath',{id:'cp'+Math.floor(rr(1000,9999))},defs);
+      E('path',{d:S(q,true)},cp);
+      var gs=E('g',{'clip-path':'url(#'+cp.getAttribute('id')+')'},gPit);
+      for(var n=0;n<120;n++){
+        var cx=rr(Math.min.apply(null,pts.map(function(p){return p[0];})),Math.max.apply(null,pts.map(function(p){return p[0];})));
+        var cy=rr(Math.min.apply(null,pts.map(function(p){return p[1];})),Math.max.apply(null,pts.map(function(p){return p[1];})));
+        E('circle',{cx:cx,cy:cy,r:rr(0.5,1.3),fill:'#4f5348',opacity:rr(0.2,0.5)},gs);
+      }
+    }
+    island([[606,706],[672,700],[704,742],[678,790],[618,792],[586,748]]);
+    island([[716,916],[770,904],[800,942],[782,986],[730,996],[700,960]]);
+    island([[1246,792],[1312,780],[1342,816],[1326,862],[1264,872],[1232,836]]);
+    /* water standing in two hollows */
+    function pool(cx,cy,rx,ry){
+      var pts=[[cx-rx,cy],[cx-rx*0.5,cy-ry],[cx+rx*0.25,cy-ry*0.9],[cx+rx,cy-ry*0.1],
+        [cx+rx*0.6,cy+ry*0.8],[cx-rx*0.2,cy+ry],[cx-rx*0.8,cy+ry*0.5]];
+      var q=jit(pts,1.6,16);
+      E('path',{d:S(q,true),fill:'#b5c9bd',opacity:0.5},gPit);
+      E('path',{d:S(q,true),fill:'none',stroke:SEA,'stroke-width':1.1,opacity:0.55},gPit);
+      E('path',{d:'M'+(cx-rx*0.5)+' '+(cy+ry*0.15)+' q'+(rx*0.4)+' -6 '+(rx*0.9)+' 0',fill:'none',
+        stroke:SEA,'stroke-width':0.8,opacity:0.4},gPit);
+      E('path',{d:'M'+(cx-rx*0.15)+' '+(cy-ry*0.35)+' q'+(rx*0.3)+' -4 '+(rx*0.6)+' 0',fill:'none',
+        stroke:SEA,'stroke-width':0.7,opacity:0.32},gPit);
+    }
+    pool(866,828,52,26);
+    pool(1174,882,40,20);
+    pool(1032,712,30,14);
+    /* boot prints coming and going, and the barrow's ruts stopping at the lip */
+    for(i=0;i<7;i++){
+      var bx=rr(700,1300), by=rr(850,1040), ba=rr(-30,30);
+      E('ellipse',{cx:bx,cy:by,rx:5,ry:2.4,fill:'#7d6a48',opacity:0.35,
+        transform:'rotate('+ba.toFixed(0)+' '+bx.toFixed(0)+' '+by.toFixed(0)+')'},gPit);
+      E('ellipse',{cx:bx+rr(7,10),cy:by+rr(-2,3),rx:4.6,ry:2.2,fill:'#7d6a48',opacity:0.3,
+        transform:'rotate('+ba.toFixed(0)+' '+(bx+8).toFixed(0)+' '+by.toFixed(0)+')'},gPit);
+    }
+    for(i=0;i<2;i++){
+      var yy=1010+i*13;
+      E('path',{d:'M1512 984 q-60 8 -118 14 q-28 4 -48 2',fill:'none',stroke:'#7d6a48',
+        'stroke-width':2.2,'stroke-dasharray':'1 7',opacity:0.5},gPit);
+    }
+    /* sherds and a broken saggar where the barrows turned */
+    for(i=0;i<8;i++){
+      var qx=rr(760,1360), qy=rr(860,1010);
+      E('path',{d:D(jit([[qx-6,qy],[qx+2,qy-3],[qx+7,qy+2],[qx-1,qy+5]],1,5),true),
+        fill:'#cdb98f',stroke:FADE,'stroke-width':0.7,opacity:0.65},gPit);
+    }
+    E('path',{d:D(jit([[1288,948],[1320,942],[1328,958],[1296,966]],1.4,6),true),
+      fill:'#b6a077',stroke:INK,'stroke-width':0.9,opacity:0.75},gPit);
+    E('path',{d:'M1294 950 l26 -4',stroke:INK,'stroke-width':0.7,opacity:0.5},gPit);
+
+    /* a spade's bite left in the face, and a little clay trodden at the lip */
+    E('path',{d:'M560 1002 q10 16 4 30 q-8 -12 -4 -30 z',fill:DARK,opacity:0.4},gPit);
+    E('path',{d:'M566 1006 q6 12 3 22',fill:'none',stroke:PALE,'stroke-width':0.7,opacity:0.35},gPit);
+    E('path',{d:S(jit([[1398,1034],[1432,1020],[1464,1028],[1448,1048],[1412,1050]],1.4,10),true),
+      fill:'#b79c6b',opacity:0.55},gPit);
+  })();
+
+  /* -------------------------------------------------------------- the brook */
+  /* the Slip Brook, clay-heavy, running along the foot of the yard */
+  var brook=[[70,1212],[210,1226],[360,1214],[520,1238],[690,1224],[860,1246],[1030,1230],
+    [1200,1250],[1370,1234],[1540,1256],[1710,1240],[1880,1260],[2050,1244],[2220,1262],[2330,1252]];
+  var brookA=jit(brook,3,26), brookB=brookA.map(function(p){return [p[0],p[1]+19];});
+  var brookPoly=brookA.concat(brookB.slice().reverse());
+  E('path',{d:S(jit(brookPoly,1.4,28),true),fill:'#b8b198',opacity:0.55},gWater);
+  E('path',{d:S(jit(brook,2,28)),fill:'none',stroke:SEA,'stroke-width':1.6,opacity:0.7},gWater);
+  E('path',{d:S(jit(brook.map(function(p){return [p[0],p[1]+9];}),1.6,24)),fill:'none',
+    stroke:'#6d8377','stroke-width':1,opacity:0.5},gWater);
+  for(i=0;i<22;i++){
+    var wx=rr(120,2290), wy=rr(1218,1278);
+    E('path',{d:'M'+wx.toFixed(0)+' '+wy.toFixed(0)+' q6 -3 12 0',fill:'none',stroke:'#6d8377','stroke-width':0.9,opacity:0.35},gWater);
+  }
+  for(i=0;i<26;i++){
+    var rx=rr(110,2300), ry=rr(1190,1300);
+    E('path',{d:'M'+rx.toFixed(0)+' '+ry.toFixed(0)+' q-2 -10 3 -17 M'+rx.toFixed(0)+' '+ry.toFixed(0)+' q2 -9 6 -14',
+      fill:'none',stroke:MG,'stroke-width':1,opacity:rr(0.3,0.55)},gWater);
+  }
+
+  /* --------------------------------------------------------- roads and works */
+  function road(pts,dash,w,op,col){
+    E('path',{d:D(jit(pts,1.6,16)),fill:'none',stroke:col||INK,'stroke-width':w||2,
+      'stroke-dasharray':dash||'7 6','stroke-linecap':'round',opacity:op||0.6},gRoad);
+  }
+  /* the Clay Road above the yard, east to the Cross and west to the Ferr */
+  road([[150,272],[420,266],[680,278],[940,268],[1200,280],[1460,270],[1720,282],[1980,272],[2260,284]]);
+  road([[430,300],[470,338],[520,360]],'4 7',1.4,0.35);
+  /* the barrow way down from the flags to the lip, one wheel and two feet */
+  road([[1650,948],[1588,974],[1544,990]],'2 8',2.2,0.55,FADE);
+  E('path',{d:'M1540 992 q-12 4 -24 6 M1540 992 q-12 8 -22 14',fill:'none',stroke:FADE,
+    'stroke-width':1,'stroke-dasharray':'1 6',opacity:0.4},gRoad);
+  /* flagstones between the pit and the shed */
+  (function(){
+    var g=E('g',{},gStruct);
+    function slab(pts){
+      E('path',{d:S(jit(pts,1.3,12),true),fill:'#cdbc95',stroke:'#6b5331','stroke-width':1.1,opacity:0.92},g);
+      E('path',{d:S(jit(pts.map(function(p){return [p[0]-2,p[1]-2];}),1,10),true),
+        fill:'none',stroke:'#efe0bb','stroke-width':0.8,opacity:0.3},g);
+    }
+    slab([[1504,802],[1552,790],[1578,808],[1554,834],[1512,830]]);
+    slab([[1586,796],[1626,800],[1642,820],[1614,840],[1588,824]]);
+    slab([[1510,846],[1548,840],[1568,860],[1546,884],[1514,874]]);
+    slab([[1580,850],[1620,846],[1638,868],[1616,888],[1586,878]]);
+    slab([[1646,830],[1666,844],[1662,866],[1644,856]]);
+    for(i=0;i<7;i++){
+      var sx=rr(1504,1656), sy=rr(798,884);
+      E('circle',{cx:sx,cy:sy,r:rr(0.6,1.2),fill:DARK,opacity:rr(0.15,0.35)},g);
+    }
+  })();
+
+  /* the Vail kiln-house: its kiln stands cold, the lid against the wall */
+  (function(){
+    var g=E('g',{},gStruct);
+    var house=[[1692,708],[1900,694],[1948,712],[1958,760],[1938,820],[1712,832],[1684,804],[1684,748]];
+    E('path',{d:S(jit(house,2,18),true),fill:'#cdb48a',stroke:INK,'stroke-width':2,opacity:0.95},g);
+    /* the two roof planes and the ridge */
+    E('path',{d:'M1692 708 L1900 694 L1948 712 L1734 764 Z',fill:'#c3a87a',opacity:0.55},g);
+    E('path',{d:'M1684 748 L1734 764 L1712 832 L1684 804 Z',fill:'#b99d70',opacity:0.5},g);
+    E('line',{x1:1714,y1:762,x2:1934,y2:748,stroke:INK,'stroke-width':2.6,opacity:0.85},g);
+    E('line',{x1:1714,y1:768,x2:1934,y2:754,stroke:INK,'stroke-width':0.8,opacity:0.4},g);
+    for(i=0;i<9;i++){
+      var t=i/8, xr=1714+220*t, yr=762-14*t;
+      E('line',{x1:xr,y1:yr,x2:xr-8,y2:826-6*t,stroke:INK,'stroke-width':0.6,opacity:0.32},g);
+    }
+    /* the door, drawn to and stopping a finger's width short */
+    E('rect',{x:1764,y:770,width:26,height:60,fill:'#e7d9b7',opacity:0.45},g);
+    E('line',{x1:1766,y1:830,x2:1770,y2:768,stroke:INK,'stroke-width':2.4,opacity:0.9},g);
+    E('line',{x1:1786,y1:830,x2:1788,y2:768,stroke:INK,'stroke-width':0.9,opacity:0.55},g);
+    E('rect',{x:1777,y:772,width:2,height:56,fill:PALE,opacity:0.9},g);
+    /* the small window */
+    E('rect',{x:1836,y:800,width:16,height:10,fill:DARK,opacity:0.55},g);
+    E('rect',{x:1843,y:800,width:1,height:10,fill:PALE,opacity:0.6},g);
+    /* the kiln dome at the east end, cold */
+    var kx=1920, ky=792;
+    E('circle',{cx:kx,cy:ky,r:36,fill:'#bda275',stroke:INK,'stroke-width':1.8},g);
+    E('circle',{cx:kx,cy:ky,r:27,fill:'none',stroke:INK,'stroke-width':0.9,opacity:0.5},g);
+    E('circle',{cx:kx,cy:ky,r:15,fill:'#8f7650',stroke:INK,'stroke-width':0.9,opacity:0.85},g);
+    for(i=0;i<14;i++){
+      var a=i*Math.PI/7;
+      E('line',{x1:(kx+Math.cos(a)*16).toFixed(1),y1:(ky+Math.sin(a)*16).toFixed(1),
+        x2:(kx+Math.cos(a)*35).toFixed(1),y2:(ky+Math.sin(a)*35).toFixed(1),
+        stroke:INK,'stroke-width':0.7,opacity:0.35},g);
+    }
+    /* the mouth, dark, turned to the south-west */
+    E('path',{d:'M1898 806 a17 17 0 0 1 24 -6',fill:'none',stroke:'#2c2215','stroke-width':8,opacity:0.8},g);
+    E('path',{d:'M1902 812 a13 13 0 0 1 18 -5',fill:'none',stroke:PALE,'stroke-width':1.2,opacity:0.45},g);
+    /* the lid leaning against the wall */
+    E('ellipse',{cx:1894,cy:830,rx:16,ry:5,fill:'#c0a87c',stroke:INK,'stroke-width':1.2,
+      transform:'rotate(-56 1894 830)'},g);
+    E('path',{d:'M1880 840 q-2 6 2 8',fill:'none',stroke:INK,'stroke-width':0.9,opacity:0.6},g);
+    /* the daub ring in pieces on the flags */
+    for(i=0;i<7;i++){
+      var dx=1858+rr(-10,10), dy=846+rr(-3,4);
+      E('path',{d:'M'+dx.toFixed(0)+' '+dy.toFixed(0)+' q'+rr(3,7).toFixed(0)+' '+rr(-3,1).toFixed(0)+' '+rr(6,12).toFixed(0)+' '+rr(0,3).toFixed(0),
+        fill:'none',stroke:'#8c7a58','stroke-width':2.2,opacity:0.8},g);
+    }
+    /* the half stack: dry ends to the front, green behind */
+    for(var row=0;row<3;row++){
+      for(var col=0;col<7;col++){
+        var cx2=1788+col*13, cy2=868-row*11;
+        E('circle',{cx:cx2,cy:cy2,r:4.4,fill:(row===2?'#9a8a63':'#c9b184'),
+          stroke:INK,'stroke-width':0.5,opacity:0.9},g);
+        E('circle',{cx:cx2,cy:cy2,r:1.7,fill:'none',stroke:INK,'stroke-width':0.4,opacity:0.5},g);
+      }
+    }
+    E('path',{d:'M1782 874 l96 -4',stroke:INK,'stroke-width':1.4,opacity:0.7},g);
+    /* a pot left at the door */
+    E('path',{d:'M1812 832 q8 -6 16 0 q2 10 -8 12 q-10 -2 -8 -12 z',fill:'#b89c6b',stroke:INK,'stroke-width':0.8,opacity:0.8},g);
+  })();
+
+  /* the wheel-shed, its long boards and the spade drying in the door */
+  (function(){
+    var g=E('g',{},gStruct);
+    var shed=[[1696,896],[1880,886],[1912,902],[1902,988],[1710,1000],[1688,978]];
+    E('path',{d:S(jit(shed,2,16),true),fill:'#c4ac81',stroke:INK,'stroke-width':1.9,opacity:0.95},g);
+    E('line',{x1:1708,y1:930,x2:1890,y2:916,stroke:INK,'stroke-width':2,opacity:0.8},g);
+    for(i=0;i<7;i++){
+      var t=i/6;
+      E('line',{x1:(1708+182*t).toFixed(1),y1:(930-14*t).toFixed(1),
+        x2:(1714+190*t).toFixed(1),y2:(994-8*t).toFixed(1),stroke:INK,'stroke-width':0.6,opacity:0.3},g);
+    }
+    /* the door gap on the south side, and the spade leaning in it */
+    E('rect',{x:1708,y:938,width:30,height:58,fill:'#e7d9b7',opacity:0.5},g);
+    E('line',{x1:1708,y1:996,x2:1710,y2:938,stroke:INK,'stroke-width':2},g);
+    E('line',{x1:1738,y1:996,x2:1738,y2:938,stroke:INK,'stroke-width':1,opacity:0.55},g);
+    E('line',{x1:1720,y1:996,x2:1724,y2:952,stroke:INK,'stroke-width':1.5},g);
+    E('path',{d:'M1712 1000 q7 -9 15 -2 q2 9 -7 11 q-8 -1 -8 -9 z',fill:'#a08a60',stroke:INK,'stroke-width':1,opacity:0.95},g);
+    E('path',{d:'M1714 996 q5 3 9 0 M1715 1003 q4 -2 6 1',fill:'none',stroke:DARK,'stroke-width':0.7,opacity:0.6},g);
+    /* the long boards within, and five green bowls under a cloth */
+    E('rect',{x:1752,y:942,width:112,height:16,fill:'#e3d3ae',stroke:INK,'stroke-width':0.8,opacity:0.7},g);
+    E('rect',{x:1762,y:966,width:96,height:12,fill:'#ddcda8',stroke:INK,'stroke-width':0.7,opacity:0.6},g);
+    for(i=0;i<5;i++){
+      E('path',{d:'M'+(1756+i*22)+' 940 q5 -5 9 0',fill:'none',stroke:INK,'stroke-width':0.6,opacity:0.4},g);
+    }
+    /* the half-door drawn to, latch down */
+    E('line',{x1:1858,y1:902,x2:1864,y2:958,stroke:INK,'stroke-width':2,opacity:0.85},g);
+    E('line',{x1:1868,y1:902,x2:1872,y2:958,stroke:INK,'stroke-width':0.9,opacity:0.5},g);
+  })();
+
+  /* the drying racks, faint to the east */
+  (function(){
+    var g=E('g',{opacity:0.6},gStruct);
+    [[2020,700,2280,716],[2020,760,2280,776]].forEach(function(r){
+      E('path',{d:D(jit([[r[0],r[1]],[r[2],r[3]],[r[2]+6,r[3]+16],[r[0]+2,r[1]+18]],1.4,26),true),
+        fill:'none',stroke:FADE,'stroke-width':1.2},g);
+      E('line',{x1:r[0],y1:r[1]+18,x2:r[2]+6,y2:r[3]+16,stroke:FADE,'stroke-width':2.4,opacity:0.5},g);
+      for(i=0;i<7;i++){
+        E('line',{x1:r[0]+8+i*36,y1:r[1],x2:r[0]+8+i*36,y2:r[1]+18,stroke:FADE,'stroke-width':0.8,opacity:0.55},g);
+      }
+    });
+    /* a cloth over one bay */
+    E('path',{d:D(jit([[2146,704],[2258,712],[2262,742],[2152,734]],2,18),true),
+      fill:'#d9cbaa',stroke:FADE,'stroke-width':0.8,opacity:0.5},g);
+
+  })();
+
+  /* a wind-head in the north-west margin, as the old charts put them */
+  (function(){
+    var g=E('g',{transform:'translate(230 500)'},gFrame);
+    E('circle',{cx:0,cy:0,r:40,fill:'#e8d9b4',stroke:INK,'stroke-width':1.6,opacity:0.9},g);
+    E('circle',{cx:0,cy:0,r:40,fill:'none',stroke:INK,'stroke-width':0.7,opacity:0.3},g);
+    for(i=0;i<14;i++){
+      var a=-2.95+i*0.22, hx=Math.cos(a)*33, hy=Math.sin(a)*33;
+      E('path',{d:'M'+hx.toFixed(1)+' '+hy.toFixed(1)+' q5 -5 9 0 q-4 6 -9 0',
+        fill:'none',stroke:INK,'stroke-width':1,opacity:0.6},g);
+    }
+    /* brows, eyes, nose, cheeks and chin */
+    E('path',{d:'M-24 -11 q7 -6 14 -2',fill:'none',stroke:INK,'stroke-width':1.4,opacity:0.85},g);
+    E('path',{d:'M-7 -13 q7 -4 12 1',fill:'none',stroke:INK,'stroke-width':1.2,opacity:0.8},g);
+    E('path',{d:'M-20 -3 q4 3 8 0',fill:'none',stroke:INK,'stroke-width':1.2,opacity:0.85},g);
+    E('path',{d:'M-9 -4 q3 2 6 0',fill:'none',stroke:INK,'stroke-width':1.1,opacity:0.85},g);
+    E('path',{d:'M-9 -1 q3 9 -2 14 q-4 2 -1 4',fill:'none',stroke:INK,'stroke-width':1.2,opacity:0.8},g);
+    E('path',{d:'M-11 13 q4 2 8 0',fill:'none',stroke:INK,'stroke-width':0.9,opacity:0.6},g);
+    E('path',{d:'M-23 8 q6 9 15 9',fill:'none',stroke:INK,'stroke-width':0.9,opacity:0.55},g);
+    E('path',{d:'M-2 19 q9 4 15 0',fill:'none',stroke:INK,'stroke-width':0.9,opacity:0.55},g);
+    E('path',{d:'M1 27 q8 6 15 1',fill:'none',stroke:INK,'stroke-width':1,opacity:0.6},g);
+    /* the mouth, pursed, blowing east */
+    E('ellipse',{cx:14,cy:12,rx:6,ry:8,fill:'#5d4a2c',opacity:0.55},g);
+    E('ellipse',{cx:14,cy:12,rx:6,ry:8,fill:'none',stroke:INK,'stroke-width':1.2},g);
+    for(i=0;i<4;i++){
+      E('path',{d:'M22 '+(5+i*6)+' q26 '+(-6+i*4)+' 56 '+(0+i*3)+' q10 1 14 -4',
+        fill:'none',stroke:INK,'stroke-width':1.2,opacity:0.55},g);
+    }
+    /* fine hatching along the jaw, as an engraver would */
+    for(i=0;i<8;i++){
+      E('line',{x1:-18+i*3,y1:30,x2:-14+i*3,y2:36,stroke:INK,'stroke-width':0.5,opacity:0.3},g);
+    }
+  })();
+
+  T(232,566,'the wind has sat off the north',{font:'FellIt',size:11,anchor:'middle',fill:FADE,opacity:0.9});
+  T(232,582,'these three days',{font:'FellIt',size:11,anchor:'middle',fill:FADE,opacity:0.9});
+
+  /* edge arrows and their little tails */
+  function edgeArrow(x,y,dir){
+    E('path',{d:'M'+x+' '+y+' L'+(x+dir*54)+' '+y+' M'+(x+dir*54)+' '+y+' l'+(dir*-10)+' -5 M'+(x+dir*54)+' '+y+' l'+(dir*-10)+' 5',
+      fill:'none',stroke:INK,'stroke-width':1.6,opacity:0.7},gRoad);
+  }
+  edgeArrow(120,272,-1); edgeArrow(2240,272,1);
+
+  /* ------------------------------------------------------------ frames and kit */
+  /* legend */
+  E('rect',{x:196,y:1298,width:706,height:214,fill:'#e7d9b7',stroke:INK,'stroke-width':2.4,opacity:0.96},gFrame);
+  E('rect',{x:204,y:1306,width:690,height:198,fill:'none',stroke:INK,'stroke-width':0.9,opacity:0.7},gFrame);
+  E('line',{x1:222,y1:1348,x2:876,y2:1348,stroke:INK,'stroke-width':1,opacity:0.55},gFrame);
+
+  /* legend swatches: worked clay, fresh cut, sand, slip, water, lip, way, works */
+  function swatch(x,y,kind){
+    var g=E('g',{},gFrame),j;
+    E('rect',{x:x,y:y,width:26,height:16,fill:'#dcc99e',stroke:'#8f7444','stroke-width':0.5},g);
+    if(kind==='worked'){
+      for(j=0;j<6;j++){E('line',{x1:x+3+j*4,y1:y+1,x2:x+3+j*4,y2:y+15,stroke:INK,'stroke-width':0.7,opacity:0.7},g);}
+    } else if(kind==='fresh'){
+      for(j=0;j<6;j++){E('line',{x1:x+3+j*4,y1:y+1,x2:x+3+j*4,y2:y+15,stroke:INK,'stroke-width':0.7,opacity:0.65},g);}
+      for(j=0;j<3;j++){E('line',{x1:x+1,y1:y+4+j*5,x2:x+25,y2:y+4+j*5,stroke:INK,'stroke-width':0.6,opacity:0.5},g);}
+    } else if(kind==='sand'){
+      E('rect',{x:x,y:y,width:26,height:16,fill:SAND,stroke:'#8f7444','stroke-width':0.5},g);
+      for(j=0;j<22;j++){E('circle',{cx:x+rr(1,25),cy:y+rr(1,15),r:0.8,fill:'#6f5b36',opacity:0.55},g);}
+    } else if(kind==='slip'){
+      E('rect',{x:x,y:y,width:26,height:16,fill:'#b7b9a8',stroke:'#8f7444','stroke-width':0.5},g);
+      for(j=0;j<9;j++){E('circle',{cx:x+rr(2,24),cy:y+rr(2,14),r:0.9,fill:'#4f5348',opacity:0.5},g);}
+    } else if(kind==='water'){
+      E('rect',{x:x,y:y,width:26,height:16,fill:'#cfd9ce',stroke:'#6d8377','stroke-width':0.5},g);
+      E('path',{d:'M'+(x+3)+' '+(y+8)+' q5 -4 10 0 q5 4 10 0',fill:'none',stroke:SEA,'stroke-width':1.1},g);
+    } else if(kind==='lip'){
+      E('path',{d:'M'+x+' '+(y+12)+' q7 -10 14 -4 q7 6 12 -2',fill:'none',stroke:INK,'stroke-width':2.2},g);
+    } else if(kind==='way'){
+      E('path',{d:'M'+x+' '+(y+8)+' L'+(x+26)+' '+(y+8),stroke:INK,'stroke-width':2.2,
+        'stroke-dasharray':'3 5'},g);
+    } else {
+      E('path',{d:'M'+(x+4)+' '+(y+12)+' l8 -8 l8 8 z',fill:'#b89d70',stroke:INK,'stroke-width':0.8},g);
+      E('line',{x1:x+12,y1:y+2,x2:x+12,y2:y+15,stroke:INK,'stroke-width':0.7},g);
+    }
+  }
+  var leg=[['worked','a seam worked out'],['fresh','a seam opened'],['sand','sand at the second foot'],
+    ['slip','spent slip set to settle'],['water','water standing'],['lip','the pit lip'],
+    ['way','the barrow way'],['works','kiln and shed']];
+  for(i=0;i<5;i++){
+    swatch(224,1362+i*27,leg[i][0]);
+    E('text',{x:262,y:1374+i*27,'font-family':'Fell','font-size':13.5,fill:INK},gText).textContent=leg[i][1];
+  }
+  for(i=0;i<3;i++){
+    swatch(556,1362+i*27,leg[5+i][0]);
+    E('text',{x:594,y:1374+i*27,'font-family':'Fell','font-size':13.5,fill:INK},gText).textContent=leg[5+i][1];
+  }
+
+  /* scale of paces */
+  E('rect',{x:1000,y:1432,width:360,height:11,fill:'#e7d9b7',stroke:INK,'stroke-width':1.5},gFrame);
+  for(i=0;i<4;i++){
+    E('rect',{x:1000+i*90,y:1432,width:90,height:11,fill:(i%2===0)?INK:'#e7d9b7',stroke:INK,'stroke-width':1},gFrame);
+  }
+  E('line',{x1:1000,y1:1426,x2:1000,y2:1449,stroke:INK,'stroke-width':1.2},gFrame);
+  E('line',{x1:1090,y1:1429,x2:1090,y2:1446,stroke:INK,'stroke-width':1},gFrame);
+  E('line',{x1:1180,y1:1426,x2:1180,y2:1449,stroke:INK,'stroke-width':1.2},gFrame);
+  E('line',{x1:1270,y1:1429,x2:1270,y2:1446,stroke:INK,'stroke-width':1},gFrame);
+  E('line',{x1:1360,y1:1426,x2:1360,y2:1449,stroke:INK,'stroke-width':1.2},gFrame);
+
+  /* the depth of the cut, bracketed at the west end of the section */
+  (function(){
+    var g=E('g',{},gFrame);
+    var x=474, y0=1046, y1=922;
+    E('line',{x1:x,y1:y0,x2:x,y2:y1,stroke:INK,'stroke-width':1.2,opacity:0.7},g);
+    [0,2,4].forEach(function(n){
+      var y=y0+(y1-y0)*n/4;
+      E('line',{x1:x-8,y1:y,x2:x+8,y2:y,stroke:INK,'stroke-width':1.1,opacity:0.8},g);
+      E('text',{x:x-15,y:y+4,'font-family':'Fell','font-size':10.5,'text-anchor':'end',fill:FADE,opacity:0.9},gText).textContent=String(n);
+    });
+    E('text',{x:x-15,y:y1-13,'font-family':'FellIt','font-size':9.5,'text-anchor':'end',fill:FADE,opacity:0.85},gText).textContent='ft';
+    E('path',{d:'M'+x+' '+y0+' L530 1046 M'+x+' '+y1+' L560 922',stroke:INK,'stroke-width':0.7,'stroke-dasharray':'1 4',opacity:0.4},g);
+  })();
+
+  /* cartouche */
+  E('path',{d:'M660 44 L1740 44 L1782 76 L1782 164 L1740 196 L660 196 L636 172 L636 68 Z',
+    fill:'#e7d9b7',stroke:INK,'stroke-width':3,opacity:0.96},gFrame);
+  E('path',{d:'M668 54 L1732 54 L1770 84 L1770 156 L1732 186 L668 186 L648 164 L648 76 Z',
+    fill:'none',stroke:INK,'stroke-width':1.1,opacity:0.8},gFrame);
+  E('path',{d:'M606 120 q26 -18 46 0 q-20 18 -46 0 z M1812 120 q-26 -18 -46 0 q20 18 46 0 z',
+    fill:'#e7d9b7',stroke:INK,'stroke-width':1.4},gFrame);
+  for(i=0;i<15;i++){
+    var sx=700+i*56;
+    E('path',{d:'M'+sx+' 60 l1.8 3.6 l3.6 0 l-2.9 2.5 l1.1 3.6 l-3.6 -2.1 l-3.6 2.1 l1.1 -3.6 l-2.9 -2.5 l3.6 0 z',
+      fill:GOLD,stroke:INK,'stroke-width':0.3,opacity:0.5},gFrame);
+  }
+
+  /* compass rose */
+  var rx=2162, ry=310;
+  E('circle',{cx:rx,cy:ry,r:48,fill:'none',stroke:INK,'stroke-width':1.1,opacity:0.6},gFrame);
+  E('circle',{cx:rx,cy:ry,r:38,fill:'none',stroke:INK,'stroke-width':0.7,opacity:0.35},gFrame);
+  for(i=0;i<16;i++){
+    var ca=i*Math.PI/8,len=(i%2===0)?42:24;
+    E('path',{d:'M'+rx+' '+ry+' L'+(rx+Math.sin(ca)*len).toFixed(1)+' '+(ry-Math.cos(ca)*len).toFixed(1),
+      stroke:INK,'stroke-width':i%2===0?1.4:0.8,opacity:i%2===0?0.85:0.45},gFrame);
+  }
+  E('path',{d:'M'+rx+' '+(ry-42)+' L'+(rx-10)+' '+ry+' L'+rx+' '+(ry+42)+' L'+(rx+10)+' '+ry+' Z',
+    fill:'#efe3c6',stroke:INK,'stroke-width':1.2},gFrame);
+  E('path',{d:'M'+rx+' '+(ry-42)+' L'+rx+' '+ry+' L'+(rx+10)+' '+ry+' Z',fill:RED,opacity:0.82},gFrame);
+  E('text',{x:rx,y:ry-52,'font-family':'FellSC','font-size':13,'text-anchor':'middle',fill:INK,opacity:0.9},gText).textContent='N';
+  E('text',{x:rx+58,y:ry+4,'font-family':'FellSC','font-size':11,'text-anchor':'middle',fill:FADE,opacity:0.85},gText).textContent='E';
+  E('text',{x:rx,y:ry+62,'font-family':'FellSC','font-size':11,'text-anchor':'middle',fill:FADE,opacity:0.85},gText).textContent='S';
+  E('text',{x:rx-58,y:ry+4,'font-family':'FellSC','font-size':11,'text-anchor':'middle',fill:FADE,opacity:0.85},gText).textContent='W';
+
+  /* ruled border, hatched at the edges */
+  E('rect',{x:34,y:34,width:2332,height:1532,fill:'none',stroke:INK,'stroke-width':7},gFrame);
+  E('rect',{x:52,y:52,width:2296,height:1496,fill:'none',stroke:INK,'stroke-width':1.8},gFrame);
+  for(i=0;i<116;i++){
+    var bx=56+i*19.7;
+    E('line',{x1:bx,y1:34,x2:bx,y2:52,stroke:INK,'stroke-width':1,opacity:0.45},gFrame);
+    E('line',{x1:bx,y1:1548,x2:bx,y2:1566,stroke:INK,'stroke-width':1,opacity:0.45},gFrame);
+  }
+  for(i=0;i<76;i++){
+    var by=56+i*19.6;
+    E('line',{x1:34,y1:by,x2:52,y2:by,stroke:INK,'stroke-width':1,opacity:0.45},gFrame);
+    E('line',{x1:2348,y1:by,x2:2366,y2:by,stroke:INK,'stroke-width':1,opacity:0.45},gFrame);
+  }
+  [[52,52,1,1],[2348,52,-1,1],[52,1548,1,-1],[2348,1548,-1,-1]].forEach(function(c){
+    E('path',{d:'M'+(c[0]+c[2]*8)+' '+(c[1]+c[3]*44)+' q'+(c[2]*30)+' '+(c[3]*4)+' '+(c[2]*44)+' '+(c[3]*34)
+      +' M'+(c[0]+c[2]*44)+' '+(c[1]+c[3]*8)+' q'+(c[2]*4)+' '+(c[3]*30)+' '+(c[2]*34)+' '+(c[3]*44),
+      fill:'none',stroke:INK,'stroke-width':1.5,opacity:0.75},gFrame);
+  });
+
+  /* ------------------------------------------------------------- margin tools
+     a spade with the clay dried on its blade, and a banded core of the seam */
+  (function(){
+    var g=E('g',{transform:'translate(2028 1402) rotate(-6)'},gFrame);
+    /* the spade */
+    E('path',{d:'M0 -150 L2 12',stroke:INK,'stroke-width':3.4},g);
+    E('path',{d:'M-8 -150 q8 -16 16 0 q-8 8 -16 0 z',fill:'none',stroke:INK,'stroke-width':3},g);
+    E('path',{d:'M-18 12 q18 -8 36 0 q6 34 -6 52 q-12 14 -24 0 q-12 -18 -6 -52 z',
+      fill:'#bda678',stroke:INK,'stroke-width':1.6},g);
+    E('path',{d:'M-12 22 q12 -6 24 0 M-14 34 q14 -4 28 2 M-10 46 q10 -4 20 1',
+      fill:'none',stroke:DARK,'stroke-width':0.9,opacity:0.7},g);
+    E('path',{d:'M-2 26 l6 8 l-2 10',fill:'none',stroke:DARK,'stroke-width':1.1,opacity:0.55},g);
+    for(i=0;i<20;i++){
+      E('circle',{cx:rr(-14,14),cy:rr(18,58),r:0.8,fill:'#7a6540',opacity:0.5},g);
+    }
+    E('path',{d:'M-30 66 q18 -12 40 -2 q10 6 -2 10 q-24 4 -38 -8 z',
+      fill:'#c7b183',stroke:FADE,'stroke-width':0.7,opacity:0.7},g);
+    /* the core, banded as the second seam came up, broken at both ends */
+    var h=E('g',{transform:'translate(150 -2) rotate(5)'},g);
+    E('path',{d:'M-26 -48 l10 -8 l8 5 l10 -7 l8 6 l10 -4 l6 8 l-4 42 l6 8 l-6 46 l-14 6 l-10 -5 l-12 6 l-10 -7 z',
+      fill:'#c9b48a',stroke:INK,'stroke-width':1.5},h);
+    E('path',{d:'M-24 -40 l52 0 l0 12 l-52 0 z',fill:'#6e6a48',opacity:0.6},h);
+    E('path',{d:'M-26 -12 l56 0 l0 12 l-56 0 z',fill:SAND,opacity:0.95},h);
+    E('path',{d:'M-24 8 l52 0 l0 34 l-52 0 z',fill:'#b79c6b',opacity:0.9},h);
+    E('path',{d:'M-24 44 l50 0 l0 18 l-50 0 z',fill:'#a88d5f',opacity:0.85},h);
+    for(i=0;i<26;i++){
+      E('line',{x1:-22+i*2.1,y1:-10,x2:-24+i*2.1,y2:42,stroke:DARK,'stroke-width':0.4,opacity:0.35},h);
+    }
+    for(i=0;i<40;i++){
+      E('circle',{cx:rr(-22,22),cy:rr(-10,3),r:0.7,fill:'#6f5b36',opacity:0.55},h);
+    }
+  })();
+
+  /* ------------------------------------------------------------------- text */
+  function T(x,y,text,o,p){
+    var t=E('text',{x:x,y:y,'font-family':(o&&o.font)||'Cinzel','font-size':(o&&o.size)||20,
+      fill:(o&&o.fill)||INK,'letter-spacing':(o&&o.ls)||0,
+      'text-anchor':(o&&o.anchor)||'start',opacity:(o&&o.opacity)||1,
+      'stroke':(o&&o.halo)?PALE:null,'stroke-width':(o&&o.halo)?3.6:null,
+      'paint-order':(o&&o.halo)?'stroke':null,
+      transform:(o&&o.rot)?('rotate('+o.rot+' '+x+' '+y+')'):null},p||gText);
+    t.textContent=text; return t;
+  }
+  function note(x,y,lines,o){
+    o=o||{};var lh=o.lh||22;
+    lines.forEach(function(ln,j){
+      T(x,y+j*lh,ln,{font:'FellIt',size:o.size||15,fill:o.fill||'#574226',opacity:o.opacity||0.95});
+    });
+  }
+  function leader(x1,y1,x2,y2){
+    E('path',{d:'M'+x1+' '+y1+' L'+x2+' '+y2,stroke:INK,'stroke-width':0.9,opacity:0.55},gText);
+    E('circle',{cx:x2,cy:y2,r:1.9,fill:INK,opacity:0.65},gText);
+  }
+
+  /* cartouche lettering */
+  T(1200,104,'THE VAIL PIT',{font:'CinzelDec',size:36,ls:6,anchor:'middle'});
+  T(1200,140,'and the second seam — the clay face at the Clay Yard’s edge',{font:'FellIt',size:19,anchor:'middle',fill:FADE});
+  T(1200,174,'Low Kiln · Sill · Grath — surveyed in Y.H. 814, the month of Smoke',{font:'FellSC',size:12.5,ls:2,anchor:'middle',fill:RED});
+
+  /* the road and the edge of the sheet */
+  T(238,252,'← to the Ferr and Nine Pots',{font:'FellIt',size:13,fill:FADE,halo:true});
+  T(1862,252,'to the Cross and Greybank →',{font:'FellIt',size:13,fill:FADE,anchor:'end',halo:true});
+  T(770,244,'THE CLAY ROAD',{font:'FellSC',size:13,ls:4,fill:FADE,anchor:'middle',halo:true,opacity:0.9});
+
+  /* the pit and its faces */
+  T(1010,760,'T H E   V A I L   P I T',{font:'FellSC',size:21,ls:5,anchor:'middle',halo:true});
+  T(1010,786,'the clay is carried away by the barrowload',{font:'FellIt',size:12.5,anchor:'middle',fill:FADE,halo:true,opacity:0.9});
+
+  T(956,524,'the first seam',{font:'Fell',size:17,anchor:'middle',halo:true});
+  T(956,545,'worked out',{font:'FellIt',size:12.5,anchor:'middle',fill:FADE,halo:true});
+  leader(1004,556,1046,588);
+
+  T(620,824,'the second seam',{font:'Fell',size:16.5,anchor:'middle',halo:true});
+  T(620,844,'spent by midday on Smoke 19',{font:'FellIt',size:11.5,anchor:'middle',fill:RED,halo:true,opacity:0.95});
+  leader(644,856,612,960);
+
+  T(1054,986,'sand at the second foot',{font:'Fell',size:12.5,anchor:'middle',halo:true});
+  leader(1046,998,1030,1096);
+
+  T(1298,414,'the pit lip',{font:'FellIt',size:12.5,fill:FADE,halo:true});
+  leader(1302,426,1306,452);
+
+
+  /* water, slip, prints */
+  T(862,864,'water standing',{font:'FellIt',size:12,fill:'#4d6b62',halo:true,opacity:0.95});
+  T(618,676,'spent slip set to settle',{font:'FellIt',size:12,fill:'#5a604f',halo:true,opacity:0.95});
+  T(1322,760,'spent slip',{font:'FellIt',size:11.5,fill:'#5a604f',halo:true,opacity:0.9});
+
+  /* the works about it */
+  T(1816,662,'the Vail kiln-house',{font:'Fell',size:16.5,anchor:'middle',halo:true});
+  T(1816,682,'the kiln stands cold',{font:'FellIt',size:11.5,anchor:'middle',fill:RED,halo:true,opacity:0.95});
+  T(1576,926,'the flagstones',{font:'FellIt',size:11.5,fill:FADE,halo:true});
+  T(1782,1032,'the wheel-shed',{font:'Fell',size:15,anchor:'middle',halo:true});
+  T(1782,1050,'the long boards within',{font:'FellIt',size:10.5,anchor:'middle',fill:FADE,halo:true,opacity:0.9});
+  T(2160,676,'the drying racks',{font:'FellIt',size:12,anchor:'middle',fill:FADE,halo:true,opacity:0.85});
+  T(2252,918,'up the terrace to the washing-house ↑',{font:'FellIt',size:10.5,anchor:'end',fill:FADE,halo:true,opacity:0.8});
+
+  /* the brook at the foot */
+  T(1170,1300,'the Slip Brook',{font:'FellIt',size:14,anchor:'middle',fill:'#4d6b62',halo:true,opacity:0.95});
+
+  /* legend and scale lettering */
+  T(542,1332,'A CONVENTION OF SIGNS',{font:'FellSC',size:12.5,ls:2.4,anchor:'middle',fill:INK,opacity:0.9});
+  T(1180,1408,'A SCALE OF PACES',{font:'FellSC',size:12,ls:2.2,anchor:'middle',fill:INK,opacity:0.9});
+  T(1180,1498,'the pit is forty paces by thirty',{font:'FellIt',size:11.5,anchor:'middle',fill:FADE,halo:true});
+  T(1000,1462,'0',{font:'Fell',size:10.5,fill:FADE,anchor:'middle'});
+  T(1180,1462,'10',{font:'Fell',size:10.5,fill:FADE,anchor:'middle'});
+  T(1360,1462,'20',{font:'Fell',size:10.5,fill:FADE,anchor:'middle'});
+
+  /* the surveyor’s marginalia, in his own hand */
+  note(1662,404,[
+    'The pit is not deep; it is only wide, and the yard',
+    'has carried it away by the barrowload. The first seam',
+    'is the older face and is worked out. The',
+    'second was opened on the afternoon of Smoke 17 and',
+    'spent by midday on Smoke 19. There is no third seam.'
+  ],{size:14,lh:22});
+  note(1662,548,[
+    'The last load came up banded with a pale dry streak',
+    'of sand at the second foot, and less clay under it than',
+    'there had been. A surveyor enters less; he sets no',
+    'figure against it, and no figure stands.'
+  ],{size:14,lh:22});
+  note(1662,1100,[
+    'Twenty-four bowls went out of this ground and stand',
+    'under a cloth with no fire under them. The bin is',
+    'empty. The spade dries in the shed door with the clay',
+    'cracked along the blade, and nobody has gone back',
+    'to the face since the nineteenth of Smoke.'
+  ],{size:14,lh:22});
+})();
+</script>
+</body>
+</html>

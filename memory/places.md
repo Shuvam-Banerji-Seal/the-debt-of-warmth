@@ -674,7 +674,7 @@ On Grain 26, Y.H. 814 (Day 600) the woman of the middle yard came down with **tw
 
 ### The slip pits
 **Kind:** pits, work-ground. **Region:** the Clay Yard, Low Kiln, Sill.
-Shallow pans worn in the clay of the yard where slip is mixed and spent slip is set to settle; their ruts held the flood in Silt and their colour the children read as weather. House Silt stands east of them, a walk counted in nineteen steps to the drying rack.
+Shallow pans worn in the clay of the yard where slip is mixed and spent slip is set to settle; their ruts held the flood in Silt and their colour the children read as weather. House Silt stands east of them, a walk counted in nineteen steps to the drying rack. The Vail pit is the deepest of them and the one the Vail kiln's clay is cut from.
 **Relations:** Inside the Clay Yard, west and south of the Vail kiln-house; the drying racks stand east of them and the Slip Brook runs behind them.
 
 *The close ground of the Clay Yard drawn on `atlas/the-clay-yard`: the yard, the Vail kiln-house and wheel-shed, the drying racks, the houses of the row and the Slip Brook behind them. Direction is from the Vail kiln-house.*
@@ -683,6 +683,27 @@ Shallow pans worn in the clay of the yard where slip is mixed and spent slip is 
 **Kind:** cutting face, clay. **Region:** the slip pits, Clay Yard, Low Kiln.
 The second face cut into the Vail pit on the afternoon of Smoke 17, Y.H. 814 (Day 621), after the first seam was spent. The clay came in on the spade steaming, grey as the sky above the yard, and the last load came up banded with a pale dry streak of sand at the second foot, less clay under it than there had been. Jorra's word to the blade and not to any person: *There's sand at the second foot. The clay's under it, and there's less of it than there was.* He did not say how much less. The seam gave the board its twenty-four bowls and was spent by midday on Smoke 19; there is no third seam, the bin is empty and the spade stands inside the shed door with the clay dried on the blade in a skin cracked along the steel.
 **Relations:** In the Vail slip pit at the Clay Yard's edge, below the first seam; the clay road runs past it to the north and the wheel-shed stands across the flags.
+
+*The face and the seam drawn on `atlas/the-vail-pit`: the pit's trampled lip, the old first seam stepped and worked out, the spent slip and standing water, the section through the second seam with the sand at the second foot, and the works about it. Surveyed and inked in Y.H. 814, the month of Smoke. Direction is from the pit lip.*
+
+### The Vail pit
+**Kind:** clay pit, work-ground. **Region:** the slip pits, the Clay Yard, Low Kiln, Sill.
+The pit worked for the Vail kiln at the Clay Yard's edge. Its first seam is the older face and is worked out; the second was opened on the afternoon of Smoke 17, Y.H. 814 (Day 621) and spent by midday on Smoke 19 (Day 623). The last load came up banded with a pale dry streak of sand at the second foot and less clay under it than there had been; there is no third seam. The bin is empty, the coil is a print of a hand, and the spade dries in the wheel-shed door with the clay cracked along the blade.
+**Relations:** In the slip pits at the Clay Yard's edge, west and south of the Vail kiln-house; the Clay Road runs past it to the north, the wheel-shed stands across the flagstones, the drying racks lie east and the Slip Brook behind.
+
+*The close ground of the pit drawn on `atlas/the-vail-pit`: the lip and the barrow ruts, the first seam and the second, the sand at the second foot, the spent slip, the standing water and the section in feet; the Vail kiln-house, the wheel-shed and the flagstones about it. Surveyed and inked in Y.H. 814, the month of Smoke. Direction is from the pit lip.*
+
+### the first seam
+**Kind:** cutting face, clay. **Region:** the Vail pit, the Clay Yard, Low Kiln.
+The older face of the Vail pit, worked out before the second was cut. It is stepped back bench over bench, with pick marks in the clay and a few sherds and a broken saggar at its foot. **Relations:** Above and behind the second seam, in the Vail pit; drawn on `atlas/the-vail-pit`.
+
+### the sand at the second foot
+**Kind:** stratum, sand band. **Region:** the second seam, the Vail pit.
+The pale dry streak of sand two feet down in the second seam, with less clay under it than there had been. Jorra Vail said it to the blade and not to any person, and did not say how much less: *There's sand at the second foot. The clay's under it, and there's less of it than there was.* No figure is set against *less*. **Relations:** In the second seam of the Vail pit; drawn in section on `atlas/the-vail-pit`.
+
+### the pit lip
+**Kind:** edge, trampled ground. **Region:** the Vail pit, the Clay Yard, Low Kiln.
+The worn lip of the Vail pit where the yard stands to look down and the barrow stops; the wheel ruts end at it and do not cross. **Relations:** About the Vail pit, between the yard and the clay face; drawn on `atlas/the-vail-pit`.
 
 ### the nineteen steps
 **Kind:** walk, counted way. **Region:** the Clay Yard and the terrace, Low Kiln, Sill.
