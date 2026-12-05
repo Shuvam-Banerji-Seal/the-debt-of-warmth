@@ -34,7 +34,7 @@ She set the pail down and put her palm flat on the stone and left it there while
 
 “There is no name cut in it,” she said. “A doorstone is worn in the middle, and no clerk has ever asked it for a figure. Every foot that came into this house came over this stone, and the stone does not know which foot was the household's. That is what a stone is for. A slate is for the one name. A stone is for all of them.
 
-“I have washed the stones of this row forty years. I do not wash them because they are dirty. The row is dirty. The stones are the cleanest thing in it. I wash them because a wet stone takes a print. In Stone it takes a skin of ice before noon, and a foot that crosses it leaves its shape in the skin, and I do not smooth it. A house that has been passed over has no standing-place in the square. It has this. A stone that remembers who came to the door.”
+“I have washed the stones of this row forty years. I do not wash them because they are dirty. The row is dirty. The stones are the cleanest thing in it. I wash them because a wet stone takes a print. In Stone it takes a skin of ice before noon, and a foot that crosses it leaves its shape in the skin, and I do not smooth it. A house that has been passed over has no standing-place in the square. It has this instead: a stone that remembers who came to the door.”
 
 ## Of the reading
 
@@ -87,7 +87,7 @@ The clerk stood at the watch with his slate turned in to his forearm, and his th
 > A foot that crosses a wet stone leaves
 > a shape that no clerk can take.
 
-At the fourth line Oma put her hand flat on the stone and held it there. Nobody filled the place, and the song went on to the third verse.
+At the fourth line Oma put her hand flat on the stone and held it there. Nobody filled the place, and the song went on.
 
 # The stones she has washed
 
