@@ -23,7 +23,7 @@ Two go in, not one. This is not a kindness. The water is cold enough to make a h
 
 # The clamp
 
-It does not bite. I have been clamped twice and there is no mark on me either time. The first was in the Ferr in the second year I went into the water: the river was up to my waist and the lamp went over, and I felt the elbows go out of me, then the knees, then the tongue. It is like a hand closing on the back of the neck from the inside. The water does not go cold; you go. I was on my back in six inches of water and the man on the bank had me by the coat before the third breath. The second time was through the wet boards of a boat, which is a thing I did not believe until it happened. The eel was in the well of the boat and the water in the well was over my boot, and it stopped me with my hand on the thwart. There is no iron in it and no slate. The collector's tube is a cold iron thing; this is the same stopping done by a beast that has no account with you. I have written no cause.
+It does not bite. I have been clamped twice and there is no mark on me either time. The first was in the Ferr in the second year I went into the water: the river was up to my waist and the lamp went over, and I felt the elbows go out of me, then the knees, then the tongue. It is a hand closing on the back of the neck from the inside. The water does not go cold; you go. I was on my back in six inches of water and the man on the bank had me by the coat before the third breath. The second time was through the wet boards of a boat, which is a thing I did not believe until it happened. The eel was in the well of the boat and the water in the well was over my boot, and it stopped me with my hand on the thwart. There is no iron in it and no slate. The collector's tube is a cold iron thing; this is the same stopping done by a beast that has no account with you. I have written no cause.
 
 A man clamped on dry ground has had a fright and a cold hand. A man clamped in water is a drowning. A Thin man goes in one breath; an Opened man has more to lose and loses it slower. The eel is not eating him. The eel is standing in its own weather and the man is in the way of it. I have pulled two out and one did not come back. The one who did not come back was a boy of the Ferr mouth, twelve, who went in after a lost net at dusk when the water was right for the run. We found him face down in a hand's depth with his fingers in the mud and no mark on him. His mother said the river had taken him. The river had, but it was an eel that stopped him and the water that finished it, and I have set that down because the two are not the same and the hearths make one of them.
 
@@ -39,7 +39,7 @@ I do not sell the purse. I have tried to keep one; it goes cold in the hand, the
 
 # The tally
 
-These are the nights I kept a true account of. Some nights I did not write because my hands were full and some I did not write because I had drunk. The last column is the clerk's figure and not mine.
+These are the nights I kept a true account of. Some nights I did not write because my hands were full and some I did not write because I had drunk. The last column is what the stairs paid, which is not the same as what the night was worth.
 
 | Night | Water | Run | Strings | Clamped | Lost | Skins | Paid |
 |---|---|---|---|---|---|---|---|
@@ -56,7 +56,7 @@ I have left his hand standing. A clerk's hand has its use; it keeps a man from a
 
 # What the hearths say
 
-The hearths say the eels are the shadows of the star-rivets. The hearth-maids keep the Fish Blessing at the Weir on Ilmen 15, and I go. I go because my mother went and because a man who takes from the water all season should be seen to give it a day. The blessing does not make eels. The eels run whether anybody blesses them or not, and a blessing said over a basket wants somebody to pay for it. The weir women say the water keeps the direction and the cord keeps the count, and I have no quarrel with that either. I have one thing to add and it is not a blessing: the eel is a purse and not a thief. It takes nothing it does not carry. What the Sallow sends up, the Sallow draws back, and the eel is only the hand in the middle.
+The hearths say the eels are the shadows of the star-rivets. The hearth-maids keep the Fish Blessing at the Weir on Ilmen 15, and I go. I go because my mother went and because a man who takes from the water all season should be seen to give it a day. The blessing does not make eels. The eels run whether anybody blesses them or not, and a blessing said over a basket wants somebody to pay for it. The weir women have their own words for the water and I have never asked them to say mine. I have one thing to add and it is not a blessing: the eel is a purse and not a thief. It takes nothing it does not carry. What the Sallow sends up, the Sallow draws back, and the eel is only the hand in the middle.
 
 # The lamp-verse
 
@@ -77,7 +77,7 @@ The hearths say the eels are the shadows of the star-rivets. The hearth-maids ke
 > Say the name of the gone one at the fire,
 > not at the boards when the strings are weighed.
 
-The last line is said at the fire and not at the sale, and no man says it twice in one night. I have heard it said once for the boy and once for a man of Stonemouth who was not a boy, and I did not ask which name the second was.
+The last line is said at the fire and not at the sale, and no man says it twice in one night. I have heard it said once for the boy and once for a man of Stonemouth, and I did not ask which name the second was.
 
 # At the foot
 
