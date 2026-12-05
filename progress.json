@@ -13,7 +13,7 @@
     "portraits"
   ],
   "chapter": 192,
-  "step": "plan",
+  "step": "scene",
   "scene": 1,
   "consolidated_through": 190,
   "built": {
@@ -28,12 +28,12 @@
     "9": 180,
     "10": 191
   },
-  "calls": 2110,
+  "calls": 2111,
   "failures_in_row": 0,
   "started": "2026-11-24T16:12:18.947325",
   "words_total": 3780776,
-  "tokens_in": 375007027,
-  "tokens_out": 51436531,
+  "tokens_in": 375269498,
+  "tokens_out": 51480683,
   "restarts": [
     {
       "at": "2026-11-24",
