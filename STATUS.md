@@ -2,7 +2,7 @@
 
 - Chapters complete: **191**
 - Words of story: **3,780,877**
-- Current chapter: 191 (step: publish, scene 7)
+- Current chapter: 192 (step: plan, scene 1)
 - Last chapter: A Choice of Debts (Days 624–626 · Smoke 20–22, Y.H. 814)
 - Author calls so far: 2110 (tokens in 375,007,027, out 51,436,531)
 - Updated: 2026-12-05 11:38
