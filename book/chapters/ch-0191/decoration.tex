@@ -1,0 +1,270 @@
+\begin{tikzpicture}
+  % The chapter's heart: one wall at the yard's mouth, and two doors in it.
+  % Both are sound, both are shut, both dressed with the same stone out of the
+  % same quarry, and either will take the board. There is no iron on this side
+  % of either: no ring, no latch, nothing a hand can take hold of and pull.
+  % The boards have gone pale where palms have rested flat and gone no further.
+  % Frost lies unbroken on the road between them, and the last of the light
+  % comes down the wall at a slant and lies in neither doorway.
+
+  % —— the road in front: flags, and the frost unbroken on them ——
+  \fill[ornament!26!vellum, opacity=0.62] (-5.25,-1.80) rectangle (5.25,-0.44);
+  \shade[top color=vellum, bottom color=ink!34!faded, opacity=0.28]
+    (-5.25,-1.80) rectangle (5.25,-0.44);
+  \fill[vellum, opacity=0.20] (-5.25,-1.80) rectangle (5.25,-1.58);
+  \draw[faded!40!ink, line width=0.22pt, opacity=0.16, line cap=round]
+    (-5.25,-1.16) .. controls (-2.10,-1.12) and (1.40,-1.20) .. (5.25,-1.14);
+  \draw[faded!36!ink, line width=0.20pt, opacity=0.13, line cap=round]
+    (-1.62,-1.16) -- (-1.70,-1.80);
+  \draw[faded!36!ink, line width=0.20pt, opacity=0.12, line cap=round]
+    (2.68,-1.18) -- (2.78,-1.80);
+  \draw[faded!34!ink, line width=0.18pt, opacity=0.10, line cap=round]
+    (4.24,-1.15) -- (4.34,-1.80);
+  % one flag standing a hair proud, cold caught along its arris
+  \draw[vellum, line width=1.15pt, opacity=0.36, line cap=round]
+    (-4.90,-1.62) .. controls (-4.20,-1.58) and (-3.60,-1.64) .. (-3.16,-1.60);
+  % the wall's own shadow, kept close along its foot
+  \fill[ink!36!faded, opacity=0.10] (-5.25,-0.60) rectangle (5.25,-0.44);
+  % a rim of hoar where the flags meet the cold
+  \fill[ash!26!vellum, opacity=0.30]
+    (-5.25,-0.62) .. controls (-2.30,-0.68) and (1.20,-0.60) .. (5.25,-0.66)
+    -- (5.25,-0.58) .. controls (1.20,-0.52) and (-2.30,-0.60) .. (-5.25,-0.54)
+    -- cycle;
+
+  % —— the wall: lime-washed stone, cold down to its foot ——
+  \fill[ornament!38!vellum, opacity=0.88] (-5.25,-0.44) rectangle (5.25,1.60);
+  \shade[top color=vellum, bottom color=ink!40!faded, opacity=0.34]
+    (-5.25,-0.44) rectangle (5.25,1.60);
+  % the courses, laid level and not quite true
+  \foreach \cy in {-0.14,0.18,0.50,0.82,1.44}{
+    \draw[faded!40!ink, line width=0.26pt, opacity=0.26, line cap=round]
+      (-5.25,{\cy+0.006*sin(57*\cy)}) .. controls (-1.80,{\cy-0.008}) and (1.90,{\cy+0.006}) .. (5.25,\cy);
+    \draw[vellum, line width=0.50pt, opacity=0.20, line cap=round]
+      (-5.25,{\cy-0.016+0.006*sin(57*\cy)}) .. controls (-1.80,{\cy-0.030}) and (1.90,{\cy-0.016}) .. (5.25,{\cy-0.022});
+  }
+  % the joints, staggered, some leaning, one gone down from a cracked arris
+  \foreach \jx/\jy/\jz in {%
+    -4.94/0.18/0.50, -4.24/-0.14/0.18, -3.88/0.50/0.82, -3.52/0.82/1.44,
+    -1.46/-0.14/0.18, -1.02/0.50/0.82, -0.48/0.18/0.50,
+    0.18/-0.14/0.18, 0.72/0.50/0.82, 2.76/0.18/0.50,
+    3.30/-0.14/0.18, 3.86/0.50/0.82, 4.44/0.18/0.50}{
+    \draw[faded!38!ink, line width=0.18pt, opacity=0.20, line cap=round]
+      ({\jx-0.024+0.005*sin(37*\jy)},\jy) -- ({\jx+0.020},\jz);
+  }
+  \draw[faded!46!ink, line width=0.26pt, opacity=0.26, line join=round]
+    (4.44,0.90) -- (4.47,1.14) -- (4.42,1.38);
+  % a patch of later plaster, floated on and gone a shade lighter
+  \fill[ornament!50!vellum, opacity=0.13]
+    (2.60,1.30) .. controls (3.04,1.36) and (3.46,1.32) .. (3.66,1.24)
+    .. controls (3.86,1.14) and (3.92,1.00) .. (3.84,0.88)
+    .. controls (3.72,0.76) and (3.44,0.72) .. (3.14,0.75)
+    .. controls (2.82,0.78) and (2.58,0.86) .. (2.50,0.99)
+    .. controls (2.42,1.12) and (2.48,1.24) .. (2.60,1.30) -- cycle;
+  % damp gone long ago in two slow streaks
+  \draw[faded!38!ink, line width=0.22pt, opacity=0.10, line cap=round]
+    (-4.14,1.44) .. controls (-4.24,1.10) and (-4.02,0.86) .. (-4.14,0.62);
+  \draw[faded!38!ink, line width=0.18pt, opacity=0.07, line cap=round]
+    (2.90,1.44) .. controls (2.98,1.18) and (2.84,0.98) .. (2.92,0.80);
+  % —— the coping, and the joints across its face ——
+  \fill[ornament!52!vellum, opacity=0.96] (-5.25,1.60) rectangle (5.25,1.80);
+  \draw[faded!54!ink, line width=0.46pt, opacity=0.46, line cap=round]
+    (-5.25,1.60) .. controls (-2.20,1.592) and (1.60,1.608) .. (5.25,1.598);
+  \draw[vellum, line width=1.20pt, opacity=0.50, line cap=round]
+    (-5.25,1.706) .. controls (-2.20,1.698) and (1.60,1.714) .. (5.25,1.704);
+  \foreach \jx in {-4.62,-2.96,-1.10,0.86,2.74,4.62}{
+    \draw[faded!44!ink, line width=0.20pt, opacity=0.20, line cap=round]
+      (\jx,1.60) -- (\jx,1.80);
+  }
+  \fill[ink!36!faded, opacity=0.14] (-5.25,1.50) rectangle (5.25,1.60);
+
+  % —— the left door: dressed stone, and boards behind it ——
+  \fill[gold!52!vellum, opacity=0.96] (-3.30,-0.44) rectangle (-3.17,1.29);
+  \fill[gold!52!vellum, opacity=0.96] (-1.97,-0.44) rectangle (-1.84,1.29);
+  \fill[gold!58!vellum, opacity=0.96] (-3.30,1.11) rectangle (-1.84,1.29);
+  \draw[faded!42!ink, line width=0.22pt, opacity=0.24, line cap=round]
+    (-3.15,1.11) -- (-3.15,1.29);
+  \draw[faded!42!ink, line width=0.22pt, opacity=0.20, line cap=round]
+    (-2.50,1.11) -- (-2.50,1.29);
+  \draw[faded!52!ink, line width=0.40pt, opacity=0.42, line join=round]
+    (-3.30,-0.44) -- (-3.30,1.29) -- (-1.84,1.29) -- (-1.84,-0.44);
+  \draw[vellum, line width=0.90pt, opacity=0.40, line cap=round]
+    (-3.296,-0.42) -- (-3.296,1.27);
+  % the leaf: dark wood, its boards set edge to edge
+  \fill[gold!20!ink, opacity=0.94] (-3.17,-0.44) rectangle (-1.97,1.11);
+  \shade[left color=gold!12!ink, right color=gold!28!ink, opacity=0.42]
+    (-3.17,-0.44) rectangle (-1.97,1.11);
+  \foreach \dx in {-2.87,-2.57,-2.27}{
+    \draw[night!54!ink, line width=0.36pt, opacity=0.42, line cap=round]
+      (\dx,-0.43) -- (\dx,1.10);
+    \draw[gold!36!vellum, line width=0.20pt, opacity=0.16, line cap=round]
+      (\dx+0.020,-0.42) -- (\dx+0.020,1.09);
+  }
+  % the boards' grain, and the brace pegged across them
+  \foreach \gy/\go in {-0.22/0.10, 0.10/0.08, 0.46/0.10, 0.80/0.07}{
+    \draw[night!40!ink, line width=0.18pt, opacity=\go, line cap=round]
+      (-3.14,\gy) .. controls (-2.86,\gy+0.014) and (-2.50,\gy-0.010) .. (-2.00,\gy+0.006);
+  }
+  \draw[ink!40!faded, line width=0.38pt, opacity=0.24, line cap=round]
+    (-3.12,1.02) -- (-2.02,-0.34);
+  \fill[faded!40!ink, opacity=0.30] (-3.02,0.92) circle (0.011);
+  \fill[faded!40!ink, opacity=0.30] (-2.12,-0.24) circle (0.011);
+  % the reveal: shadow at the head and the left jamb, cold on the right
+  \fill[ink, opacity=0.26] (-3.17,1.03) rectangle (-1.97,1.11);
+  \fill[ink, opacity=0.20] (-3.17,-0.44) rectangle (-3.10,1.11);
+  \draw[vellum, line width=0.85pt, opacity=0.30, line cap=round]
+    (-1.975,-0.42) -- (-1.975,1.03);
+  \fill[ink, opacity=0.14] (-3.17,-0.44) rectangle (-1.97,-0.36);
+  % the pale place where palms have rested flat over the brace
+  \fill[ash!62!vellum, opacity=0.14]
+    (-2.62,0.36) ellipse [x radius=0.150, y radius=0.200];
+  \fill[ash!62!vellum, opacity=0.09]
+    (-2.58,0.02) ellipse [x radius=0.105, y radius=0.058];
+  % the sill at its foot
+  \fill[ink!40!faded, opacity=0.07] (-3.36,-0.58) ellipse [x radius=0.80, y radius=0.045];
+  \fill[gold!58!vellum, opacity=0.96] (-3.32,-0.51) rectangle (-1.82,-0.43);
+  \draw[faded!50!ink, line width=0.30pt, opacity=0.38, line cap=round]
+    (-3.32,-0.51) -- (-1.82,-0.51);
+  \draw[vellum, line width=0.85pt, opacity=0.40, line cap=round]
+    (-3.28,-0.492) -- (-1.86,-0.492);
+
+  % —— the right door: the same stone, the same boards, the same nothing ——
+  \fill[gold!52!vellum, opacity=0.96] (1.08,-0.44) rectangle (1.21,1.29);
+  \fill[gold!52!vellum, opacity=0.96] (2.41,-0.44) rectangle (2.54,1.29);
+  \fill[gold!58!vellum, opacity=0.96] (1.08,1.11) rectangle (2.54,1.29);
+  \draw[faded!42!ink, line width=0.22pt, opacity=0.24, line cap=round]
+    (1.84,1.11) -- (1.84,1.29);
+  \draw[faded!42!ink, line width=0.22pt, opacity=0.20, line cap=round]
+    (2.30,1.11) -- (2.30,1.29);
+  \draw[faded!52!ink, line width=0.40pt, opacity=0.42, line join=round]
+    (1.08,-0.44) -- (1.08,1.29) -- (2.54,1.29) -- (2.54,-0.44);
+  \draw[vellum, line width=0.90pt, opacity=0.36, line cap=round]
+    (1.084,-0.42) -- (1.084,1.27);
+  \fill[gold!20!ink, opacity=0.94] (1.21,-0.44) rectangle (2.41,1.11);
+  \shade[left color=gold!12!ink, right color=gold!28!ink, opacity=0.42]
+    (1.21,-0.44) rectangle (2.41,1.11);
+  \foreach \dx in {1.51,1.81,2.11}{
+    \draw[night!54!ink, line width=0.36pt, opacity=0.42, line cap=round]
+      (\dx,-0.43) -- (\dx,1.10);
+    \draw[gold!36!vellum, line width=0.20pt, opacity=0.16, line cap=round]
+      (\dx+0.020,-0.42) -- (\dx+0.020,1.09);
+  }
+  \foreach \gy in {-0.22,0.10,0.46,0.80}{
+    \draw[night!40!ink, line width=0.18pt, opacity=0.08, line cap=round]
+      (1.24,\gy) .. controls (1.52,\gy+0.012) and (1.88,\gy-0.010) .. (2.38,\gy+0.004);
+  }
+  \draw[ink!40!faded, line width=0.38pt, opacity=0.20, line cap=round]
+    (2.40,1.02) -- (1.30,-0.34);
+  \fill[faded!40!ink, opacity=0.28] (2.30,0.92) circle (0.011);
+  \fill[faded!40!ink, opacity=0.28] (1.40,-0.24) circle (0.011);
+  \fill[ink, opacity=0.26] (1.21,1.03) rectangle (2.41,1.11);
+  \fill[ink, opacity=0.20] (1.21,-0.44) rectangle (1.28,1.11);
+  \draw[vellum, line width=0.85pt, opacity=0.28, line cap=round]
+    (2.405,-0.42) -- (2.405,1.03);
+  \fill[ink, opacity=0.14] (1.21,-0.44) rectangle (2.41,-0.36);
+  \fill[ash!62!vellum, opacity=0.11]
+    (1.84,0.40) ellipse [x radius=0.125, y radius=0.165];
+  \fill[ink!40!faded, opacity=0.07] (1.81,-0.58) ellipse [x radius=0.80, y radius=0.045];
+  \fill[gold!58!vellum, opacity=0.96] (1.06,-0.51) rectangle (2.56,-0.43);
+  \draw[faded!50!ink, line width=0.30pt, opacity=0.38, line cap=round]
+    (1.06,-0.51) -- (2.56,-0.51);
+  \draw[vellum, line width=0.85pt, opacity=0.36, line cap=round]
+    (1.10,-0.492) -- (2.52,-0.492);
+  % the chip out of the right lintel's corner, and the crack gone down from it
+  \fill[ornament!38!vellum, opacity=0.96]
+    (2.54,1.29) -- (2.41,1.29) -- (2.48,1.20) -- (2.54,1.17) -- cycle;
+  \draw[faded!48!ink, line width=0.22pt, opacity=0.30, line join=round]
+    (2.54,1.17) -- (2.50,1.02) -- (2.52,0.88);
+
+  % —— the boy's stone, laid flush in the flags before the left sill ——
+  \fill[vellum, opacity=0.11]
+    (-3.22,-0.98) -- (-1.80,-0.98) -- (-1.92,-0.54) -- (-3.10,-0.54) -- cycle;
+  % it is only one more flag in the row, gone pale where it is most trodden
+  \draw[faded!44!ink, line width=0.20pt, opacity=0.12, line cap=round]
+    (-3.10,-0.54) -- (-1.92,-0.54);
+  \draw[vellum, line width=0.90pt, opacity=0.30, line cap=round]
+    (-3.18,-0.954) .. controls (-2.56,-0.92) and (-2.10,-0.95) .. (-1.84,-0.952);
+  % the hollow the feet have worn in the middle of it: far rim and near rim
+  \fill[ash!14!vellum, opacity=0.44]
+    (-3.02,-0.73) .. controls (-2.64,-0.63) and (-2.26,-0.63) .. (-1.98,-0.73)
+    .. controls (-2.34,-0.85) and (-2.68,-0.85) .. (-3.02,-0.73) -- cycle;
+  \fill[ink!36!faded, opacity=0.20]
+    (-3.02,-0.73) .. controls (-2.70,-0.83) and (-2.30,-0.83) .. (-1.98,-0.73)
+    .. controls (-2.30,-0.722) and (-2.70,-0.722) .. (-3.02,-0.73) -- cycle;
+  \draw[faded!50!ink, line width=0.24pt, opacity=0.22, line cap=round]
+    (-3.02,-0.73) .. controls (-2.64,-0.63) and (-2.26,-0.63) .. (-1.98,-0.73);
+  \draw[vellum, line width=0.85pt, opacity=0.22, line cap=round]
+    (-3.00,-0.736) .. controls (-2.66,-0.836) and (-2.32,-0.836) .. (-2.00,-0.736);
+  % the cold standing in the hollow
+  \fill[night!26!vellum, opacity=0.30]
+    (-2.70,-0.735) .. controls (-2.52,-0.695) and (-2.36,-0.695) .. (-2.26,-0.735)
+    .. controls (-2.40,-0.772) and (-2.56,-0.772) .. (-2.70,-0.735) -- cycle;
+  % a scuff across it, and a chip out of the near edge
+  \draw[faded!44!ink, line width=0.20pt, opacity=0.18, line cap=round]
+    (-3.00,-0.90) .. controls (-2.90,-0.86) and (-2.80,-0.86) .. (-2.68,-0.82);
+  \fill[ash!18!vellum, opacity=0.92]
+    (-2.14,-0.98) -- (-2.00,-0.98) -- (-2.08,-0.90) -- (-2.16,-0.92) -- cycle;
+  \draw[faded!46!ink, line width=0.20pt, opacity=0.24, line join=round]
+    (-2.14,-0.98) -- (-2.08,-0.90) -- (-2.00,-0.98);
+
+  % —— the last of the light, down the wall at a slant, lying in neither door ——
+  \fill[gold!46!vellum, opacity=0.20]
+    (-1.80,1.60) -- (-1.08,1.60) -- (0.80,-0.44) -- (0.02,-0.44) -- cycle;
+  \fill[gold!46!vellum, opacity=0.12]
+    (-1.00,1.60) -- (-0.76,1.60) -- (1.06,-0.44) -- (0.82,-0.44) -- cycle;
+  \fill[vellum, opacity=0.16]
+    (-1.80,-0.46) -- (-0.98,-0.46) -- (0.46,-1.02) -- (-0.36,-1.02) -- cycle;
+
+  % —— the wind off the north, sitting in the road and curling at its end ——
+  \draw[ash!50!vellum, line width=1.20pt, opacity=0.30, line cap=round]
+    (-5.18,-1.32) .. controls (-4.40,-1.29) and (-3.74,-1.33) .. (-3.24,-1.29)
+    .. controls (-3.02,-1.27) and (-2.98,-1.36) .. (-3.12,-1.39);
+  \draw[ash!50!vellum, line width=0.85pt, opacity=0.24, line cap=round]
+    (-5.14,-1.46) .. controls (-4.52,-1.44) and (-4.02,-1.47) .. (-3.64,-1.44)
+    .. controls (-3.46,-1.42) and (-3.44,-1.49) .. (-3.54,-1.51);
+  \draw[ash!50!vellum, line width=0.70pt, opacity=0.16, line cap=round]
+    (-5.10,-1.60) .. controls (-4.66,-1.58) and (-4.30,-1.61) .. (-4.02,-1.59);
+  \draw[ash!50!vellum, line width=1.00pt, opacity=0.20, line cap=round]
+    (-5.16,-1.16) .. controls (-4.90,-1.14) and (-4.72,-1.16) .. (-4.56,-1.14);
+
+  % —— frost standing along the foot of the wall, fading out to the right ——
+  \foreach \fx/\fo in {%
+    -5.06/0.38, -4.84/0.36, -4.52/0.34, -4.20/0.32, -3.90/0.30, -3.70/0.28,
+    -1.54/0.27, -1.24/0.25, -0.92/0.23, -0.56/0.21, -0.20/0.19,
+    0.16/0.17, 0.52/0.15, 0.84/0.13, 2.94/0.11, 3.22/0.09}{
+    \foreach \a in {-16,58,126}{
+      \draw[night!30!vellum, line width=0.16pt, opacity=\fo, line cap=round]
+        (\fx,-0.42) -- ++({\a+9*sin(41*\fx)}:{0.062+0.016*cos(29*\fx)});
+    }
+    \fill[ash!36!vellum, opacity=0.18] (\fx,-0.42) circle (0.006);
+  }
+  % and the frost lying in the road where no boot has come
+  \foreach \cx/\cy/\fo in {%
+    3.36/-1.32/0.34, 3.82/-1.46/0.30, 4.28/-1.20/0.26,
+    4.66/-1.48/0.22, 3.10/-1.52/0.20}{
+    \foreach \a in {-10,64,132}{
+      \draw[night!28!vellum, line width=0.15pt, opacity=\fo, line cap=round]
+        (\cx,\cy) -- ++({\a+7*sin(43*\cx)}:{0.060+0.016*cos(31*\cy)});
+    }
+    \fill[ash!34!vellum, opacity=0.14] (\cx,\cy) circle (0.005);
+  }
+  % and the cold standing in the lime of the empty middle, gone nowhere
+  \fill[ash!30!vellum, opacity=0.13]
+    (-1.20,0.86) .. controls (-0.86,0.98) and (-0.30,0.94) .. (0.06,0.80)
+    .. controls (-0.30,0.88) and (-0.88,0.90) .. (-1.20,0.86) -- cycle;
+  \fill[ash!30!vellum, opacity=0.10]
+    (0.44,1.22) .. controls (0.66,1.28) and (0.88,1.26) .. (1.02,1.20)
+    .. controls (0.86,1.23) and (0.64,1.24) .. (0.44,1.22) -- cycle;
+  \fill[ash!30!vellum, opacity=0.08]
+    (3.24,1.10) .. controls (3.48,1.16) and (3.74,1.14) .. (3.86,1.08)
+    .. controls (3.68,1.10) and (3.46,1.10) .. (3.24,1.10) -- cycle;
+  \foreach \sx/\sy/\sr/\so in {%
+    -4.32/1.08/0.009/0.14, -3.72/0.70/0.007/0.11, -2.96/1.50/0.008/0.11,
+    -1.36/1.34/0.007/0.10, -0.72/0.16/0.006/0.10, 0.30/1.02/0.008/0.12,
+    2.24/1.50/0.006/0.09, 3.40/0.74/0.007/0.11, 4.10/1.32/0.008/0.10}{
+    \fill[night!30!vellum, opacity=\so] (\sx,\sy) circle (\sr);
+  }
+
+  % —— two ways of owing, and neither of them a price ——
+  \node[font=\FellFont\itshape\small, text=faded, opacity=0.85]
+    at (-0.06,-1.42) {no handle on this side};
+\end{tikzpicture}
