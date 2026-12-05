@@ -1,0 +1,233 @@
+\begin{tikzpicture}
+  % The chapter's heart: a bare bench, seen along its length, and nine rings
+  % pressed into the dust on it. Nothing stands in any of them. Each ring is a
+  % whole foot --- a pushed-up rim, a smooth floor --- and the dust has kept the
+  % count better than the house could. One still holds a little of the green:
+  % the water not yet driven out, the promise not yet a fact. Nine bowls went
+  % down the clay road and were sold green, because a board cannot be eaten.
+  % What is left here is the print of nine feet and the cold in the grain of the
+  % wood, and neither of those is bread.
+
+  % —— the air of the wheel-shed, and the low light coming across it ——
+  \shade[top color=gold!14!vellum, bottom color=ash!16!vellum, opacity=0.26]
+    (-5.25,-1.80) rectangle (5.25,1.80);
+  \fill[vellum, opacity=0.18]
+    (-5.25,1.66) -- (-4.34,1.66) -- (1.44,0.44) -- (0.52,0.44) -- cycle;
+  \fill[gold!50!vellum, opacity=0.12]
+    (-4.72,1.66) -- (-4.34,1.66) -- (1.44,0.44) -- (1.06,0.44) -- cycle;
+  \fill[vellum, opacity=0.09]
+    (-0.96,1.66) -- (-0.76,1.66) -- (3.46,0.32) -- (3.28,0.32) -- cycle;
+  \draw[faded!38!ink, line width=0.24pt, opacity=0.07, line cap=round]
+    (-5.25,1.16) .. controls (-1.80,1.19) and (2.10,1.14) .. (5.25,1.17);
+
+  % —— the dark under the boards, one soft falling-away, with no line to it ——
+  \fill[night!32!ink, opacity=0.91]
+    (-5.25,-1.12) -- (5.25,-1.42) -- (5.25,-1.80) -- (-5.25,-1.80) -- cycle;
+  \fill[ink, opacity=0.30]
+    (-5.25,-1.12) -- (5.25,-1.42) -- (5.25,-1.48) -- (-5.25,-1.18) -- cycle;
+  \draw[faded!30!ink, line width=0.30pt, opacity=0.08, line cap=round]
+    (-5.25,-1.52) .. controls (-1.60,-1.60) and (1.90,-1.64) .. (5.25,-1.70);
+
+  % —— the bench: long, run off both edges, and bare ——
+  \fill[gold!30!ink, opacity=0.94]
+    (-5.25,0.62) -- (5.25,0.32) -- (5.25,-1.35) -- (-5.25,-1.05) -- cycle;
+  \shade[top color=vellum, bottom color=ink!58!gold, opacity=0.34]
+    (-5.25,0.62) -- (5.25,0.32) -- (5.25,-1.35) -- (-5.25,-1.05) -- cycle;
+  % the grain, running its length and going down with the boards
+  \begin{scope}
+    \clip (-5.25,0.62) -- (5.25,0.32) -- (5.25,-1.35) -- (-5.25,-1.05) -- cycle;
+    \foreach \gy/\go in {%
+      0.54/0.20, 0.44/0.15, 0.32/0.18, 0.18/0.13, 0.04/0.16,
+      -0.14/0.11, -0.32/0.16, -0.50/0.11, -0.70/0.15, -0.90/0.10}{
+      \draw[gold!70!vellum, line width=0.22pt, opacity=\go, line cap=round]
+        (-5.30,\gy) .. controls (-1.60,{\gy+0.040}) and (1.80,{\gy-0.080}) .. (5.30,{\gy-0.300});
+    }
+    % the fault the wood has carried these years, and a chisel scar beside it
+    \fill[ink!70!gold, opacity=0.24]
+      (-0.94,-0.244) ellipse [x radius=0.095, y radius=0.024, rotate=-3];
+    \fill[gold!55!vellum, opacity=0.20]
+      (-0.94,-0.250) ellipse [x radius=0.050, y radius=0.011, rotate=-3];
+    \draw[gold!80!vellum, line width=0.55pt, opacity=0.20, line cap=round]
+      (3.66,-0.520) .. controls (3.98,-0.540) and (4.30,-0.552) .. (4.56,-0.576);
+    % the pale place a hand has gone flat over, again and again
+    \fill[gold!66!vellum, opacity=0.12]
+      (-2.06,-0.520) .. controls (-1.20,-0.494) and (-0.30,-0.574) .. (0.26,-0.664)
+      .. controls (-0.34,-0.588) and (-1.24,-0.520) .. (-2.08,-0.560) -- cycle;
+  \end{scope}
+  % the shed's own dark, gathered at the far end of the boards
+  \fill[ink, opacity=0.10]
+    (5.25,0.32) -- (5.25,-1.35) -- (3.62,-1.35) -- (4.30,0.32) -- cycle;
+  % —— the far arris, with the cold standing along it ——
+  \draw[ink, line width=0.34pt, opacity=0.30]
+    (-5.25,0.62) -- (5.25,0.32);
+  \draw[vellum, line width=0.85pt, opacity=0.28, line cap=round]
+    (-5.25,0.612) -- (5.25,0.312);
+  \fill[ash!30!vellum, opacity=0.17]
+    (-5.25,0.646) -- (5.25,0.346) -- (5.25,0.364) -- (-5.25,0.664) -- cycle;
+
+  % —— the print of nine feet, scattered, and nothing standing in any of them ——
+  % the far three
+  \foreach \cx/\cy/\rx/\ry/\rd/\ro/\re/\rs in {%
+    -3.95/0.316/0.250/0.083/0.28/0.42/0.30/0.26,
+     2.05/0.144/0.248/0.082/0.24/0.38/0.28/0.22}{
+    \fill[ash!18!vellum, opacity=0.10]
+      (\cx,\cy) ellipse [x radius={\rx+0.072}, y radius={\ry+0.028}];
+    \fill[ash!22!vellum, opacity=\rd]
+      (\cx,\cy) ellipse [x radius=\rx, y radius=\ry];
+    \draw[ornament!48!vellum, line width=1.25pt, opacity=\ro]
+      (\cx,\cy) ellipse [x radius=\rx, y radius=\ry];
+    \draw[faded!40!ink, line width=0.30pt, opacity=\re]
+      (\cx,\cy) ellipse [x radius=\rx, y radius=\ry];
+    \draw[faded!36!ink, line width=0.24pt, opacity=\re]
+      ({\cx+0.008},{\cy-0.006}) ellipse [x radius={\rx-0.046}, y radius={\ry-0.018}];
+    \draw[vellum, line width=0.60pt, opacity=\rs, line cap=round]
+      ({\cx-0.88*\rx},{\cy+0.50*\ry})
+      .. controls ({\cx-0.44*\rx},{\cy+0.98*\ry}) and ({\cx-0.02*\rx},{\cy+1.02*\ry})
+      .. ({\cx+0.44*\rx},{\cy+0.88*\ry});
+  }
+  % the middle three
+  \foreach \cx/\cy/\rx/\ry/\rd/\ro/\re/\rs in {%
+    -2.60/-0.224/0.286/0.095/0.30/0.44/0.32/0.26,
+     0.45/-0.311/0.288/0.096/0.26/0.42/0.30/0.24,
+     3.30/-0.392/0.284/0.094/0.22/0.38/0.28/0.20}{
+    \fill[ash!18!vellum, opacity=0.10]
+      (\cx,\cy) ellipse [x radius={\rx+0.078}, y radius={\ry+0.032}];
+    \fill[ash!22!vellum, opacity=\rd]
+      (\cx,\cy) ellipse [x radius=\rx, y radius=\ry];
+    \draw[ornament!48!vellum, line width=1.35pt, opacity=\ro]
+      (\cx,\cy) ellipse [x radius=\rx, y radius=\ry];
+    \draw[faded!40!ink, line width=0.30pt, opacity=\re]
+      (\cx,\cy) ellipse [x radius=\rx, y radius=\ry];
+    \draw[faded!36!ink, line width=0.24pt, opacity=\re]
+      ({\cx+0.010},{\cy-0.007}) ellipse [x radius={\rx-0.052}, y radius={\ry-0.021}];
+    \draw[vellum, line width=0.66pt, opacity=\rs, line cap=round]
+      ({\cx-0.88*\rx},{\cy+0.50*\ry})
+      .. controls ({\cx-0.44*\rx},{\cy+0.98*\ry}) and ({\cx-0.02*\rx},{\cy+1.02*\ry})
+      .. ({\cx+0.44*\rx},{\cy+0.88*\ry});
+  }
+  % the near two, the largest, the dust gone soft in them
+  \foreach \cx/\cy/\rx/\ry/\rd/\ro/\re/\rs in {%
+    -4.30/-0.710/0.324/0.108/0.24/0.40/0.30/0.22,
+    -0.35/-0.823/0.328/0.109/0.22/0.36/0.28/0.20}{
+    \fill[ash!18!vellum, opacity=0.10]
+      (\cx,\cy) ellipse [x radius={\rx+0.086}, y radius={\ry+0.036}];
+    \fill[ash!22!vellum, opacity=\rd]
+      (\cx,\cy) ellipse [x radius=\rx, y radius=\ry];
+    \draw[ornament!48!vellum, line width=1.50pt, opacity=\ro]
+      (\cx,\cy) ellipse [x radius=\rx, y radius=\ry];
+    \draw[faded!40!ink, line width=0.32pt, opacity=\re]
+      (\cx,\cy) ellipse [x radius=\rx, y radius=\ry];
+    \draw[faded!36!ink, line width=0.26pt, opacity=\re]
+      ({\cx+0.012},{\cy-0.008}) ellipse [x radius={\rx-0.060}, y radius={\ry-0.024}];
+    \draw[vellum, line width=0.72pt, opacity=\rs, line cap=round]
+      ({\cx-0.88*\rx},{\cy+0.50*\ry})
+      .. controls ({\cx-0.44*\rx},{\cy+0.98*\ry}) and ({\cx-0.02*\rx},{\cy+1.02*\ry})
+      .. ({\cx+0.44*\rx},{\cy+0.88*\ry});
+  }
+
+  % dust drifted over two of the prints, the way it will over anything left
+  \fill[gold!26!ink, opacity=0.42]
+    (1.86,0.108) .. controls (2.16,0.150) and (2.52,0.140) .. (2.72,0.098)
+    .. controls (2.50,0.070) and (2.16,0.066) .. (1.86,0.108) -- cycle;
+  \fill[gold!26!ink, opacity=0.34]
+    (-0.34,-0.930) .. controls (-0.10,-0.972) and (0.16,-0.968) .. (0.34,-0.926)
+    .. controls (0.14,-0.906) and (-0.12,-0.906) .. (-0.34,-0.930) -- cycle;
+  \fill[ash!50!vellum, opacity=0.10]
+    (1.92,0.120) .. controls (2.16,0.146) and (2.44,0.140) .. (2.62,0.112)
+    .. controls (2.42,0.096) and (2.14,0.096) .. (1.92,0.120) -- cycle;
+
+  % —— the one that still holds the green: the water not driven out of it ——
+  \begin{scope}[shift={(-1.05,0.233)}, rotate=-1.6]
+    \fill[moss!40!vellum, opacity=0.30]
+      (0,0) ellipse [x radius=0.316, y radius=0.105];
+    \fill[moss!58!ink, opacity=0.16]
+      (0,-0.008) ellipse [x radius=0.186, y radius=0.058];
+    \draw[ornament!44!vellum, line width=1.50pt, opacity=0.46]
+      (0,0) ellipse [x radius=0.252, y radius=0.083];
+    \draw[faded!40!ink, line width=0.30pt, opacity=0.34]
+      (0,0) ellipse [x radius=0.252, y radius=0.083];
+    \draw[faded!36!ink, line width=0.24pt, opacity=0.28]
+      (0.008,-0.008) ellipse [x radius=0.200, y radius=0.062];
+    % the wet still in it: one small gleam along the inner edge
+    \draw[vellum, line width=0.68pt, opacity=0.34, line cap=round]
+      (-0.170,0.022) .. controls (-0.066,0.056) and (0.054,0.054) .. (0.142,0.028);
+    \fill[vellum, opacity=0.22]
+      (-0.044,0.008) ellipse [x radius=0.060, y radius=0.012];
+  \end{scope}
+
+  % —— the ninth: not lifted clean, but drawn off with the sacking ——
+  \fill[ash!20!vellum, opacity=0.22]
+    (2.08,-0.884) .. controls (2.36,-1.006) and (2.86,-1.006) .. (3.04,-0.894)
+    .. controls (3.20,-0.806) and (3.68,-0.782) .. (4.28,-0.794)
+    .. controls (3.68,-0.744) and (3.16,-0.738) .. (2.88,-0.812)
+    .. controls (2.72,-0.884) and (2.38,-0.902) .. (2.08,-0.884) -- cycle;
+  \draw[ornament!48!vellum, line width=1.35pt, opacity=0.36, line cap=round]
+    (2.08,-0.884) .. controls (2.36,-1.006) and (2.86,-1.006) .. (3.04,-0.894);
+  \draw[faded!40!ink, line width=0.30pt, opacity=0.30, line cap=round]
+    (2.08,-0.884) .. controls (2.36,-1.006) and (2.86,-1.006) .. (3.04,-0.894)
+    .. controls (3.14,-0.834) and (3.34,-0.808) .. (3.64,-0.800);
+  \draw[faded!38!ink, line width=0.24pt, opacity=0.16, line cap=round]
+    (3.04,-0.894) .. controls (3.22,-0.806) and (3.72,-0.782) .. (4.28,-0.794);
+  % the pale drag of the cloth, going off the near end of the boards
+  \fill[ornament!40!vellum, opacity=0.15]
+    (0.42,-0.640) .. controls (1.50,-0.790) and (2.60,-0.880) .. (3.70,-0.944)
+    .. controls (4.34,-0.980) and (4.86,-1.040) .. (5.25,-1.104)
+    .. controls (4.54,-1.010) and (3.96,-0.972) .. (3.36,-0.964)
+    .. controls (2.20,-0.944) and (1.14,-0.826) .. (0.42,-0.696) -- cycle;
+  \draw[ornament!46!vellum, line width=0.70pt, opacity=0.22, line cap=round]
+    (0.48,-0.674) .. controls (1.54,-0.824) and (2.64,-0.912) .. (3.74,-0.976)
+    .. controls (4.32,-1.008) and (4.82,-1.062) .. (5.18,-1.120);
+  \draw[faded!40!ink, line width=0.26pt, opacity=0.13, line cap=round]
+    (0.44,-0.612) .. controls (1.52,-0.762) and (2.62,-0.850) .. (3.72,-0.914);
+
+  % —— the front lip: the board's edge, thin, and the saw's wandering cut ——
+  \fill[gold!18!ink, opacity=0.96]
+    (-5.25,-1.05) -- (5.25,-1.35) -- (5.25,-1.47) -- (-5.25,-1.17) -- cycle;
+  \draw[ink, line width=0.52pt, opacity=0.42, line cap=round]
+    (-5.25,-1.05) -- (5.25,-1.35);
+  \draw[gold!64!vellum, line width=0.95pt, opacity=0.28, line cap=round]
+    (-5.25,-1.074) -- (5.25,-1.374);
+  \draw[faded!40!ink, line width=0.26pt, opacity=0.22, line cap=round]
+    (-5.25,-1.170) -- (5.25,-1.470);
+  % the lip's shadow, thrown down the dark and gone soft at its foot
+  \fill[ink, opacity=0.20]
+    (-5.25,-1.17) .. controls (-1.60,-1.36) and (1.90,-1.50) .. (5.25,-1.74)
+    .. controls (1.90,-1.62) and (-1.60,-1.46) .. (-5.25,-1.30) -- cycle;
+
+  % —— the dust standing, and the cold in the wood where no bowl is ——
+  \fill[ash!34!vellum, opacity=0.12]
+    (4.30,-0.300) .. controls (4.74,-0.312) and (5.06,-0.336) .. (5.25,-0.356)
+    .. controls (4.96,-0.332) and (4.60,-0.316) .. (4.30,-0.300) -- cycle;
+  \fill[ash!34!vellum, opacity=0.09]
+    (-5.25,0.300) .. controls (-4.92,0.308) and (-4.66,0.298) .. (-4.46,0.286)
+    .. controls (-4.68,0.300) and (-4.94,0.316) .. (-5.25,0.318) -- cycle;
+  \foreach \dx/\dy/\dr/\do in {%
+    -4.94/-0.420/0.008/0.20, -4.06/0.520/0.006/0.16, -3.56/-0.560/0.007/0.18,
+    -2.24/-0.420/0.007/0.16, -1.62/0.420/0.006/0.14,  0.06/-0.560/0.007/0.16,
+     1.42/-0.240/0.006/0.14,  1.80/-0.560/0.006/0.12,  3.36/-0.660/0.007/0.14,
+     3.96/-0.220/0.006/0.12,  4.62/-0.560/0.006/0.11}{
+    \fill[ash!58!vellum, opacity=\do] (\dx,\dy) circle (\dr);
+  }
+  % three husks of barley that came in on a boot and were never swept out
+  \foreach \hx/\hy/\ha in {-4.42/-0.560/24, 1.76/-0.400/62, 2.94/-0.180/14}{
+    \fill[gold!46!vellum, opacity=0.32, rotate around={\ha:(\hx,\hy)}]
+      (\hx,\hy) ellipse [x radius=0.048, y radius=0.016];
+    \draw[faded!42!ink, line width=0.16pt, opacity=0.18, rotate around={\ha:(\hx,\hy)}]
+      (\hx,\hy) ellipse [x radius=0.048, y radius=0.016];
+  }
+  % the cold standing in the shut air over the boards, going nowhere
+  \foreach \mx/\my/\mr/\mo in {%
+    -4.58/1.06/0.007/0.09, -3.16/1.48/0.006/0.08, -1.72/0.92/0.006/0.07,
+     0.16/1.54/0.006/0.08,  1.46/1.10/0.005/0.07,  3.06/1.56/0.006/0.06,
+     4.40/1.14/0.005/0.06,  4.96/1.62/0.005/0.05}{
+    \fill[faded!50!ink, opacity=\mo] (\mx,\my) circle (\mr);
+  }
+
+  % —— the dark coming down over the whole of it ——
+  \shade[inner color=vellum, outer color=ink!44!faded, opacity=0.11]
+    (-5.25,-1.80) rectangle (5.25,1.80);
+
+  % —— the count the dust keeps, and no bowls in it ——
+  \node[font=\FellFont\itshape\small, text=faded, opacity=0.84]
+    at (1.94,1.02) {nine was a load};
+\end{tikzpicture}

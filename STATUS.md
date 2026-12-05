@@ -1,11 +1,11 @@
 # The Debt of Warmth: press status
 
-- Chapters complete: **193**
-- Words of story: **3,818,170**
-- Current chapter: 194 (step: plan, scene 1)
-- Last chapter: A Board of Seconds (Days 630–632 · Smoke 26–28, Y.H. 814)
-- Author calls so far: 2130 (tokens in 379,136,706, out 52,298,963)
-- Updated: 2026-12-05 21:11
+- Chapters complete: **194**
+- Words of story: **3,839,910**
+- Current chapter: 194 (step: publish, scene 7)
+- Last chapter: The Price of Green (Days 633–635 · Smoke 29–Frost 1, Y.H. 814)
+- Author calls so far: 2140 (tokens in 381,321,651, out 52,701,379)
+- Updated: 2026-12-06 01:49
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also
