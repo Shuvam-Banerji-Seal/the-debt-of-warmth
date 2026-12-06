@@ -108,6 +108,8 @@ This is the order as we have it at the Weir, said at the bed and finished at the
 
 > *In my own hand, beneath:* This is true of the pouring the district pays for, thirty marks in labour and a cradle drawn by lot, and not of the whole return, which is twelve hundred marks and comes back with the memory kept. I have never been sent for to say the sixth station where the figure was whole.
 
+> *At the edge, in a thick leaning charcoal hand:* I remember a door. I do not remember whose hand was on it. If that is not remembering, then the word is doing work I do not know.
+
 # The silence after
 
 The seventh station is not in this copy. It stood at the foot, and I wrote it out from the old woman at Mud End who taught me. She said it is not said by the reader but by the one who is going, and she would not say it to me, because I was not going.
@@ -118,7 +120,7 @@ An officer of the Weighing Hall came down in Seed to read the hearth-maids' book
 
 **The ferryman of the Weir** said the third station before I came to it, then gave a name that was not on his slate. It was a woman's name, and there is no woman of that name in the district or the next. The collector wrote it in the margin, and the clerk at the Cross struck the margin out the following month.
 
-**A girl of nine**, in the cough, said the sixth station while she was still living and then asked for bread. I gave her bread. She asked whether the cradle would be warm, and I said it would, and she said, *Then I'll take the crust with me.* She did not.
+**A girl of nine**, in the cough, said the sixth station while she was still living and then asked for bread. She asked whether the cradle would be warm, and I said it would, and she said, *Then I'll take the crust with me.* She did not.
 
 **A woman come up from Sill with the salt** put her hand on the press door before anybody showed it to her. At the fifth station she said *Don't*, and when I asked why, she said she had heard it before. She was returned thin. Afterwards she told me she remembered three doors and none of them hers, and one was this one. I asked whether the cradle was warm. She said, *There was no warm in it. There was a hand, and a thread, and somebody counting.* The temple says a thin vessel remembers badly. I say a thin vessel is the only one that comes back and tells.
 
@@ -127,21 +129,21 @@ An officer of the Weighing Hall came down in Seed to read the hearth-maids' book
 The officer wrote in the narrow upright hand they teach in the Hearthseat, with the red ochre in a little pot in his coat, and set his corrections above mine. I have left them standing, as a repaired pot keeps the old break under the new wire.
 
 - Against *the flaw is where the fire found the wall thin* he wrote: *The flaw is the First Breaking, and the Breaking was in anger.* A pot is not broken by anger. It is broken by a hand that sets it down too hard, and I have set down a great many, and I have put the wall back.
-- Against *the figure will be smaller than the day was* he wrote: *The figure is the measure, assessed.* Both stand, and they are the same sentence, and he does not hear it. I have read the figure at nine hundred beds and it has never once been the day.
-- Against *Somebody has paid for the pouring and will not be thanked* he struck the line and wrote: *The charge is entered to the district.* Charged is not paid. I have carried the slate at two hundred draws and watched a district pay thirty marks in labour for a cradle drawn by lot, and never seen it thanked.
+- Against *the figure will be smaller than the day was* he wrote: *The figure is the measure, assessed.* Both stand, and he does not hear it. I have read the figure at nine hundred beds and it has never once been the day.
+- Against *Somebody has paid for the pouring and will not be thanked* he struck the line and wrote: *The charge is entered to the district.* Charged is not paid. I have watched a district pay thirty marks in labour, and never seen it thanked.
 
 # The door
 
-The grey wash at the latch is worn to the wood in the shape of a hand, mine and four hundred others, because the press is opened by whoever is nearest when a laying-down begins. The ring at the fourth station is cup-water, left through a night. The salt at the fifth is from the dish, and a woman's sleeve went into it and then into the paint. The third station is eaten to the wash by thumbs, because every reader steadies the door there while her other hand is under a dying hand, and I have written the words again above, smaller. The hair in the red ochre is grey and short, and the officer's was grey and short.
+The grey wash at the latch is worn to the wood in the shape of a hand, mine and four hundred others, because the press is opened by whoever is nearest when a laying-down begins. The ring at the fourth station is cup-water, left through a night. The salt at the fifth is from the dish, and a woman's sleeve went into it and then into the paint. The third station is eaten to the wash by thumbs, because every reader steadies the door there while her other hand is under a dying hand, and I have written the words again above, smaller.
 
 I have written on the inside of the door because a dying person must not see the words they are asked to say. On the door they are behind the reader, and the reader has them by heart, or she is no reader.
 
 # At the foot
 
-In a hand that is not mine, and is not the officer's, and is not the woman's from Sill, written small in the wood where the paint has gone:
+In a hand that is not mine, and is not the officer's, and is not the woman's from Sill, written small along the bottom edge, where the paint has lifted with the damp:
 
 > Six stations are said at the bed and six are said at the door,
 > and the seventh is said by the one who is going.
 > Nobody has brought it back. The cradle does not say it either.
 
-I have asked the officer, the woman returned thin, the old hearth-maid at Mud End and a child who was cutting teeth against the door while I wrote, and had four answers and no hand. The press is gone; the door stands against the wall of the temple at Sill. Tomorrow a woman will send for me because her mother is going, and I shall take the cup and the salt and the thread, and kneel, and say the name once and the figure smaller than the day, and open the door a hand's width, and answer for the dead. Somewhere in Low Kiln a child born this winter will take up a body the way a woman takes up a stranger's child, and will not be told whose it was. The threads go on into the press. Nobody counts them but me.
+I have asked the officer, the woman returned thin, the old hearth-maid at Mud End and the child who cut her teeth against the door while I wrote, and had four answers and no hand. The press is gone; the door stands against the wall of the temple at Sill. Tomorrow a woman will send for me because her mother is going, and I shall take the cup and the salt and the thread, and kneel, and say the name once and the figure smaller than the day, and open the door a hand's width, and answer for the dead. Somewhere in Low Kiln a child born this winter will take up a body the way a woman takes up a stranger's child, and will not be told whose it was. The threads go on into the press. Nobody counts them but me.
