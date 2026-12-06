@@ -1,0 +1,256 @@
+\begin{tikzpicture}
+  % The chapter's heart: the yard well in the small hours of Frost, the pail
+  % lifted off its hook and set down on the lip, the rope let go slack on the
+  % stone; and a long way down in the black water, one pale ring still opening
+  % outward — the question the house asked the yard and cannot take back.
+
+  \pgfmathsetmacro{\cx}{0.20}
+  \pgfmathsetmacro{\cy}{-0.60}
+  \pgfmathsetmacro{\rxi}{2.12}
+  \pgfmathsetmacro{\ryi}{0.57}
+  \pgfmathsetmacro{\rxo}{3.15}
+  \pgfmathsetmacro{\ryo}{0.95}
+
+  % —— the flags of the yard, running back to where the light gives out ——
+  \fill[ash!32!vellum, opacity=0.98] (-5.25,-1.80) rectangle (5.25,1.80);
+  \shade[top color=night!32!ash, bottom color=ash!32!vellum, opacity=0.58]
+    (-5.25,0.62) rectangle (5.25,1.80);
+  \fill[vellum, opacity=0.09]
+    (-5.25,1.80) -- (-3.30,1.80) -- (1.70,0.40) -- (0.20,0.40) -- cycle;
+  \fill[gold!44!vellum, opacity=0.06]
+    (-4.96,1.80) -- (-4.36,1.80) -- (0.60,0.40) -- (0.02,0.40) -- cycle;
+
+  % —— the near flagstones, worn pale where the yard stands to draw ——
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,0.62);
+    \draw[faded!38!ink, line width=0.30pt, opacity=0.15, line join=round]
+      (-5.30,0.42) -- (-2.90,0.36) -- (-0.40,0.44) -- (2.20,0.34) -- (5.30,0.42);
+    \draw[vellum, line width=0.26pt, opacity=0.20, line join=round]
+      (-5.30,0.386) -- (-2.90,0.326) -- (-0.40,0.406) -- (2.20,0.306) -- (5.30,0.386);
+    \draw[faded!38!ink, line width=0.30pt, opacity=0.14, line join=round]
+      (-5.30,-1.08) -- (-3.10,-1.16) -- (-0.90,-1.10) -- (1.90,-1.18) -- (5.30,-1.10);
+    \draw[vellum, line width=0.26pt, opacity=0.16, line join=round]
+      (-5.30,-1.114) -- (-3.10,-1.194) -- (-0.90,-1.134) -- (1.90,-1.214) -- (5.30,-1.134);
+    \foreach \jx/\ja/\jb in {-4.30/0.42/-1.10, -2.10/0.40/-1.12, 4.40/0.40/-1.12,
+      3.30/0.38/-1.14, -3.30/-0.20/-1.14, 4.90/-0.22/-1.10}{
+      \draw[faded!38!ink, line width=0.26pt, opacity=0.13]
+        (\jx,\ja) -- ++(-2.6:0.62) -- ++(-2.4:0.80);
+      \draw[faded!38!ink, line width=0.26pt, opacity=0.10]
+        (\jx-0.42,\ja) -- ++(-2.8:0.74);
+    }
+    \foreach \sx/\sy/\sr/\so in {%
+      -4.62/0.06/0.010/0.18, -3.86/-0.34/0.008/0.14, -2.44/0.14/0.007/0.13,
+      -1.06/-0.42/0.009/0.14, 3.76/0.10/0.008/0.13, 4.44/-0.40/0.007/0.12,
+      2.62/0.18/0.007/0.12, 4.94/-1.44/0.008/0.12}{
+      \fill[faded!44!ink, opacity=\so] (\sx,\sy) circle (\sr);
+    }
+  \end{scope}
+
+  % —— the well's shadow lying along its lower right, and no lip standing up ——
+  \fill[ink, opacity=0.10]
+    (\cx+0.18,\cy-0.13) ellipse [x radius=\rxo, y radius=\ryo];
+  \fill[ink, opacity=0.06]
+    (\cx+0.28,\cy-0.20) ellipse [x radius=\rxo, y radius=\ryo];
+
+  % —— the rope, let go, hanging down behind the far rim of it ——
+  \draw[ink, line width=0.125, opacity=0.50]
+    (2.56,1.80) .. controls (2.53,1.10) and (2.50,0.42) .. (2.46,-0.30);
+  \draw[faded!72!ink, line width=0.090]
+    (2.56,1.80) .. controls (2.53,1.10) and (2.50,0.42) .. (2.46,-0.30);
+  \draw[gold!74!vellum, line width=0.034, opacity=0.60]
+    (2.555,1.80) .. controls (2.525,1.10) and (2.495,0.42) .. (2.455,-0.30);
+  % the lay of it, twist by twist, down to where the stone takes it
+  \foreach \k in {0,...,13}{
+    \pgfmathsetmacro{\ryy}{0.10+0.128*\k}
+    \pgfmathsetmacro{\rxx}{2.56-0.040*(1.80-\ryy)}
+    \draw[ink, line width=0.24pt, opacity=0.55, line cap=round]
+      ({\rxx-0.042},{\ryy-0.010}) -- ({\rxx+0.040},{\ryy+0.020});
+  }
+
+  % —— the lip: dressed stone laid round the mouth ——
+  \fill[ash!50!vellum, opacity=0.98]
+    (\cx,\cy) ellipse [x radius=\rxo, y radius=\ryo];
+  \begin{scope}
+    \clip (\cx,\cy) ellipse [x radius=\rxo, y radius=\ryo];
+    \shade[top color=vellum, bottom color=faded!50!ash, opacity=0.26]
+      (\cx-\rxo,\cy-\ryo) rectangle (\cx+\rxo,\cy+\ryo);
+    % the ring rounding away from the eye, and the dawn lying on its far left
+    \shade[inner color=vellum, outer color=ash!40!faded, opacity=0.20]
+      (\cx,\cy) ellipse [x radius=\rxo, y radius=\ryo];
+    \fill[vellum, opacity=0.13]
+      (\cx-1.95,\cy+0.52) ellipse [x radius=1.95, y radius=0.40];
+    \fill[night!16!ash, opacity=0.10]
+      (\cx+2.10,\cy-0.22) ellipse [x radius=1.30, y radius=0.92];
+    % the wear of feet round the ring, the place the pail is set down
+    \foreach \wx/\wga in {-2.30/-8, -1.40/6, -0.30/-4, 0.60/9, 2.40/-6}{
+      \pgfmathsetmacro{\wyb}{\cy-\ryi*0.55}
+      \draw[faded!44!ink, line width=0.30pt, opacity=0.12, line cap=round]
+        (\wx,{\wyb+0.06}) -- ++(\wga:0.55);
+      \draw[vellum, line width=0.34pt, opacity=0.16, line cap=round]
+        ({\wx+0.02},{\wyb+0.10}) -- ++(\wga:0.45);
+    }
+    \fill[vellum, opacity=0.14]
+      (1.45,-1.27) ellipse [x radius=0.60, y radius=0.105];
+    \draw[faded!40!ink, line width=0.28pt, opacity=0.18]
+      (1.45,-1.27) ellipse [x radius=0.66, y radius=0.115];
+    \fill[vellum, opacity=0.10]
+      (2.10,-1.02) ellipse [x radius=0.28, y radius=0.055];
+  \end{scope}
+  % the lip's joints, stone by stone, each with its lit arris
+  \foreach \a in {0,15,...,345}{
+    \pgfmathsetmacro{\ax}{\cx+\rxi*cos(\a)}
+    \pgfmathsetmacro{\ay}{\cy+\ryi*sin(\a)}
+    \pgfmathsetmacro{\bx}{\cx+\rxo*cos(\a+1.4)}
+    \pgfmathsetmacro{\by}{\cy+\ryo*sin(\a+1.4)}
+    \draw[ink, line width=0.38pt, opacity=0.26] (\ax,\ay) -- (\bx,\by);
+    \draw[vellum, line width=0.50pt, opacity=0.20, line cap=round]
+      ({\ax+0.012},{\ay+0.010}) -- ({\bx+0.012},{\by+0.010});
+  }
+  \draw[ink, line width=0.55pt, opacity=0.42]
+    (\cx,\cy) ellipse [x radius=\rxo, y radius=\ryo];
+  \pgfmathsetmacro{\rxop}{\rxo-0.05}
+  \pgfmathsetmacro{\ryop}{\ryo-0.02}
+  \draw[vellum, line width=0.95pt, opacity=0.30, line cap=round]
+    (\cx+\rxop,\cy+0.006) arc [start angle=0, end angle=180,
+      x radius=\rxop, y radius=\ryop];
+  \pgfmathsetmacro{\rxoq}{\rxo-0.055}
+  \pgfmathsetmacro{\ryoq}{\ryo-0.022}
+  \draw[ink, line width=0.30pt, opacity=0.16]
+    (\cx,\cy) ellipse [x radius=\rxoq, y radius=\ryoq];
+
+  % —— the mouth, and the wall of it going down ——
+  \fill[night!70!ink, opacity=0.96]
+    (\cx,\cy) ellipse [x radius=\rxi, y radius=\ryi];
+  \begin{scope}
+    \clip (\cx,\cy) ellipse [x radius=\rxi, y radius=\ryi];
+    \shade[top color=ash!44!night, bottom color=night!84!ink, opacity=0.62]
+      (\cx-\rxi,\cy-\ryi) rectangle (\cx+\rxi,\cy+\ryi);
+    % courses of the shaft, and the pale of the far side going down into itself
+    \draw[vellum, line width=0.30pt, opacity=0.10]
+      (\cx,\cy-0.16) ellipse [x radius=1.74, y radius=0.40];
+    \draw[vellum, line width=0.30pt, opacity=0.07]
+      (\cx,\cy-0.34) ellipse [x radius=1.42, y radius=0.30];
+    \fill[ink, opacity=0.26]
+      (\cx,\cy-0.52) ellipse [x radius=2.06, y radius=0.44];
+    % the water a long way down
+    \fill[night!66!ink, opacity=0.96]
+      (\cx,\cy-0.30) ellipse [x radius=1.80, y radius=0.34];
+    \shade[inner color=night!32!ash, outer color=night!82!ink, opacity=0.52]
+      (\cx,\cy-0.30) ellipse [x radius=1.80, y radius=0.34];
+    \draw[night!18!ash, line width=0.50pt, opacity=0.32]
+      (\cx,\cy-0.30) ellipse [x radius=1.80, y radius=0.34];
+    % the one ring, and the one behind it, still going out
+    \fill[vellum, opacity=0.09]
+      (-0.52,-0.90) ellipse [x radius=0.82, y radius=0.120];
+    \draw[vellum, line width=0.55pt, opacity=0.58]
+      (-0.52,-0.90) ellipse [x radius=0.88, y radius=0.129];
+    \draw[vellum, line width=0.36pt, opacity=0.26]
+      (-0.50,-0.90) ellipse [x radius=1.24, y radius=0.182];
+    % the grey lying on the water's far edge
+    \draw[vellum, line width=1.30pt, opacity=0.16, line cap=round]
+      (-1.28,-0.68) .. controls (-1.02,-0.58) and (-0.56,-0.58) .. (-0.26,-0.66);
+    \draw[vellum, line width=0.50pt, opacity=0.10]
+      (-0.10,-0.70) .. controls (0.26,-0.62) and (0.68,-0.63) .. (0.94,-0.71);
+  \end{scope}
+  \draw[faded!36!ink, line width=0.42pt, opacity=0.44]
+    (\cx,\cy) ellipse [x radius=\rxi, y radius=\ryi];
+  % the near rim's arris, and the shadow it throws down the wall
+  \draw[vellum, line width=0.85pt, opacity=0.44, line cap=round]
+    (\cx+\rxi,\cy) arc [start angle=0, end angle=-180,
+      x radius=\rxi, y radius=\ryi];
+  \draw[night!24!ink, line width=2.10pt, opacity=0.34]
+    (\cx+\rxi,\cy-0.03) arc [start angle=0, end angle=-180,
+      x radius={\rxi-0.03}, y radius={\ryi-0.03}];
+
+  % —— the pail, lifted off its hook and set down, empty ——
+  \fill[ink, opacity=0.13]
+    (1.62,-1.31) ellipse [x radius=0.62, y radius=0.090];
+  \fill[ash!50!vellum, opacity=0.97]
+    (1.23,-1.32) .. controls (1.21,-1.12) and (1.19,-0.90) .. (1.18,-0.73)
+    -- (1.72,-0.73)
+    .. controls (1.71,-0.90) and (1.69,-1.12) .. (1.67,-1.32) -- cycle;
+  \begin{scope}
+    \clip
+      (1.23,-1.32) .. controls (1.21,-1.12) and (1.19,-0.90) .. (1.18,-0.73)
+      -- (1.72,-0.73)
+      .. controls (1.71,-0.90) and (1.69,-1.12) .. (1.67,-1.32) -- cycle;
+    \shade[left color=vellum, right color=ash!42!ink, opacity=0.42]
+      (1.14,-1.38) rectangle (1.76,-0.68);
+    % the staves, drawn up narrow at the foot
+    \foreach \st in {1.26,1.36,1.46,1.56,1.64}{
+      \pgfmathsetmacro{\sbx}{1.45+(\st-1.45)*0.80}
+      \draw[faded!44!ink, line width=0.26pt, opacity=0.30]
+        (\sbx,-1.32) -- (\st,-0.73);
+    }
+    % two hoops
+    \draw[faded!30!ink, line width=1.55pt, opacity=0.55]
+      (1.230,-1.17) arc [start angle=180, end angle=360,
+        x radius=0.236, y radius=0.048];
+    \draw[faded!30!ink, line width=1.55pt, opacity=0.55]
+      (1.203,-0.88) arc [start angle=180, end angle=360,
+        x radius=0.263, y radius=0.052];
+    \draw[vellum, line width=0.45pt, opacity=0.30, line cap=round]
+      (1.243,-1.195) arc [start angle=180, end angle=352,
+        x radius=0.236, y radius=0.048];
+    \draw[vellum, line width=0.45pt, opacity=0.30, line cap=round]
+      (1.216,-0.906) arc [start angle=180, end angle=352,
+        x radius=0.263, y radius=0.052];
+  \end{scope}
+  \draw[faded!30!ink, line width=0.50pt, opacity=0.50, line join=round]
+    (1.23,-1.32) .. controls (1.21,-1.12) and (1.19,-0.90) .. (1.18,-0.73);
+  \draw[faded!30!ink, line width=0.50pt, opacity=0.50, line join=round]
+    (1.72,-0.73) .. controls (1.71,-0.90) and (1.69,-1.12) .. (1.67,-1.32);
+  \draw[ink, line width=0.45pt, opacity=0.40]
+    (1.23,-1.32) .. controls (1.36,-1.36) and (1.54,-1.36) .. (1.67,-1.32);
+  \draw[vellum, line width=0.70pt, opacity=0.26, line cap=round]
+    (1.26,-1.345) .. controls (1.38,-1.38) and (1.52,-1.38) .. (1.64,-1.345);
+  % the mouth of it: empty
+  \fill[ash!54!vellum, opacity=0.97]
+    (1.45,-0.73) ellipse [x radius=0.275, y radius=0.054];
+  \fill[night!52!ink, opacity=0.92]
+    (1.45,-0.732) ellipse [x radius=0.218, y radius=0.037];
+  \draw[faded!36!ink, line width=0.42pt, opacity=0.44]
+    (1.45,-0.73) ellipse [x radius=0.275, y radius=0.054];
+  \draw[vellum, line width=0.60pt, opacity=0.42, line cap=round]
+    (1.18,-0.725) arc [start angle=180, end angle=360,
+      x radius=0.275, y radius=0.054];
+  % the bail, standing up because it was dropped and not lowered
+  \draw[ink, line width=0.72pt, opacity=0.62]
+    (1.20,-0.71) .. controls (1.25,-0.41) and (1.65,-0.41) .. (1.71,-0.71);
+  \draw[vellum, line width=0.30pt, opacity=0.28]
+    (1.20,-0.73) .. controls (1.25,-0.44) and (1.65,-0.44) .. (1.71,-0.73);
+
+  % —— rime standing along the far rim, needle on needle ——
+  \draw[vellum, line width=1.55pt, opacity=0.30, line cap=round]
+    (\cx+\rxi,\cy) arc [start angle=0, end angle=180,
+      x radius=\rxi, y radius=\ryi];
+  \foreach \nx/\nl in {-1.70/0.10, -1.28/0.13, -0.72/0.10, -0.16/0.12,
+    0.42/0.09, 0.96/0.12, 1.48/0.10}{
+    \pgfmathsetmacro{\nyn}{\cy+\ryi*sqrt(1-((\nx-\cx)/\rxi)^2)}
+    \draw[vellum, line width=0.28pt, opacity=0.48, line cap=round]
+      (\nx,\nyn) -- ++(96:\nl);
+    \draw[vellum, line width=0.18pt, opacity=0.32, line cap=round]
+      ({\nx+0.028},{\nyn-0.012}) -- ++(72:{0.42*\nl});
+  }
+  \foreach \nx/\nl in {-2.52/0.11, 2.62/0.09}{
+    \pgfmathsetmacro{\nyn}{\cy+\ryo*sqrt(1-((\nx-\cx)/\rxo)^2)}
+    \draw[vellum, line width=0.26pt, opacity=0.40, line cap=round]
+      (\nx,\nyn) -- ++(98:\nl);
+  }
+
+  % —— cold standing in the air, going nowhere ——
+  \foreach \mx/\my/\mr/\mo in {%
+    -4.70/0.80/0.007/0.09, -3.74/1.36/0.006/0.08, -2.70/1.02/0.006/0.07,
+    -1.50/1.52/0.005/0.07, -0.30/1.16/0.006/0.08, 0.92/1.44/0.005/0.06,
+    1.62/0.92/0.006/0.07, 4.58/1.20/0.005/0.06, 3.86/1.58/0.006/0.06}{
+    \fill[faded!50!ink, opacity=\mo] (\mx,\my) circle (\mr);
+  }
+
+  % —— the dark coming down over the whole of it ——
+  \shade[inner color=vellum, outer color=ink!44!faded, opacity=0.18]
+    (-5.25,-1.80) rectangle (5.25,1.80);
+
+  % —— asked once, and not to be taken back ——
+  \node[font=\FellFont\itshape\small, text=faded, opacity=0.88]
+    at (-3.02,1.10) {a question cannot be unasked};
+\end{tikzpicture}
