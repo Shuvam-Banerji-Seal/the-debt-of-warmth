@@ -1,0 +1,191 @@
+\begin{tikzpicture}
+  % The chapter's heart: the towel laid flat on the pot board with its six folds
+  % in it --- six folds and six answers, two to each of the three days, and not
+  % one of them a coin. Above it, in the dark, the nail behind the door holds
+  % nothing; the hook's ring is still in the wood. The half bit stayed in the
+  % purse and never touched the board.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— the dark of the room, and the last of the day standing in it ——
+    \fill[night!48!ink, opacity=0.94] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=ash!34!vellum, outer color=night!48!ink, opacity=0.24]
+      (0.40,-0.70) circle (4.20);
+
+    % —— the door behind, its boards gone into the dark ——
+    \foreach \px/\po in {-4.88/0.07, -3.64/0.06, -2.40/0.05, -1.16/0.04}{
+      \draw[faded!40!vellum, line width=0.30pt, opacity=\po]
+        (\px,1.80) -- (\px,0.10);
+    }
+
+    % —— the nail behind the door, with nothing hanging on it ——
+    \draw[ink, line width=1.40pt, opacity=0.40, line cap=round]
+      (-3.98,0.84) -- (-3.94,1.24);
+    \draw[faded!36!ash, line width=1.10pt, opacity=0.62, line cap=round]
+      (-3.982,0.86) -- (-3.944,1.235);
+    \fill[faded!30!ash, opacity=0.58]
+      (-3.942,1.262) ellipse [x radius=0.080, y radius=0.034];
+    \draw[vellum, line width=0.34pt, opacity=0.26, line cap=round]
+      (-4.002,0.92) -- (-3.972,1.19);
+    % the ring the hook wore: the wood remembers holding, and says nothing
+    \draw[ink, line width=0.95pt, opacity=0.80]
+      (-3.96,0.770) ellipse [x radius=0.108, y radius=0.043];
+    \draw[ink, line width=0.44pt, opacity=0.44]
+      (-3.96,0.777) ellipse [x radius=0.064, y radius=0.024];
+    \draw[vellum, line width=0.26pt, opacity=0.15, line cap=round]
+      (-4.060,0.804) .. controls (-4.032,0.825) and (-3.898,0.825) .. (-3.870,0.800);
+
+    % —— the pot board, its far edge running away under the wall ——
+    \fill[faded!24!ink, opacity=0.98]
+      (-5.25,0.06) -- (5.25,-0.26) -- (5.25,-1.80) -- (-5.25,-1.80) -- cycle;
+    \begin{scope}
+      \clip (-5.25,0.06) -- (5.25,-0.26) -- (5.25,-1.80) -- (-5.25,-1.80) -- cycle;
+      \shade[top color=faded!14!ink, bottom color=night!58!ink, opacity=0.60]
+        (-5.25,-1.80) rectangle (5.25,0.06);
+      % the grain of it, long and low, turning a little under the light
+      \foreach \gy/\go in {-0.16/0.10, -0.36/0.08, -0.58/0.09, -0.82/0.08,
+        -1.06/0.09, -1.30/0.08, -1.54/0.07, -1.72/0.06}{
+        \draw[faded!50!vellum, line width=0.26pt, opacity=\go, line cap=round]
+          (-5.30,\gy) .. controls (-2.40,{\gy-0.04}) and (2.20,{\gy+0.05})
+          .. (5.30,{\gy-0.01});
+      }
+      \fill[ink, opacity=0.34]
+        (-4.50,-1.42) ellipse [x radius=0.12, y radius=0.046];
+      \draw[faded!44!vellum, line width=0.22pt, opacity=0.10]
+        (-4.50,-1.42) ellipse [x radius=0.16, y radius=0.062];
+      \fill[ink, opacity=0.26]
+        (3.96,-1.26) ellipse [x radius=0.09, y radius=0.034];
+      % the light lying along the grain and nowhere else
+      \shade[inner color=vellum, outer color=faded!14!ink, opacity=0.10]
+        (-0.20,-1.10) ellipse [x radius=3.30, y radius=0.62];
+    \end{scope}
+    \draw[ink, line width=0.95pt, opacity=0.34] (-5.25,0.06) -- (5.25,-0.26);
+    \draw[vellum, line width=0.60pt, opacity=0.18, line cap=round]
+      (-5.25,0.046) -- (5.25,-0.274);
+
+    % —— the towel, laid flat and folded six times: six answers ——
+    \pgfmathsetmacro{\ax}{-3.32}
+    \pgfmathsetmacro{\ay}{-0.46}
+    \pgfmathsetmacro{\bx}{1.74}
+    \pgfmathsetmacro{\by}{-0.72}
+    \pgfmathsetmacro{\vx}{0.74}
+    \pgfmathsetmacro{\vy}{-0.66}
+
+    % its shadow, sitting close under it on the board
+    \fill[ink, opacity=0.16]
+      (-1.05,-1.10) ellipse [x radius=2.70, y radius=0.30];
+    \fill[ink, opacity=0.20]
+      (-1.05,-1.04) ellipse [x radius=2.44, y radius=0.20];
+
+    % the six panels, each one standing or lying in the light
+    \foreach \k in {0,...,5}{
+      \pgfmathsetmacro{\t}{\k/6}
+      \pgfmathsetmacro{\tnext}{(\k+1)/6}
+      \pgfmathsetmacro{\pax}{\ax+\t*(\bx-\ax)}
+      \pgfmathsetmacro{\pay}{\ay+\t*(\by-\ay)-0.045*sin(180*\t)}
+      \pgfmathsetmacro{\pbx}{\ax+\tnext*(\bx-\ax)}
+      \pgfmathsetmacro{\pby}{\ay+\tnext*(\by-\ay)-0.045*sin(180*\tnext)}
+      \pgfmathsetmacro{\qax}{\pax+\vx}
+      \pgfmathsetmacro{\qay}{\pay+\vy+0.05*sin(180*\t)}
+      \pgfmathsetmacro{\qbx}{\pbx+\vx}
+      \pgfmathsetmacro{\qby}{\pby+\vy+0.05*sin(180*\tnext)}
+      \fill[gold!42!vellum, opacity=0.97]
+        (\pax,\pay) -- (\pbx,\pby) -- (\qbx,\qby) -- (\qax,\qay) -- cycle;
+      \ifodd\k
+        \fill[ink, opacity=0.15]
+          (\pax,\pay) -- (\pbx,\pby) -- (\qbx,\qby) -- (\qax,\qay) -- cycle;
+      \else
+        \fill[vellum, opacity=0.18]
+          (\pax,\pay) -- (\pbx,\pby) -- (\qbx,\qby) -- (\qax,\qay) -- cycle;
+      \fi
+    }
+
+    % the creases, each with the ridge beside it, so the folds stand up
+    \foreach \k in {0,...,6}{
+      \pgfmathsetmacro{\t}{\k/6}
+      \pgfmathsetmacro{\pax}{\ax+\t*(\bx-\ax)}
+      \pgfmathsetmacro{\pay}{\ay+\t*(\by-\ay)-0.045*sin(180*\t)}
+      \pgfmathsetmacro{\qax}{\pax+\vx}
+      \pgfmathsetmacro{\qay}{\pay+\vy+0.05*sin(180*\t)}
+      \draw[faded!32!ink, line width=0.40pt, opacity=0.30, line cap=round]
+        (\pax,\pay) -- (\qax,\qay);
+      \draw[vellum, line width=0.60pt, opacity=0.22, line cap=round]
+        ({\pax+0.045},{\pay-0.030}) -- ({\qax+0.045},{\qay-0.030});
+      \draw[ink, line width=0.85pt, opacity=0.10, line cap=round]
+        ({\pax-0.050},{\pay+0.028}) -- ({\qax-0.050},{\qay+0.028});
+    }
+
+    % the far edge and the near edge, drawn in pieces because they bow
+    \foreach \k in {0,...,5}{
+      \pgfmathsetmacro{\t}{\k/6}
+      \pgfmathsetmacro{\tnext}{(\k+1)/6}
+      \pgfmathsetmacro{\pax}{\ax+\t*(\bx-\ax)}
+      \pgfmathsetmacro{\pay}{\ay+\t*(\by-\ay)-0.045*sin(180*\t)}
+      \pgfmathsetmacro{\pbx}{\ax+\tnext*(\bx-\ax)}
+      \pgfmathsetmacro{\pby}{\ay+\tnext*(\by-\ay)-0.045*sin(180*\tnext)}
+      \draw[faded!30!ink, line width=0.62pt, opacity=0.46, line cap=round]
+        (\pax,\pay) -- (\pbx,\pby);
+      \pgfmathsetmacro{\qax}{\pax+\vx}
+      \pgfmathsetmacro{\qay}{\pay+\vy+0.05*sin(180*\t)}
+      \pgfmathsetmacro{\qbx}{\pbx+\vx}
+      \pgfmathsetmacro{\qby}{\pby+\vy+0.05*sin(180*\tnext)}
+      \draw[faded!30!ink, line width=0.62pt, opacity=0.46, line cap=round]
+        (\qax,\qay) -- (\qbx,\qby);
+    }
+    % its two ends: the left one turned under, the right one squared
+    \draw[faded!30!ink, line width=0.62pt, opacity=0.46, line cap=round]
+      (\ax,\ay) -- ({\ax+\vx},{\ay+\vy});
+    \draw[faded!30!ink, line width=0.62pt, opacity=0.46, line cap=round]
+      (\bx,\by) -- ({\bx+\vx},{\by+\vy});
+    \draw[vellum, line width=0.95pt, opacity=0.22, line cap=round]
+      (\ax,\ay) -- (\bx,\by);
+    \draw[ink, line width=0.70pt, opacity=0.22, line cap=round]
+      ({\ax+\vx},{\ay+\vy}) -- ({\bx+\vx},{\by+\vy+0.05});
+    \draw[vellum, line width=0.55pt, opacity=0.26, line cap=round]
+      ({\ax+\vx-0.02},{\ay+\vy+0.028}) -- ({\bx+\vx-0.02},{\by+\vy+0.078});
+
+    % the left end turned under: the whole of that edge in its own shadow
+    \fill[ink, opacity=0.22]
+      (\ax+0.30,\ay-0.02) -- (\ax+0.34,\ay+\vy-0.02)
+      -- (\ax+\vx+0.02,\ay+\vy-0.06) -- (\ax+\vx-0.02,\ay-0.06) -- cycle;
+    \draw[faded!36!ink, line width=0.45pt, opacity=0.34, line cap=round]
+      (\ax+0.32,\ay-0.03) -- (\ax+0.36,\ay+\vy-0.03);
+    % a shadow lying under the near edge where the cloth stands off the board
+    \fill[ink, opacity=0.20]
+      (\ax+\vx-0.04,\ay+\vy-0.04) -- (\bx+\vx-0.04,\by+\vy-0.04)
+      -- (\bx+\vx+0.06,\by+\vy-0.16) -- (\ax+\vx+0.06,\ay+\vy-0.16) -- cycle;
+
+    % a little flour worked into the weave, and one crease not quite straight
+    \foreach \px/\py/\pr/\po in {-2.60/-0.72/0.012/0.13, -1.60/-0.92/0.010/0.12,
+      -0.40/-0.70/0.011/0.12, 0.60/-0.98/0.010/0.11, 1.06/-0.78/0.011/0.11}{
+      \fill[faded!34!ink, opacity=\po] (\px,\py) circle (\pr);
+    }
+    % the print of a hand pressed flat on it and lifted away
+    \fill[ink, opacity=0.08]
+      (-0.44,-0.76) ellipse [x radius=0.17, y radius=0.075];
+    \draw[vellum, line width=0.50pt, opacity=0.18, line cap=round]
+      (-0.58,-0.70) .. controls (-0.50,-0.67) and (-0.38,-0.67) .. (-0.31,-0.70);
+
+    % —— a finger's width of clean board, and nothing written across it ——
+    \draw[faded!44!vellum, line width=0.32pt, opacity=0.09, line cap=round]
+      (1.90,-1.42) .. controls (2.40,-1.46) and (3.00,-1.44) .. (3.50,-1.38);
+    \draw[faded!44!vellum, line width=0.26pt, opacity=0.07, line cap=round]
+      (3.80,-0.72) .. controls (4.20,-0.76) and (4.60,-0.73) .. (5.00,-0.78);
+
+    % —— cold standing in the air, going nowhere ——
+    \foreach \mx/\my/\mr/\mo in {-4.90/1.40/0.007/0.10, -2.34/1.14/0.006/0.09,
+      -1.46/1.58/0.005/0.08, 0.20/1.24/0.006/0.08, 1.92/1.52/0.006/0.08,
+      3.62/1.10/0.005/0.07, 4.62/1.62/0.005/0.07, -4.30/0.34/0.005/0.07}{
+      \fill[ash!40!vellum, opacity=\mo] (\mx,\my) circle (\mr);
+    }
+
+    % —— the dark coming down over the whole of it ——
+    \shade[inner color=vellum, outer color=ink!54!faded, opacity=0.10]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— six folds, and not one of them a coin ——
+    \node[font=\FellFont\itshape\small, text=ash!54!vellum, opacity=0.88,
+      anchor=west] at (-5.05,-1.62) {six folds, and no coin in them};
+  \end{scope}
+\end{tikzpicture}
