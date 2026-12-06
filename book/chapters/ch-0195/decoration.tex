@@ -1,0 +1,227 @@
+\begin{tikzpicture}
+  % The chapter's heart: the collector's slate, set face-up and square to the
+  % door on the doorstone, and no hand has lifted it. The date cut at the top
+  % and the name cut beneath have filled with frost from the edges inward until
+  % the name is a white shape and not a name. Behind, the door is drawn to a
+  % finger's width of its frame, and the cold stands in the slit. The stone is
+  % pale, the slate darker, and the frost is the only hand that has written.
+
+  % —— the cold air of the small hours ——
+  \shade[top color=night!8!vellum, bottom color=ash!26!vellum, opacity=0.32]
+    (-5.25,-1.80) rectangle (5.25,1.80);
+
+  % —— the door: dark boards, closed to a finger's width ——
+  \fill[night!68!ink, opacity=0.95] (-5.25,1.03) rectangle (5.25,1.80);
+  \begin{scope}
+    \clip (-5.25,1.03) rectangle (5.25,1.80);
+    \shade[top color=ink, bottom color=night!34!ink, opacity=0.26]
+      (-5.25,1.03) rectangle (5.25,1.80);
+  \end{scope}
+  % the planks, and the pale arris of each joint
+  \foreach \px in {-4.46,-3.12,-1.78,-0.44,0.90,2.24,3.58}{
+    \draw[ink, line width=0.55pt, opacity=0.50] (\px,1.03) -- (\px,1.80);
+    \draw[vellum, line width=0.28pt, opacity=0.10] ({\px+0.030},1.03) -- ({\px+0.030},1.80);
+  }
+  % the grain standing up the boards, and one knot
+  \foreach \gx/\go in {%
+    -4.94/0.09, -4.12/0.08, -3.70/0.07, -2.62/0.09, -2.06/0.07,
+    -1.22/0.08, -0.80/0.07, 0.10/0.09, 0.52/0.07, 1.58/0.08,
+    2.02/0.07, 2.90/0.09, 3.30/0.07}{
+    \draw[faded!40!vellum, line width=0.24pt, opacity=\go, line cap=round]
+      (\gx,1.04) .. controls ({\gx+0.030},1.30) and ({\gx-0.030},1.56) .. ({\gx+0.010},1.80);
+  }
+  \fill[ink, opacity=0.34] (0.62,1.44) ellipse [x radius=0.050, y radius=0.088];
+  \draw[vellum, line width=0.24pt, opacity=0.12]
+    (0.62,1.44) ellipse [x radius=0.050, y radius=0.088];
+  % the slit: the door short of the frame, and the cold standing in it
+  \fill[vellum, opacity=0.20] (4.12,1.02) rectangle (4.33,1.80);
+  \fill[vellum, opacity=0.66] (4.19,1.02) rectangle (4.28,1.80);
+  \fill[ink, opacity=0.60] (4.30,1.02) rectangle (4.37,1.80);
+  \fill[night!48!ink, opacity=0.92] (4.37,1.02) rectangle (5.25,1.80);
+  \draw[vellum, line width=0.24pt, opacity=0.16] (4.37,1.02) -- (4.37,1.80);
+
+  % —— the doorstone, broad and pale ——
+  \fill[ash!36!vellum, opacity=0.97]
+    (-5.25,0.94) -- (5.25,0.88) -- (5.25,-1.30) -- (-5.25,-1.40) -- cycle;
+  \begin{scope}
+    \clip (-5.25,0.94) -- (5.25,0.88) -- (5.25,-1.30) -- (-5.25,-1.40) -- cycle;
+    \shade[top color=vellum, bottom color=ash!48!faded, opacity=0.22]
+      (-5.25,-1.40) rectangle (5.25,0.94);
+    % the cold skewed into the right third of the stone
+    \fill[night!16!vellum, opacity=0.16] (2.20,0.94) rectangle (5.25,-1.40);
+    % the door's contact shadow lying along the stone's far edge
+    \fill[ink, opacity=0.16] (-5.25,0.84) rectangle (5.25,1.03);
+    % one seam running across, worn pale where feet go over it
+    \draw[faded!38!ink, line width=0.30pt, opacity=0.24, line join=round]
+      (-5.25,-0.66) -- (-3.70,-0.70) -- (-2.10,-0.64) -- (-0.30,-0.72)
+      -- (1.80,-0.66) -- (3.60,-0.74) -- (5.25,-0.68);
+    \draw[vellum, line width=0.30pt, opacity=0.22, line join=round]
+      (-5.25,-0.694) -- (-3.70,-0.734) -- (-2.10,-0.674) -- (-0.30,-0.754)
+      -- (1.80,-0.694) -- (3.60,-0.774) -- (5.25,-0.714);
+    % pits, and the grain of the bed
+    \foreach \sx/\sy/\sr/\so in {%
+      -4.72/0.30/0.009/0.20, -4.12/-0.14/0.007/0.16, -3.44/0.62/0.006/0.14,
+      -2.86/-0.34/0.008/0.18, 2.66/0.46/0.007/0.16, 3.34/0.12/0.009/0.18,
+      3.92/-0.26/0.007/0.14, 4.56/0.54/0.006/0.12}{
+      \fill[faded!44!ink, opacity=\so] (\sx,\sy) circle (\sr);
+    }
+    % rime lying along the foot of the door
+    \fill[vellum, opacity=0.30]
+      (-5.25,0.855) .. controls (-3.40,0.895) and (-1.20,0.865) .. (0.40,0.880)
+      .. controls (2.20,0.895) and (3.90,0.870) .. (5.25,0.880)
+      .. controls (3.90,0.900) and (2.20,0.920) .. (0.40,0.910)
+      .. controls (-1.20,0.900) and (-3.40,0.920) .. (-5.25,0.900) -- cycle;
+  \end{scope}
+  % the stone's front arris and the lip below it
+  \fill[ash!32!ink, opacity=0.88]
+    (-5.25,-1.40) -- (5.25,-1.30) -- (5.25,-1.56) -- (-5.25,-1.64) -- cycle;
+  \draw[ink, line width=0.42pt, opacity=0.42] (-5.25,-1.40) -- (5.25,-1.30);
+  \draw[vellum, line width=0.70pt, opacity=0.28, line cap=round]
+    (-5.25,-1.406) -- (5.25,-1.306);
+  \fill[ink, opacity=0.28]
+    (-5.25,-1.64) -- (5.25,-1.56) -- (5.25,-1.80) -- (-5.25,-1.80) -- cycle;
+
+  % —— two days of feet going round the stone, and the frost worn off the way ——
+  \draw[ash!36!vellum, line width=2.40pt, opacity=0.24, line cap=round]
+    (-3.72,0.58) .. controls (-4.02,0.04) and (-3.96,-0.52) .. (-3.38,-1.12);
+  \draw[ash!32!vellum, line width=1.20pt, opacity=0.18, line cap=round]
+    (-3.36,0.56) .. controls (-3.66,0.02) and (-3.60,-0.50) .. (-3.02,-1.04);
+  \draw[faded!26!ink, line width=0.30pt, opacity=0.13, line cap=round]
+    (-4.06,0.54) .. controls (-4.30,0.00) and (-4.24,-0.54) .. (-3.66,-1.16);
+
+  % —— the slate's shadow, and the slate ——
+  \begin{scope}[shift={(0,-0.04)}, scale=1.26]
+  \fill[ink, opacity=0.22]
+    (-1.86,-0.42) -- (1.88,-0.34) -- (1.94,-0.46) -- (-1.90,-0.54) -- cycle;
+  \fill[ink, opacity=0.09]
+    (-1.90,-0.54) -- (1.94,-0.46) -- (1.98,-0.56) -- (-1.94,-0.64) -- cycle;
+  % the stone of it: grey as a well-cover, one edge rough where it was split
+  \fill[ash!26!ink, opacity=0.92]
+    (-2.02,0.50) -- (1.72,0.58) -- (1.84,-0.08) -- (1.80,-0.20) -- (1.88,-0.34)
+    -- (1.30,-0.350) -- (0.98,-0.362) -- (0.60,-0.365) -- (0.22,-0.379)
+    -- (-0.20,-0.381) -- (-0.58,-0.396) -- (-1.02,-0.399) -- (-1.40,-0.413)
+    -- (-1.86,-0.42) -- cycle;
+  \begin{scope}
+    \clip (-2.02,0.50) -- (1.72,0.58) -- (1.88,-0.34) -- (-1.86,-0.42) -- cycle;
+    \shade[left color=vellum, right color=ink!40!ash, opacity=0.22]
+      (-2.10,-0.50) rectangle (1.90,0.62);
+    \fill[ink, opacity=0.12] (0.90,-0.50) rectangle (1.90,0.62);
+    % one pale vein in the empty right of it
+    \draw[vellum, line width=0.30pt, opacity=0.22, line join=round]
+      (1.62,0.52) -- (1.40,0.30) -- (1.24,0.20) -- (1.38,0.02);
+    \fill[faded!40!vellum, opacity=0.22] (1.18,0.14) circle (0.010);
+    \fill[faded!40!vellum, opacity=0.18] (1.46,-0.14) circle (0.008);
+  \end{scope}
+  \draw[faded!60!ink, line width=0.40pt, opacity=0.50, line join=round]
+    (-2.02,0.50) -- (1.72,0.58) -- (1.84,-0.08) -- (1.80,-0.20) -- (1.88,-0.34)
+    -- (1.30,-0.350) -- (0.98,-0.362) -- (0.60,-0.365) -- (0.22,-0.379)
+    -- (-0.20,-0.381) -- (-0.58,-0.396) -- (-1.02,-0.399) -- (-1.40,-0.413)
+    -- (-1.86,-0.42) -- cycle;
+  \draw[vellum, line width=0.70pt, opacity=0.24, line cap=round]
+    (-2.02,0.50) -- (1.72,0.58);
+  \draw[gold!34!vellum, line width=0.30pt, opacity=0.14, line cap=round]
+    (-2.02,0.492) -- (1.72,0.572);
+  % splinters standing up along the split, and a chip out of the near corner
+  \foreach \cxx/\cyy/\ca in {-1.40/-0.413/-104, -1.02/-0.399/-96, -0.58/-0.396/-101,
+    -0.20/-0.381/-94, 0.60/-0.365/-99, 1.30/-0.350/-93}{
+    \draw[vellum, line width=0.40pt, opacity=0.28, line cap=round]
+      (\cxx,\cyy) -- ++(\ca:0.042);
+    \fill[ash!58!vellum, opacity=0.32] (\cxx,\cyy) circle (0.008);
+  }
+  \fill[ash!40!vellum, opacity=0.70]
+    (1.88,-0.34) -- (1.78,-0.315) -- (1.80,-0.20) -- (1.74,-0.225) -- (1.82,-0.36) -- cycle;
+  \draw[vellum, line width=0.30pt, opacity=0.26, line cap=round]
+    (1.78,-0.315) -- (1.82,-0.36);
+  % the cold shining along the near arris, so the slab has a thickness
+  \draw[vellum, line width=0.50pt, opacity=0.20, line cap=round]
+    (-1.86,-0.418) -- (1.88,-0.338);
+
+  % —— the date cut at the top: six strokes and a seventh ——
+  \foreach \i in {0,...,6}{
+    \pgfmathsetmacro{\lx}{-1.34+0.145*\i}
+    \pgfmathsetmacro{\ly}{0.250+0.0214*(\lx+1.34)}
+    \pgfmathsetmacro{\lh}{0.116+0.006*sin(57*\i+20)}
+    \draw[ink!60!ash, line width=1.32pt, opacity=0.44, line cap=round]
+      (\lx,\ly) -- ({\lx+0.006},{\ly+\lh});
+    \draw[vellum, line width=0.66pt, opacity=0.86, line cap=round]
+      (\lx,\ly) -- ({\lx+0.006},{\ly+\lh});
+    \fill[vellum, opacity=0.36] ({\lx+0.006},{\ly+\lh})
+      ellipse [x radius=0.021, y radius=0.012];
+  }
+
+  % —— the name cut longer beneath: angular strokes of a hand not ours ——
+  \foreach \gx/\gh/\atwo/\btwo in {%
+    -1.38/0.190/0.088/0.070, -1.24/0.162/0.096/0.150,
+    -1.10/0.182/0.082/0.090, -0.96/0.154/0.100/0.040,
+    -0.74/0.192/0.106/0.170, -0.58/0.168/0.062/0.100,
+    -0.30/0.184/0.090/0.060, -0.16/0.158/0.080/0.140,
+    0.02/0.192/0.098/0.110, 0.40/0.170/0.074/0.040,
+    0.56/0.150/0.064/0.120}{
+    \pgfmathsetmacro{\gy}{0.020+0.0214*(\gx+1.40)}
+    \draw[ink!60!ash, line width=1.60pt, opacity=0.46, line cap=round]
+      (\gx,\gy) -- (\gx,{\gy+\gh});
+    \draw[vellum, line width=1.30pt, opacity=0.32, line cap=round]
+      (\gx,\gy) -- (\gx,{\gy+\gh});
+    \draw[vellum, line width=0.70pt, opacity=0.92, line cap=round]
+      (\gx,\gy) -- (\gx,{\gy+\gh});
+    \draw[ink!60!ash, line width=1.48pt, opacity=0.46, line cap=round]
+      (\gx,{\gy+0.010}) -- ({\gx+\atwo},{\gy+\btwo});
+    \draw[vellum, line width=1.18pt, opacity=0.32, line cap=round]
+      (\gx,{\gy+0.010}) -- ({\gx+\atwo},{\gy+\btwo});
+    \draw[vellum, line width=0.66pt, opacity=0.92, line cap=round]
+      (\gx,{\gy+0.010}) -- ({\gx+\atwo},{\gy+\btwo});
+  }
+  % and the frost brimming in the cuts, so that the lower line is one white
+  % shape and no letter can be got whole out of it
+  \begin{scope}
+    \clip (-2.02,0.50) -- (1.72,0.58) -- (1.88,-0.34) -- (-1.86,-0.42) -- cycle;
+    % the rime standing in the cut of the strokes, and spilling a little
+    \foreach \bx/\by/\br/\bo in {%
+      -1.38/0.012/0.030/0.45, -1.02/0.010/0.028/0.45,
+      -0.74/0.012/0.026/0.40, -0.16/0.010/0.026/0.40,
+      0.02/0.012/0.028/0.40, 0.56/0.010/0.024/0.36}{
+      \fill[vellum, opacity=\bo] (\bx,\by) ellipse [x radius=\br, y radius={0.62*\br}];
+    }
+    % a few needles standing up out of the rime, finer than the rest
+    \foreach \cx/\cy/\ang/\len in {%
+      -1.34/0.052/70/0.058, -0.72/0.056/66/0.052, -0.14/0.052/72/0.048,
+      0.04/0.058/68/0.050, 0.44/0.046/64/0.044}{
+      \draw[vellum, line width=0.22pt, opacity=0.44, line cap=round]
+        (\cx,\cy) -- ++(\ang:\len);
+      \draw[vellum, line width=0.16pt, opacity=0.32, line cap=round]
+        ({\cx+0.022},{\cy+0.018}) -- ++(\ang+46:0.026);
+    }
+  \end{scope}
+
+  % —— the rime coming up out of the split corner, needle on needle ——
+  \foreach \cx/\cy/\ang/\len in {%
+    -1.80/-0.28/104/0.130, -1.68/-0.12/126/0.110, -1.58/-0.30/86/0.100,
+    -1.86/0.00/112/0.120, -1.72/-0.36/76/0.090, -1.42/-0.34/96/0.080}{
+    \draw[vellum, line width=0.30pt, opacity=0.50, line cap=round]
+      (\cx,\cy) -- ++(\ang:\len);
+    \draw[vellum, line width=0.20pt, opacity=0.38, line cap=round]
+      ({\cx+0.40*\len*cos(\ang)},{\cy+0.40*\len*sin(\ang)}) -- ++(\ang+54:{0.40*\len});
+    \fill[vellum, opacity=0.20] (\cx,\cy) circle (0.018);
+  }
+  % the crust along the near arris: the slate freezing into its place
+  \fill[vellum, opacity=0.30]
+    (-1.92,-0.432) .. controls (-1.20,-0.440) and (-0.30,-0.392) .. (0.52,-0.380)
+    .. controls (-0.30,-0.372) and (-1.20,-0.414) .. (-1.92,-0.408) -- cycle;
+  \end{scope}
+  % the frost crusted along its foot, and gone over the stone a little
+  \foreach \fx/\fy/\fr/\fo in {%
+    -2.46/-0.58/0.011/0.26, -1.86/-0.62/0.007/0.20, -0.94/-0.56/0.009/0.22,
+    0.10/-0.57/0.006/0.18, 1.34/-0.54/0.009/0.20, 2.52/-0.55/0.007/0.18,
+    3.34/-0.40/0.006/0.14, 4.62/-0.62/0.008/0.13,
+    1.72/-0.24/0.005/0.14, 3.96/-0.18/0.006/0.13}{
+    \fill[vellum, opacity=\fo] (\fx,\fy) circle (\fr);
+  }
+
+  % —— the dark coming down over the whole of it ——
+  \shade[inner color=vellum, outer color=ink!44!faded, opacity=0.11]
+    (-5.25,-1.80) rectangle (5.25,1.80);
+
+  % —— unread, and standing at the door ——
+  \node[font=\FellFont\itshape\scriptsize, text=faded, opacity=0.86]
+    at (3.10,-0.92) {a white shape, unread};
+\end{tikzpicture}
