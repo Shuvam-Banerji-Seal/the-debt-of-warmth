@@ -2,7 +2,7 @@
 
 - Chapters complete: **198**
 - Words of story: **3,914,619**
-- Current chapter: 198 (step: publish, scene 7)
+- Current chapter: 199 (step: plan, scene 1)
 - Last chapter: The House Asks (Days 645–647 · Frost 11–13, Y.H. 814)
 - Author calls so far: 2180 (tokens in 389,560,208, out 54,388,275)
 - Updated: 2026-12-06 19:39
