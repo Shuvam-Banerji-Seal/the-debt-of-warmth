@@ -8,7 +8,7 @@ species: human (Keldish)
 origin: "Keld Keep, the First Seam, the Rim"
 affiliation: "the Keldish survey of the rim-seam; the Order of the Tenth Clamp; hunter of seam-serpents"
 status: alive
-first_appearance: 200
+first_appearance: null
 ---
 
 ## Appearance
@@ -61,7 +61,7 @@ No chapters are written yet. He enters in the survey shaft, listening to a wall 
 
 ## Chapter Log
 
-- No chapters written yet; first appearance planned for Ch 200 (the First Seam, the crossed-out page).
+- Ch 200: did not appear, and the plan that had him enter at Chapter 200 is superseded. The Vail story has reached only **Day 653** at Chapter 200 — the boy is six months old, carried at a hip — and the Keld journey, the First Seam and the crossed-out page lie years off. He waits in the shaft with his tally and his two translations.
 
 ## Secrets (private)
 
