@@ -114,7 +114,7 @@ The refrain, as the wall keeps it after every verse but the fifth:
 - The stack went up the clay road to the houses that fired.
 - The pit is down to the grey, and the grey is not for firing.
 - The buyer came once and did not come again.
-- The last firing was fired with the coin kept for barley.
+- The last firing was bought with the coin kept for barley.
 
 That is the bill. A bill is not a song. Say it flat and let the ash have it.
 
@@ -152,7 +152,7 @@ The charcoal is Tilda's, pressed hard at the ends of words, on the back of a spo
 
 # At the head and in the gutter
 
-The slip at the head is the slip I thin the charcoal with; it has dried into the grain and gone the colour of a green pot. The scorch at the second fold is where the leaf lay too near the mouth on the second day. The chip in the crease is green glaze off the last firing, and I have not tried to fit it to a pot. The grey along the outer fold came off a cuff laid on the ash before the yard was up. The ring at the foot is small ale, set down at the first verse and never lifted, gone dark. The strand in the sewing is grey wool off the sacking; it has a knot in it that I did not tie. The notch in the edge is where the word would not come; it is the width of the word and I have not written the word. The white in the margin is the master's; the narrow hand above it is the clerk's; the charcoal underneath is my daughter's; and the line at the foot is nobody's.
+The slip at the head is the slip I thin the charcoal with; it has dried into the grain and gone the colour of a green pot. The scorch at the second fold is where the leaf lay too near the mouth on the second day. The chip in the crease is green glaze off the last firing, and I have not tried to fit it to a pot. The grey along the outer fold came off a cuff laid on the ash before the yard was up. The ring at the foot is small ale, set down at the first verse and never lifted, gone dark. The strand in the sewing is grey wool off the sacking; it has a knot in it that I did not tie. The notch in the edge is where the word would not come; it is the width of *again* and I have not written it. The white in the margin is the master's; the narrow hand above it is the clerk's; the charcoal underneath is my daughter's; and the line at the foot is nobody's.
 
 # At the foot, in a hand nobody will own
 
