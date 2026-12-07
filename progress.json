@@ -13,7 +13,7 @@
     "portraits"
   ],
   "chapter": 202,
-  "step": "decorate",
+  "step": "publish",
   "scene": 7,
   "consolidated_through": 200,
   "built": {
@@ -29,12 +29,12 @@
     "10": 200,
     "11": 201
   },
-  "calls": 2223,
+  "calls": 2224,
   "failures_in_row": 0,
   "started": "2026-11-24T16:12:18.947325",
   "words_total": 3992493,
-  "tokens_in": 400395624,
-  "tokens_out": 56621710,
+  "tokens_in": 400438196,
+  "tokens_out": 56657604,
   "restarts": [
     {
       "at": "2026-11-24",

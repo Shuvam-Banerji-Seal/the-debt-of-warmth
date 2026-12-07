@@ -1,0 +1,219 @@
+\begin{tikzpicture}
+  % The chapter's heart: the wheel standing nine days in its own dust, the two
+  % pale prints still sharp at the heels of the hands, and the half-door drawn
+  % to --- a hand's width, not latched --- with the last of the dusk lying in
+  % that width and going no further. The hollow seat is empty. The district has
+  % already priced what this house has not offered.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— the shed's dark, and the cold standing in it ——
+    \fill[night!64!ink] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[top color=night!86!ink, bottom color=night!34!ash, opacity=0.62]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— the wall boards behind, gone into the dark ——
+    \foreach \bx/\bo in {-5.00/0.06, -4.14/0.05, -3.28/0.05, -2.42/0.04,
+      -1.56/0.05, -0.70/0.04, 0.16/0.04, 1.02/0.05, 1.88/0.04, 2.74/0.05}{
+      \draw[faded!44!vellum, line width=0.30pt, opacity=\bo]
+        (\bx,1.80) -- (\bx,-0.80);
+    }
+    % the wall's foot, shadowed where the boards stand off the flags
+    \shade[top color=ink!52!faded, bottom color=night!60!ink, opacity=0.30]
+      (-5.25,-1.02) rectangle (3.10,-0.78);
+    \draw[ink, line width=0.70pt, opacity=0.42]
+      (-5.25,-0.84) -- (5.25,-0.96);
+
+    % —— the floor, its boards running away to the door ——
+    \fill[faded!22!night, opacity=0.92]
+      (-5.25,-0.84) -- (5.25,-0.96) -- (5.25,-1.80) -- (-5.25,-1.80) -- cycle;
+    \foreach \i in {0,...,4}{
+      \pgfmathsetmacro{\ly}{-1.02-0.19*\i}
+      \pgfmathsetmacro{\ry}{-0.90-0.02*\i}
+      \draw[faded!38!vellum, line width=0.32pt, opacity=0.10, line cap=round]
+        (-5.25,\ly) -- (3.60,\ry);
+    }
+    \draw[faded!34!vellum, line width=0.26pt, opacity=0.07, line cap=round]
+      (-5.25,-1.58) -- (3.62,-1.20);
+
+    % —— the last of the dusk, lying in a hand's width on the flags ——
+    \fill[gold!26!vellum, opacity=0.26]
+      (3.44,-0.90) -- (3.98,-0.86) -- (0.34,-1.80) -- (-0.86,-1.80) -- cycle;
+    \fill[gold!34!vellum, opacity=0.20]
+      (3.60,-0.90) -- (3.88,-0.885) -- (0.96,-1.80) -- (0.16,-1.80) -- cycle;
+    % the shadow the wheel throws back from that light, long and to the left
+    \fill[ink, opacity=0.34, rotate around={-7:(-2.90,-1.18)}]
+      (-2.90,-1.18) ellipse [x radius=1.44, y radius=0.215];
+    \fill[ink, opacity=0.22, rotate around={-7:(-2.90,-1.14)}]
+      (-2.90,-1.14) ellipse [x radius=1.62, y radius=0.150];
+
+    % —— the hollow seat, empty, to the left of the wheel ——
+    \fill[faded!16!ink, opacity=0.97]
+      (-4.94,-0.46) .. controls (-4.30,-0.30) and (-3.86,-0.32) .. (-3.52,-0.50)
+      -- (-3.56,-0.90) -- (-4.96,-0.88) -- cycle;
+    \draw[faded!34!vellum, line width=0.45pt, opacity=0.22, line cap=round]
+      (-4.92,-0.48) .. controls (-4.28,-0.32) and (-3.88,-0.34) .. (-3.54,-0.52);
+    \draw[faded!26!vellum, line width=0.30pt, opacity=0.12, line cap=round]
+      (-4.88,-0.62) .. controls (-4.30,-0.50) and (-3.90,-0.51) .. (-3.56,-0.64);
+    % the hollow in the log, worn to the shape of someone who is not here
+    \fill[ink, opacity=0.60]
+      (-4.28,-0.50) ellipse [x radius=0.58, y radius=0.115];
+    \fill[ash!54!vellum, opacity=0.16]
+      (-4.28,-0.49) ellipse [x radius=0.51, y radius=0.086];
+    \draw[faded!40!vellum, line width=0.40pt, opacity=0.20, line cap=round]
+      (-4.84,-0.575) .. controls (-4.60,-0.40) and (-4.10,-0.38) .. (-3.72,-0.545);
+    \draw[faded!20!ink, line width=2.30pt, opacity=0.86, line cap=round]
+      (-4.68,-0.86) -- (-4.76,-1.20);
+    \draw[faded!20!ink, line width=2.30pt, opacity=0.86, line cap=round]
+      (-3.80,-0.88) -- (-3.72,-1.19);
+
+    % —— the rail the wheel stands on ——
+    \draw[faded!20!ink, line width=2.60pt, opacity=0.90, line cap=round]
+      (-3.58,-1.21) -- (-0.30,-1.07);
+
+    % —— the wheel: nine days standing, in an even coat of dust ——
+    \draw[faded!22!ink, line width=3.60pt, opacity=0.94]
+      (-1.98,-0.44) ellipse [x radius=1.50, y radius=0.395];
+    \draw[faded!20!ink, line width=1.20pt, opacity=0.60]
+      (-1.98,-0.44) ellipse [x radius=1.38, y radius=0.330];
+    \foreach \a in {0,36,...,324}{
+      \pgfmathsetmacro{\sx}{-1.98+1.42*cos(\a)}
+      \pgfmathsetmacro{\sy}{-0.44+0.305*sin(\a)}
+      \draw[faded!30!vellum, line width=0.75pt, opacity=0.22, line cap=round]
+        (-1.98,-0.44) -- (\sx,\sy);
+    }
+    % the rim's lit shoulder, where the dusk does not reach
+    \draw[faded!44!vellum, line width=0.55pt, opacity=0.18, line cap=round]
+      (-3.10,-0.60) arc [start angle=196, end angle=250,
+        x radius=1.47, y radius=0.385];
+    % the hub, and the dust that has settled on its crown
+    \fill[ink!70!faded, opacity=0.96] (-1.98,-0.44) ellipse [x radius=0.135, y radius=0.058];
+    \fill[ash!50!vellum, opacity=0.16] (-2.02,-0.40) ellipse [x radius=0.075, y radius=0.024];
+
+    % —— the two uprights, splayed past the rim, standing in front of it ——
+    \draw[faded!22!ink, line width=2.60pt, opacity=0.94, line cap=round]
+      (-3.12,0.40) -- (-3.58,-1.20);
+    \draw[faded!22!ink, line width=2.60pt, opacity=0.94, line cap=round]
+      (-0.72,0.40) -- (-0.32,-1.07);
+    \draw[faded!30!vellum, line width=0.45pt, opacity=0.20, line cap=round]
+      (-3.16,0.36) -- (-3.60,-1.16);
+    \draw[faded!30!vellum, line width=0.45pt, opacity=0.20, line cap=round]
+      (-0.76,0.36) -- (-0.36,-1.03);
+
+    % —— the spindle, and the head above it ——
+    \draw[ink!86!faded, line width=2.30pt, opacity=0.94, line cap=round]
+      (-2.05,-0.44) -- (-2.03,0.40);
+    \draw[ink!86!faded, line width=2.30pt, opacity=0.94, line cap=round]
+      (-1.91,-0.44) -- (-1.89,0.40);
+    \draw[faded!36!vellum, line width=0.40pt, opacity=0.28, line cap=round]
+      (-2.06,-0.40) -- (-2.04,0.38);
+    % the head's rim, its bat, and the shadow the near edge throws
+    \draw[faded!18!ink, line width=3.20pt, opacity=0.95]
+      (-1.96,0.62) ellipse [x radius=1.42, y radius=0.295];
+    \fill[ash!26!ink, opacity=0.98]
+      (-1.96,0.635) ellipse [x radius=1.31, y radius=0.240];
+    \fill[ink, opacity=0.26]
+      (-1.96,0.565) ellipse [x radius=1.28, y radius=0.190];
+    \draw[faded!30!vellum, line width=0.45pt, opacity=0.16, line cap=round]
+      (-3.20,0.63) arc [start angle=178, end angle=222,
+        x radius=1.34, y radius=0.245];
+
+    % —— the dust on the bat, even, and lifted nowhere except by hands ——
+    \fill[ash!56!vellum, opacity=0.15]
+      (-1.96,0.635) ellipse [x radius=1.28, y radius=0.228];
+    \foreach \dx/\dy/\dr/\do in {%
+      -2.90/0.66/0.011/0.16, -2.52/0.55/0.009/0.12, -2.14/0.70/0.012/0.15,
+      -1.74/0.53/0.009/0.11, -1.20/0.68/0.010/0.13, -0.86/0.56/0.009/0.11,
+      -2.68/0.74/0.008/0.10, -1.58/0.73/0.008/0.10, -2.30/0.48/0.007/0.09}{
+      \fill[vellum, opacity=\do] (\dx,\dy) circle (\dr);
+    }
+
+    % —— the two pale prints, sharp at the heels of the hands ——
+    \fill[vellum, opacity=0.16]
+      (-2.56,0.692) ellipse [x radius=0.185, y radius=0.058];
+    \fill[vellum, opacity=0.08]
+      (-2.55,0.726) ellipse [x radius=0.145, y radius=0.040];
+    \draw[vellum, line width=0.85pt, opacity=0.40, line cap=round]
+      (-2.72,0.662) .. controls (-2.60,0.638) and (-2.48,0.638) .. (-2.40,0.666);
+    \draw[vellum, line width=0.45pt, opacity=0.12, line cap=round]
+      (-2.63,0.718) -- (-2.65,0.752);
+    \draw[vellum, line width=0.45pt, opacity=0.12, line cap=round]
+      (-2.56,0.721) -- (-2.57,0.758);
+    \draw[vellum, line width=0.45pt, opacity=0.12, line cap=round]
+      (-2.49,0.721) -- (-2.49,0.759);
+    \draw[vellum, line width=0.45pt, opacity=0.11, line cap=round]
+      (-2.43,0.717) -- (-2.41,0.751);
+
+    \fill[vellum, opacity=0.16]
+      (-1.36,0.692) ellipse [x radius=0.185, y radius=0.058];
+    \fill[vellum, opacity=0.08]
+      (-1.35,0.726) ellipse [x radius=0.145, y radius=0.040];
+    \draw[vellum, line width=0.85pt, opacity=0.40, line cap=round]
+      (-1.52,0.662) .. controls (-1.40,0.638) and (-1.28,0.638) .. (-1.20,0.666);
+    \draw[vellum, line width=0.45pt, opacity=0.12, line cap=round]
+      (-1.43,0.718) -- (-1.45,0.752);
+    \draw[vellum, line width=0.45pt, opacity=0.12, line cap=round]
+      (-1.36,0.721) -- (-1.37,0.758);
+    \draw[vellum, line width=0.45pt, opacity=0.12, line cap=round]
+      (-1.29,0.721) -- (-1.29,0.759);
+    \draw[vellum, line width=0.45pt, opacity=0.11, line cap=round]
+      (-1.23,0.717) -- (-1.21,0.751);
+
+    % —— the post, and the hand's width the half-door was drawn to ——
+    \fill[ink!90!faded, opacity=0.98] (3.14,-0.92) rectangle (3.44,1.80);
+    \draw[faded!34!vellum, line width=0.40pt, opacity=0.20, line cap=round]
+      (3.18,-0.90) -- (3.18,1.80);
+    \fill[gold!30!vellum, opacity=0.52] (3.44,1.80) -- (3.98,1.80)
+      -- (3.98,-0.86) -- (3.44,-0.90) -- cycle;
+    \fill[vellum, opacity=0.34] (3.58,1.80) rectangle (3.80,-0.878);
+    \shade[inner color=gold!44!vellum, outer color=night!60!ink, opacity=0.12]
+      (3.70,-0.30) ellipse [x radius=1.10, y radius=1.70];
+
+    % —— the half-door itself, drawn to, not latched ——
+    \fill[ink!86!faded, opacity=0.99] (3.98,-0.88) rectangle (5.25,1.80);
+    \draw[faded!40!vellum, line width=0.55pt, opacity=0.26, line cap=round]
+      (4.02,-0.87) -- (4.02,1.80);
+    \foreach \px/\po in {4.38/0.05, 4.76/0.04, 5.12/0.04}{
+      \draw[faded!38!vellum, line width=0.32pt, opacity=\po]
+        (\px,-0.88) -- (\px,1.80);
+    }
+    % the ledge across it, lit along its top and shadowing the board beneath
+    \fill[faded!12!ink, opacity=0.92] (3.98,0.10) rectangle (5.25,0.24);
+    \shade[left color=gold!12!faded, right color=night!62!ink, opacity=0.52]
+      (3.98,-0.88) rectangle (5.25,1.80);
+    \draw[gold!32!vellum, line width=0.40pt, opacity=0.20, line cap=round]
+      (4.00,0.242) -- (5.25,0.242);
+    \fill[ink, opacity=0.18] (3.98,-0.04) rectangle (5.25,0.08);
+    \fill[ink, opacity=0.08] (3.98,-0.16) rectangle (5.25,-0.04);
+    % the hasp hanging open on the post, with nothing for it to catch
+    \fill[ink!60!faded, opacity=0.94] (3.10,0.02) rectangle (3.44,0.14);
+    \draw[ink!66!faded, line width=1.50pt, opacity=0.92, line cap=round]
+      (3.34,0.06) -- (3.30,-0.14) .. controls (3.28,-0.22) and (3.20,-0.22) .. (3.19,-0.13);
+    \draw[faded!44!vellum, line width=0.28pt, opacity=0.30, line cap=round]
+      (3.34,0.10) -- (3.31,-0.12);
+
+    % —— the dust of the shed, turning slowly in the light of the gap ——
+    \foreach \mx/\my/\mr/\mo in {%
+      -4.60/1.10/0.007/0.10, -3.72/0.94/0.006/0.08, -3.06/1.22/0.006/0.09,
+      -2.34/0.12/0.006/0.08, -1.62/0.98/0.005/0.08, -0.96/0.24/0.006/0.09,
+      -0.24/1.06/0.005/0.07, 0.42/0.36/0.006/0.09, 1.06/0.88/0.005/0.08,
+      1.70/0.06/0.006/0.09, 2.34/0.72/0.005/0.08, 2.92/0.30/0.006/0.10,
+      3.18/1.18/0.005/0.09, 3.66/0.64/0.007/0.14, 3.72/-0.42/0.006/0.13,
+      4.32/0.86/0.005/0.08, -4.20/-1.52/0.006/0.08, -2.70/-1.66/0.005/0.07,
+      -0.60/-1.58/0.006/0.08, 1.80/-1.50/0.005/0.07}{
+      \fill[ash!44!vellum, opacity=\mo] (\mx,\my) circle (\mr);
+    }
+    \foreach \mx/\my/\mr in {3.50/1.20/0.006, 3.62/0.42/0.007, 3.84/0.94/0.005}{
+      \fill[vellum, opacity=0.28] (\mx,\my) circle (\mr);
+    }
+
+    % —— the dark coming down over the whole of it ——
+    \shade[inner color=vellum, outer color=ink!56!faded, opacity=0.14]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— the yard has a price; the house has not said one ——
+    \node[font=\FellFont\itshape\small, text=ash!38!vellum, opacity=0.90,
+      anchor=west] at (-5.05,1.54) {there is no third thing a wheel does};
+  \end{scope}
+\end{tikzpicture}
