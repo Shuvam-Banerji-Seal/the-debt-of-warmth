@@ -1,11 +1,11 @@
 ---
 title: The Sermon at the Well-Shrine, Being What Marda of the First House Said in the Bare Ring on the Long Night of Y.H. 813, with the Game of the Stone, the Stone-Song Left with the Ninth Place Held for Two Breaths, the Turnings in a Tally, a Factor's Clerk's Correction, and a Line at the Foot in a Hand Nobody Will Own
 kind: A ridge-sermon of the six houses of Cold Acre, preached at the well-shrine of the well that never freezes on the Long Night, when no fire is lit; the sayings in the short Cold Acre speech set down in Grathic, the game in the writer's own charcoal, the song with the ninth place held for two breaths, the turnings in a tally, one correction in the narrow upright Ledgerhand of a factor's clerk at Greybank, a slate-woman's line and a fourth-house woman's charcoal in the margins, and one line at the foot in a hand nobody will own
-provenance: Preached on the Long Night of Y.H. 813 (Day 392), in the bare ring at the well-shrine of the well that never freezes at Cold Acre, two leagues north of Sill, by Marda of the first house, who has kept the well-rope since Nils's hands gave out; written that night by Mave of the third house, who carried the stone in the game the year before, in charcoal on the back of a sheep-count tally spoiled by red ochre, by the well, which gives no light; folded into oiled sacking and kept under the loose stone of the curb in the nick where the rope is coiled. Copied at Greybank in Ilmen of Y.H. 814 onto the back of a voided grain-warrant, where a factor's clerk set his hand above. It survives with well-clay in the grain at the head, a frost-ring that took two words off the second leaf, a red-ochre smear along the fold, a thread of grey wool from the stone's carrying, the stone's round print twice through the lower fold, a salt bloom along the gutter, a barley awn in the crease, a grey Ash print nobody will own, the clerk's corrections above, and the line at the foot never claimed
+provenance: Preached on the Long Night of Y.H. 813 (Day 392), in the bare ring at the well-shrine of the well that never freezes at Cold Acre, two leagues north of Sill, by Marda of the first house, who has kept the well-rope since Nils's hands gave out; written that night by Mave of the third house, who carried the stone in the last game, in charcoal on the back of a sheep-count tally spoiled by red ochre, by the well, which gives no light; folded into oiled sacking and kept under the loose stone of the curb in the nick where the rope is coiled. Copied at Greybank in Ilmen of Y.H. 814 onto the back of a voided grain-warrant, where a factor's clerk set his hand above. It survives with well-clay in the grain at the head, a frost-ring that took two words off the second leaf, a red-ochre smear along the fold, a thread of grey wool from the stone's carrying, the stone's round print twice through the lower fold, a salt bloom along the gutter, a barley awn in the crease, a grey Ash print nobody will own, the clerk's corrections above, and the line at the foot never claimed
 relates_to: [Cold Acre, the ridge, the six houses, the bare ring, the well that never freezes, the well-shrine, the stone curb, the well-rope, the twelfth link, the clay dish, the game of the stone, the untaken turn, the two breaths, the stone-song, the Long Night, the Five, the Return, the Hearth, the measure, one in twelve, the Ash barrow, the slate-woman, Greybank, the factor at Greybank, Ledgerhand, Grathic, Y.H. 813]
 ---
 
-I carried the stone in the game the year before last, and I will carry it again. Nobody asked me to write this. On the Long Night there is no fire, and the six houses sit in the bare ring because the well is the only thing on the ridge that has not gone cold. Marda of the first house has kept the rope since Nils's hands gave out. She spoke first to the rope, then to the stone lip, then to the clay dish, then to the ridge and the sky above it, and last to the six households. I wrote it by the well, which gives no light, on the back of a tally the red ochre spoiled. I have set her words in Grathic, which is not the speech of the ridge, and left the ends where they fell.
+I carried the stone in the last game, and I will carry it again. Nobody asked me to write this. On the Long Night there is no fire, and the six houses sit in the bare ring because the well is the only thing on the ridge that has not gone cold. Marda of the first house has kept the rope since Nils's hands gave out. She spoke first to the rope, then to the stone lip, then to the clay dish, then to the ridge and the sky above it, and last to the six households. I wrote it by the well, which gives no light, on the back of a tally the red ochre spoiled. I have set her words in Grathic, which is not the speech of the ridge, and left the ends where they fell.
 
 The well-clay at the head is mine. The frost-ring took two words off the second leaf, and I have not written them back; a saying with two words gone is a saying said slowly. The red ochre is off the tally's face. The two round prints in the lower fold are the stone's, set down while I found the words for the two breaths. There is no Last Day on this ridge and nothing is swept and burnt and called dealt with.
 
@@ -38,15 +38,15 @@ She took the stone off the curb and set it in her lap.
 
 “At the eighth the stone stops. The child shuts her fist and sets it on the curb. She may not speak. She may not open. The others go on walking, and nobody looks at her, because a looked-at child is a child being asked for something.
 
-“No rule says who must take the stone. That is the whole of the game and the whole of the trouble. A rule would make it a debt. There is no rule, so it is a gift, and a gift on this ridge is not a thing that gets entered.
+“No rule says who must take the stone. That is the whole of the game and the whole of the trouble. A rule would make it a debt. There is no rule, so it is a gift, and a gift on this ridge does not go into a column.
 
 “To bring her back, another takes the stone from her hand and breathes on it twice and puts it back. Two breaths, and no word. A breath goes into the stone and comes back as nothing a clerk can hold.
 
-“A man of the College wrote *one restored, nil* against the game. He is right about the one and right about the nil. He has left the two breaths out, and the two breaths are the whole of it.”
+“A clerk wrote *one restored, nil* against the game. He is right about the one and right about the nil. He has left the two breaths out, and the two breaths are the whole of it.”
 
 ## Of the ones who are not brought back
 
-“Some are not brought back. The ring has no rule for them. A girl of the second house kept the stone through the Long Cold and the light went, and nobody took it from her, and she stayed on the curb. Do not say she was taken. Say she stayed. A taking is a figure. A staying is a place.
+“Some are not brought back. The ring has no rule for them. A girl of the second house kept the stone on a night of the Long Cold and the light went, and nobody took it from her, and she stayed on the curb. Do not say she was taken. Say she stayed. A taking is a figure. A staying is a place.
 
 “The well kept the place. It has kept it since. I have set the stone on the curb on this night every year since, and I have not put a figure against it.
 
@@ -74,7 +74,7 @@ She took the stone off the curb and set it in her lap.
 
 “When the Ash barrow goes past on the market-day, stand and let it go by. Say nothing. Take up the stone when the road is empty. No rule was ever taught us for that, and none is needed.
 
-“A stranger came up the ridge with a cord and measured the lip and set a figure in a column. The column is still empty. The well is not sold. The stone is not entered. We have kept the two facts apart, and the keeping is the whole of what we have.”
+“A stranger came up the ridge with a cord and measured the lip and set a figure in a column. The column is still empty. The well is not sold. The stone is not entered. We have kept the two facts apart, and the keeping is what we have.”
 
 # The stone-song
 
@@ -82,12 +82,12 @@ She took the stone off the curb and set it in her lap.
 
 > One for the hand that warmed the stone,
 > two for the wool that carried it down,
-> three for the back it passed behind,
-> four for the fist that closed on it,
-> five for the curb where the fist was set,
-> six for the eyes that would not look,
-> seven for the feet that went away,
-> eight for the turn that no one took.
+> three for the ring the stone went round,
+> four for the back it passed behind,
+> five for the eighth hand closing on it,
+> six for the curb where the fist was set,
+> seven for the eyes that would not look,
+> eight for the feet that went away.
 >
 > *Here the ninth is held. The singer breathes twice into the stone. No word is said.*
 >
@@ -108,13 +108,13 @@ A girl of the fourth house asked what the space was for. Marda said, *Ask the st
 | 812 | a boy of the fifth house | his mother | two | one restored, nil |
 | 813 | the stone stood on the curb; no game | — | — | the Long Night |
 
-The girl of the second house kept the stone through the Long Cold. The light went and the ring emptied. In the morning her mother came and opened her hand, and the stone was cold, and the child was not. The well has kept the place since. I have set her in the table with a dash and no figure, and the clerk has left the dash where I set it.
+The girl of the second house kept the stone on a night of the Long Cold. The light went and the ring emptied. In the morning her mother came and opened her hand, and the stone was cold, and the child was not. The well has kept the place since. I have set her in the table with a dash and no figure, and the clerk has left the dash where I set it.
 
 # What the clerk did
 
 He came up from Greybank with the winter barley count and borrowed the leaf while I was at the curb. He writes in the narrow upright hand they teach in the College.
 
-- At *the ninth is not a turning* he wrote *the eighth turn is not taken; no entry arising* above, and underlined it twice. He is right about the turn and has left the place where the child stands out of the sentence.
+- At *the ninth is not a turning* he wrote *the ninth turn is not taken; no entry arising* above, and underlined it twice. He is right about the turn and has left the place where the child stands out of the sentence.
 - At *one restored, nil* he wrote *restoration, one; consideration, nil*. The one is the child and the nil is the breaths. He has entered the child and left out what brought her back.
 - At *two breaths* he wrote *breath is not a valuable consideration*. True in the figure. A breath cannot be carried away in a cuff, and a thing that cannot be carried away cannot be considered.
 - At *the twelfth link* he wrote *one part in twelve reserved to the Hearth*. The link is dry. The Hearth has never sent a man up the ridge with a longer arm.
