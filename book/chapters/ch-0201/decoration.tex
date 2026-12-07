@@ -1,0 +1,258 @@
+\begin{tikzpicture}
+  % The chapter's heart: the peg rail by the door in the last of the dark. Three
+  % hooks. The near one carries his own coat again, the cuff still crusted with
+  % pale grey clay and the pocket pressed flat where the bread was; the middle
+  % one is bare, one fine thread left on its tip; the far one holds the
+  % salt-stiff coat, hanging crooked, its hem standing straight where it dried.
+  % Nobody under the roof has said yes.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— the wall, and the cold lying along it ——
+    \fill[faded!28!ash, opacity=0.94] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[left color=gold!26!vellum, right color=faded!28!ash, opacity=0.30]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[left color=faded!28!ash, right color=night!26!ash, opacity=0.18]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— limewash gone thin, and the small pits of it ——
+    \foreach \px/\py/\pa/\pl/\po in {%
+      -4.86/1.02/166/0.30/0.10, -4.44/0.52/20/0.26/0.08,
+      -3.96/-0.24/156/0.22/0.07, -4.62/-1.10/12/0.30/0.08,
+      -3.28/-1.52/168/0.26/0.07, -2.14/-1.44/10/0.22/0.06,
+      -1.02/0.14/158/0.26/0.07, -0.30/0.92/188/0.20/0.06,
+      0.94/-0.62/14/0.24/0.07, 1.62/0.18/172/0.26/0.07,
+      2.42/-1.30/8/0.22/0.06, 3.06/0.60/160/0.24/0.06,
+      4.16/0.96/22/0.20/0.06, 4.86/-0.72/166/0.26/0.07,
+      4.02/-1.44/14/0.20/0.06}{
+      \draw[faded!60!vellum, line width=0.24pt, opacity=\po, line cap=round]
+        (\px,\py) -- ++(\pa:\pl);
+    }
+    \foreach \dx/\dy/\dr/\do in {%
+      -4.74/1.42/0.008/0.14, -3.60/1.66/0.006/0.11, -2.88/1.10/0.007/0.12,
+      -1.30/1.48/0.005/0.10, 0.62/1.24/0.006/0.11, 1.94/1.42/0.005/0.10,
+      2.86/1.18/0.006/0.10, 4.42/1.54/0.005/0.09, 4.96/0.42/0.006/0.10,
+      -1.86/0.02/0.006/0.09, 1.24/-1.52/0.005/0.08}{
+      \fill[faded!54!vellum, opacity=\do] (\dx,\dy) circle (\dr);
+    }
+
+    % —— the peg rail, planed and greasy where the hands find it ——
+    \fill[faded!30!ink, opacity=0.97] (-5.25,1.06) rectangle (5.25,1.52);
+    \shade[top color=faded!14!ink, bottom color=ink!50!faded, opacity=0.46]
+      (-5.25,1.06) rectangle (5.25,1.52);
+    \foreach \gy/\go in {1.10/0.10, 1.20/0.07, 1.30/0.09, 1.42/0.06, 1.50/0.08}{
+      \draw[faded!58!vellum, line width=0.26pt, opacity=\go, line cap=round]
+        (-5.28,\gy) .. controls (-2.20,{\gy+0.018}) and (2.10,{\gy-0.020})
+        .. (5.28,\gy);
+    }
+    \draw[vellum, line width=0.80pt, opacity=0.24, line cap=round]
+      (-5.25,1.512) -- (5.25,1.512);
+    \draw[ink, line width=0.55pt, opacity=0.38]
+      (-5.25,1.063) -- (5.25,1.063);
+    % the rail's shadow lying down the wall beneath it
+    \shade[top color=ink!58!faded, bottom color=vellum, opacity=0.16]
+      (-5.25,0.68) rectangle (5.25,1.06);
+
+    % —— his own coat, hung by the collar, the hem off the bottom of the frame ——
+    \shade[left color=ash!8!vellum, right color=ash!56!faded, opacity=0.98]
+      (-3.70,0.44)
+      .. controls (-3.36,0.70) and (-3.06,0.66) .. (-2.86,0.88)
+      -- (-2.62,1.00) -- (-2.38,0.82)
+      .. controls (-2.20,0.60) and (-2.04,0.62) .. (-1.84,0.46)
+      .. controls (-1.66,-0.26) and (-1.96,-1.10) .. (-1.64,-1.80)
+      -- (-3.98,-1.80)
+      .. controls (-3.70,-1.04) and (-3.88,-0.28) .. (-3.70,0.44) -- cycle;
+    \draw[faded!42!ink, line width=0.50pt, opacity=0.42, line join=round]
+      (-3.70,0.44) .. controls (-3.36,0.70) and (-3.06,0.66) .. (-2.86,0.88)
+      -- (-2.62,1.00) -- (-2.38,0.82)
+      .. controls (-2.20,0.60) and (-2.04,0.62) .. (-1.84,0.46);
+    \draw[faded!40!ink, line width=0.50pt, opacity=0.34]
+      (-3.70,0.44) .. controls (-3.88,-0.28) and (-3.70,-1.04) .. (-3.98,-1.80);
+    \draw[faded!40!ink, line width=0.50pt, opacity=0.34]
+      (-1.84,0.46) .. controls (-1.66,-0.26) and (-1.96,-1.10) .. (-1.64,-1.80);
+    \draw[vellum, line width=0.70pt, opacity=0.26, line cap=round]
+      (-3.66,0.40) .. controls (-3.34,0.66) and (-3.06,0.62) .. (-2.88,0.845);
+
+    % the collar: a turned band, its two seams, and the light along its ridge
+    \draw[faded!34!ink, line width=1.30pt, opacity=0.28, line cap=round]
+      (-3.40,0.40) .. controls (-3.16,0.585) and (-3.04,0.555) .. (-2.88,0.755);
+    \draw[faded!34!ink, line width=1.15pt, opacity=0.26, line cap=round]
+      (-2.36,0.72) .. controls (-2.20,0.545) and (-2.06,0.545) .. (-1.92,0.40);
+    \draw[vellum, line width=0.35pt, opacity=0.24, line cap=round]
+      (-3.38,0.375) .. controls (-3.14,0.56) and (-3.02,0.53) .. (-2.86,0.73);
+
+    % one button, worn bright at its rim
+    \fill[faded!22!ink, opacity=0.58] (-2.88,-0.06) circle (0.048);
+    \draw[vellum, line width=0.20pt, opacity=0.26]
+      (-2.88,-0.06) circle (0.062);
+    \fill[ink, opacity=0.30] (-2.88,-0.06) circle (0.016);
+
+    % the sleeve, hanging with the weight of the arm still in it
+    \fill[ash!30!faded, opacity=0.50]
+      (-1.86,0.44)
+      .. controls (-1.66,0.06) and (-1.72,-0.54) .. (-1.80,-1.00)
+      -- (-2.26,-1.00)
+      .. controls (-2.18,-0.54) and (-2.06,0.06) .. (-2.00,0.42) -- cycle;
+    \draw[faded!36!ink, line width=0.45pt, opacity=0.30]
+      (-1.86,0.44) .. controls (-1.66,0.06) and (-1.72,-0.54) .. (-1.80,-1.00);
+    \draw[faded!36!ink, line width=0.40pt, opacity=0.24]
+      (-2.00,0.42) .. controls (-2.06,0.06) and (-2.18,-0.54) .. (-2.26,-1.00);
+    \draw[vellum, line width=0.45pt, opacity=0.22, line cap=round]
+      (-2.04,0.40) .. controls (-2.10,0.04) and (-2.22,-0.54) .. (-2.30,-0.98);
+
+    % —— the cuff, with the clay of the terrace dried into it ——
+    \fill[ash!26!faded, opacity=0.80, rotate around={-9:(-2.02,-1.10)}]
+      (-2.32,-1.02) rectangle (-1.80,-1.18);
+    \draw[faded!34!ink, line width=0.45pt, opacity=0.36,
+      rotate around={-9:(-2.02,-1.10)}]
+      (-2.32,-1.02) -- (-1.80,-1.02);
+    \draw[vellum, line width=0.55pt, opacity=0.22, line cap=round,
+      rotate around={-9:(-2.02,-1.10)}]
+      (-2.30,-1.00) -- (-1.82,-1.00);
+    \draw[ash!80!vellum, line width=1.70pt, opacity=0.60, line cap=round]
+      (-2.28,-1.17) .. controls (-2.10,-1.21) and (-1.92,-1.20) .. (-1.78,-1.14);
+    \draw[vellum, line width=0.70pt, opacity=0.52, line cap=round]
+      (-2.26,-1.20) .. controls (-2.08,-1.24) and (-1.94,-1.23) .. (-1.80,-1.17);
+    \foreach \kx/\ky/\kr/\ko in {%
+      -2.26/-1.08/0.022/0.34, -2.16/-1.14/0.030/0.44, -2.04/-1.06/0.018/0.30,
+      -1.94/-1.13/0.026/0.40, -1.83/-1.07/0.017/0.30, -2.20/-1.21/0.014/0.26,
+      -1.99/-0.93/0.012/0.20, -1.90/-0.79/0.009/0.15,
+      -2.09/-1.27/0.010/0.18}{
+      \fill[ash!62!vellum, opacity=\ko] (\kx,\ky) circle (\kr);
+    }
+    \fill[ash!58!vellum, opacity=0.10, rotate around={-9:(-2.02,-1.10)}]
+      (-2.02,-0.90) ellipse [x radius=0.20, y radius=0.10];
+    \fill[ash!58!vellum, opacity=0.08]
+      (-2.34,-0.52) ellipse [x radius=0.14, y radius=0.22];
+
+    % the front of it, fallen open a finger's width
+    \draw[faded!34!ink, line width=0.45pt, opacity=0.22]
+      (-2.68,0.80) .. controls (-2.72,-0.10) and (-2.66,-0.96) .. (-2.72,-1.76);
+    \draw[vellum, line width=0.45pt, opacity=0.16, line cap=round]
+      (-2.72,0.78) .. controls (-2.76,-0.10) and (-2.70,-0.96) .. (-2.76,-1.74);
+
+    % —— the pocket, pressed flat by a hand in the dark ——
+    \draw[faded!36!ink, line width=0.50pt, opacity=0.30, line cap=round]
+      (-2.92,-0.62) .. controls (-2.82,-0.59) and (-2.62,-0.585) .. (-2.50,-0.62);
+    \draw[vellum, line width=0.70pt, opacity=0.22, line cap=round]
+      (-2.90,-0.585) .. controls (-2.80,-0.555) and (-2.64,-0.55) .. (-2.52,-0.585);
+    \draw[faded!30!ink, line width=0.28pt, opacity=0.16, line cap=round]
+      (-2.86,-0.67) .. controls (-2.74,-0.69) and (-2.62,-0.69) .. (-2.54,-0.68);
+
+    % the body of it, a few long folds and the nap brushed one way
+    \draw[faded!36!ink, line width=0.45pt, opacity=0.20]
+      (-3.40,0.30) .. controls (-3.44,-0.40) and (-3.32,-1.08) .. (-3.46,-1.74);
+    \draw[vellum, line width=0.55pt, opacity=0.18, line cap=round]
+      (-3.36,0.28) .. controls (-3.40,-0.40) and (-3.28,-1.06) .. (-3.42,-1.70);
+    \draw[faded!36!ink, line width=0.40pt, opacity=0.15]
+      (-2.94,0.20) .. controls (-2.92,-0.52) and (-3.02,-1.22) .. (-2.88,-1.74);
+    \foreach \ny/\no in {-0.20/0.10, -0.56/0.09, -0.90/0.09, -1.24/0.08,
+      -1.54/0.07}{
+      \draw[faded!50!vellum, line width=0.24pt, opacity=\no, line cap=round]
+        (-3.74,{\ny}) .. controls (-3.20,{\ny+0.03}) and (-2.60,{\ny-0.04})
+        .. (-1.90,{\ny+0.02});
+    }
+
+    % —— the salt-stiff coat on the far hook, hanging crooked ——
+    \begin{scope}[rotate around={2.6:(3.44,0.92)}]
+      \shade[left color=faded!24!ink, right color=faded!52!ink, opacity=0.96]
+        (2.96,0.40)
+        .. controls (3.18,0.62) and (3.34,0.62) .. (3.46,0.86)
+        -- (3.64,0.96) -- (3.82,0.80)
+        .. controls (4.06,0.58) and (4.36,0.56) .. (4.66,0.42)
+        .. controls (4.86,-0.18) and (4.62,-0.66) .. (4.72,-1.06)
+        -- (2.82,-1.18)
+        .. controls (2.98,-0.66) and (2.82,-0.14) .. (2.96,0.40) -- cycle;
+      \draw[faded!24!ink, line width=0.50pt, opacity=0.46, line join=round]
+        (2.96,0.40) .. controls (3.18,0.62) and (3.34,0.62) .. (3.46,0.86)
+        -- (3.64,0.96) -- (3.82,0.80)
+        .. controls (4.06,0.58) and (4.36,0.56) .. (4.66,0.42);
+      \draw[faded!24!ink, line width=0.50pt, opacity=0.40]
+        (2.96,0.40) .. controls (2.82,-0.14) and (2.98,-0.66) .. (2.82,-1.18);
+      \draw[faded!24!ink, line width=0.50pt, opacity=0.40]
+        (4.66,0.42) .. controls (4.86,-0.18) and (4.62,-0.66) .. (4.72,-1.06);
+      % the shoulder, blanched where the wet dried out of it
+      \draw[ash!74!vellum, line width=0.40pt, opacity=0.34, line cap=round]
+        (3.04,0.44) .. controls (3.22,0.615) and (3.34,0.60) .. (3.44,0.825);
+      % it does not fall in folds: it stands in creases
+      \draw[faded!30!vellum, line width=0.45pt, opacity=0.20, line cap=round]
+        (3.30,0.30) .. controls (3.26,-0.30) and (3.34,-0.80) .. (3.26,-1.14);
+      \draw[ash!58!faded, line width=0.80pt, opacity=0.22, line cap=round]
+        (4.24,0.30) .. controls (4.32,-0.24) and (4.16,-0.70) .. (4.22,-1.10);
+      % the front of it, standing a little open where it dried
+      \draw[faded!30!vellum, line width=0.45pt, opacity=0.22, line cap=round]
+        (3.70,0.84) .. controls (3.66,0.10) and (3.60,-0.56) .. (3.62,-1.12);
+      \draw[ink, line width=0.55pt, opacity=0.18]
+        (3.66,0.84) .. controls (3.62,0.10) and (3.56,-0.56) .. (3.58,-1.12);
+      % salt standing in the weave, needle on needle
+      \foreach \sx/\sy/\sa/\sl/\so in {%
+        3.10/0.12/96/0.10/0.26, 3.24/-0.34/88/0.08/0.22,
+        3.02/-0.70/94/0.09/0.24, 4.28/0.22/92/0.10/0.24,
+        4.46/-0.20/86/0.09/0.22, 4.38/-0.62/94/0.08/0.20,
+        3.70/-0.94/90/0.10/0.26, 4.04/-0.86/88/0.08/0.22}{
+        \draw[ash!78!vellum, line width=0.24pt, opacity=\so, line cap=round]
+          (\sx,\sy) -- ++(\sa:\sl);
+      }
+      % the hem, dried straight, and the rime of salt along it
+      \draw[ash!72!vellum, line width=1.20pt, opacity=0.44, line cap=round]
+        (2.82,-1.18) -- (4.72,-1.06);
+      \draw[vellum, line width=0.50pt, opacity=0.44, line cap=round]
+        (2.86,-1.145) -- (4.68,-1.025);
+      \foreach \hx/\hl in {2.92/0.09, 3.14/0.07, 3.38/0.08, 3.62/0.06,
+        3.88/0.08, 4.12/0.07, 4.36/0.06, 4.58/0.08}{
+        \pgfmathsetmacro{\hyy}{-1.18+0.0632*(\hx-2.82)}
+        \draw[vellum, line width=0.22pt, opacity=0.44, line cap=round]
+          (\hx,\hyy) -- ++(84:\hl);
+      }
+    \end{scope}
+
+    % —— the three hooks: iron, worn bright where the hands go ——
+    \foreach \hx in {-2.55,0.35,3.30}{
+      \fill[ink!66!faded, opacity=0.94] (\hx-0.105,1.09) rectangle (\hx+0.105,1.29);
+      \draw[vellum, line width=0.22pt, opacity=0.18]
+        (\hx-0.075,1.27) -- (\hx+0.075,1.27);
+      \fill[ink, opacity=0.30] (\hx,1.21) circle (0.026);
+      \fill[ink, opacity=0.30] (\hx,1.13) circle (0.026);
+      \draw[ink, line width=1.95pt, opacity=0.55, line cap=round]
+        (\hx,1.10) -- (\hx,0.90)
+        .. controls (\hx,0.735) and (\hx+0.28,0.735) .. (\hx+0.28,0.915);
+      \draw[ink!52!faded, line width=1.30pt, opacity=0.96, line cap=round]
+        (\hx,1.10) -- (\hx,0.90)
+        .. controls (\hx,0.755) and (\hx+0.26,0.755) .. (\hx+0.26,0.915);
+      \draw[faded!52!vellum, line width=0.30pt, opacity=0.50, line cap=round]
+        (\hx-0.040,1.08) -- (\hx-0.040,0.90)
+        .. controls (\hx-0.040,0.775) and (\hx+0.175,0.772) .. (\hx+0.215,0.90);
+      \fill[ink!50!faded, opacity=0.96] (\hx+0.26,0.925) circle (0.030);
+    }
+
+    % —— the bare middle hook, polished by a hand that is not here ——
+    \draw[vellum, line width=0.26pt, opacity=0.62, line cap=round]
+      (0.545,0.905) .. controls (0.545,0.795) and (0.44,0.775) .. (0.40,0.90);
+    \draw[vellum, line width=0.20pt, opacity=0.40, line cap=round]
+      (0.318,0.96) -- (0.318,1.06);
+    % one fine thread left on the tip of it, and going nowhere
+    \draw[ash!30!vellum, line width=0.26pt, opacity=0.72, line cap=round]
+      (0.60,0.94) .. controls (0.70,1.02) and (0.74,0.90) .. (0.66,0.82)
+      .. controls (0.60,0.76) and (0.53,0.80) .. (0.56,0.89);
+    \draw[ash!34!vellum, line width=0.16pt, opacity=0.50, line cap=round]
+      (0.58,0.93) .. controls (0.66,0.86) and (0.72,0.84) .. (0.78,0.88);
+
+    % —— frost standing in the air, the second morning one night off ——
+    \foreach \fx/\fy/\fr/\fo in {%
+      -1.24/1.72/0.006/0.16, -0.20/1.62/0.005/0.12, 1.06/1.70/0.006/0.14,
+      2.16/1.58/0.005/0.11, 4.86/0.94/0.005/0.10, 5.02/-0.16/0.006/0.10,
+      -4.96/-0.90/0.005/0.09, -0.86/-1.66/0.005/0.08, 1.52/-1.64/0.006/0.09,
+      3.92/-1.52/0.005/0.08}{
+      \fill[vellum, opacity=\fo] (\fx,\fy) circle (\fr);
+    }
+
+    % —— the dark coming down over the whole of it ——
+    \shade[inner color=vellum, outer color=ink!46!faded, opacity=0.16]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— and no yes said under that roof ——
+    \node[font=\FellFont\itshape\small, text=ash!20!vellum, opacity=0.90]
+      at (0.62,-1.50) {nobody said yes under that roof};
+  \end{scope}
+\end{tikzpicture}
