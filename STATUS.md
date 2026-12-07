@@ -2,10 +2,10 @@
 
 - Chapters complete: **200**
 - Words of story: **3,953,894**
-- Current chapter: 200 (step: publish, scene 7)
+- Current chapter: 201 (step: plan, scene 1)
 - Last chapter: The Wood Found by Him (Days 651–653 · Frost 17–19, Y.H. 814)
-- Author calls so far: 2202 (tokens in 393,905,589, out 55,624,722)
-- Updated: 2026-12-07 09:09
+- Author calls so far: 2204 (tokens in 395,036,961, out 55,817,222)
+- Updated: 2026-12-07 11:20
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also
