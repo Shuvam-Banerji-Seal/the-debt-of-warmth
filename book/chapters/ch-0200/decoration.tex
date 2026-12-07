@@ -1,0 +1,248 @@
+\begin{tikzpicture}
+  % The chapter's heart: the needle left in the coat. The hem lies along the
+  % bottom of the frame, its own small even stitching running on under the
+  % cloth; in one place the wool was pulled until it gave, and the rent was
+  % closed again with four coarse bites of darker thread, angled wrong and
+  % drawn too tight, the nap about them stiff with pale grey clay. The needle
+  % stands in the doubled cloth beside the mending, its thread still through
+  % the eye and lying loose across the nap.
+
+  % —— the daylight standing behind the cloth ——
+  \fill[vellum] (-5.25,-1.80) rectangle (5.25,1.80);
+
+  % —— the coat, filling the frame ——
+  \fill[ink!78!faded, opacity=0.97] (-5.25,-1.80) rectangle (5.25,1.80);
+  \shade[top color=night!44!ash, bottom color=ink!88!faded, opacity=0.30]
+    (-5.25,-1.80) rectangle (5.25,1.80);
+  % the cloth standing in soft folds, left and right of the place
+  \draw[faded!34!vellum, line width=4.20pt, opacity=0.05, line cap=round]
+    (-3.80,1.80) .. controls (-3.30,0.60) and (-3.50,-0.70) .. (-3.00,-1.80);
+  \draw[faded!34!vellum, line width=4.20pt, opacity=0.04, line cap=round]
+    (2.20,1.80) .. controls (1.90,0.60) and (2.00,-0.70) .. (1.70,-1.80);
+  \draw[ink, line width=3.40pt, opacity=0.06, line cap=round]
+    (-4.50,1.80) .. controls (-4.10,0.60) and (-4.30,-0.70) .. (-3.90,-1.80);
+  \draw[ink, line width=3.40pt, opacity=0.05, line cap=round]
+    (4.30,1.80) .. controls (4.00,0.60) and (4.10,-0.70) .. (3.80,-1.80);
+
+  % —— the nap, brushed one way, long and low ——
+  \foreach \ny/\no in {1.52/0.07, 1.16/0.06, 0.80/0.06, 0.44/0.05,
+    0.08/0.05, -0.28/0.05, -0.60/0.05, -1.32/0.05, -1.60/0.04}{
+    \draw[faded!54!vellum, line width=0.28pt, opacity=\no, line cap=round]
+      (-5.28,{\ny}) .. controls (-2.10,{\ny+0.055}) and (1.90,{\ny-0.060})
+      .. (5.28,{\ny+0.020});
+    \draw[ink, line width=0.22pt, opacity=0.04, line cap=round]
+      (-5.28,{\ny-0.062}) .. controls (-2.20,{\ny-0.010}) and (2.00,{\ny-0.100})
+      .. (5.28,{\ny-0.038});
+  }
+  % one long fold lying across the cloth above the hem, and the lit ridge of it
+  \draw[faded!40!vellum, line width=1.90pt, opacity=0.06, line cap=round]
+    (-5.25,1.26) .. controls (-2.40,1.14) and (1.20,1.36) .. (5.25,1.20);
+  \draw[faded!48!vellum, line width=0.42pt, opacity=0.09, line cap=round]
+    (-5.25,1.32) .. controls (-2.40,1.20) and (1.20,1.42) .. (5.25,1.26);
+
+  % —— the hem turned under: its twill, its shadow, its own small stitching ——
+  \fill[ink!90!faded, opacity=0.98]
+    (-5.25,-0.92) -- (5.25,-1.06) -- (5.25,-1.80) -- (-5.25,-1.80) -- cycle;
+  \begin{scope}
+    \clip (-5.25,-0.92) -- (5.25,-1.06) -- (5.25,-1.80) -- (-5.25,-1.80) -- cycle;
+    \foreach \t in {0,...,19}{
+      \draw[faded!40!vellum, line width=0.28pt, opacity=0.07, line cap=round]
+        (-5.40+0.60*\t,-1.86) -- (-4.06+0.60*\t,-0.98);
+    }
+    \shade[top color=ink, bottom color=ink!68!faded, opacity=0.20]
+      (-5.25,-1.80) rectangle (5.25,-0.90);
+  \end{scope}
+  \draw[ink, line width=0.40pt, opacity=0.34]
+    (-5.25,-0.92) -- (5.25,-1.06);
+  \draw[faded!44!vellum, line width=0.60pt, opacity=0.15, line cap=round]
+    (-5.25,-0.948) -- (5.25,-1.088);
+  \foreach \i in {0,...,41}{
+    \pgfmathsetmacro{\hx}{-5.02+0.250*\i}
+    \pgfmathsetmacro{\hy}{-0.93-0.0133*(\hx+5.25)}
+    \draw[faded!58!vellum, line width=0.46pt, opacity=0.44, line cap=round]
+      (\hx,{\hy-0.064}) -- ({\hx+0.048},{\hy+0.060});
+    \draw[ink, line width=0.24pt, opacity=0.22, line cap=round]
+      ({\hx-0.022},{\hy-0.022}) -- ({\hx+0.028},{\hy+0.102});
+  }
+
+  % —— the rent in the hem: a thin slit, a little light standing in it ——
+  \fill[gold!26!vellum, opacity=0.80, draw=gold!52!vellum, line width=0.40pt,
+    line join=round]
+    (-3.00,-0.93) -- (-2.78,-0.88) -- (-2.56,-0.93) -- (-2.34,-0.87)
+    -- (-2.12,-0.92) -- (-1.90,-0.87) -- (-1.68,-0.92) -- (-1.58,-0.95)
+    -- (-1.72,-1.01) -- (-1.94,-1.04) -- (-2.16,-1.00) -- (-2.38,-1.05)
+    -- (-2.60,-1.00) -- (-2.82,-1.04) -- (-2.98,-0.99) -- cycle;
+  % the thickness of the cloth inside the rent
+  \begin{scope}
+    \clip
+      (-3.00,-0.93) -- (-2.78,-0.88) -- (-2.56,-0.93) -- (-2.34,-0.87)
+      -- (-2.12,-0.92) -- (-1.90,-0.87) -- (-1.68,-0.92) -- (-1.58,-0.95)
+      -- (-1.72,-1.01) -- (-1.94,-1.04) -- (-2.16,-1.00) -- (-2.38,-1.05)
+      -- (-2.60,-1.00) -- (-2.82,-1.04) -- (-2.98,-0.99) -- cycle;
+    \draw[ink, line width=1.70pt, opacity=0.42, line join=round]
+      (-1.72,-1.01) -- (-1.94,-1.04) -- (-2.16,-1.00) -- (-2.38,-1.05)
+      -- (-2.60,-1.00) -- (-2.82,-1.04) -- (-2.98,-0.99);
+    \draw[ink, line width=1.10pt, opacity=0.26, line join=round]
+      (-3.00,-0.93) -- (-2.78,-0.88) -- (-2.56,-0.93) -- (-2.34,-0.87)
+      -- (-2.12,-0.92) -- (-1.90,-0.87) -- (-1.68,-0.92);
+  \end{scope}
+
+  % —— the raw edge: wool frayed where it was pulled, lit from behind ——
+  \foreach \fx/\fy/\fa/\fl in {%
+    -2.94/-0.90/-70/0.09, -2.72/-0.90/-86/0.08, -2.50/-0.90/-70/0.09,
+    -2.28/-0.88/-88/0.08, -2.06/-0.91/-70/0.09, -1.84/-0.89/-84/0.08,
+    -1.66/-0.93/-74/0.07}{
+    \draw[vellum, line width=0.24pt, opacity=0.52, line cap=round]
+      (\fx,\fy) -- ++(\fa:\fl);
+    \draw[gold!60!vellum, line width=0.14pt, opacity=0.34, line cap=round]
+      ({\fx+0.02},{\fy-0.01}) -- ++(\fa+48:{0.44*\fl});
+  }
+  \foreach \fx/\fy/\fa/\fl in {%
+    -2.92/-1.02/98/0.08, -2.70/-1.04/84/0.09, -2.48/-1.02/100/0.08,
+    -2.26/-1.04/86/0.09, -2.02/-1.02/96/0.08, -1.80/-1.01/88/0.07}{
+    \draw[vellum, line width=0.24pt, opacity=0.50, line cap=round]
+      (\fx,\fy) -- ++(\fa:\fl);
+    \draw[gold!60!vellum, line width=0.14pt, opacity=0.32, line cap=round]
+      ({\fx+0.02},{\fy+0.01}) -- ++(\fa-46:{0.42*\fl});
+  }
+  % the short dark fibres on the cloth's own side of the edge
+  \foreach \fx/\fy/\fa/\fl in {%
+    -2.92/-0.82/56/0.09, -2.40/-0.80/44/0.08, -1.86/-0.82/58/0.08,
+    -1.64/-0.86/46/0.07, -2.70/-1.12/-50/0.07, -2.10/-1.14/-44/0.07}{
+    \draw[ink, line width=0.22pt, opacity=0.38, line cap=round]
+      (\fx,\fy) -- ++(\fa:\fl);
+  }
+
+  % —— four coarse bites of darker thread, angled wrong, drawn too tight ——
+  \draw[ink, line width=3.00pt, opacity=0.26, line cap=round]
+    (-2.84,-1.14) .. controls (-2.82,-1.02) and (-2.80,-0.92) .. (-2.78,-0.78);
+  \draw[night!46!ink, line width=2.40pt, opacity=0.95, line cap=round]
+    (-2.84,-1.14) .. controls (-2.82,-1.02) and (-2.80,-0.92) .. (-2.78,-0.78);
+  \draw[vellum, line width=0.22pt, opacity=0.32, line cap=round]
+    (-2.81,-1.11) .. controls (-2.79,-1.02) and (-2.77,-0.92) .. (-2.75,-0.80);
+  \draw[ink, line width=3.00pt, opacity=0.26, line cap=round]
+    (-2.46,-1.16) .. controls (-2.50,-1.02) and (-2.54,-0.92) .. (-2.56,-0.78);
+  \draw[night!46!ink, line width=2.40pt, opacity=0.95, line cap=round]
+    (-2.46,-1.16) .. controls (-2.50,-1.02) and (-2.54,-0.92) .. (-2.56,-0.78);
+  \draw[vellum, line width=0.22pt, opacity=0.32, line cap=round]
+    (-2.43,-1.13) .. controls (-2.47,-1.02) and (-2.51,-0.92) .. (-2.53,-0.80);
+  \draw[ink, line width=2.90pt, opacity=0.26, line cap=round]
+    (-2.06,-1.16) .. controls (-2.04,-1.02) and (-2.02,-0.92) .. (-2.00,-0.78);
+  \draw[night!46!ink, line width=2.35pt, opacity=0.95, line cap=round]
+    (-2.06,-1.16) .. controls (-2.04,-1.02) and (-2.02,-0.92) .. (-2.00,-0.78);
+  \draw[vellum, line width=0.22pt, opacity=0.32, line cap=round]
+    (-2.03,-1.13) .. controls (-2.01,-1.02) and (-1.99,-0.92) .. (-1.97,-0.80);
+  \draw[ink, line width=2.90pt, opacity=0.26, line cap=round]
+    (-1.70,-1.14) .. controls (-1.74,-1.02) and (-1.78,-0.92) .. (-1.80,-0.78);
+  \draw[night!46!ink, line width=2.35pt, opacity=0.95, line cap=round]
+    (-1.70,-1.14) .. controls (-1.74,-1.02) and (-1.78,-0.92) .. (-1.80,-0.78);
+  \draw[vellum, line width=0.22pt, opacity=0.32, line cap=round]
+    (-1.67,-1.11) .. controls (-1.71,-1.02) and (-1.75,-0.92) .. (-1.77,-0.80);
+
+  % the holes the needle made, and the pale wool lifted round them
+  \foreach \hx/\hy in {-2.84/-1.14, -2.78/-0.78, -2.46/-1.16, -2.56/-0.78,
+    -2.06/-1.16, -2.00/-0.78, -1.70/-1.14, -1.80/-0.78}{
+    \fill[ink, opacity=0.88] (\hx,\hy) ellipse [x radius=0.052, y radius=0.022];
+    \draw[vellum, line width=0.16pt, opacity=0.28, line cap=round]
+      ({\hx-0.038},{\hy+0.028}) arc [start angle=160, end angle=380,
+        x radius=0.050, y radius=0.034];
+  }
+  % the cut end of a thread, left hanging by the middle bite
+  \draw[night!42!ink, line width=0.90pt, opacity=0.90, line cap=round]
+    (-2.56,-0.78) .. controls (-2.42,-0.68) and (-2.34,-0.74) .. (-2.37,-0.86)
+    .. controls (-2.39,-0.94) and (-2.48,-0.96) .. (-2.55,-0.90);
+  \draw[vellum, line width=0.16pt, opacity=0.24, line cap=round]
+    (-2.49,-0.78) .. controls (-2.40,-0.71) and (-2.35,-0.76) .. (-2.38,-0.83);
+
+  % —— the nap puckered where each bite pulled it ——
+  \foreach \px/\py/\pa/\pl in {%
+    -2.84/-1.14/224/0.09, -2.80/-1.18/268/0.08, -2.80/-1.10/308/0.08,
+    -2.78/-0.78/150/0.09, -2.76/-0.84/90/0.08, -2.74/-0.72/26/0.08,
+    -2.46/-1.16/232/0.09, -2.42/-1.20/274/0.08, -2.42/-1.12/314/0.08,
+    -2.56/-0.78/144/0.08, -2.58/-0.84/84/0.07, -2.52/-0.72/30/0.08,
+    -2.06/-1.16/226/0.09, -2.02/-1.20/268/0.08, -2.02/-1.12/306/0.08,
+    -2.00/-0.78/154/0.08, -2.02/-0.84/96/0.07, -1.96/-0.72/26/0.07,
+    -1.70/-1.14/234/0.08, -1.66/-1.18/276/0.07, -1.66/-1.10/316/0.08,
+    -1.80/-0.78/146/0.08, -1.82/-0.84/88/0.07, -1.76/-0.72/30/0.07}{
+    \draw[faded!50!vellum, line width=0.26pt, opacity=0.28, line cap=round]
+      (\px,\py) -- ++(\pa:\pl);
+  }
+
+  % —— the clay: dry and pale and grey, worked into the nap about the
+  %    stitching, and never brushed out ——
+  \foreach \cx/\cy/\cr/\cax/\cay in {%
+    -2.78/-1.10/-10/0.20/0.042, -2.60/-0.82/14/0.18/0.038,
+    -2.12/-1.08/6/0.18/0.038, -1.92/-0.82/-14/0.16/0.034,
+    -2.40/-0.96/10/0.16/0.034}{
+    \fill[ash!58!vellum, opacity=0.11, rotate around={\cr:(\cx,\cy)}]
+      (\cx,\cy) ellipse [x radius=\cax, y radius=\cay];
+    \fill[vellum, opacity=0.08, rotate around={\cr:(\cx,\cy)}]
+      ({\cx-0.02},{\cy+0.01}) ellipse [x radius={0.68*\cax}, y radius={0.50*\cay}];
+  }
+  % the crust: specks of it standing in the fibres
+  \foreach \cx/\cy/\cr/\co in {%
+    -2.94/-1.08/0.017/0.30, -2.84/-1.00/0.014/0.26, -2.74/-1.16/0.012/0.22,
+    -2.70/-0.72/0.016/0.28, -2.58/-0.82/0.012/0.23, -2.78/-0.86/0.010/0.20,
+    -2.22/-1.10/0.015/0.26, -2.10/-1.02/0.012/0.22, -2.28/-0.98/0.010/0.19,
+    -2.02/-0.72/0.013/0.24, -1.90/-0.82/0.010/0.20, -2.06/-0.88/0.009/0.18,
+    -1.64/-1.08/0.012/0.21, -1.76/-1.00/0.010/0.18, -1.72/-0.72/0.010/0.19,
+    -2.42/-1.02/0.011/0.20, -2.26/-0.96/0.009/0.17, -1.94/-1.00/0.009/0.17}{
+    \fill[ash!70!vellum, opacity=\co] (\cx,\cy) circle (\cr);
+  }
+  % where a thumb tried, and the smear it left
+  \fill[ash!56!vellum, opacity=0.18, rotate around={-28:(-1.48,-0.88)}]
+    (-1.48,-0.88) ellipse [x radius=0.12, y radius=0.030];
+  \draw[ash!44!vellum, line width=0.28pt, opacity=0.20, line cap=round]
+    (-1.56,-0.92) .. controls (-1.50,-0.84) and (-1.42,-0.84) .. (-1.37,-0.90);
+
+  % —— the needle, standing in the doubled cloth where the mending left off ——
+  %    its shadow first, thin and lying to the lower left
+  \fill[ink, opacity=0.24]
+    (-0.34,-1.06) -- (2.79,0.31) -- (2.87,0.19) -- (-0.26,-1.16) -- cycle;
+  \shade[top color=vellum, bottom color=ash!72!ink, shading angle=112,
+    draw=ink!55!ash, line width=0.45pt, line join=round]
+    (-0.30,-1.00) -- (2.827,0.337) -- (2.910,0.371) -- (2.956,0.257)
+    -- (2.873,0.223) -- cycle;
+  % the edges of it, and the light running down the upper flank
+  \draw[ink, line width=0.28pt, opacity=0.42]
+    (-0.30,-1.00) -- (2.873,0.223);
+  \draw[vellum, line width=0.90pt, opacity=0.72, line cap=round]
+    (-0.25,-0.965) -- (2.80,0.308);
+  \draw[faded!40!vellum, line width=0.30pt, opacity=0.40]
+    (-0.12,-0.945) -- (2.66,0.196);
+  % the eye: a slot at the butt, and the wool lifted where the point went in
+  \fill[ink, opacity=0.92, rotate around={22:(2.590,0.174)}]
+    (2.590,0.174) ellipse [x radius=0.170, y radius=0.027];
+  \draw[vellum, line width=0.26pt, opacity=0.60, rotate around={22:(2.590,0.174)}]
+    (2.590,0.174) ellipse [x radius=0.178, y radius=0.034];
+  \foreach \px/\py/\pa/\pl in {-0.36/-1.06/196/0.09, -0.44/-0.98/212/0.08,
+    -0.28/-1.10/168/0.08, -0.48/-0.90/226/0.07, -0.22/-1.14/150/0.07}{
+    \draw[faded!54!vellum, line width=0.24pt, opacity=0.34, line cap=round]
+      (\px,\py) -- ++(\pa:\pl);
+  }
+
+  % —— the thread, out of the eye and lying loose across the nap ——
+  \draw[night!44!ink, line width=1.25pt, opacity=0.92, line cap=round]
+    (2.47,0.20) .. controls (2.92,0.62) and (2.36,0.98) .. (1.74,0.84)
+    .. controls (1.14,0.70) and (1.34,0.34) .. (0.62,0.22)
+    .. controls (-0.34,0.06) and (-1.10,-0.20) .. (-1.74,-0.74);
+  \draw[rubric!52!ink, line width=0.32pt, opacity=0.32, line cap=round]
+    (2.45,0.22) .. controls (2.88,0.60) and (2.34,0.94) .. (1.72,0.81)
+    .. controls (1.12,0.68) and (1.32,0.32) .. (0.60,0.20)
+    .. controls (-0.34,0.04) and (-1.10,-0.22) .. (-1.74,-0.75);
+  % the short end, left out of the eye on the other side
+  \draw[night!44!ink, line width=1.05pt, opacity=0.90, line cap=round]
+    (2.63,0.15) .. controls (2.92,0.00) and (3.06,-0.20) .. (2.88,-0.34)
+    .. controls (2.76,-0.42) and (2.66,-0.36) .. (2.64,-0.26);
+  \draw[vellum, line width=0.18pt, opacity=0.22, line cap=round]
+    (2.54,0.24) .. controls (2.88,0.62) and (2.34,0.96) .. (1.74,0.82)
+    .. controls (1.16,0.68) and (1.36,0.34) .. (0.64,0.21);
+
+  % —— the dark coming down over the whole of it ——
+  \shade[inner color=vellum, outer color=ink!60!faded, opacity=0.16]
+    (-5.25,-1.80) rectangle (5.25,1.80);
+
+  % —— a needle doesn't ask whose coat it's in ——
+  \node[font=\FellFont\itshape\small, text=ash!62!vellum, opacity=0.92,
+    anchor=east] at (4.98,-1.54) {a needle doesn’t ask whose coat it’s in};
+\end{tikzpicture}
