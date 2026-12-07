@@ -1,0 +1,189 @@
+\begin{tikzpicture}
+  % The chapter's heart: the slate lying face-up on the flags of the yard, a
+  % quarter turned, as it was left. One name is cut across its far end, and the
+  % frost has filled the cuts until the whole of it is a single white shape and
+  % cannot be read. Beyond that the stone is planed and empty, the length of it
+  % where a house's name was asked for and never cut. A boot has gone past the
+  % near corner, stepping round. Nothing here has a paper under it.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— the flags of the yard, seen from a man's height ——
+    \fill[ash!18!vellum] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[top color=vellum, bottom color=ash!42!night, opacity=0.30]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    \foreach \jy/\jo in {1.58/0.15, 0.94/0.13, 0.16/0.12, -0.68/0.11, -1.52/0.10}{
+      \draw[faded!40!ink, line width=0.45pt, opacity=\jo, line cap=round]
+        (-5.25,\jy) .. controls (-1.60,{\jy-0.06}) and (2.20,{\jy-0.02})
+        .. (5.25,{\jy+0.10});
+      \draw[vellum, line width=0.42pt, opacity=0.38, line cap=round]
+        (-5.25,{\jy-0.045}) .. controls (-1.60,{\jy-0.105}) and (2.20,{\jy-0.065})
+        .. (5.25,{\jy+0.055});
+    }
+    \foreach \jx/\ja in {-4.32/1.66, -2.42/1.02, 0.62/0.34, 2.86/-0.06}{
+      \draw[faded!40!ink, line width=0.38pt, opacity=0.09, line cap=round]
+        (\jx,\ja) -- ++(0.10,0.64);
+    }
+
+    % —— the frost standing in the joints of the flags ——
+    \foreach \fx/\fy in {-3.16/1.30, -1.22/1.22, 0.86/1.12, -4.20/0.60,
+      -2.02/0.50, 1.72/0.44, -3.06/-0.24, -0.70/-0.32, 2.44/-0.40,
+      4.30/0.62, 4.62/-0.20}{
+      \draw[vellum, line width=0.28pt, opacity=0.46, line cap=round]
+        (\fx,\fy) -- ++(0.10,0.055);
+      \draw[vellum, line width=0.28pt, opacity=0.38, line cap=round]
+        (\fx,\fy) -- ++(0.045,-0.075);
+    }
+
+    % —— the slate lying face-up, a quarter turned ——
+    % its shadow, slipped to the left where the low light throws it
+    \fill[ink, opacity=0.24]
+      (-4.83,0.80) -- (1.83,1.23) -- (2.69,-0.42) -- (-3.79,-1.32) -- cycle;
+    % the thickness of it, showing dark along the near edges
+    \fill[night!40!ink]
+      (-3.65,-1.20) -- (2.85,-0.30) -- (2.92,-0.46) -- (-3.69,-1.36) -- cycle;
+    \fill[night!34!ink]
+      (1.95,1.34) -- (2.85,-0.30) -- (2.99,-0.33) -- (2.07,1.37) -- cycle;
+    % the face of it
+    \fill[night!78!ink]
+      (-4.65,0.92) -- (1.95,1.34) -- (2.85,-0.30) -- (-3.65,-1.20) -- cycle;
+
+    \begin{scope}
+      \clip (-4.65,0.92) -- (1.95,1.34) -- (2.85,-0.30) -- (-3.65,-1.20) -- cycle;
+
+      % the sky lying along the far end of the stone
+      \shade[top color=night!64!ash, bottom color=night!86!ink, opacity=0.58]
+        (-4.65,0.92) -- (1.95,1.34) -- (2.85,-0.30) -- (-3.65,-1.20) -- cycle;
+      \shade[inner color=vellum, outer color=night!84!ink, opacity=0.10]
+        (-1.30,0.52) ellipse [x radius=3.80, y radius=1.10];
+      % the damp and the mineral in it, lying along the grain of the stone
+      \fill[vellum, opacity=0.045]
+        (-4.55,0.62) .. controls (-2.20,0.90) and (0.40,1.10) .. (2.70,1.30)
+        -- (2.72,0.98) .. controls (0.40,0.80) and (-2.20,0.62) .. (-4.55,0.34) -- cycle;
+      \fill[vellum, opacity=0.035]
+        (-4.60,0.10) .. controls (-2.30,0.32) and (0.40,0.52) .. (2.60,0.70)
+        -- (2.62,0.44) .. controls (0.40,0.30) and (-2.30,0.10) .. (-4.60,-0.12) -- cycle;
+      \fill[ink, opacity=0.10]
+        (-4.40,-0.70) .. controls (-2.20,-0.52) and (0.60,-0.34) .. (2.70,-0.20)
+        -- (2.70,-0.34) .. controls (0.60,-0.46) and (-2.20,-0.64) .. (-4.40,-0.86) -- cycle;
+
+      % the grain, and the long planing of the stone
+      \foreach \ty/\to in {0.60/0.05, 0.26/0.05, -0.10/0.045, -0.48/0.04,
+        -0.86/0.035}{
+        \draw[faded!36!vellum, line width=0.34pt, opacity=\to, line cap=round]
+          (-4.60,\ty) .. controls (-2.60,{\ty+0.20}) and (0.30,{\ty+0.40})
+          .. (2.70,{\ty+0.66});
+        \draw[ink, line width=0.26pt, opacity=0.10, line cap=round]
+          (-4.55,{\ty-0.06}) .. controls (-2.60,{\ty+0.14}) and (0.30,{\ty+0.34})
+          .. (2.60,{\ty+0.58});
+      }
+      % a few clefts where the stone wants to split
+      \foreach \cx/\cy/\cl in {-3.94/-0.34/0.34, -1.62/-0.62/0.42,
+        0.70/-0.20/0.36, 2.10/-0.52/0.30}{
+        \draw[ink, line width=0.35pt, opacity=0.22, line cap=round]
+          (\cx,\cy) .. controls ({\cx+0.16},{\cy+0.14}) and ({\cx+0.24},{\cy+0.26})
+          .. ({\cx+0.34},{\cy+0.40});
+      }
+
+      % —— the name, cut once at the far end, and the frost in the cuts ——
+      % the cold gathers about the letters without filling the space between
+      \foreach \bx/\by/\br/\bo in {-3.90/0.840/0.22/0.08, -3.50/0.865/0.22/0.07,
+        -3.10/0.890/0.20/0.07, -2.72/0.913/0.20/0.06}{
+        \fill[vellum, opacity=\bo] (\bx,\by)
+          ellipse [x radius=\br, y radius=0.080];
+      }
+      \foreach \cx/\cy/\hb in {-4.02/0.797/0.08, -3.83/0.809/0.14,
+        -3.63/0.821/0.11, -3.42/0.834/0.17, -3.22/0.847/0.09,
+        -3.02/0.859/0.13, -2.82/0.872/0.18, -2.62/0.884/0.10,
+        -2.42/0.897/0.15}{
+        \fill[vellum, opacity=0.86, rotate around={3:(\cx,\cy)}]
+          ({\cx-0.030},{\cy-\hb}) rectangle ({\cx+0.030},{\cy+\hb});
+        \draw[ink, line width=0.30pt, opacity=0.36, rotate around={3:(\cx,\cy)}]
+          ({\cx+0.021},{\cy-\hb}) -- ({\cx+0.048},{\cy+\hb});
+        % frost heaped over the lip of the cut
+        \fill[vellum, opacity=0.34, rotate around={3:(\cx,\cy)}]
+          ({\cx},{\cy+\hb}) ellipse [x radius=0.046, y radius=0.017];
+      }
+      % the frost that ran a little out of the cuts and down the stone
+      \foreach \fx/\fy/\fr in {-3.72/0.56/0.012, -3.46/0.54/0.010,
+        -3.22/0.57/0.011, -2.96/0.58/0.009, -2.72/0.60/0.011,
+        -2.48/0.62/0.009, -2.26/0.61/0.010, -3.90/0.64/0.008}{
+        \fill[vellum, opacity=0.32] (\fx,\fy) circle (\fr);
+      }
+
+      % —— and beyond the name, the blank, where the second was asked for ——
+      % nothing is written there; a chisel came as near as three small marks
+      \foreach \sx/\sy in {-3.34/0.30, -3.16/0.295, -2.98/0.29}{
+        \fill[vellum, opacity=0.20] (\sx,\sy) circle (0.008);
+      }
+      % two small crystals of rime, crept in from the near edge
+      \foreach \fx/\fy in {-1.40/-0.80}{
+        \draw[vellum, line width=0.24pt, opacity=0.16, line cap=round]
+          (\fx,\fy) -- ++(70:0.10);
+        \draw[vellum, line width=0.20pt, opacity=0.12, line cap=round]
+          (\fx,\fy) -- ++(10:0.08);
+        \draw[vellum, line width=0.20pt, opacity=0.10, line cap=round]
+          (\fx,\fy) -- ++(130:0.07);
+      }
+    \end{scope}
+
+    % the edges of it, chipped, with the frost standing on the near rim
+    \draw[ink, line width=0.70pt, opacity=0.62] (-4.65,0.92) -- (1.95,1.34);
+    \draw[ink, line width=0.60pt, opacity=0.52] (1.95,1.34) -- (2.85,-0.30);
+    \draw[ink, line width=0.60pt, opacity=0.52] (2.85,-0.30) -- (-3.65,-1.20);
+    \draw[ink, line width=0.55pt, opacity=0.42] (-3.65,-1.20) -- (-4.65,0.92);
+    \draw[vellum, line width=0.55pt, opacity=0.34, line cap=round]
+      (-4.58,0.958) -- (1.88,1.388);
+    \draw[vellum, line width=0.95pt, opacity=0.30, line cap=round]
+      (-3.60,-1.228) -- (2.80,-0.328);
+    \foreach \fx/\fy in {-3.52/-1.208, -2.56/-1.10, -1.56/-0.99,
+      -0.50/-0.88, 0.56/-0.76, 1.60/-0.64, 2.58/-0.42}{
+      \draw[vellum, line width=0.26pt, opacity=0.38, line cap=round]
+        (\fx,\fy) -- ++(0.02,-0.055);
+    }
+    % a chip out of the far corner, pale where the stone broke
+    \fill[faded!30!vellum, opacity=0.55]
+      (-4.63,0.925) -- (-4.43,0.955) -- (-4.57,0.985) -- cycle;
+
+    % —— the boot that went past the near corner ——
+    \begin{scope}[rotate around={-13:(3.98,-1.06)}]
+      % the heel, pressed deep, and the frost bruised white around it
+      \fill[night!30!ink, opacity=0.46]
+        (3.44,-1.070) ellipse [x radius=0.130, y radius=0.090];
+      \draw[vellum, line width=0.30pt, opacity=0.24]
+        (3.44,-1.070) ellipse [x radius=0.145, y radius=0.104];
+      % the forefoot, the toe turning a little out of the line of the walk
+      \fill[night!30!ink, opacity=0.46]
+        (3.92,-1.042) ellipse [x radius=0.330, y radius=0.128];
+      \draw[vellum, line width=0.30pt, opacity=0.24]
+        (3.92,-1.042) ellipse [x radius=0.346, y radius=0.142];
+      % the rime standing up where the weight came off
+      \foreach \px/\py in {3.31/-1.070, 4.24/-1.030, 3.86/-1.168}{
+        \fill[vellum, opacity=0.26] (\px,\py) circle (0.010);
+      }
+    \end{scope}
+
+    % —— the rime, standing everywhere the light is not ——
+    \foreach \rx/\ry/\rr/\ro in {%
+      -4.96/1.16/0.007/0.26, -4.34/0.66/0.006/0.24, -3.72/1.44/0.005/0.22,
+      -2.42/1.58/0.006/0.22, -1.16/1.62/0.005/0.20, -0.10/1.20/0.006/0.22,
+      0.98/1.52/0.005/0.20, 1.96/0.92/0.006/0.24, 2.82/1.24/0.005/0.20,
+      3.66/0.86/0.006/0.22, 4.48/1.12/0.005/0.20, 5.02/0.60/0.006/0.22,
+      -4.92/-0.70/0.006/0.30, -4.52/-1.42/0.005/0.26, -3.66/-0.56/0.005/0.26,
+      -2.52/-1.62/0.006/0.28, -1.62/-0.66/0.005/0.26, -0.62/-1.36/0.006/0.28,
+      0.52/-0.52/0.005/0.26, 1.42/-1.58/0.006/0.28, 2.42/-0.94/0.005/0.26,
+      4.54/-1.60/0.006/0.28, 5.10/-0.82/0.005/0.26}{
+      \fill[vellum, opacity=\ro] (\rx,\ry) circle (\rr);
+    }
+
+    % —— the dark coming down over the whole of it ——
+    \shade[inner color=vellum, outer color=ink!46!faded, opacity=0.16]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— one name cut, and the other in mouths ——
+    \node[font=\FellFont\itshape\small, text=faded!44!ink, opacity=0.94,
+      anchor=west] at (-5.02,-1.56) {one name cut, and the other in mouths};
+  \end{scope}
+\end{tikzpicture}
