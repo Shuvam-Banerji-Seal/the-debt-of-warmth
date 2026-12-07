@@ -682,6 +682,26 @@ The yard up the flags from the Vail doorstone, lying between the Vail house and 
 On Grain 26, Y.H. 814 (Day 600) the woman of the middle yard came down with **two of her own pots in a cloth**, damp at the foot end, and asked for them to ride on the Vail board at the next reading; the pots were set just inside the Vail shed door and never carried, and by Grain 28 the district had it that the Vail was carrying for the middle yard. Ch 183.
 **Relations:** Inside the Clay Yard, up the flags from the Vail doorstone and below the terrace and the nineteen steps; its smoke goes up with the terrace's.
 
+*The close ground of the yard drawn on `atlas/the-middle-yard`: the flags from the Vail doorstone to the upper yard's gate, the middle yard's door and pail-step, her wash line, butt and hearth, the upper yard's cart and counted wood, the nineteen steps and barrow ramp, the washing-house court above and the broken lip, and the Vail kiln-house, wheel-shed, drying racks, yard well and slip pits below. Direction is from the flags. Surveyed and inked in Y.H. 814, the month of Frost.*
+
+### the middle yard's door
+**Kind:** door, threshold. **Region:** the east wall of the middle yard, the Clay Yard, Low Kiln.
+The door of the middle yard, standing in its east wall and opening down onto the flags a short way below the upper yard's gate. It has never been seen from the Vail wicker: the yard is known by its voice at the Vail doorstone and by the woman who comes down the flags, and the door is drawn on the chart because a wall is a wall, not because any surveyor has stood in it. On Frost 19, Y.H. 814 (Day 653) the middle-yard woman came down those flags with the good coat folded over her arm and went back up by this door, and no hand under the Vail roof saw it open or shut.
+**Relations:** In the east wall of the middle yard, above the pail-step and below the upper yard; the flags run past it from the Vail doorstone to the gate. Drawn on `atlas/the-middle-yard`, with the step in section in the inset.
+
+### the pail-step
+**Kind:** step, worn stone. **Region:** at the middle yard's door, the Clay Yard, Low Kiln.
+The stone step outside the middle yard's door, worn hollow on its outer half by a woman's foot and a pail set down at every third step between the yard well and her own door. Her water comes up the flags in a pail that goes over its lip on the third step, and the wet is set down on the chart where it fell: three rounds on the flags below the door, entered as weather and given no figure. The inset on `atlas/the-middle-yard` opens the step in section at three times the yard's scale, with the pail tipped and overspilling.
+**Relations:** Outside the middle yard's door, on the flags between the Vail doorstone and the upper yard's gate; the well lies below at the yard's west side, and the nineteen steps above. Drawn on `atlas/the-middle-yard`.
+
+### the flags
+**Kind:** paved way, worn ground. **Region:** the Clay Yard, Low Kiln, Sill.
+The paved way up the yard from the Vail doorstone to the gate of the upper yard, called the flags in the district's speech and laid in worn stone slabs with the frost standing in the joints. It is counted by the yard in its own way and entered on no slate; a surveyor who walked it twice was given two answers. The buyer of the board stood where the flags give out at the yard's mouth on the afternoon of Frost 18, Y.H. 814 (Day 652) and would not come to the door, and the middle-yard woman came down it with a folded coat on the morning of Frost 19. **Relations:** Runs from the Vail doorstone past the middle yard's door and the pail-step up to the upper yard's gate, below the nineteen steps; the yard well lies west at its foot and the wheel-shed east. Drawn on `atlas/the-middle-yard` and, at town scale, on `atlas/the-clay-yard` and `atlas/home-settlement`.
+
+### the yard's mouth
+**Kind:** edge, boundary of ground. **Region:** the Vail yard, Low Kiln, Sill.
+The place at the foot of the flags where the Vail yard's own ground gives out and the way up to the middle yard, the upper yard and the nineteen steps begins. The word stood there with no figure and no print behind it all winter, and on the afternoon of Frost 18, Y.H. 814 (Day 652) the buyer of the board stood there in boots dry to the ankle, three paces off the doorstone, and said the board's worth in work. The two prints of his heels are set down on the chart and joined to no cause. **Relations:** At the north edge of the Vail yard, between the doorstone and the flags; the middle yard lies above and the yard well below and west. Drawn on `atlas/the-middle-yard`, `atlas/the-clay-yard` and `atlas/the-clay-road`.
+
 ### The slip pits
 **Kind:** pits, work-ground. **Region:** the Clay Yard, Low Kiln, Sill.
 Shallow pans worn in the clay of the yard where slip is mixed and spent slip is set to settle; their ruts held the flood in Silt and their colour the children read as weather. House Silt stands east of them, a walk counted in nineteen steps to the drying rack. The Vail pit is the deepest of them and the one the Vail kiln's clay is cut from.
