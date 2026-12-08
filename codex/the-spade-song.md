@@ -1,7 +1,7 @@
 ---
-title: "The Spade Song, Being the Digging Song of the Vail Pit at the Clay Yard's Edge in Low Kiln, Knocked at the Face and Answered at the Barrow, with the Count Going Down from Nine to the One That Is the Floor and Never Said Aloud, the Verse of Nought That Is Not in the Song, a Clay-Reeve's Measurement in the Margin, the Pit's Answer Written Under It, and a Gloss from the Oldest Digger at the Foot"
-kind: "A work song of the Vail pit in the low hard speech of the yard, the count knocked on the spade's back and answered on the barrow's board and never spoken where a slate can hear; the verses descending from nine to the one that is the floor; the rules of the digging in the singer's own charcoal, the verse of nought that is not sung, a clay-reeve's measurement and entries in the narrow upright hand, the pit's answer written under them, and a gloss from the oldest digger at the foot"
-provenance: "Set down at the Vail pit at the Clay Yard's edge in Low Kiln of Sill on Seed 24, Y.H. 813, by the woman who loads the barrow there and has loaded it since her hands could close on the handles, for the girl who will take the handles from her and for no man with a rod; written in charcoal thinned with pit water on the back of a spoiled load-tally, folded once and pinned under the pit plank with a nail off the barrow's tire; borrowed for the levy on Seed 27 and copied at Greybank in Grain of Y.H. 813 onto the back of a factor's voided measure-slate. It survives with grey clay worked into the grain at the head in the print of a thumb, a fold gone soft where it was carried in a coat, a smear of sump water across the fifth verse, a grain of pit sand pressed into the crease, a black print of rust off the barrow's tire, a ring where a cup of small ale stood at the reading-back, a tallow spot from the pit-lamp, the clay-reeve's narrow upright hand in the margin, the oldest digger's cramped gloss at the foot, and a round worn place in the lower corner where a thumb went three times while the leaf was read back"
+title: "The Spade Song, Being the Digging Song of the Vail Pit at the Clay Yard's Edge in Low Kiln, Knocked at the Face and Answered at the Barrow, with the Count Going Down from Nine to the One That Is the Floor, the Numbers in the Old Mouth and Knocked Since the Levy, the Verse of Nought That Is Not in the Song, a Clay-Reeve's Measurement in the Margin, the Pit's Answer Written Under It, and a Gloss from the Oldest Digger at the Foot"
+kind: "A work song of the Vail pit in the low hard speech of the yard, the count going down from nine to the one that is the floor, said in the old way with the numbers in the mouth and knocked on the spade's back since the levy and never spoken where a slate can hear; the rules of the digging in the singer's own charcoal, the verse of nought that is not sung, a clay-reeve's measurement and entries in the narrow upright hand, the pit's answer written under them, and a gloss from the oldest digger at the foot"
+provenance: "Set down at the Vail pit at the Clay Yard's edge in Low Kiln of Sill on Seed 30, Y.H. 813, by the woman who loads the barrow there and has loaded it since her hands could close on the handles, for the girl who will take the handles from her and for no man with a rod; written in charcoal thinned with pit water on the back of the load-tally that was borrowed for the levy on Seed 27 and came back on the fourth day with the clay-reeve's hand in its margin; copied at Greybank in Grain of Y.H. 813 onto the back of a factor's voided measure-slate. It survives with grey clay worked into the grain at the head in the print of a thumb, a fold gone soft where it was carried in a coat, a smear of sump water across the fifth verse, a grain of pit sand pressed into the crease, a black print of rust off the barrow's tire, a ring where a cup of small ale stood at the reading-back, a tallow spot from the pit-lamp, the clay-reeve's narrow upright hand in the margin, the oldest digger's cramped gloss at the foot, and a round worn place in the lower corner where a thumb went three times while the leaf was read back"
 relates_to: [the Vail pit, the Clay Yard, Low Kiln, Sill, the pit lip, the face, the bench, the barrow, the walk, the sump, the pit plank, the first seam, clay, sand, slip, pit water, the Vail kiln-house, the wheel-shed, the nineteen steps, High Kiln, the Thane of Clay, the levy of clay, the clay-reeve, Greybank, the factor at Greybank, Ledgerhand, the Warm Court, the slate, the tally, the full note, the flat note, the Breaking, the Ilm, the Glaze Wars, small ale, tallow, nine, the one, the nought]
 ---
 
@@ -9,11 +9,11 @@ I load the barrow at the Vail pit, at the Clay Yard's edge, and I have loaded it
 
 A pit is a cup with no bottom. It is the one vessel in this yard that is made by taking away. The yard counts what comes out of it, and the pit counts what is left, and between the two counts lies the clay that has gone up the walk. Nobody has ever made the two counts agree. The clay a foot down is warm in the frost. A pit keeps the summer the way a wall keeps the sun and gives it back to the hand that digs, and it is the only warmth in this district that no one has found a way to enter.
 
-The song is not sung at the Vail pit. It is knocked. The one at the face turns the spade and strikes the back of it against the clay, and the number goes into the ground; the one at the barrow answers on the board with the flat of the hand. A knock goes into the ground and comes back changed. A word goes into a book and comes back a price.
+The song was said at this pit until the levy came. Now it is knocked. The one at the face turns the spade and strikes the back of it against the clay, and the number goes into the ground; the one at the barrow answers on the board with the flat of the hand. A knock goes into the ground and comes back changed. A word goes into a book and comes back a price. The verses below are the old way, with the numbers in them, because a girl should know what was taken; the new way is the same verses with the numbers left out and knocked instead, and she will have to sing it that way at the face.
 
 The verses go down. Nine at the lip, one at the floor. A pit is dug from the top, so the song goes from the top, and the count falls as the pit deepens. Most pits in this yard stop at four or three. A pit that stops has a nought in it that nobody sings, and I have set the nought down at the end, where it belongs, which is nowhere.
 
-I have written this for the girl who will take the handles from me, and not for any man with a rod and a chain. The leaf was borrowed for the levy in the last tend of Seed and came back with his hand in the margin. I have left it there. A margin is a place where a man may put a figure and a woman may put the truth under it.
+I have written this for the girl who will take the handles from me, and not for any man with a rod and a chain. The tally was borrowed for the levy in the last tend of Seed and came back with his hand in the margin. I have left it there. A margin is a place where a man may put a figure and a woman may put the truth under it.
 
 # How the pit is dug
 
@@ -30,7 +30,7 @@ I have written this for the girl who will take the handles from me, and not for 
 
 # The song
 
-*Sung at the face and answered at the barrow. The count is knocked, not said. One verse to a bench, given here from the ninth to the one. The refrain is the same between every verse and is knocked on the barrow's board after each; I have set it down after the ninth, the sixth, the third and the one, which are the verses a yard remembers.*
+*This is the song as it was said before the levy, one verse to a bench, from the ninth to the one. The numbers are in the verses here as they were in the mouth. Since the levy the number is knocked before the verse and not said, and the verse goes on from the word after it. The refrain is the same between every verse and is knocked on the barrow's board after each; I have set it down after the ninth, the sixth, the third and the one, which are the verses a yard remembers.*
 
 > Nine is the lip, and the lip is a liar.
 > It takes your weight the way a promise takes it,
@@ -110,7 +110,7 @@ The yard says a pit left in that way was *sold at the nought*, which is a way of
 
 # What the clay-reeve wrote
 
-The leaf was borrowed for the levy on Seed 27 and came back on the fourth day with the pit measured by rod and chain. His hand is the narrow upright one. He measured from the lip, which is the only firm ground about a pit and the one place a pit is not.
+The tally was borrowed for the levy on Seed 27 and came back on the fourth day with the pit measured by rod and chain. His hand is the narrow upright one. He measured from the lip, which is the only firm ground about a pit and the one place a pit is not.
 
 | Bench, counted down | Feet below the lip | What the spade finds | What the levy entered |
 |---|---|---|---|
@@ -119,9 +119,9 @@ The leaf was borrowed for the levy on Seed 27 and came back on the fourth day wi
 | Seven | two | clay, wet at the north corner | clay, one bench |
 | Six | three | clay, and a room behind the face | clay, one bench |
 | Five | four | clay, stiff and slow to dry | clay, one bench |
-| Four | five | clay, and the sump at the south corner | clay, one bench |
-| Three | six | clay, pale at the foot | clay, one bench |
-| Two | seven | sand, and less clay under it | clay, one bench, the sand being a fault in the clay |
+| Four | five | clay, pale at the foot | clay, one bench |
+| Three | six | clay, and the sump at the south corner | clay, one bench |
+| Two | seven | sand, and clay beneath the sand | clay, one bench, the sand being a fault in the clay |
 | One | eight | the floor; under it, clay nobody has dug | clay, one bench; under-floor unworked |
 | | | six of clay, one of sand, one of floor, one of air | nine of clay |
 
