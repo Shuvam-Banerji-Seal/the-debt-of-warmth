@@ -1,0 +1,200 @@
+\begin{tikzpicture}
+  % The chapter's heart: the frost lying whole over the flags at the yard's
+  % mouth, and one break in it --- two narrow prints, and the rime pushed up
+  % pale along their rims --- where a woman came down at dusk and stood, hands
+  % at her sides, and did not knock. Between the prints a hair of the bare flag
+  % shows through. Beyond, the crust runs on unbroken to the frame: nothing is
+  % drawn across it. The light of the door's width lies at the left and does
+  % not reach the break.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— the dark beyond the yard's mouth ——
+    \fill[night!74!ink] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[top color=night!88!ink, bottom color=night!54!ash, opacity=0.60]
+      (-5.25,1.80) rectangle (5.25,0.36);
+
+    % —— a little rime still standing in the air above it ——
+    \foreach \sx/\sy/\sr/\so in {%
+      -3.94/1.44/0.007/0.16, -2.62/1.62/0.005/0.12, -1.28/1.32/0.006/0.13,
+      -0.14/1.58/0.005/0.11, 1.14/1.36/0.006/0.12, 2.36/1.60/0.005/0.10,
+      3.42/1.28/0.006/0.11, 4.46/1.52/0.005/0.10}{
+      \fill[vellum, opacity=\so] (\sx,\sy) circle (\sr);
+    }
+
+    % —— the crust, lying on the flags as it set ——
+    \fill[ash!13!vellum, opacity=0.98]
+      (-5.25,-1.80) -- (-5.25,0.58)
+      .. controls (-4.30,0.80) and (-3.40,0.64) .. (-2.50,0.79)
+      .. controls (-1.56,0.95) and (-0.72,0.75) .. (0.16,0.90)
+      .. controls (1.24,1.08) and (2.16,0.85) .. (3.26,0.97)
+      .. controls (4.14,1.07) and (4.62,0.83) .. (5.25,0.74)
+      -- (5.25,-1.80) -- cycle;
+
+    % —— the lip of it, where the crust stands up against the dark ——
+    \draw[vellum, line width=1.35pt, opacity=0.44, line cap=round]
+      (-5.25,0.60)
+      .. controls (-4.30,0.82) and (-3.40,0.66) .. (-2.50,0.81)
+      .. controls (-1.56,0.97) and (-0.72,0.77) .. (0.16,0.92)
+      .. controls (1.24,1.10) and (2.16,0.87) .. (3.26,0.99)
+      .. controls (4.14,1.09) and (4.62,0.85) .. (5.25,0.76);
+    \draw[ash!54!night, line width=0.45pt, opacity=0.24]
+      (-5.25,0.50)
+      .. controls (-4.30,0.72) and (-3.40,0.56) .. (-2.50,0.71)
+      .. controls (-1.56,0.87) and (-0.72,0.67) .. (0.16,0.82)
+      .. controls (1.24,1.00) and (2.16,0.77) .. (3.26,0.89)
+      .. controls (4.14,0.99) and (4.62,0.75) .. (5.25,0.66);
+
+    % —— the door's light lying along the crust, and the cold beyond it ——
+    \begin{scope}
+      \clip (-5.25,-1.80) -- (-5.25,0.58)
+        .. controls (-4.30,0.80) and (-3.40,0.64) .. (-2.50,0.79)
+        .. controls (-1.56,0.95) and (-0.72,0.75) .. (0.16,0.90)
+        .. controls (1.24,1.08) and (2.16,0.85) .. (3.26,0.97)
+        .. controls (4.14,1.07) and (4.62,0.83) .. (5.25,0.74)
+        -- (5.25,-1.80) -- cycle;
+      \shade[left color=gold!46!vellum, right color=ash!8!vellum, opacity=0.40]
+        (-5.25,-1.80) rectangle (1.20,1.20);
+      \shade[left color=ash!8!vellum, right color=ash!40!night, opacity=0.30]
+        (0.80,-1.80) rectangle (5.25,1.20);
+    \end{scope}
+
+    % —— the near band, lying in its own shadow ——
+    \shade[top color=ash!13!vellum, bottom color=ash!48!night, opacity=0.44]
+      (-5.25,-0.56) rectangle (5.25,-1.80);
+
+    % —— the door at the left, drawn to, and the width of light ——
+    \fill[ink!86!night, opacity=0.98] (-5.25,-1.80) rectangle (-4.56,1.80);
+    \fill[gold!42!vellum, opacity=0.30]
+      (-4.56,0.60) -- (-4.56,-1.80) -- (-2.10,-1.80) -- (-3.92,0.60) -- cycle;
+    \fill[gold!56!vellum, opacity=0.26]
+      (-4.56,0.20) -- (-4.56,-1.80) -- (-3.40,-1.80) -- (-4.32,0.20) -- cycle;
+    \draw[gold!46!vellum, line width=0.70pt, opacity=0.50, line cap=round]
+      (-4.56,-1.80) -- (-4.56,0.60);
+    \draw[vellum, line width=0.32pt, opacity=0.22, line cap=round]
+      (-4.61,-1.76) -- (-4.61,0.56);
+
+    % —— the joints of the flags, filled and not forgotten ——
+    \draw[ash!52!night, line width=0.42pt, opacity=0.20, line cap=round]
+      (-4.50,-0.44) .. controls (-1.80,-0.34) and (1.60,-0.42) .. (5.25,-0.32);
+    \draw[ash!52!night, line width=0.36pt, opacity=0.14, line cap=round]
+      (3.06,-1.80) -- (3.10,-0.28);
+    \foreach \jx/\jy in {-3.02/-0.42, 1.22/-0.38, 4.30/-0.32, 3.08/-1.10}{
+      \fill[vellum, opacity=0.46] (\jx,\jy) circle (0.013);
+      \draw[vellum, line width=0.22pt, opacity=0.32, line cap=round]
+        (\jx,\jy) -- ++(0.07,0.05);
+    }
+
+    % —— drifts of frost, long and soft, where the wind laid them ——
+    \foreach \dy/\dx/\dl/\do in {%
+      0.46/0.72/2.60/0.10, 0.18/1.56/2.10/0.07, 0.04/-2.30/2.40/0.08,
+      -0.30/0.34/2.80/0.07, -0.72/1.90/2.20/0.06, -1.10/-1.20/2.60/0.06,
+      -1.42/0.86/2.00/0.05}{
+      \draw[vellum, line width=0.01pt, opacity=0, line cap=round]
+        (\dx,\dy) .. controls ({\dx+\dl*0.36},{\dy+0.05})
+        and ({\dx+\dl*0.72},{\dy-0.04}) .. ({\dx+\dl},{\dy+0.02});
+    }
+
+    % —— her right foot, standing ——
+    \begin{scope}[shift={(-1.30,-0.10)}, rotate=-6]
+      \fill[ash!46!night, opacity=0.82] plot [smooth cycle] coordinates {
+        (0.000,0.480) (0.095,0.425) (0.135,0.300) (0.106,0.180)
+        (0.068,0.060) (0.078,-0.080) (0.102,-0.210) (0.094,-0.340)
+        (0.058,-0.432) (0.000,-0.470) (-0.058,-0.432) (-0.094,-0.340)
+        (-0.102,-0.210) (-0.078,-0.080) (-0.068,0.060) (-0.106,0.180)
+        (-0.135,0.300) (-0.095,0.425)};
+      \draw[vellum, line width=0.45pt, opacity=0.44] plot [smooth cycle] coordinates {
+        (0.000,0.480) (0.095,0.425) (0.135,0.300) (0.106,0.180)
+        (0.068,0.060) (0.078,-0.080) (0.102,-0.210) (0.094,-0.340)
+        (0.058,-0.432) (0.000,-0.470) (-0.058,-0.432) (-0.094,-0.340)
+        (-0.102,-0.210) (-0.078,-0.080) (-0.068,0.060) (-0.106,0.180)
+        (-0.135,0.300) (-0.095,0.425)};
+    \end{scope}
+
+    % —— her left foot, a little turned ——
+    \begin{scope}[shift={(-0.34,-0.14)}, rotate=7]
+      \fill[ash!46!night, opacity=0.82] plot [smooth cycle] coordinates {
+        (0.000,0.480) (0.095,0.425) (0.135,0.300) (0.106,0.180)
+        (0.068,0.060) (0.078,-0.080) (0.102,-0.210) (0.094,-0.340)
+        (0.058,-0.432) (0.000,-0.470) (-0.058,-0.432) (-0.094,-0.340)
+        (-0.102,-0.210) (-0.078,-0.080) (-0.068,0.060) (-0.106,0.180)
+        (-0.135,0.300) (-0.095,0.425)};
+      \draw[vellum, line width=0.45pt, opacity=0.44] plot [smooth cycle] coordinates {
+        (0.000,0.480) (0.095,0.425) (0.135,0.300) (0.106,0.180)
+        (0.068,0.060) (0.078,-0.080) (0.102,-0.210) (0.094,-0.340)
+        (0.058,-0.432) (0.000,-0.470) (-0.058,-0.432) (-0.094,-0.340)
+        (-0.102,-0.210) (-0.078,-0.080) (-0.068,0.060) (-0.106,0.180)
+        (-0.135,0.300) (-0.095,0.425)};
+    \end{scope}
+
+    % —— the crust giving out from her weight, at the toe and the heel ——
+    \foreach \a/\l in {266/0.36, 240/0.14, 296/0.24, 78/0.31, 58/0.16, 104/0.21}{
+      \pgfmathsetmacro{\ox}{0.162*cos(\a)}
+      \pgfmathsetmacro{\oy}{0.505*sin(\a)}
+      \draw[ash!40!night, line width=0.30pt, opacity=0.30, line cap=round]
+        ($(-1.30,-0.10)+(\ox,\oy)$) -- ++(\a:\l);
+    }
+    \foreach \a/\l in {274/0.20, 252/0.34, 290/0.13, 74/0.17, 56/0.29, 98/0.15}{
+      \pgfmathsetmacro{\ox}{0.162*cos(\a)}
+      \pgfmathsetmacro{\oy}{0.505*sin(\a)}
+      \draw[ash!40!night, line width=0.30pt, opacity=0.28, line cap=round]
+        ($(-0.34,-0.14)+(\ox,\oy)$) -- ++(\a:\l);
+    }
+    % and two long, where the crust went out furthest
+    \draw[ash!40!night, line width=0.34pt, opacity=0.26, line cap=round]
+      (-1.02,-0.56) .. controls (-1.14,-0.74) and (-1.08,-0.86) .. (-1.20,-0.98);
+    \draw[ash!40!night, line width=0.32pt, opacity=0.22, line cap=round]
+      (-0.16,-0.60) .. controls (-0.04,-0.78) and (0.06,-0.82) .. (0.16,-0.90);
+
+    % —— a hair of the bare flag, showing between her feet ——
+    \draw[night!56!ink, line width=1.10pt, opacity=0.54, line cap=round]
+      (-0.82,0.28) .. controls (-0.84,0.10) and (-0.80,-0.04) .. (-0.83,-0.18)
+      .. controls (-0.85,-0.32) and (-0.81,-0.42) .. (-0.80,-0.50);
+    \draw[vellum, line width=0.26pt, opacity=0.40, line cap=round]
+      (-0.848,0.26) .. controls (-0.868,0.08) and (-0.828,-0.06) .. (-0.858,-0.20)
+      .. controls (-0.878,-0.34) and (-0.838,-0.44) .. (-0.828,-0.52);
+
+    % —— rime pushed up at the rims, and crumbs kicked a little away ——
+    \foreach \cx/\cy/\cd/\co in {%
+      -1.22/0.44/0.012/0.44, -1.40/0.40/0.008/0.34, -1.16/0.16/0.009/0.36,
+      -1.47/-0.18/0.008/0.30, -1.46/-0.50/0.010/0.36, -1.24/-0.66/0.008/0.30,
+      -0.26/0.42/0.012/0.44, -0.44/0.38/0.008/0.34, -0.19/-0.08/0.009/0.36,
+      -0.50/-0.24/0.008/0.30, -0.47/-0.56/0.010/0.36, -0.29/-0.70/0.008/0.28}{
+      \fill[vellum, opacity=\co] (\cx,\cy) circle (\cd);
+    }
+    \foreach \cx/\cy in {-1.66/0.60, -0.08/0.62, -1.72/-0.40, 0.02/-0.44}{
+      \fill[vellum, opacity=0.30] (\cx,\cy) circle (0.007);
+    }
+
+    % —— rime standing in the crust where the light lies longest ——
+    \foreach \rx/\ry/\rr/\ro in {%
+      -3.86/-0.96/0.008/0.46, -3.42/-0.12/0.006/0.40, -2.72/-1.42/0.007/0.42,
+      -1.86/-0.88/0.005/0.36, 0.62/-1.18/0.007/0.40, 1.02/0.24/0.005/0.34,
+      1.66/-0.62/0.006/0.38, 2.34/0.14/0.005/0.32, 2.86/-1.46/0.007/0.40,
+      3.52/-0.24/0.006/0.36, 4.14/-1.04/0.005/0.34, 4.72/0.30/0.006/0.32}{
+      \fill[vellum, opacity=\ro] (\rx,\ry) circle (\rr);
+    }
+    % three crystals, broken open where the cold set hardest
+    \foreach \qx/\qy in {2.16/0.28, 3.94/-0.74, -2.44/0.34}{
+      \draw[vellum, line width=0.22pt, opacity=0.36, line cap=round]
+        (\qx,\qy) -- ++(68:0.085);
+      \draw[vellum, line width=0.20pt, opacity=0.30, line cap=round]
+        (\qx,\qy) -- ++(12:0.070);
+      \draw[vellum, line width=0.18pt, opacity=0.26, line cap=round]
+        (\qx,\qy) -- ++(132:0.062);
+      \draw[vellum, line width=0.18pt, opacity=0.24, line cap=round]
+        (\qx,\qy) -- ++(296:0.055);
+    }
+
+    % —— the dark coming down at the edges of it ——
+    \shade[left color=ink!40!faded, right color=vellum, opacity=0.22]
+      (-5.25,-1.80) rectangle (-2.60,1.80);
+    \shade[right color=ink!30!faded, left color=vellum, opacity=0.16]
+      (2.20,-1.80) rectangle (5.25,1.80);
+
+    % —— a saying, and no writing under it ——
+    \node[font=\FellFont\itshape\small, text=faded!76!ink, opacity=0.90,
+      anchor=east] at (5.02,-1.50) {a saying, and no writing under it};
+  \end{scope}
+\end{tikzpicture}

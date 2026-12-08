@@ -1,0 +1,21 @@
+\documentclass{article}
+\usepackage{fontspec}
+\newfontfamily\FellFont{IMFeEN}[Path=../fonts/, Extension=.otf, UprightFont=*rm28P, ItalicFont=*it28P]
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{2B1B0E}
+\definecolor{rubric}{HTML}{7E1F14}
+\definecolor{gold}{HTML}{9A7432}
+\definecolor{faded}{HTML}{6E5B42}
+\definecolor{blood}{HTML}{5C0B0B}
+\definecolor{moss}{HTML}{4A5A2E}
+\definecolor{night}{HTML}{1F2A3A}
+\definecolor{ash}{HTML}{8C857B}
+\definecolor{vellum}{HTML}{EFE2C4}
+\colorlet{ornament}{gold!85!ink}
+\usepackage{tikz}
+\usetikzlibrary{calc,shapes,shapes.geometric,shapes.symbols,decorations.pathmorphing,decorations.pathreplacing,decorations.markings,decorations.text,patterns,fadings,shadows,arrows.meta,positioning,intersections,backgrounds}
+\usepackage{pgfornament}
+\pagestyle{empty}
+\begin{document}
+\noindent\resizebox{10.5cm}{!}{\input{../book/chapters/ch-0204/decoration.tex}}
+\end{document}

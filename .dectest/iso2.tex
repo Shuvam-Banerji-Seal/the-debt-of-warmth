@@ -1,0 +1,26 @@
+\documentclass{article}
+\usepackage{tikz}
+\definecolor{vellum}{HTML}{EFE2C4}
+\definecolor{ash}{HTML}{8C857B}
+\definecolor{night}{HTML}{1F2A3A}
+\definecolor{ink}{HTML}{2B1B0E}
+\definecolor{faded}{HTML}{6E5B42}
+\pagestyle{empty}
+\begin{document}
+\begin{tikzpicture}
+  \begin{scope}
+  \clip (-5.25,-1.80) rectangle (5.25,1.80);
+  \fill[ash!17!vellum] (-5.25,-1.80) rectangle (5.25,1.80);
+  \shade[inner color=vellum, outer color=ash!30!vellum, opacity=0.50]
+      (-0.70,-0.18) ellipse [x radius=7.60, y radius=3.40];
+  \fill[ash!46!night, opacity=0.82] plot [smooth cycle] coordinates {
+        (0.000,0.480) (0.088,0.420) (0.125,0.300) (0.098,0.170)
+        (0.072,0.040) (0.078,-0.090) (0.098,-0.220) (0.088,-0.350)
+        (0.055,-0.435) (0.000,-0.470) (-0.055,-0.435) (-0.088,-0.350)
+        (-0.098,-0.220) (-0.078,-0.090) (-0.072,0.040) (-0.098,0.170)
+        (-0.125,0.300) (-0.088,0.420)};
+  \shade[inner color=vellum, outer color=ink!52!faded, opacity=0.20]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+  \end{scope}
+\end{tikzpicture}
+\end{document}

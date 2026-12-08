@@ -1,0 +1,29 @@
+\documentclass{article}
+\usepackage{tikz}
+\definecolor{vellum}{HTML}{EFE2C4}
+\definecolor{ash}{HTML}{8C857B}
+\definecolor{night}{HTML}{1F2A3A}
+\definecolor{ink}{HTML}{2B1B0E}
+\definecolor{gold}{HTML}{9A7432}
+\pagestyle{empty}
+\begin{document}
+\begin{tikzpicture}
+  \fill[night!74!ink] (-5.25,-1.80) rectangle (5.25,1.80);
+  \fill[ash!13!vellum] (-5.25,-1.80) -- (-5.25,0.58)
+      .. controls (-4.30,0.80) and (-3.40,0.64) .. (-2.50,0.79)
+      .. controls (-1.56,0.95) and (-0.72,0.75) .. (0.16,0.90)
+      .. controls (1.24,1.08) and (2.16,0.85) .. (3.26,0.97)
+      .. controls (4.14,1.07) and (4.62,0.83) .. (5.25,0.74)
+      -- (5.25,-1.80) -- cycle;
+  \begin{scope}
+    \clip (-5.25,-1.80) -- (-5.25,0.58)
+      .. controls (-4.30,0.80) and (-3.40,0.64) .. (-2.50,0.79)
+      .. controls (-1.56,0.95) and (-0.72,0.75) .. (0.16,0.90)
+      .. controls (1.24,1.08) and (2.16,0.85) .. (3.26,0.97)
+      .. controls (4.14,1.07) and (4.62,0.83) .. (5.25,0.74)
+      -- (5.25,-1.80) -- cycle;
+    \shade[left color=gold!46!vellum, right color=ash!8!vellum, opacity=0.40]
+      (-5.25,-1.80) rectangle (1.20,1.20);
+  \end{scope}
+\end{tikzpicture}
+\end{document}

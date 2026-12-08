@@ -1,0 +1,261 @@
+\begin{tikzpicture}
+  % The chapter's heart: the word standing at the yard's mouth. Rime has closed
+  % over the flags and left one break in it, shaped like a woman standing with
+  % her hands at her sides; a hair of bare stone runs down the middle of that
+  % break. Nothing is drawn across the cold: the frost lies on both sides of her
+  % without a seam, and no line marks where the old month ended. Men have begun
+  % to stand on the word, and there is no paper under it.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— the air, ruled by nothing ——
+    \fill[vellum] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[top color=ash!22!vellum, bottom color=vellum, opacity=0.45]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[bottom color=ash!28!vellum, top color=vellum, opacity=0.32]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    \foreach \ax/\ay/\ar/\ao in {%
+      -4.94/1.44/0.006/0.30, -4.32/1.10/0.005/0.24, -3.86/1.55/0.006/0.26,
+      -2.86/1.36/0.005/0.22, -1.72/1.62/0.006/0.20, -0.42/1.50/0.005/0.18,
+      1.24/1.60/0.006/0.20, 2.68/1.40/0.005/0.22, 3.94/1.52/0.006/0.26,
+      4.72/1.16/0.005/0.28, -4.68/-1.42/0.006/0.24, -3.10/-1.58/0.005/0.20,
+      -1.34/-1.44/0.006/0.18, 1.42/-1.56/0.005/0.18, 3.16/-1.42/0.006/0.22,
+      4.62/-1.54/0.005/0.20}{
+      \fill[ash!58!vellum, opacity=\ao] (\ax,\ay) circle (\ar);
+    }
+
+    % —— two ruled lines, stopped short of the break on either side ——
+    \draw[ornament, line width=0.70pt, opacity=0.80, line cap=round]
+      (-5.14,0.02) -- (-2.92,0.02);
+    \draw[ornament, line width=0.30pt, opacity=0.48, line cap=round]
+      (-5.04,-0.050) -- (-2.98,-0.050);
+    \draw[ornament, line width=0.70pt, opacity=0.80, line cap=round]
+      (2.92,0.02) -- (5.14,0.02);
+    \draw[ornament, line width=0.30pt, opacity=0.48, line cap=round]
+      (2.98,-0.050) -- (5.04,-0.050);
+    \foreach \ex in {-5.18,5.18}{
+      \fill[ornament, opacity=0.88]
+        (\ex-0.052,0.02) -- (\ex,0.090) -- (\ex+0.052,0.02) -- (\ex,-0.050) -- cycle;
+      \fill[gold!55!ornament, opacity=0.90] (\ex,0.02) circle (0.012);
+    }
+    % a frost star broken on each line
+    \foreach \sx in {-3.96,3.96}{
+      \fill[ornament, opacity=0.82]
+        (\sx-0.062,0.020) -- (\sx,0.082) -- (\sx+0.062,0.020)
+        -- (\sx,-0.042) -- cycle;
+      \fill[vellum, opacity=0.55] (\sx,0.020) circle (0.019);
+      \foreach \a in {30,90,150,210,270,330}{
+        \draw[ornament, line width=0.40pt, opacity=0.70, line cap=round]
+          (\sx,0.020) ++(\a:0.085) -- ++(\a:0.026);
+      }
+    }
+
+    % —— one pool of rime, with a wound in it where a woman stood ——
+    \fill[ink, opacity=0.050] (0.06,-0.20) ellipse [x radius=2.84, y radius=1.05];
+    \fill[ash!26!vellum] (0,0) ellipse [x radius=2.80, y radius=1.08];
+    \draw[ornament, line width=0.80pt, opacity=0.62]
+      (0,0) ellipse [x radius=2.79, y radius=1.07];
+    \draw[ornament, line width=0.28pt, opacity=0.40]
+      (0,0) ellipse [x radius=2.73, y radius=1.045];
+    \draw[gold!50!ornament, line width=0.32pt, opacity=0.50]
+      (0,0) ellipse [x radius=2.70, y radius=1.015];
+
+    \begin{scope}
+      \clip (0,0) ellipse [x radius=2.64, y radius=0.985];
+      \fill[ash!22!vellum] (0,0) ellipse [x radius=2.64, y radius=0.985];
+      \shade[top color=vellum, bottom color=ash!42!vellum, opacity=0.78]
+        (-2.64,0.985) rectangle (2.64,-0.985);
+      \shade[inner color=vellum, outer color=ash!52!vellum, opacity=0.44]
+        (0,0) ellipse [x radius=2.64, y radius=0.985];
+
+      % —— rime standing in a ring along the inner rim, in no order ——
+      \foreach \a in {0,7,...,353}{
+        \pgfmathsetmacro{\qt}{0.55+0.45*sin(\a*2.3)}
+        \pgfmathsetmacro{\qxr}{2.55+0.10*\qt}
+        \pgfmathsetmacro{\qyr}{0.938+0.058*\qt}
+        \draw[vellum, line width=0.30pt, opacity=0.80, line cap=round]
+          (\a:2.55 and 0.938) -- (\a:{\qxr} and {\qyr});
+      }
+
+      % —— the stone's grain, and the rime caught along it ——
+      \foreach \gy/\go in {0.700/0.09, 0.360/0.10, 0.020/0.09,
+        -0.320/0.10, -0.680/0.09}{
+        \draw[faded!38!vellum, line width=0.34pt, opacity=\go, line cap=round]
+          (-2.62,\gy) .. controls (-0.90,{\gy+0.045}) and (0.80,{\gy-0.055})
+          .. (2.62,{\gy+0.02});
+      }
+      \foreach \gy/\go in {0.530/0.06, 0.190/0.06, -0.150/0.06, -0.500/0.06}{
+        \draw[faded!38!vellum, line width=0.26pt, opacity=\go, line cap=round]
+          (-1.60,\gy) .. controls (-0.40,{\gy+0.030}) and (1.20,{\gy-0.030})
+          .. (2.10,{\gy+0.02});
+      }
+      % the rime lying in grains over the whole of the stone
+      \foreach \sx/\sy/\ss/\so in {%
+        -2.36/0.66/0.009/0.72, -2.20/0.10/0.007/0.60, -2.02/-0.44/0.010/0.68,
+        -1.84/0.40/0.008/0.64, -1.72/-0.10/0.007/0.56, -1.58/-0.72/0.009/0.70,
+        -1.42/0.62/0.008/0.60, -1.30/-0.28/0.007/0.56, -1.12/0.18/0.009/0.66,
+        -0.98/0.76/0.008/0.60, -0.86/-0.60/0.010/0.70, -0.70/0.06/0.007/0.56,
+        -0.58/-0.88/0.008/0.66, -0.44/0.44/0.007/0.56,
+        0.40/0.70/0.008/0.60, 0.52/-0.02/0.007/0.56, 0.62/-0.52/0.009/0.66,
+        0.76/0.34/0.008/0.60, 0.88/-0.86/0.009/0.70, 0.96/0.10/0.007/0.56,
+        1.10/-0.24/0.009/0.66, 1.22/0.66/0.008/0.60, 1.34/-0.62/0.010/0.70,
+        1.46/0.02/0.007/0.56, 1.60/0.42/0.008/0.60, 1.72/-0.34/0.009/0.66,
+        1.84/0.82/0.008/0.60, 1.94/-0.10/0.007/0.56, 2.08/-0.66/0.009/0.70,
+        2.20/0.30/0.008/0.66, 2.34/-0.20/0.009/0.70, 2.42/0.52/0.008/0.60,
+        -2.30/-0.62/0.008/0.66, 2.10/0.72/0.007/0.56, 1.96/0.66/0.008/0.60,
+        -1.96/-0.06/0.007/0.56, 0.30/-0.72/0.008/0.60}{
+        \fill[vellum, opacity=\so] (\sx,\sy) circle (\ss);
+      }
+      % a grit of darker ice, so the rime does not float
+      \foreach \sx/\sy/\ss/\so in {%
+        -2.28/0.38/0.005/0.24, -1.90/-0.26/0.004/0.20, -1.50/0.12/0.005/0.22,
+        -1.02/-0.42/0.004/0.18, -0.52/0.58/0.005/0.20, 0.44/-0.36/0.004/0.18,
+        0.70/0.20/0.005/0.20, 1.30/0.10/0.004/0.18, 1.58/-0.16/0.005/0.22,
+        2.00/0.44/0.004/0.18, 2.26/-0.42/0.005/0.22, -0.90/0.34/0.004/0.18}{
+        \fill[ash!55!night, opacity=\so] (\sx,\sy) circle (\ss);
+      }
+      % a few full crystals, six-armed, where the frost has knit
+      \foreach \cx/\cy/\cr in {-2.20/-0.30/0.064, -1.36/0.34/0.058,
+        1.58/0.44/0.060, 2.20/0.22/0.066, 0.96/-0.58/0.052,
+        -0.86/0.74/0.052, 1.92/-0.58/0.056, -1.92/0.02/0.054}{
+        \foreach \a in {0,60,120}{
+          \draw[vellum, line width=0.38pt, opacity=0.92, line cap=round]
+            (\cx,\cy) ++(\a:\cr) -- ++(\a+180:\cr) -- ++(\a+180:\cr);
+        }
+      }
+
+      % —— the break: the rime gone, and the bare stone standing in her shape ——
+      % the frost heaped white all round the lip of it
+      \draw[vellum, line width=2.10pt, opacity=0.55, line join=round]
+        (-0.045,0.700)
+        .. controls (-0.120,0.690) and (-0.172,0.655) .. (-0.192,0.580)
+        .. controls (-0.210,0.465) and (-0.202,0.355) .. (-0.188,0.250)
+        .. controls (-0.178,0.175) and (-0.170,0.115) .. (-0.164,0.055)
+        .. controls (-0.200,-0.180) and (-0.262,-0.470) .. (-0.290,-0.695)
+        -- (-0.300,-0.772)
+        .. controls (-0.185,-0.798) and (-0.072,-0.804) .. (0,-0.803)
+        .. controls (0.072,-0.804) and (0.185,-0.798) .. (0.300,-0.772)
+        -- (0.290,-0.695)
+        .. controls (0.262,-0.470) and (0.200,-0.180) .. (0.164,0.055)
+        .. controls (0.170,0.115) and (0.178,0.175) .. (0.188,0.250)
+        .. controls (0.202,0.355) and (0.210,0.465) .. (0.192,0.580)
+        .. controls (0.172,0.655) and (0.120,0.690) .. (0.045,0.700) -- cycle;
+      \draw[vellum, line width=5.60pt, opacity=0.10, line join=round]
+        (-0.045,0.700)
+        .. controls (-0.120,0.690) and (-0.172,0.655) .. (-0.192,0.580)
+        .. controls (-0.210,0.465) and (-0.202,0.355) .. (-0.188,0.250)
+        .. controls (-0.178,0.175) and (-0.170,0.115) .. (-0.164,0.055)
+        .. controls (-0.200,-0.180) and (-0.262,-0.470) .. (-0.290,-0.695)
+        -- (-0.300,-0.772)
+        .. controls (-0.185,-0.798) and (-0.072,-0.804) .. (0,-0.803)
+        .. controls (0.072,-0.804) and (0.185,-0.798) .. (0.300,-0.772)
+        -- (0.290,-0.695)
+        .. controls (0.262,-0.470) and (0.200,-0.180) .. (0.164,0.055)
+        .. controls (0.170,0.115) and (0.178,0.175) .. (0.188,0.250)
+        .. controls (0.202,0.355) and (0.210,0.465) .. (0.192,0.580)
+        .. controls (0.172,0.655) and (0.120,0.690) .. (0.045,0.700) -- cycle;
+      \fill[vellum, opacity=0.55] (0,0.802) ellipse [x radius=0.104, y radius=0.126];
+      \fill[ash!46!night, opacity=0.16, rotate around={-4:(-0.30,-0.905)}]
+        (-0.30,-0.905) ellipse [x radius=0.62, y radius=0.075];
+      % the head, and the neck it stands on
+      \fill[night!82!ink] (0,0.802) ellipse [x radius=0.076, y radius=0.096];
+      \fill[night!82!ink]
+        (-0.045,0.700)
+        .. controls (-0.120,0.690) and (-0.172,0.655) .. (-0.192,0.580)
+        .. controls (-0.210,0.465) and (-0.202,0.355) .. (-0.188,0.250)
+        .. controls (-0.178,0.175) and (-0.170,0.115) .. (-0.164,0.055)
+        .. controls (-0.200,-0.180) and (-0.262,-0.470) .. (-0.290,-0.695)
+        -- (-0.300,-0.772)
+        .. controls (-0.185,-0.798) and (-0.072,-0.804) .. (0,-0.803)
+        .. controls (0.072,-0.804) and (0.185,-0.798) .. (0.300,-0.772)
+        -- (0.290,-0.695)
+        .. controls (0.262,-0.470) and (0.200,-0.180) .. (0.164,0.055)
+        .. controls (0.170,0.115) and (0.178,0.175) .. (0.188,0.250)
+        .. controls (0.202,0.355) and (0.210,0.465) .. (0.192,0.580)
+        .. controls (0.172,0.655) and (0.120,0.690) .. (0.045,0.700) -- cycle;
+      % her feet, set a little apart in the bare stone
+      \fill[night!82!ink]
+        (-0.168,-0.758) -- (-0.040,-0.768) -- (-0.052,-0.928)
+        -- (-0.184,-0.920) -- cycle;
+      \fill[night!82!ink]
+        (0.040,-0.768) -- (0.168,-0.758) -- (0.184,-0.920)
+        -- (0.052,-0.928) -- cycle;
+      \draw[vellum, line width=1.20pt, opacity=0.60, line cap=round]
+        (-0.168,-0.758) -- (-0.040,-0.768) -- (-0.052,-0.928);
+      \draw[vellum, line width=1.20pt, opacity=0.60, line cap=round]
+        (0.168,-0.758) -- (0.040,-0.768) -- (0.052,-0.928);
+      % the collar of the coat she was seen in
+      \draw[gold!40!vellum, line width=0.60pt, opacity=0.34, line cap=round]
+        (-0.118,0.672) .. controls (-0.050,0.708) and (0.050,0.708)
+        .. (0.118,0.672);
+
+      % the arms, held at her sides, caught along the edge
+      \draw[gold!34!vellum, line width=0.34pt, opacity=0.34, line cap=round]
+        (-0.194,0.548) .. controls (-0.209,0.392) and (-0.196,0.238)
+        .. (-0.172,0.070);
+      \draw[gold!34!vellum, line width=0.34pt, opacity=0.34, line cap=round]
+        (0.194,0.548) .. controls (0.209,0.392) and (0.196,0.238)
+        .. (0.172,0.070);
+      \draw[gold!34!vellum, line width=0.30pt, opacity=0.24, line cap=round]
+        (-0.118,0.020) .. controls (-0.172,-0.300) and (-0.224,-0.560)
+        .. (-0.252,-0.764);
+      \draw[gold!34!vellum, line width=0.30pt, opacity=0.24, line cap=round]
+        (0.118,0.020) .. controls (0.172,-0.300) and (0.224,-0.560)
+        .. (0.252,-0.764);
+
+      % —— the hair of bare flag, down the middle of the break ——
+      \draw[gold!62!vellum, line width=0.52pt, opacity=0.92, line cap=round]
+        (0,0.660) .. controls (0.010,0.380) and (-0.010,0.020) .. (0.004,-0.360)
+        .. controls (0.008,-0.560) and (-0.002,-0.700) .. (0.002,-0.800);
+      \draw[gold!50!vellum, line width=0.34pt, opacity=0.62, line cap=round]
+        (0,0.906) .. controls (0.010,0.800) and (-0.006,0.700) .. (0.001,0.660);
+      \draw[gold!40!vellum, line width=0.26pt, opacity=0.34, line cap=round]
+        (0.020,0.520) .. controls (0.028,0.240) and (0.006,-0.140)
+        .. (0.016,-0.620);
+
+      % —— the rime crusted at the lip of the break ——
+      \foreach \lx/\ly/\lr/\lo in {%
+        -0.214/0.572/0.044/0.95, -0.208/0.060/0.040/0.90,
+        -0.240/-0.330/0.044/0.92, -0.286/-0.640/0.046/0.95,
+        -0.322/-0.796/0.040/0.90,
+        0.216/0.400/0.042/0.90, 0.208/-0.140/0.040/0.88,
+        0.262/-0.470/0.044/0.92, 0.316/-0.788/0.038/0.88,
+        -0.146/0.856/0.036/0.88, 0.060/-0.930/0.036/0.86}{
+        \foreach \a in {0,60,120}{
+          \draw[vellum, line width=0.36pt, opacity=\lo, line cap=round]
+            (\lx,\ly) ++(\a:\lr) -- ++(\a+180:\lr) -- ++(\a+180:\lr);
+        }
+      }
+    \end{scope}
+
+    % —— and the rime going on past the frame, with no line drawn across it ——
+    \foreach \ox/\oy/\os/\oo in {%
+      -2.96/0.86/0.006/0.24, -3.24/0.40/0.005/0.20, -3.60/0.94/0.005/0.18,
+      -3.92/-0.10/0.005/0.17, -4.30/0.66/0.005/0.20, -4.68/-0.36/0.005/0.17,
+      -5.02/0.28/0.005/0.18, -3.36/-0.72/0.005/0.18, -4.06/-0.92/0.005/0.15,
+      2.96/0.78/0.006/0.24, 3.30/0.24/0.005/0.20, 3.68/0.96/0.005/0.18,
+      3.96/-0.16/0.005/0.17, 4.36/0.62/0.005/0.20, 4.74/-0.44/0.005/0.17,
+      5.06/0.20/0.005/0.18, 3.42/-0.76/0.005/0.18, 4.12/-0.94/0.005/0.15}{
+      \fill[vellum, opacity=\oo] (\ox,\oy) circle (\os);
+    }
+    \foreach \ox/\oy/\orad/\oo in {%
+      -3.12/0.62/0.042/0.26, -3.86/0.16/0.038/0.22, -4.52/-0.72/0.036/0.20,
+      -4.90/0.78/0.034/0.18, 3.06/0.52/0.042/0.26, 3.86/0.10/0.038/0.22,
+      4.54/-0.66/0.036/0.20, 4.94/0.72/0.034/0.18, 0.94/1.34/0.038/0.20,
+      -1.10/1.30/0.038/0.20, 1.86/-1.34/0.034/0.18, -2.02/-1.30/0.034/0.18}{
+      \foreach \a in {0,60,120}{
+        \draw[ash!55!vellum, line width=0.28pt, opacity=\oo, line cap=round]
+          (\ox,\oy) ++(\a:\orad) -- ++(\a+180:\orad) -- ++(\a+180:\orad);
+      }
+    }
+
+    % —— and the dark coming down over the whole of it ——
+    \shade[inner color=vellum, outer color=ink!30!faded, opacity=0.09]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— no writing under it, only a saying ——
+    \node[font=\CinzelFont\scriptsize, text=rubric, opacity=0.92]
+      at (0,-1.52) {a word's a good thing to stand on};
+  \end{scope}
+\end{tikzpicture}

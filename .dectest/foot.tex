@@ -1,0 +1,23 @@
+\documentclass{article}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\definecolor{vellum}{HTML}{EFE2C4}
+\definecolor{ash}{HTML}{8C857B}
+\definecolor{night}{HTML}{1F2A3A}
+\begin{document}
+\begin{tikzpicture}
+  \fill[ash!17!vellum] (-2.5,-1.5) rectangle (2.5,1.5);
+  \begin{scope}[shift={(-0.5,-0.1)}, rotate=-6]
+  \fill[ash!48!night, opacity=0.80] plot [smooth cycle] coordinates {
+    (0.000,0.480) (0.090,0.430) (0.115,0.300) (0.090,0.120)
+    (0.082,-0.060) (0.100,-0.230) (0.088,-0.370) (0.052,-0.452)
+    (0.000,-0.470) (-0.052,-0.452) (-0.088,-0.370) (-0.100,-0.230)
+    (-0.082,-0.060) (-0.090,0.120) (-0.115,0.300) (-0.090,0.430)};
+  \draw[vellum, line width=0.80pt, opacity=0.52] plot [smooth cycle] coordinates {
+    (0.000,0.480) (0.090,0.430) (0.115,0.300) (0.090,0.120)
+    (0.082,-0.060) (0.100,-0.230) (0.088,-0.370) (0.052,-0.452)
+    (0.000,-0.470) (-0.052,-0.452) (-0.088,-0.370) (-0.100,-0.230)
+    (-0.082,-0.060) (-0.090,0.120) (-0.115,0.300) (-0.090,0.430)};
+  \end{scope}
+\end{tikzpicture}
+\end{document}

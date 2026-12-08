@@ -1,0 +1,27 @@
+\documentclass{article}
+\usepackage{tikz}
+\definecolor{vellum}{HTML}{EFE2C4}
+\definecolor{ash}{HTML}{8C857B}
+\definecolor{night}{HTML}{1F2A3A}
+\definecolor{ink}{HTML}{2B1B0E}
+\definecolor{faded}{HTML}{6E5B42}
+\pagestyle{empty}
+\begin{document}
+\begin{tikzpicture}
+  \fill[ash!17!vellum] (-5.25,-1.80) rectangle (5.25,1.80);
+  \shade[inner color=vellum, outer color=ash!38!night, opacity=0.30]
+      (-0.70,-0.18) ellipse [x radius=7.60, y radius=3.40];
+  % A: bruise only
+  \fill[ash!40!night, opacity=0.09]
+      (-2.02,-0.06) .. controls (-1.92,0.42) and (-1.24,0.58) .. (-0.62,0.48)
+      .. controls (0.02,0.56) and (0.40,0.18) .. (0.32,-0.24)
+      .. controls (0.26,-0.68) and (-0.34,-0.84) .. (-0.92,-0.72)
+      .. controls (-1.58,-0.64) and (-2.12,-0.32) .. (-2.02,-0.06) -- cycle;
+\end{tikzpicture}
+\begin{tikzpicture}
+  \fill[ash!17!vellum] (-5.25,-1.80) rectangle (5.25,1.80);
+  % B: shade only
+  \shade[inner color=vellum, outer color=ash!38!night, opacity=0.30]
+      (-0.70,-0.18) ellipse [x radius=7.60, y radius=3.40];
+\end{tikzpicture}
+\end{document}
