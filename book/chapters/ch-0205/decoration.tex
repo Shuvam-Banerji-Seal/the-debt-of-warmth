@@ -1,0 +1,185 @@
+\begin{tikzpicture}
+  % The chapter's heart: the half-door of the wheel-shed, shut, with the print of
+  % her palm standing in the frost on the wood. It is told the length of the
+  % boards and not the room: no gap, no dusk, nothing to see through. Frost lies
+  % on every board; in the middle of it one hand's width of bare dark wood, warmer
+  % than the cold about it, and the rime already creeping in at the fingertips,
+  % which go first. The latch hangs free at the left. Nothing here says the print
+  % will be gone by morning.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— the boards of the half-door, and the north standing in them ——
+    \fill[ink!88!night] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[top color=night!86!ink, bottom color=ink!82!faded, opacity=0.52]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % the seams of the planks, and the pale lip the frost catches on each
+    \foreach \sx in {-4.12,-2.82,-1.52,-0.22,1.08,2.38,3.68}{
+      \draw[ink, line width=1.00pt, opacity=0.80] (\sx,1.80) -- (\sx,-1.80);
+      \draw[faded!44!vellum, line width=0.32pt, opacity=0.16]
+        (\sx+0.045,1.80) -- (\sx+0.035,-1.80);
+    }
+
+    % the grain of the boards, standing a little in the cold
+    \foreach \gx/\go/\gb in {-4.92/0.09/0.10, -4.62/0.06/-0.07, -3.62/0.08/0.12,
+      -3.16/0.06/-0.09, -2.36/0.09/0.11, -1.90/0.06/-0.06, -1.06/0.08/0.10,
+      -0.52/0.06/-0.08, 0.32/0.09/0.12, 0.86/0.06/-0.07, 1.62/0.08/0.10,
+      2.06/0.06/-0.09, 2.86/0.08/0.11, 3.34/0.06/-0.07, 4.12/0.09/0.10,
+      4.68/0.06/-0.08}{
+      \draw[faded!38!vellum, line width=0.30pt, opacity=\go, line cap=round]
+        (\gx,1.80) .. controls ({\gx+\gb},0.70) and ({\gx-\gb},-0.55)
+        .. (\gx,-1.80);
+    }
+
+    % two knots, and the grain gone round them
+    \draw[faded!42!vellum, line width=0.30pt, opacity=0.16]
+      (-3.64,-0.94) ellipse [x radius=0.100, y radius=0.185];
+    \draw[faded!42!vellum, line width=0.24pt, opacity=0.12]
+      (-3.64,-0.94) ellipse [x radius=0.055, y radius=0.105];
+    \draw[faded!42!vellum, line width=0.28pt, opacity=0.14]
+      (2.68,0.86) ellipse [x radius=0.085, y radius=0.155];
+
+    % —— the frost, laid over the whole face of the wood ——
+    \fill[ash!42!vellum, opacity=0.28] (-5.25,-1.80) rectangle (5.25,1.80);
+    \foreach \dx/\dy/\drx/\dry/\do in {%
+      -3.90/1.58/2.70/0.30/0.09, 1.30/1.64/3.20/0.26/0.08,
+      -4.40/-1.62/2.20/0.26/0.10, 2.30/-1.66/3.00/0.24/0.09,
+      -4.60/0.06/1.05/0.85/0.07, 4.00/0.16/1.25/0.90/0.07,
+      -1.60/0.30/2.40/1.10/0.04, 2.90/-0.30/2.20/1.00/0.04}{
+      \fill[vellum, opacity=\do] (\dx,\dy)
+        ellipse [x radius=\drx, y radius=\dry];
+    }
+    % the crust of rime along the foot of the door, and along its head
+    \fill[vellum, opacity=0.13]
+      (-5.25,-1.80) .. controls (-3.20,-1.44) and (-1.10,-1.64) .. (0.90,-1.46)
+      .. controls (2.40,-1.32) and (4.10,-1.60) .. (5.25,-1.38)
+      -- (5.25,-1.80) -- cycle;
+    \fill[vellum, opacity=0.10]
+      (-5.25,1.80) -- (-5.25,1.48) .. controls (-3.60,1.32) and (-1.90,1.58)
+      .. (-0.30,1.46) .. controls (1.40,1.34) and (3.30,1.60) .. (5.25,1.44)
+      -- (5.25,1.80) -- cycle;
+
+    % —— a crack in one board, with the rime standing in it ——
+    \draw[ink, line width=0.55pt, opacity=0.86]
+      (3.02,1.80) .. controls (3.06,0.90) and (2.96,0.10) .. (3.06,-0.62)
+      .. controls (3.10,-0.94) and (3.04,-1.32) .. (3.10,-1.80);
+    \draw[vellum, line width=0.32pt, opacity=0.44]
+      (3.06,1.72) .. controls (3.10,0.90) and (3.00,0.10) .. (3.10,-0.62)
+      .. controls (3.14,-0.94) and (3.08,-1.30) .. (3.14,-1.72);
+    \draw[ink, line width=0.45pt, opacity=0.60]
+      (-1.68,1.80) .. controls (-1.72,1.20) and (-1.63,0.80) .. (-1.67,0.42);
+
+    % —— full crystals, knit in the rime where it lies thickest ——
+    \foreach \cx/\cy/\cr/\co in {%
+      -4.24/1.14/0.062/0.55, -3.06/1.38/0.052/0.44, -1.94/1.10/0.058/0.48,
+      -0.66/1.42/0.050/0.42, 0.42/1.14/0.056/0.46, 1.90/1.40/0.052/0.44,
+      3.34/1.12/0.060/0.50, 4.42/1.36/0.050/0.40, -4.56/-1.32/0.058/0.52,
+      -2.06/-1.46/0.054/0.46, 1.06/-1.38/0.058/0.48, 3.62/-1.30/0.052/0.42}{
+      \foreach \a in {0,60,120}{
+        \draw[vellum, line width=0.36pt, opacity=\co, line cap=round]
+          (\cx,\cy) ++(\a:\cr) -- ++(\a+180:\cr) -- ++(\a+180:\cr);
+      }
+    }
+    % a grain of ice over the boards where it has begun to knit
+    \foreach \sx/\sy/\ss/\so in {%
+      -4.86/0.62/0.008/0.34, -4.30/0.34/0.007/0.30, -3.78/0.72/0.009/0.34,
+      -3.20/0.30/0.007/0.28, -2.62/0.64/0.008/0.32, -2.10/0.10/0.007/0.28,
+      -1.42/0.68/0.009/0.32, -0.92/0.34/0.007/0.28, -0.36/0.74/0.008/0.32,
+      0.34/0.26/0.007/0.28, 0.72/0.68/0.009/0.32, 1.26/0.10/0.007/0.26,
+      3.30/0.46/0.008/0.30, 3.86/0.86/0.009/0.32, 4.34/0.22/0.007/0.28,
+      4.88/0.66/0.008/0.32, -4.20/-0.84/0.007/0.28, -3.02/-0.70/0.008/0.30,
+      -1.86/-0.94/0.007/0.26, -0.60/-0.78/0.008/0.30, 0.58/-0.92/0.007/0.26,
+      1.62/-0.74/0.008/0.28, 3.28/-0.74/0.007/0.26, 4.20/-0.96/0.008/0.30}{
+      \fill[vellum, opacity=\so] (\sx,\sy) circle (\ss);
+    }
+
+    % ============================================================
+    % —— the print of her palm, standing in the frost ——
+    % ============================================================
+    \begin{scope}[shift={(1.86,-0.14)}, rotate=-8, scale=1.45]
+
+      % the warmth not yet quite gone out of the wood
+      \fill[gold!34!vellum, opacity=0.07]
+        (0,0.05) ellipse [x radius=0.46, y radius=0.58];
+
+      % —— the rime heaped white about the edge of it ——
+      \fill[vellum, opacity=0.80] (0,-0.03) ellipse [x radius=0.358, y radius=0.328];
+      \draw[vellum, line width=0.175cm, line cap=round] (-0.170,0.14) -- (-0.205,0.64);
+      \draw[vellum, line width=0.180cm, line cap=round] (-0.055,0.16) -- (-0.062,0.74);
+      \draw[vellum, line width=0.170cm, line cap=round] (0.062,0.16) -- (0.082,0.68);
+      \draw[vellum, line width=0.155cm, line cap=round] (0.180,0.12) -- (0.208,0.46);
+      \draw[vellum, line width=0.190cm, line cap=round] (-0.230,-0.06) -- (-0.500,0.185);
+
+      % —— the bare wood where the hand had been, and nothing put on it ——
+      \fill[ink!88!faded] (0,-0.03) ellipse [x radius=0.300, y radius=0.270];
+      \draw[ink!88!faded, line width=0.115cm, line cap=round] (-0.170,0.14) -- (-0.205,0.64);
+      \draw[ink!88!faded, line width=0.120cm, line cap=round] (-0.055,0.16) -- (-0.062,0.74);
+      \draw[ink!88!faded, line width=0.110cm, line cap=round] (0.062,0.16) -- (0.082,0.68);
+      \draw[ink!88!faded, line width=0.095cm, line cap=round] (0.180,0.12) -- (0.208,0.46);
+      \draw[ink!88!faded, line width=0.130cm, line cap=round] (-0.230,-0.06) -- (-0.500,0.185);
+
+      % the grain of the wood still to be seen in the bare place
+      \draw[ink!62!faded, line width=0.30pt, opacity=0.50, line cap=round]
+        (-0.20,0.14) .. controls (-0.10,0.08) and (0.04,0.10) .. (0.16,0.16);
+      \draw[ink!62!faded, line width=0.26pt, opacity=0.44, line cap=round]
+        (-0.18,-0.12) .. controls (-0.06,-0.18) and (0.08,-0.16) .. (0.20,-0.08);
+      \draw[ink!62!faded, line width=0.24pt, opacity=0.40, line cap=round]
+        (-0.10,-0.26) .. controls (-0.02,-0.31) and (0.06,-0.30) .. (0.12,-0.24);
+
+      % —— and the cold creeping in at the edge, first at the fingertips ——
+      \foreach \px/\py/\qx/\qy in {%
+        -0.205/0.640/0.044/-0.150, -0.062/0.740/0.014/-0.170,
+        0.082/0.680/-0.016/-0.160, 0.208/0.460/-0.060/-0.100,
+        -0.500/0.185/0.100/-0.130, -0.265/0.440/0.055/-0.110,
+        -0.118/0.500/0.028/-0.120, 0.012/0.560/0.000/-0.120,
+        0.150/0.470/-0.030/-0.110, 0.245/0.280/-0.056/-0.070,
+        -0.430/0.060/0.084/-0.060, -0.395/-0.030/0.080/-0.030,
+        -0.265/0.100/0.062/-0.020, -0.235/-0.200/0.056/0.020,
+        0.265/0.100/-0.062/-0.020, 0.235/-0.200/-0.056/0.020,
+        0.130/-0.290/-0.036/0.050, -0.130/-0.290/0.036/0.050,
+        0.000/-0.300/0.000/0.060}{
+        \draw[vellum, line width=0.55pt, opacity=0.86, line cap=round]
+          (\px,\py) -- ++(\qx,\qy);
+      }
+      % small beads of rime already set inside the shape, at its edge
+      \foreach \bx/\by/\br/\bo in {%
+        -0.238/0.300/0.020/0.48, 0.240/0.268/0.018/0.44,
+        -0.090/0.382/0.017/0.42, 0.110/0.352/0.017/0.40,
+        -0.250/-0.120/0.019/0.42, 0.250/-0.100/0.018/0.40,
+        0.140/-0.262/0.016/0.38, -0.150/-0.250/0.016/0.38}{
+        \fill[vellum, opacity=\bo] (\bx,\by) circle (\br);
+      }
+      % the crease of the hand, still pressed into the grain of it
+      \draw[ink!52!faded, line width=0.26pt, opacity=0.34, line cap=round]
+        (-0.210,-0.040) .. controls (-0.100,-0.100) and (0.060,-0.090)
+        .. (0.190,-0.030);
+    \end{scope}
+
+    % —— the latch, hanging free, with nothing under it to catch ——
+    \fill[vellum, opacity=0.17] (-4.52,-0.40) ellipse [x radius=0.44, y radius=0.44];
+    \fill[ink!92!faded] (-4.80,-0.28) rectangle (-4.24,-0.12);
+    \draw[faded!46!vellum, line width=0.30pt, opacity=0.30] (-4.80,-0.125) -- (-4.24,-0.125);
+    \draw[faded!30!vellum, line width=3.00pt, opacity=0.22, line cap=round]
+      (-4.52,-0.26) -- (-4.52,-0.36);
+    \draw[faded!30!vellum, line width=3.00pt, opacity=0.24]
+      (-4.52,-0.52) circle (0.135);
+    \draw[ink!88!faded, line width=1.90pt, opacity=0.96, line cap=round]
+      (-4.52,-0.26) -- (-4.52,-0.36);
+    \draw[ink!88!faded, line width=1.90pt, opacity=0.96]
+      (-4.52,-0.52) circle (0.135);
+    \draw[faded!62!vellum, line width=0.26pt, opacity=0.34]
+      (-4.60,-0.47) arc [start angle=150, end angle=230, x radius=0.135, y radius=0.135];
+    \fill[faded!62!vellum, opacity=0.50] (-4.68,-0.20) circle (0.022);
+    \fill[faded!62!vellum, opacity=0.50] (-4.36,-0.20) circle (0.022);
+
+    % —— the dark coming down over the whole face of it ——
+    \shade[inner color=vellum, outer color=night!82!ink, opacity=0.10]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— a hand left a shape in the cold, and the cold is finishing it ——
+    \node[font=\FellFont\itshape\small, text=vellum, opacity=0.58,
+      anchor=west] at (-5.00,1.48) {a hand left a shape; the cold is finishing it};
+  \end{scope}
+\end{tikzpicture}

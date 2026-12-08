@@ -1,11 +1,11 @@
 # The Debt of Warmth: press status
 
-- Chapters complete: **204**
-- Words of story: **4,032,776**
-- Current chapter: 205 (step: plan, scene 1)
-- Last chapter: No Boundary Drawn (Days 663–665 · Frost 29–Bone 1, Y.H. 814)
-- Author calls so far: 2245 (tokens in 404,304,578, out 57,655,409)
-- Updated: 2026-12-08 10:44
+- Chapters complete: **205**
+- Words of story: **4,051,478**
+- Current chapter: 205 (step: publish, scene 7)
+- Last chapter: The Door Opened Wide (Days 666–668 · Bone 2–4, Y.H. 814)
+- Author calls so far: 2255 (tokens in 406,425,696, out 58,042,535)
+- Updated: 2026-12-08 16:51
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also
