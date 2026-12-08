@@ -1,0 +1,283 @@
+\begin{tikzpicture}
+  % The chapter's heart: one leaf of the year's reading, hung by its own punched
+  % corner on the wire, and the finger gone down the wire past it. Low in the
+  % sheet, where the foot-sum should stand, the paper is cut clean through, and
+  % the frost has taken in the cut — one knot of it, white, coming up out of the
+  % slit in needles and whole six-armed stars. The rest of the slit is bare. No
+  % figure is written against it, by any hand.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ———— the cold of an early yard, before the sun is up ————
+    \fill[ash!34!vellum] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[top color=night!30!ash!60!vellum, bottom color=ash!22!vellum, opacity=0.80]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[bottom color=night!30!ash!62!vellum, top color=ash!18!vellum, opacity=0.34]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[right color=night!24!ash!66!vellum, left color=ash!16!vellum, opacity=0.46]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ———— the wire, and the two nails it is hung between ————
+    \draw[ink!60!faded, line width=0.70pt, line cap=round]
+      (-4.90,1.34) .. controls (-1.70,1.00) and (1.70,1.00) .. (4.90,1.18);
+    \draw[vellum, line width=0.28pt, opacity=0.72, line cap=round]
+      (-4.86,1.390) .. controls (-1.70,1.050) and (1.70,1.050) .. (4.86,1.230);
+    \foreach \nx/\ny in {-4.94/1.34, 4.94/1.18}{
+      \fill[night!40!ash, opacity=0.26] (\nx+0.03,\ny-0.08) circle (0.080);
+      \fill[ink!70!faded] (\nx,\ny) circle (0.076);
+      \fill[ink!38!faded] (\nx,\ny) circle (0.050);
+      \draw[gold!50!vellum, line width=0.28pt, opacity=0.64]
+        (\nx,\ny) circle (0.078);
+    }
+
+    % ———— the year's other leaves, further along the wire ————
+    \begin{scope}[shift={(-5.06,1.325)}, rotate=9]
+      \draw[ink!55!faded, line width=0.28pt, opacity=0.58, line cap=round]
+        (0,0.01) -- (0,-0.070);
+      \fill[ink!52!faded] (-0.100,-0.070) -- (0.100,-0.064)
+        -- (0.094,-0.470) -- (-0.106,-0.466) -- cycle;
+      \draw[vellum, line width=0.32pt, opacity=0.54, line cap=round]
+        (-0.100,-0.070) -- (0.100,-0.064);
+      \fill[ink!72!night, opacity=0.55] (0.020,-0.052)
+        ellipse [x radius=0.011, y radius=0.008];
+    \end{scope}
+    \begin{scope}[shift={(-4.60,1.310)}, rotate=5]
+      \draw[ink!55!faded, line width=0.28pt, opacity=0.58, line cap=round]
+        (0,0.01) -- (0,-0.062);
+      \fill[ink!56!faded] (-0.088,-0.062) -- (0.088,-0.058)
+        -- (0.082,-0.400) -- (-0.092,-0.396) -- cycle;
+      \draw[vellum, line width=0.30pt, opacity=0.54, line cap=round]
+        (-0.088,-0.062) -- (0.088,-0.058);
+      \fill[ink!72!night, opacity=0.55] (0.018,-0.046)
+        ellipse [x radius=0.010, y radius=0.007];
+    \end{scope}
+    \begin{scope}[shift={(3.28,1.100)}, rotate=-6]
+      \draw[ink!55!faded, line width=0.28pt, opacity=0.58, line cap=round]
+        (0,0.01) -- (0,-0.072);
+      \fill[ink!54!faded] (-0.104,-0.072) -- (0.104,-0.066)
+        -- (0.098,-0.492) -- (-0.110,-0.486) -- cycle;
+      \draw[vellum, line width=0.32pt, opacity=0.56, line cap=round]
+        (-0.104,-0.072) -- (0.104,-0.066);
+      \fill[ink!72!night, opacity=0.55] (0.022,-0.054)
+        ellipse [x radius=0.011, y radius=0.008];
+    \end{scope}
+    \begin{scope}[shift={(3.94,1.125)}, rotate=-11]
+      \draw[ink!55!faded, line width=0.26pt, opacity=0.52, line cap=round]
+        (0,0.01) -- (0,-0.060);
+      \fill[ink!58!faded] (-0.086,-0.060) -- (0.086,-0.056)
+        -- (0.080,-0.400) -- (-0.090,-0.396) -- cycle;
+      \draw[vellum, line width=0.30pt, opacity=0.52, line cap=round]
+        (-0.086,-0.060) -- (0.086,-0.056);
+      \fill[ink!72!night, opacity=0.50] (0.018,-0.044)
+        ellipse [x radius=0.009, y radius=0.007];
+    \end{scope}
+    \begin{scope}[shift={(4.52,1.155)}, rotate=-4]
+      \draw[ink!55!faded, line width=0.24pt, opacity=0.48, line cap=round]
+        (0,0.01) -- (0,-0.052);
+      \fill[ink!60!faded] (-0.074,-0.052) -- (0.074,-0.050)
+        -- (0.068,-0.330) -- (-0.076,-0.328) -- cycle;
+      \draw[vellum, line width=0.28pt, opacity=0.48, line cap=round]
+        (-0.074,-0.052) -- (0.074,-0.050);
+      \fill[ink!72!night, opacity=0.48] (0.016,-0.038)
+        ellipse [x radius=0.008, y radius=0.006];
+    \end{scope}
+
+    % ============================================================
+    % —— the leaf itself, hung by its own punched corner ——
+    % ============================================================
+    \begin{scope}[shift={(-0.70,-0.26)}, rotate=-2]
+
+      % the shadow it lays on the cold ground
+      \fill[night, opacity=0.16]
+        (-3.26,-1.13) rectangle (3.54,0.97);
+      \fill[night, opacity=0.10]
+        (-3.30,-1.19) rectangle (3.62,1.01);
+      \fill[night, opacity=0.07]
+        (-3.34,-1.25) rectangle (3.70,1.05);
+
+      % —— the paper ——
+      \fill[vellum] (-3.45,-1.02) rectangle (3.45,1.02);
+      \shade[top color=gold!20!vellum, bottom color=ash!14!vellum, opacity=0.55]
+        (-3.45,-1.02) rectangle (3.45,1.02);
+      % the cold off the yard coming at its right half
+      \shade[left color=gold!14!vellum, right color=ash!22!vellum, opacity=0.48]
+        (-3.45,-1.02) rectangle (3.45,1.02);
+      % the two cut edges of it, and the shadow standing along the right
+      \draw[faded!44!ink, line width=0.55pt, opacity=0.62]
+        (-3.45,-1.02) rectangle (3.45,1.02);
+      \draw[ink!46!faded, line width=0.38pt, opacity=0.30]
+        (3.44,1.01) -- (3.44,-1.01);
+      \draw[vellum!60!white, line width=0.40pt, opacity=0.60]
+        (-3.44,-1.01) -- (3.44,-1.01);
+
+      % a little foxing, where the leaf has lain a year in a cold place
+      \fill[faded, opacity=0.10] (-2.86,0.30) ellipse [x radius=0.17, y radius=0.10];
+      \fill[faded, opacity=0.07] (1.18,0.70) ellipse [x radius=0.10, y radius=0.06];
+      \fill[faded, opacity=0.08] (2.52,-0.74) ellipse [x radius=0.21, y radius=0.09];
+      % the fibre of it
+      \foreach \fy/\fx/\fo in {0.94/-2.40/0.08, 0.74/-1.20/0.07, 0.52/-2.90/0.08,
+        0.30/-1.80/0.06, 0.06/-2.60/0.07, -0.18/-1.40/0.06, -0.40/-2.90/0.07,
+        -0.62/-2.00/0.06, -0.80/-1.10/0.07}{
+        \draw[faded!38!vellum, line width=0.26pt, opacity=\fo, line cap=round]
+          (\fx,\fy) .. controls (\fx+1.40,\fy+0.014) and (\fx+2.60,\fy-0.012)
+          .. (\fx+3.40,\fy+0.006);
+      }
+
+      % —— the head of the account, ruled double ——
+      \draw[faded!48!ink, line width=0.40pt, opacity=0.46, line cap=round]
+        (-3.08,0.88) -- (2.98,0.860);
+      \draw[faded!48!ink, line width=0.26pt, opacity=0.28, line cap=round]
+        (-3.08,0.835) -- (2.98,0.815);
+      % and the rule that makes two columns of it
+      \draw[faded!48!ink, line width=0.34pt, opacity=0.32, line cap=round]
+        (0.46,0.80) -- (0.42,-0.50);
+
+      % —— its rules, and the writing on them ——
+      \foreach \ry in {0.66,0.46,0.26,0.06,-0.14,-0.34}{
+        \draw[faded!48!ink, line width=0.28pt, opacity=0.30, line cap=round]
+          (-3.08,\ry) -- (2.96,\ry-0.025);
+      }
+      \foreach \ry/\ex/\eo in {%
+        0.680/-0.66/0.44, 0.480/-1.38/0.40, 0.280/-0.32/0.46,
+        0.080/-2.08/0.36, -0.120/-0.90/0.44, -0.320/-1.62/0.38}{
+        \draw[faded!40!ink, line width=0.44pt, opacity=\eo, line cap=round,
+          decorate, decoration={snake, amplitude=0.22pt, segment length=1.5pt}]
+          (-3.02,\ry) -- (\ex,\ry);
+      }
+      % a second hand, making a correction on two of the lines
+      \draw[faded!40!ink, line width=0.34pt, opacity=0.34, line cap=round,
+        decorate, decoration={snake, amplitude=0.22pt, segment length=1.5pt}]
+        (-0.10,0.280) -- (0.26,0.280);
+      \draw[faded!40!ink, line width=0.34pt, opacity=0.30, line cap=round,
+        decorate, decoration={snake, amplitude=0.22pt, segment length=1.5pt}]
+        (-1.02,0.080) -- (-0.44,0.080);
+      % the figures, put down in a narrow hand
+      \foreach \ry/\ta/\tb in {%
+        0.675/0.60/0.78, 0.475/0.66/0.84, 0.275/0.58/0.76,
+        0.075/0.68/0.86, -0.125/0.60/0.80, -0.325/0.66/0.82}{
+        \draw[faded!40!ink, line width=0.48pt, opacity=0.42, line cap=round]
+          (\ta,\ry) -- (\ta+0.020,\ry-0.080);
+        \draw[faded!40!ink, line width=0.48pt, opacity=0.42, line cap=round]
+          (\tb,\ry) -- (\tb+0.012,\ry-0.080);
+      }
+      \draw[faded!40!ink, line width=0.48pt, opacity=0.42, line cap=round]
+        (0.62,-0.375) -- (0.638,-0.458);
+      \draw[faded!40!ink, line width=0.48pt, opacity=0.42, line cap=round]
+        (0.80,-0.378) -- (0.826,-0.430);
+
+      % ============================================================
+      % —— the cut at the foot, where the year's sum should stand ——
+      % ============================================================
+      % the slit, cut clean through the leaf, thin at both ends: a groove with
+      % the light not reaching its upper wall
+      \begin{scope}
+        \clip
+          (-0.34,-0.612)
+          .. controls (0.30,-0.588) and (1.40,-0.586) .. (2.16,-0.600)
+          .. controls (1.40,-0.664) and (0.30,-0.676) .. (-0.34,-0.612) -- cycle;
+        \fill[vellum] (-0.40,-0.560) rectangle (2.24,-0.700);
+        \shade[top color=ink!52!night, bottom color=vellum, opacity=0.95]
+          (-0.40,-0.560) rectangle (2.24,-0.700);
+      \end{scope}
+      \draw[ink!52!night, line width=0.34pt, opacity=0.42, line cap=round]
+        (-0.34,-0.612) .. controls (0.30,-0.588) and (1.40,-0.586) .. (2.16,-0.600);
+      % the near lip, a hair of light where the paper turns over
+      \draw[vellum!55!white, line width=0.40pt, opacity=0.44, line cap=round]
+        (-0.30,-0.626) .. controls (0.30,-0.662) and (1.36,-0.658) .. (2.08,-0.616);
+
+      % —— the frost that has taken in it ——
+      \fill[vellum!55!white]
+        (0.08,-0.630)
+        .. controls (0.30,-0.586) and (0.56,-0.578) .. (0.76,-0.588)
+        .. controls (0.98,-0.596) and (1.14,-0.606) .. (1.30,-0.624)
+        .. controls (0.98,-0.606) and (0.52,-0.600) .. (0.08,-0.630) -- cycle;
+      \fill[vellum!55!white, opacity=0.55]
+        (0.04,-0.626) .. controls (0.40,-0.600) and (0.90,-0.608)
+        .. (1.36,-0.628) .. controls (0.90,-0.640) and (0.40,-0.644)
+        .. (0.04,-0.626) -- cycle;
+      % the crust along the lip, in grain
+      \foreach \rx/\ry/\rr in {0.00/-0.620/0.016, 0.18/-0.632/0.014,
+        0.36/-0.638/0.013, 0.58/-0.642/0.015, 0.80/-0.644/0.013,
+        1.02/-0.640/0.014, 1.24/-0.632/0.013, 1.46/-0.624/0.011}{
+        \fill[vellum!55!white, opacity=0.94] (\rx,\ry) circle (\rr);
+      }
+      % —— the hair of ice standing up out of that place ——
+      \foreach \nx/\tx/\nh in {0.10/0.06/0.086, 0.22/0.20/0.120,
+        0.34/0.37/0.070, 0.46/0.54/0.104, 0.58/0.61/0.064,
+        0.70/0.78/0.094, 0.82/0.85/0.058, 0.94/1.02/0.078,
+        1.06/1.09/0.054, 1.18/1.24/0.066}{
+        \draw[faded!34!vellum, line width=0.40pt, opacity=0.42, line cap=round]
+          (\nx+0.012,-0.612) -- (\tx+0.012,-0.612+\nh);
+        \draw[vellum!55!white, line width=0.40pt, opacity=0.96, line cap=round]
+          (\nx,-0.606) -- (\tx,-0.606+\nh);
+      }
+      % —— and three knit whole, straddling the lip ——
+      \foreach \cx/\cy/\cr in {0.42/-0.606/0.160, 0.86/-0.612/0.118,
+        1.16/-0.622/0.078}{
+        \foreach \a in {0,60,120}{
+          \draw[faded!34!vellum, line width=0.56pt, opacity=0.36, line cap=round]
+            (\cx+0.012,\cy-0.012) ++(\a:\cr) -- ++(\a+180:2*\cr);
+        }
+        \foreach \a in {0,60,120}{
+          \draw[vellum!55!white, line width=0.46pt, opacity=0.97, line cap=round]
+            (\cx,\cy) ++(\a:\cr) -- ++(\a+180:2*\cr);
+        }
+        \foreach \a in {0,60,120}{
+          \foreach \s in {0,180}{
+            \draw[vellum!55!white, line width=0.32pt, opacity=0.94,
+              line cap=round]
+              (\cx,\cy) ++({\a+\s}:0.58*\cr) -- ++({\a+\s+40}:0.36*\cr);
+            \draw[vellum!55!white, line width=0.32pt, opacity=0.94,
+              line cap=round]
+              (\cx,\cy) ++({\a+\s}:0.58*\cr) -- ++({\a+\s-40}:0.36*\cr);
+          }
+        }
+      }
+
+      % —— a rime left at the far point of the cut, and nothing more ——
+      \foreach \rx/\ry/\rh in {-0.30/-0.612/0.010, 1.94/-0.606/0.011,
+        2.06/-0.604/0.009}{
+        \draw[vellum!55!white, line width=0.32pt, opacity=0.86, line cap=round]
+          (\rx,\ry) -- (\rx+0.010,\ry+\rh);
+      }
+
+      % —— the punched corner, and the dimple the thread pulls in it ——
+      \fill[ink!62!night, opacity=0.82] (3.15,0.90)
+        ellipse [x radius=0.042, y radius=0.032];
+      \draw[vellum!55!white, line width=0.32pt, opacity=0.78]
+        (3.15,0.90) ellipse [x radius=0.042, y radius=0.032];
+      \draw[ink!40!faded, line width=0.28pt, opacity=0.24, line cap=round]
+        (3.19,0.92) -- (3.37,0.99);
+      \draw[ink!40!faded, line width=0.26pt, opacity=0.18, line cap=round]
+        (3.13,0.87) -- (3.31,0.93);
+    \end{scope}
+
+    % —— the thread out of the hole, and its knot on the wire ——
+    \draw[ink!58!faded, line width=0.36pt, opacity=0.86, line cap=round]
+      (2.450,0.542) -- (2.452,1.075);
+    \draw[ink!58!faded, line width=0.32pt, opacity=0.78, line cap=round]
+      (2.508,0.535) -- (2.478,1.075);
+    \fill[ink!62!faded] (2.462,1.082) circle (0.032);
+    \draw[ink!52!faded, line width=0.28pt, opacity=0.72, line cap=round]
+      (2.440,1.100) .. controls (2.500,1.132) and (2.524,1.070)
+      .. (2.472,1.048);
+
+    % ———— the grain of the air over the whole of it ————
+    \foreach \gx/\gy/\gr/\go in {-4.90/0.44/0.007/0.24, -4.20/-0.72/0.006/0.18,
+      -3.50/1.52/0.007/0.20, -2.60/-1.56/0.006/0.18, -1.70/1.66/0.007/0.18,
+      -0.90/-1.68/0.006/0.16, 0.30/1.62/0.007/0.18, 1.10/-1.58/0.006/0.16,
+      2.00/1.54/0.007/0.18, 3.10/-1.42/0.006/0.18, 3.80/0.60/0.007/0.22,
+      4.60/-0.90/0.006/0.20, 5.02/1.42/0.007/0.20, 4.30/1.60/0.006/0.18}{
+      \fill[ash!58!vellum, opacity=\go] (\gx,\gy) circle (\gr);
+    }
+
+    % —— the cold set down over all of it ——
+    \shade[inner color=vellum, outer color=night, opacity=0.14]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— and under it, only a saying ——
+    \node[font=\FellFont\itshape\small, text=ink!72!faded]
+      at (0.10,-1.620) {clear and read's not one thing};
+  \end{scope}
+\end{tikzpicture}
