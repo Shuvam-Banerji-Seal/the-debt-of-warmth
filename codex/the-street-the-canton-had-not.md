@@ -1,8 +1,8 @@
 ---
 title: "The Street the Canton Had Not, Being the Winter Tale of House Eller in the Empty Cantons, Told at the Salt Kettle on the First Night the Ice Holds, with the House Set Out in Two Columns After the Manner of a Weigh, the Name the Clerk Did Not Say, and the Rhyme off a Child's Slate That Nobody in Greybank Knows"
-kind: "A granary weigh-clerk's setting-down of a winter tale heard on the north quay at Greybank, written on the blank leaves at the end of a spoiled granary tally; the tale in the barge-woman's own words as near as the writer could keep them, the house entered and not entered in two columns, the room's interruptions put where they came, the teller's correction at the end in her own hand, and a counting-rhyme off a child's slate which the writer has since asked after in three houses and found nowhere"
-provenance: "Written at Greybank on the north quay, in Stone of Y.H. 814, on the third night the Ilm held, by the young man who keeps the second beam at the granary weigh and is to go into the factor's house at the Opening of the Slates; taken from the mouth of Ova, who works the grain barge Tally and could not get back upriver before the ice, and set down the same night with soot thinned in small ale because the ink-cake was frozen at the back of the weigh-house. Written on the four blank leaves at the end of a tally spoiled when a sack gave at the seam and the grain went into the ink and the figures both; folded into the weigh-book at the second beam, and sewn there with a grain-sack needle in Ilmen of Y.H. 815. It survives with grain dust worked into the gutter of every leaf, a ring of ice-melt across the second, a soot thumb at the head, the round print of a slate-nail laid down while the tale was told and taken up again, one word struck through and another set above it in the same hand, a small child's fingermark at the foot of the third leaf, a notch cut clean through the fourth at the tally's old mark, and one line at the very end in a hand that is not the writer's and has written nothing else"
-relates_to: [Greybank, the north quay, the Salt Kettle, the second beam, the granary weigh, the factor's house, the Empty Cantons, House Eller, the Hearth Road, the Clay Road, the Ilm, the ford, Sill, the Court, the assessor, the second reading, the leaf, the slate, the levy-slate, the block's foot, the passing-over, gone quiet, the measure, embers, the Ash, ash-sickness, bread, the well, the doorstone, the tally, the barge Tally, the ice, Stone, small ale, the Return, the first Returns, the temple, a bit, a mark, the Sere buyer]
+kind: "A granary weigh-clerk's setting-down of a winter tale heard on the north quay at Greybank, written on the blank leaves at the end of a spoiled granary tally; the tale in the barge-woman's own words as near as the writer could keep them, the house entered and not entered in two columns, the carter's word at the end, the teller's correction in her own hand, and a counting-rhyme off a child's slate which the writer has since asked after in three houses and found nowhere"
+provenance: "Written at Greybank on the north quay, in Stone of Y.H. 814, on the third night the Ilm held and the two nights after, by the young man who keeps the second beam at the granary weigh and is to go into the factor's house at the Opening of the Slates; taken from the mouth of Ova, who works the grain barge Tally and could not get back upriver before the ice, and set down with soot thinned in small ale because the ink-cake was frozen at the back of the weigh-house. Written on the four blank leaves at the end of a tally spoiled when a sack gave at the seam and the grain went into the ink and took the figures with it; folded into the weigh-book at the second beam, and sewn there with a grain-sack needle in Ilmen of Y.H. 815. It survives with grain dust worked into the gutter of every leaf, a ring of ice-melt across the second, a soot thumb at the head, the round print of a slate-nail laid down while the tale was told and taken up again, one word struck through and another set above it in the same hand, a small child's fingermark at the foot of the third leaf, a notch cut clean through the fourth at the tally's old mark, and one line at the very end in a hand that is not the writer's and has written nothing else"
+relates_to: [Greybank, the north quay, the Salt Kettle, the second beam, the granary weigh, the factor's house, the Empty Cantons, House Eller, the Hearth Road, the Clay Road, the Ilm, the ford, Sill, the Court, the second reading, the leaf, the slate, the levy-slate, the block's foot, the passing-over, gone quiet, the Ash, bread, the well, the doorstone, the tally, the barge Tally, the ice, Stone, small ale, a bit, a mark, the Sere buyer]
 ---
 
 I keep the second beam at the granary weigh on the north quay at Greybank. It is a beam, a hook, a sliding poise and a man's whole trade, which is to know where the poise stands before the grain has settled. At the Opening of the Slates I am to go into the factor's house and read leaves instead. That is the better office and the worse trade, and I have been trying to learn the difference before I get there.
@@ -11,7 +11,7 @@ The river held on the third night of Stone. It does not go all at once; it goes 
 
 # The night the ice holds
 
-On the first night the Ilm holds, the oldest barge tells the winter tale, and a cup is set at her elbow and not filled until she has done. A teller with a wet mouth tells a short tale; a teller with a dry one tells the truth and then drinks.
+On the first night the Ilm holds, the oldest barge-woman tells the winter tale, and a cup is set at her elbow and not filled until she has done. A teller with a wet mouth tells a short tale; a teller with a dry one tells the truth and then drinks.
 
 Ova set a slate-nail on the table before she began. It was the length of a finger's joint, square at the head, black at the point from old use, and she put it down the way a woman puts down a knife she means to take up again.
 
@@ -21,9 +21,9 @@ Then she told it.
 
 # The errand
 
-There was a clerk at the factor's house called Coll, and he was four-and-twenty, and his hands were the hands of a man who had never lifted anything heavier than a leaf. In the year of this telling he was sent south into the Empty Cantons, where the Court has not sent a collector in the memory of the box, to read a name.
+There was a clerk at the factor's house called Coll, and he was four-and-twenty, and his hands were the hands of a man who had never lifted anything heavier than a leaf. In that year he was sent south into the Empty Cantons, where the Court has not sent a collector in the memory of the box, to read a name.
 
-The name was cut in a levy-slate the size of a man's two hands opened flat, and the slate went on his back in a frame of webbing, and it weighed more than his supper. The entry was old. It had been read once at the block's foot, in the year after the Cantons went quiet, and the date had fallen and nobody had stood in the square, and it had been passed over at every reading since. That is the district's word, *gone quiet*, and it means the house is not waited for any more. It does not mean the sum is paid. The sum was eleven marks and four bits, and it had stood at eleven marks and four bits for longer than any clerk had been alive, because the Court does not add interest to a house that cannot be asked.
+The name was cut in a levy-slate the size of a man's two hands opened flat, and the slate went on his back in a frame of webbing, and it weighed more than his supper. The entry was old. It had been read once at the block's foot, in the year the house went quiet, and the date had fallen and there was no one to stand, and it had been passed over at every reading since. That is the district's word, *gone quiet*, and it means the house is not waited for any more. It does not mean the sum is paid. The sum was eleven marks and four bits, and it had stood at eleven marks and four bits for longer than any clerk had been alive, because the Court does not add interest to a house that cannot be asked.
 
 But there was a buyer down from Sere already asking the way to it, and the factor was a practical man with a good name for figures.
 
@@ -69,7 +69,7 @@ He stood in the road outside that door for the length of a long afternoon with t
 
 There was no street. There was a green, a well, four roads and a row of doorways, and a man cannot stand in a street that has not been made. He walked the canton twice, and a third time in the dark with his hand on the wall, and there was nowhere the ordinance allowed him to put the name. A name said on a road is said to the road; a name said in a field is said to the weather. The ordinance does not care what a man means. It cares what the place is called.
 
-It began to rain, which is worse than snow in that country, and the door was ajar, and the shutter on the north window had come loose and was going against the wall like a man knocking to be let in.
+Then it rained, which is worse than snow in that country, and the door was ajar, and the shutter on the north window had come loose and was going against the wall like a man knocking to be let in.
 
 He stepped over the threshold to reach the shutter.
 
@@ -95,7 +95,9 @@ The factor looked at him the way a man looks at a figure that has come out wrong
 
 “I am a clerk,” said Coll. “I read what is written. The ordinance says the street, and the canton has none.”
 
-There was no entry against him. What is not written did not happen, and a man cannot be punished for failing to do a thing the place he was sent to does not contain. The factor put him out of the house for insolence, which is not a figure in any book. Coll went down to the quay and was taken on at the granary weigh, and kept the second beam thirty-one years, and never went south again.
+He did not say he had gone in, then or ever.
+
+There was no entry against him. What is not written did not happen, and a man cannot be punished for failing to do a thing the place he was sent to does not contain. The factor put him out of the house for insolence. Coll went down to the quay and was taken on at the granary weigh, and kept the second beam thirty-one years, and never went south again.
 
 The land was not sold. It is not sold now. The Sere buyer bought a canton on the other road and found the wells warm and the houses empty and the bread not cut, and he calls that a bargain, and the difference between the two cantons is a noun.
 
@@ -121,6 +123,6 @@ At the very end, the line in the other hand is Ova's, and it is the only thing s
 
 > The house has no street. Say nothing in the road.
 
-I have asked after the rhyme in three houses on the quay and at the weigh, and a hearth-maid at the ford, and no one knows it. The children here count with a different one, which has a fifth line and a place where you clap. I have set the canton's down as it was on the slate, numbers and all, and I have not made the fifth line.
+I have asked after the rhyme in three houses on the quay, at the weigh and at the ford, and no one knows it, not even the hearth-maid. The children here count with a different one, which has a fifth line and a place where you clap. I have set the canton's down as it was on the slate, numbers and all, and I have not made the fifth line.
 
 In Ilmen I shall be in the room where the box is, and the canton slate will be in the box, and a man will ask me to read it. I have written this while the ink is frozen so that I shall remember what a street is, and what it is not, and that the difference was carried thirty leagues on a clerk's back and never struck.
