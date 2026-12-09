@@ -11,7 +11,7 @@ On the cover, in a sloping commercial hand:
 
 # What this book is
 
-I was ten in the lambing of Tallow when Tove began to say it, and I wrote slowly then, and she waited. Waiting was not a thing she gave often. She stood with her hands in her sleeves and looked at the ewe and not at me, and when I had the words down she gave me the next ones, and the ewe gave nothing at all.
+I was ten in the lambing of Tallow when Tove first said it, and I wrote slowly, and she waited. Waiting was not a thing she gave often. She stood with her hands in her sleeves and looked at the ewe and not at me, and the ewe gave nothing at all.
 
 She would not have a book with her name in it. A book with a name in it is a book a clerk can carry, she said; a book with no name is a thing the fold knows. So there is no name on the cover and none in the receipts. The hand is mine. The words are hers, except where I have put a line under them since, and those are mine, and they are not as good.
 
@@ -42,7 +42,7 @@ She said the sixth every lambing. She said it the night we used the swinging.
 
 “Warm ale with a handful of salt in it, held to her mouth. Walk her up the fold and down, and keep the lamp off the ground. If it will not come, go in with the hand and bring it away, and give her the afterbirth to eat. A ewe that has eaten it will own the lamb.”
 
-*Hal's note.* The walking is right. The salt is a prayer with a price on it. We used the hand on a woman of the six houses in the Thin Year, when the ridge-wife was at the meal mill and the snow was coming down the north gate road. The bleeding came and would not stop, and she was white as the well lip by the fire by morning, and she lived, and she has not spoken to me since. I do not know whether that is the receipt or the hand. I know I have not been asked back into that house.
+*Hal's note.* The walking is right. The salt is a prayer with a price on it. We used the hand on a woman of the six houses in the Thin Year, when the ridge-wife was at the mill and the snow was on the road. The bleeding came and would not stop, and she was white as the well lip, and by morning the fire had not brought the colour back. She lived, and she has not spoken to me since. I do not know whether that is the receipt or the hand. I know I have not been asked back into that house.
 
 ## Of the cold
 
@@ -54,7 +54,7 @@ She said the sixth every lambing. She said it the night we used the swinging.
 
 “Soot and salt in buttermilk, drenched with the horn. The beast will scour and the fluke go with it. New grass after, and no water from the low side of the ridge.”
 
-*Hal's note.* The fluke is in the wet ground and not in the beast. The drench goes through the beast and out, and the ewes go thin on the new grass, and it is the going thin that sells the receipt: a beast that scours looks like a beast that is working. I have drenched a hundred and buried eleven, and I have never told the six houses which eleven.
+*Hal's note.* The fluke is in the wet ground and not in the beast. The drench goes through the beast and out, and the ewes go thin on the new grass, and it is the going thin that sells the receipt: a beast that scours looks like a beast that is working. I have drenched a hundred and buried eleven, and never told the six houses which.
 
 ## Of the gid
 
@@ -90,7 +90,7 @@ She said the sixth every lambing. She said it the night we used the swinging.
 
 “A lamb born with a red branch on it is the ewe's fright come out in the skin. Wash it off with the first water, and the ewe will own it. A child born with the same is not a lamb, and I have nothing for it. The ridge-wife crosses two fingers and says a word the mother gives her, and I have watched her do it and have not learned what it means.”
 
-*Hal's note.* She had more for a lamb than for a child here, and she knew it. I have seen a woman wash one because the receipt was for a lamb and the woman had heard it in the fold. The child went quiet and did not wake. I have not washed another, and I do not say that receipt in the fold where a woman can hear it.
+*Hal's note.* She had more for a lamb than for a child here, and she knew it. I have seen a woman wash one because the receipt was for a lamb. The child went quiet and did not wake. I have not washed another, and I do not say that receipt in the fold where a woman can hear it.
 
 # The same hands
 
@@ -142,6 +142,6 @@ There is one ridge-wife on this ridge and she is one woman, and the snow does no
 
 Tove died in the Long Cold, in the week the well did not freeze and everything else did. She had gone out to the fold at first light and sat down in the shed with her hands in her sleeves, and the ewes stood around her and did not move off. I found her at noon. The salve was open beside her and the lid was off, and she had been marking a lamb and had not finished the mark.
 
-I have kept the flock eight years. I have used the cold receipt many times. I have used the swinging once. The book is not a cure. It is what we had, written down by a boy who was slow, and kept by a woman who would not put her name to it, and it has more of her in it than the fold does, and less than the fold needs.
+I have kept the flock three years. I have used the cold receipt many times. I have used the swinging once. The book is not a cure. It is what we had, written down by a boy who was slow, and kept by a woman who would not put her name to it, and it has more of her in it than the fold does, and less than the fold needs.
 
 The ewes are due in Tallow. I will take the book out of the horn box and read the new boy the receipts and the notes under them, both, and then I will take him out to a ewe and let her teach him the part the book cannot. The salve is dry. The knife is not in it. That is the whole of what I know.
