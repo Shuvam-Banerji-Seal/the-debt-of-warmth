@@ -1,0 +1,106 @@
+\documentclass[border=2pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{calc,shapes,shapes.geometric,shapes.symbols,decorations.pathmorphing,decorations.pathreplacing,decorations.markings,decorations.text,patterns,fadings,shadows,arrows.meta,positioning,intersections,backgrounds}
+\usepackage{pgfornament}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{2A1E14}
+\definecolor{rubric}{HTML}{8C2B1E}
+\definecolor{gold}{HTML}{B08A3E}
+\definecolor{ornament}{HTML}{9A7B4F}
+\definecolor{faded}{HTML}{8A7358}
+\definecolor{blood}{HTML}{6E1E18}
+\definecolor{moss}{HTML}{4A5A3A}
+\definecolor{night}{HTML}{161B2A}
+\definecolor{ash}{HTML}{8E8A84}
+\definecolor{vellum}{HTML}{EFE4CE}
+\newcommand{\FellFont}{\rmfamily}
+\newcommand{\CinzelFont}{\rmfamily}
+\errorcontextlines=200
+\begin{document}
+\begin{tikzpicture}
+  % The chapter's heart: the tally board, scoured even.
+  % Every score that ever stood against the house has been planed and rubbed out
+  % of the face of it, and the wood there is paler than the wood about it, the way
+  % a scoured place is. In the middle of the clean, the hollow a hand pressed into
+  % the grain and left: palm, four finger-channels, the thumb. The little finger's
+  % channel stands apart from the palm with a hair of board between, straight, and
+  % will not come in. At the far end, four notches cut half through and left half
+  % erased; one ghost of a score further along, not quite planed away. Nothing
+  % else is written there. The far edge is dead level, and the cold light lies
+  % along it in one unbroken band, because a level line is the whole of what an
+  % even board is.
+
+  \begin{scope}
+    \clip (-5.25,-1.72) rectangle (5.25,1.72);
+
+    % ——— the cold above it ———
+    \fill[ash!26!vellum] (-5.25,-1.72) rectangle (5.25,1.72);
+    \shade[top color=night!40!ash!64!vellum, bottom color=ash!18!vellum, opacity=0.94]
+      (-5.25,-1.72) rectangle (5.25,1.72);
+    \shade[inner color=vellum, outer color=night!32!ash!66!vellum, opacity=0.24]
+      (-5.25,-1.72) rectangle (5.25,1.72);
+
+    % the light lying along the edge of the board, level, and the dark over it
+    \shade[bottom color=vellum, top color=ash!12!vellum, opacity=0.62]
+      (-5.25,0.62) rectangle (5.25,1.20);
+    \draw[vellum!62!white, line width=0.46pt, opacity=0.30]
+      (-5.25,0.905) -- (5.25,0.905);
+    \draw[ash!60!vellum, line width=0.34pt, opacity=0.20]
+      (-5.25,1.190) -- (5.25,1.190);
+
+    % ——— the board, and its even face ———
+    \fill[gold!22!vellum] (-5.25,-0.34) rectangle (5.25,0.62);
+    \shade[top color=vellum!62!gold, bottom color=ash!28!vellum, opacity=0.72]
+      (-5.25,-0.34) rectangle (5.25,0.62);
+    % the scoured middle of it, paler than the ends
+    \shade[inner color=vellum, outer color=gold!34!vellum, opacity=0.56]
+      (0.55,0.09) ellipse [x radius=4.15, y radius=0.60];
+
+    % the grain, planed flat: every line ends at the same two levels
+    \foreach \gy/\ga/\gb/\go in {%
+      0.552/0.009/-0.006/0.17, 0.462/0.011/0.009/0.15,
+      0.372/0.007/-0.009/0.13, 0.278/0.010/0.008/0.16,
+      0.182/0.011/-0.007/0.14, 0.086/0.008/0.010/0.13,
+      -0.014/0.010/-0.008/0.15, -0.112/0.009/0.009/0.13,
+      -0.208/0.011/-0.007/0.14, -0.298/0.008/0.008/0.12}{
+      \draw[faded!52!ink, line width=0.33pt, opacity=\go, line cap=round]
+        (-5.25,\gy) .. controls (-1.80,{\gy+\ga}) and (1.80,{\gy+\gb})
+        .. (5.25,\gy);
+    }
+    % two knots, and the grain come round them, hardly said
+    \draw[faded!48!ink, line width=0.28pt, opacity=0.13]
+      (-4.32,0.118) ellipse [x radius=0.086, y radius=0.038];
+    \draw[faded!48!ink, line width=0.26pt, opacity=0.11]
+      (-4.32,0.118) ellipse [x radius=0.044, y radius=0.019];
+    \draw[faded!48!ink, line width=0.26pt, opacity=0.10]
+      (4.24,-0.156) ellipse [x radius=0.062, y radius=0.028];
+
+    % ——— the scouring: the hand that made it even went round and round ———
+    \begin{scope}
+      \clip (-5.25,-0.34) rectangle (5.25,0.62);
+      \foreach \rad/\op in {0.68/0.22, 0.94/0.18, 1.22/0.14, 1.58/0.11,
+        1.98/0.09, 2.42/0.07, 2.92/0.05}{
+        \draw[vellum!60!white, line width=0.90pt, opacity=\op,
+          line cap=round]
+          (1.24,0.02) ++(112:\rad) arc [start angle=112, end angle=404, radius=\rad];
+      }
+      \foreach \rad/\op in {0.80/0.13, 1.38/0.10, 2.10/0.07}{
+        \draw[gold!62!vellum, line width=1.40pt, opacity=\op, line cap=round]
+          (1.24,0.02) ++(166:\rad) arc [start angle=166, end angle=376, radius=\rad];
+      }
+    \end{scope}
+
+    % ——— the notches at the far end, half planed out ———
+    \foreach \nx/\nw/\nd/\nk in {%
+      -4.680/0.052/0.062/0.62, -4.240/0.068/0.138/0.80,
+      -3.820/0.048/0.040/0.44, -3.380/0.058/0.086/0.66}{
+      \fill[ink!76!night, opacity=\op]
+        (\nx-\nw,0.626) -- (\nx-\nw+0.013,0.626-\nd) -- (\nx+\nw,0.630) -- cycle;
+      \draw[vellum!58!white, line width=0.28pt, opacity=0.40, line cap=round]
+        (\nx-\nw,0.620) -- (\nx-\nw+0.013,0.620-\nd);
+      \draw[faded!44!ink, line width=0.30pt, opacity=0.12, line cap=round]
+        (\nx+\nw-0.004,0.618) -- (\nx+\nw+0.020,0.560);
+    }
+\end{scope}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,15 @@
+\documentclass[border=2pt]{standalone}
+\usepackage{tikz}
+\begin{document}
+\begin{tikzpicture}
+\foreach \nx/\nw/\nd/\o in {%
+  -4.680/0.052/0.062/0.62, -4.240/0.068/0.138/0.80}{
+  \fill[black, opacity=\o]
+    (\nx-\nw,0.626) -- (\nx-\nw+0.013,0.626-\nd) -- (\nx+\nw,0.630) -- cycle;
+  \draw[red, line width=0.28pt, opacity=0.40, line cap=round]
+    (\nx-\nw,0.620) -- (\nx-\nw+0.013,0.620-\nd);
+  \draw[blue, line width=0.30pt, opacity=0.12, line cap=round]
+    (\nx+\nw-0.004,0.618) -- (\nx+\nw+0.020,0.560);
+}
+\end{tikzpicture}
+\end{document}

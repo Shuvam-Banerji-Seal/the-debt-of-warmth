@@ -1,0 +1,250 @@
+\begin{tikzpicture}
+  % The chapter's heart: one planed board, true and empty. Nothing is chalked on
+  % it, because "even" is what is left of a board when every figure has been
+  % rubbed off it. The board's lips are not quite true — the wood rises a little
+  % as it goes away — and a chalk line has been snapped across it dead level
+  % anyway, and that line is what is called even. It stops where the wood stops,
+  % at the end grain. A cord is made fast at the far nail and lies along the
+  % board above the line; its other end has slipped over the near edge and hangs
+  % in front of the dark, knotted, with nothing tied in it and nothing paid out
+  % of it. The board is the level. The hand at the end of the cord is empty.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ———— the cold of the yard before the light is up ————
+    \fill[ash!40!vellum] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[top color=night!30!ash!52!vellum, bottom color=ash!18!vellum,
+      opacity=0.86] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=vellum, outer color=night!32!ash!70!vellum, opacity=0.26]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    % a low grey light lying along the wall, not yet on anything
+    \shade[inner color=vellum, outer color=ash!34!vellum, opacity=0.24]
+      (-2.90,1.36) ellipse [x radius=3.50, y radius=1.55];
+
+    % ———— the ground under the near edge, darkening away by steps ————
+    \fill[ink!88!night, opacity=0.16]
+      (-5.25,-0.66) .. controls (-1.60,-0.70) and (1.90,-0.60) .. (5.25,-0.62)
+      -- (5.25,-1.80) -- (-5.25,-1.80) -- cycle;
+    \fill[ink!88!night, opacity=0.34]
+      (-5.25,-0.94) .. controls (-1.60,-0.98) and (1.90,-0.88) .. (5.25,-0.90)
+      -- (5.25,-1.80) -- (-5.25,-1.80) -- cycle;
+    \fill[ink!88!night, opacity=0.58]
+      (-5.25,-1.22) .. controls (-1.60,-1.26) and (1.90,-1.16) .. (5.25,-1.18)
+      -- (5.25,-1.80) -- (-5.25,-1.80) -- cycle;
+    \fill[ink!90!night, opacity=0.40]
+      (-5.25,-1.42) .. controls (-1.60,-1.47) and (1.90,-1.38) .. (5.25,-1.44)
+      -- (5.25,-1.80) -- (-5.25,-1.80) -- cycle;
+    \fill[ink!92!night, opacity=0.62]
+      (-5.25,-1.60) .. controls (-1.60,-1.65) and (1.90,-1.56) .. (5.25,-1.62)
+      -- (5.25,-1.80) -- (-5.25,-1.80) -- cycle;
+    \shade[inner color=gold!14!vellum, outer color=ink!88!night, opacity=0.10]
+      (-1.20,-1.26) ellipse [x radius=4.20, y radius=0.46];
+
+    % ============================================================
+    % —— the board: planed warm, and its lips not quite true ——
+    % ============================================================
+    \fill[gold!38!vellum]
+      (-5.25,0.580) .. controls (-1.60,0.602) and (1.90,0.632) .. (4.56,0.660)
+      -- (4.56,-0.640) .. controls (1.90,-0.664) and (-1.60,-0.696)
+      .. (-5.25,-0.720) -- cycle;
+    \begin{scope}
+      \clip
+        (-5.25,0.580) .. controls (-1.60,0.602) and (1.90,0.632) .. (4.56,0.660)
+        -- (4.56,-0.640) .. controls (1.90,-0.664) and (-1.60,-0.696)
+        .. (-5.25,-0.720) -- cycle;
+      \shade[top color=gold!62!vellum, bottom color=faded!44!vellum,
+        opacity=0.78] (-5.25,-0.72) rectangle (5.25,0.68);
+      % the grey of the yard lying along the far third, and the warm near it
+      \shade[top color=ash!24!vellum, bottom color=vellum, opacity=0.30]
+        (-5.25,0.40) rectangle (5.25,0.68);
+      % —— the grain: few lines, wide apart, and none of them straight ——
+      \foreach \gy/\ga/\gb/\go in {%
+        0.470/0.024/-0.020/0.30, 0.320/0.012/0.018/0.22,
+        0.150/0.028/-0.016/0.30, -0.040/0.010/0.020/0.20,
+        -0.250/0.026/-0.018/0.28, -0.450/0.012/0.016/0.22,
+        -0.600/0.022/-0.012/0.24}{
+        \draw[ink!52!faded, line width=0.42pt, opacity=\go, line cap=round]
+          (-5.25,\gy) .. controls (-2.10,{\gy+\ga}) and (1.30,{\gy+\gb})
+          .. (4.56,{\gy+0.062-\ga});
+      }
+      % two heavy lines of the grain, going slow and wide
+      \draw[ink!48!faded, line width=0.90pt, opacity=0.20, line cap=round]
+        (-5.25,0.062) .. controls (-2.40,0.100) and (0.20,0.014)
+        .. (2.40,0.036) .. controls (3.50,0.048) and (4.10,0.052) .. (4.56,0.086);
+      \draw[ink!48!faded, line width=0.70pt, opacity=0.16, line cap=round]
+        (-5.25,-0.520) .. controls (-2.60,-0.556) and (0.20,-0.470)
+        .. (2.40,-0.500) .. controls (3.60,-0.518) and (4.14,-0.520)
+        .. (4.56,-0.494);
+      % the cathedral of the grain, opening out of one knot
+      \foreach \w/\o in {0.070/0.26, 0.136/0.21, 0.206/0.15}{
+        \draw[ink!52!faded, line width=0.36pt, opacity=\o, line cap=round]
+          (-3.30,0.220) .. controls ({-3.30-\w},0.470) and ({-3.30-\w},-0.020)
+          .. (-3.30,0.220);
+      }
+      \fill[faded!44!ink, opacity=0.36] (-3.30,0.220)
+        ellipse [x radius=0.058, y radius=0.030];
+      \draw[ink!52!faded, line width=0.30pt, opacity=0.26]
+        (-3.30,0.220) ellipse [x radius=0.070, y radius=0.038];
+      \draw[ink!52!faded, line width=0.30pt, opacity=0.20]
+        (2.34,-0.238) ellipse [x radius=0.090, y radius=0.042];
+      % where a figure was chalked and rubbed out: a smear along the grain, and
+      % the few grains of chalk that would not come off it
+      \fill[ash!40!vellum, opacity=0.20] (0.92,0.152)
+        ellipse [x radius=0.62, y radius=0.060];
+      \fill[ash!34!vellum, opacity=0.14] (0.66,0.128)
+        ellipse [x radius=0.30, y radius=0.042];
+      \foreach \sx/\sy/\sr/\so in {0.44/0.180/0.014/0.40, 0.74/0.226/0.011/0.34,
+        1.04/0.116/0.013/0.34, 1.30/0.196/0.010/0.28, 1.42/0.124/0.012/0.28,
+        0.62/0.096/0.010/0.26, 1.10/0.230/0.009/0.26}{
+        \fill[vellum!70!white, opacity=\so] (\sx,\sy) circle (\sr);
+      }
+      % a hairline begun at the right end, where the wood has started to go
+      \draw[ink!56!faded, line width=0.40pt, opacity=0.44, line cap=round]
+        (4.06,0.640) .. controls (4.18,0.420) and (4.06,0.170) .. (4.14,-0.070);
+      \draw[vellum, line width=0.26pt, opacity=0.32, line cap=round]
+        (4.10,0.632) .. controls (4.22,0.414) and (4.10,0.164) .. (4.18,-0.074);
+      % the saw's tooth-marks, left at the end of it
+      \foreach \mx in {3.12,3.36,3.60,3.84}{
+        \draw[ink!54!faded, line width=0.28pt, opacity=0.16, line cap=round]
+          (\mx,0.420) -- (\mx+0.022,0.344);
+      }
+    \end{scope}
+
+    % the far lip of it, catching the grey; the near lip, darker
+    \draw[vellum, line width=0.95pt, opacity=0.64, line cap=round]
+      (-5.25,0.580) .. controls (-1.60,0.602) and (1.90,0.632) .. (4.56,0.660);
+    \draw[ink!50!faded, line width=0.48pt, opacity=0.32, line cap=round]
+      (-5.25,-0.708) .. controls (-1.60,-0.684) and (1.90,-0.652) .. (4.56,-0.628);
+
+    % ============================================================
+    % —— the end grain, and the face of the thickness below ——
+    % ============================================================
+    \fill[gold!34!faded]
+      (4.56,0.660) -- (4.82,0.560) -- (4.82,-0.540) -- (4.56,-0.640) -- cycle;
+    \begin{scope}
+      \clip (4.56,0.660) -- (4.82,0.560) -- (4.82,-0.540) -- (4.56,-0.640) -- cycle;
+      \shade[left color=gold!44!faded, right color=ink!54!night, opacity=0.76]
+        (4.55,0.70) rectangle (4.84,-0.68);
+      \foreach \ey/\eo in {0.470/0.36, 0.300/0.34, 0.130/0.30, -0.040/0.26,
+        -0.210/0.22, -0.380/0.18}{
+        \draw[ink!62!faded, line width=0.32pt, opacity=\eo, line cap=round]
+          (4.58,\ey) .. controls (4.68,{\ey+0.070}) and (4.74,{\ey+0.050})
+          .. (4.81,{\ey+0.020});
+      }
+    \end{scope}
+    \draw[vellum, line width=0.55pt, opacity=0.44, line cap=round]
+      (4.82,0.560) -- (4.82,-0.540);
+
+    % the thickness of it, standing over the dark
+    \fill[gold!26!faded]
+      (-5.25,-0.720) .. controls (-1.60,-0.696) and (1.90,-0.664) .. (4.56,-0.640)
+      -- (4.56,-0.820) .. controls (1.90,-0.844) and (-1.60,-0.876)
+      .. (-5.25,-0.900) -- cycle;
+    \shade[top color=gold!26!faded, bottom color=ink!80!night, opacity=0.84]
+      (-5.25,-0.900) .. controls (-1.60,-0.876) and (1.90,-0.844) .. (4.56,-0.820)
+      -- (4.56,-0.640) .. controls (1.90,-0.664) and (-1.60,-0.696)
+      .. (-5.25,-0.720) -- cycle;
+    \draw[vellum, line width=0.38pt, opacity=0.36, line cap=round]
+      (-5.25,-0.720) .. controls (-1.60,-0.696) and (1.90,-0.664) .. (4.56,-0.640);
+    \foreach \sy/\so in {-0.772/0.18, -0.812/0.13, -0.842/0.09}{
+      \draw[ink!60!faded, line width=0.32pt, opacity=\so, line cap=round]
+        (-5.25,\sy) .. controls (-1.60,{\sy+0.030}) and (1.90,{\sy+0.062})
+        .. (4.56,{\sy+0.086});
+    }
+    % the shadow it lays on the ground
+    \fill[night, opacity=0.34]
+      (-5.25,-0.930) .. controls (-1.60,-0.906) and (1.90,-0.874) .. (4.56,-0.850)
+      -- (4.82,-0.552) -- (4.82,-0.880) -- (-5.25,-1.100) -- cycle;
+
+    % ============================================================
+    % —— the snapped line: dead level, whatever the wood does ——
+    % ============================================================
+    \draw[faded!48!ink, line width=1.40pt, opacity=0.42, line cap=round]
+      (-5.25,0.300) -- (4.54,0.300);
+    \draw[vellum!60!white, line width=0.36pt, opacity=0.48, line cap=round]
+      (-5.25,0.318) -- (4.54,0.318);
+    % the chalk of it, sitting on the wood in dust
+    \draw[faded!30!vellum, line width=1.90pt, opacity=0.30, line cap=round,
+      decorate, decoration={snake, amplitude=0.5pt, segment length=2.4pt}]
+      (-5.08,0.294) -- (4.46,0.294);
+    \foreach \cx/\cy/\cr/\co in {%
+      -4.70/0.330/0.015/0.34, -3.36/0.268/0.013/0.26, -1.98/0.332/0.014/0.30,
+      -0.58/0.270/0.012/0.24, 0.90/0.330/0.014/0.26, 2.18/0.268/0.012/0.22,
+      3.28/0.328/0.013/0.24, 4.12/0.270/0.012/0.22}{
+      \fill[vellum!70!white, opacity=\co] (\cx,\cy) circle (\cr);
+    }
+    % the line ends at the end grain, and there is no more board to carry it
+    \fill[vellum!70!white, opacity=0.38] (4.49,0.302) circle (0.018);
+
+    % ============================================================
+    % —— the cord: fast at the far nail, and loose at the near edge ——
+    % ============================================================
+    \fill[night, opacity=0.36] (-4.490,0.500) circle (0.094);
+    \fill[ink!90!faded] (-4.552,0.446) circle (0.090);
+    \fill[ink!58!faded] (-4.552,0.446) circle (0.054);
+    \fill[vellum, opacity=0.38] (-4.578,0.478) circle (0.022);
+    \draw[gold!32!vellum, line width=0.30pt, opacity=0.54]
+      (-4.552,0.446) circle (0.092);
+    % the body of the cord, lying down the board above the line
+    \draw[ink!82!faded, line width=2.60pt, opacity=0.94, line cap=round]
+      (-4.490,0.440) -- (2.700,0.470)
+      .. controls (3.500,0.486) and (3.880,0.290) .. (4.080,0.020)
+      .. controls (4.210,-0.170) and (4.260,-0.400) .. (4.240,-0.600)
+      .. controls (4.220,-0.800) and (4.150,-0.960) .. (4.020,-1.070)
+      .. controls (3.910,-1.165) and (3.780,-1.120) .. (3.772,-1.010)
+      .. controls (3.764,-0.910) and (3.860,-0.875) .. (3.920,-0.930);
+    \draw[faded!54!vellum, line width=0.38pt, opacity=0.36, line cap=round]
+      (-4.480,0.508) -- (2.700,0.538)
+      .. controls (3.470,0.552) and (3.820,0.356) .. (4.014,0.082)
+      .. controls (4.136,-0.106) and (4.186,-0.336) .. (4.166,-0.536);
+    % the knot at the end of it, and the tail: nothing tied in
+    \fill[ink!82!faded] (3.862,-1.000) circle (0.066);
+    \fill[ink!56!faded] (3.862,-1.000) circle (0.036);
+    \draw[ink!82!faded, line width=1.90pt, opacity=0.94, line cap=round]
+      (3.862,-1.000) .. controls (3.854,-1.116) and (3.894,-1.182)
+      .. (3.948,-1.188);
+    \draw[ink!74!faded, line width=0.48pt, opacity=0.68, line cap=round]
+      (3.950,-1.194) -- (4.024,-1.240);
+    \draw[ink!74!faded, line width=0.44pt, opacity=0.62, line cap=round]
+      (3.948,-1.180) -- (4.016,-1.152);
+    \draw[ink!74!faded, line width=0.38pt, opacity=0.52, line cap=round]
+      (3.952,-1.204) -- (4.004,-1.262);
+    % its shadow thrown down on the face of the wood
+    \draw[night, line width=2.30pt, opacity=0.10, line cap=round]
+      (-4.360,0.360) -- (2.720,0.390)
+      .. controls (3.440,0.404) and (3.760,0.228) .. (3.960,-0.030);
+
+    % ============================================================
+    % —— the chalk stub under the near edge, put down and not used ——
+    % ============================================================
+    \fill[night, opacity=0.44] (-2.520,-1.300) ellipse [x radius=0.340, y radius=0.092];
+    \fill[vellum!60!white] (-2.640,-1.230)
+      -- (-2.404,-1.258) -- (-2.926,-1.350) -- (-2.990,-1.324) -- cycle;
+    \fill[vellum] (-2.640,-1.230) -- (-2.404,-1.258)
+      -- (-2.452,-1.276) -- (-2.660,-1.248) -- cycle;
+    \draw[faded!36!vellum, line width=0.28pt, opacity=0.50]
+      (-2.660,-1.248) -- (-2.922,-1.344);
+    \fill[vellum, opacity=0.58] (-3.044,-1.366) circle (0.022);
+    \fill[vellum, opacity=0.42] (-3.116,-1.384) circle (0.015);
+    \fill[vellum, opacity=0.32] (-2.316,-1.346) circle (0.012);
+    \fill[vellum, opacity=0.24] (-3.170,-1.350) circle (0.010);
+
+    % ———— the grain of the cold air over all of it ————
+    \foreach \gx/\gy/\gr/\go in {-4.90/1.06/0.008/0.26, -4.06/1.54/0.007/0.18,
+      -3.26/0.86/0.008/0.20, -2.40/1.66/0.007/0.16, -1.54/1.02/0.008/0.20,
+      -0.66/1.48/0.007/0.16, 0.28/1.16/0.008/0.18, 1.18/1.62/0.007/0.16,
+      2.10/1.00/0.008/0.18, 3.04/1.50/0.007/0.16, 3.94/1.08/0.008/0.18,
+      4.40/-1.42/0.007/0.18, 1.70/-1.54/0.007/0.14, -3.60/-1.48/0.007/0.14}{
+      \fill[ash!58!vellum, opacity=\go] (\gx,\gy) circle (\gr);
+    }
+
+    % —— the cold set down over the whole of it ——
+    \shade[inner color=vellum, outer color=night, opacity=0.18]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— the board is even, and the hand at the end of the cord is empty ——
+    \node[font=\FellFont\itshape\small, text=vellum, opacity=0.58]
+      at (-0.90,-1.660) {even’s not paid};
+  \end{scope}
+\end{tikzpicture}
