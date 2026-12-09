@@ -1,0 +1,30 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=16cm,paperheight=7cm,margin=0.4cm]{geometry}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{calc,shapes,shapes.geometric,shapes.symbols,decorations.pathmorphing,
+  decorations.pathreplacing,decorations.markings,decorations.text,patterns,fadings,
+  shadows,arrows.meta,positioning,intersections,backgrounds}
+\usepackage{pgfornament}
+\definecolor{ink}{HTML}{2B1B0E}
+\definecolor{rubric}{HTML}{7E1F14}
+\definecolor{gold}{HTML}{9A7432}
+\definecolor{faded}{HTML}{6E5B42}
+\definecolor{blood}{HTML}{5C0B0B}
+\definecolor{moss}{HTML}{4A5A2E}
+\definecolor{night}{HTML}{1F2A3A}
+\definecolor{ash}{HTML}{8C857B}
+\definecolor{vellum}{HTML}{EFE2C4}
+\colorlet{ornament}{gold!85!ink}
+\newfontfamily\CinzelFont{Cinzel}[Path=fonts/, Extension=.ttf,
+  UprightFont=*-Regular, BoldFont=*-Bold, Ligatures=TeX]
+\newfontfamily\FellFont{IMFeEN}[Path=fonts/, Extension=.otf,
+  UprightFont=*rm28P, ItalicFont=*it28P, Ligatures={Common,TeX}]
+\pagestyle{empty}
+\begin{document}
+\centering
+{\color{ink}\fontsize{11}{13}\selectfont CHAPTER 209\par}
+\vspace{4pt}
+\resizebox{10.5cm}{!}{\input{scratch/ch209-v7.tex}}
+\end{document}

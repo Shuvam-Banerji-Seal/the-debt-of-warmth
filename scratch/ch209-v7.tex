@@ -1,0 +1,158 @@
+\begin{tikzpicture}
+  % The chapter's heart: a blank tablet, framed and standing, and nothing cut
+  % into it — the place where a word stood and no word was ever put. Under its
+  % foot the frost has come up against the stone in needles; out of the cold at
+  % either side two chains of bootprints come, one going up the road and one
+  % coming down, and the tablet is what is kept between them. Nobody stands in
+  % front of it, and there is no name on it to stand under.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ———— the page, and the cold lying on it ————
+    \fill[vellum] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[top color=ash!30!vellum, bottom color=vellum, opacity=0.40]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[bottom color=ash!34!vellum, top color=vellum, opacity=0.34]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=vellum, outer color=ash!46!vellum, opacity=0.30]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ———— the frost ground under the tablet, and its few needles ————
+    \foreach \fx/\fl/\fo in {-4.60/0.30/0.34, -4.10/0.24/0.28, -3.52/0.28/0.30,
+      -2.96/0.22/0.24, -2.38/0.26/0.26, -1.86/0.20/0.22, -1.24/0.24/0.24,
+      -0.66/0.18/0.20, -0.02/0.22/0.22, 0.62/0.18/0.20, 1.24/0.24/0.24,
+      1.86/0.20/0.22, 2.44/0.26/0.26, 3.02/0.22/0.24, 3.58/0.28/0.30,
+      4.14/0.24/0.28, 4.62/0.30/0.32}{
+      \draw[faded!60!vellum, line width=0.34pt, opacity=\fo, line cap=round]
+        (\fx,-1.34) -- ++(\fl,0.010);
+      \fill[faded!55!vellum, opacity={\fo*0.8}] (\fx,-1.36) circle (0.010);
+    }
+    % a thin cold shadow on the ground, and one under the stone
+    \fill[faded!40!vellum, opacity=0.16]
+      (-3.90,-0.98) .. controls (-1.30,-1.06) and (1.30,-1.06) .. (3.90,-0.98)
+      -- (3.90,-1.10) -- (-3.90,-1.10) -- cycle;
+
+    % ============================================================
+    % —— the tablet: framed, raised, and blank ——
+    % ============================================================
+    % its shadow, thrown a little down and to the right
+    \fill[faded!50!ink, opacity=0.13]
+      (-3.50,0.62) -- (3.60,0.62) -- (3.84,0.38) -- (3.84,-0.70)
+      -- (3.60,-0.94) -- (-3.50,-0.94) -- (-3.74,-0.70)
+      -- (-3.74,0.38) -- cycle;
+    \fill[faded!50!ink, opacity=0.09]
+      (-3.44,0.56) -- (3.62,0.56) -- (3.90,0.32) -- (3.90,-0.72)
+      -- (3.62,-0.98) -- (-3.44,-0.98) -- (-3.68,-0.72)
+      -- (-3.68,0.32) -- cycle;
+
+    % the face of it
+    \fill[vellum!30!white]
+      (-3.52,0.70) -- (3.52,0.70) -- (3.74,0.48) -- (3.74,-0.58)
+      -- (3.52,-0.80) -- (-3.52,-0.80) -- (-3.74,-0.58)
+      -- (-3.74,0.48) -- cycle;
+    \begin{scope}
+      \clip
+        (-3.52,0.70) -- (3.52,0.70) -- (3.74,0.48) -- (3.74,-0.58)
+        -- (3.52,-0.80) -- (-3.52,-0.80) -- (-3.74,-0.58)
+        -- (-3.74,0.48) -- cycle;
+      \shade[top color=vellum!50!white, bottom color=gold!26!vellum,
+        opacity=0.52] (-3.80,-0.90) rectangle (3.80,0.80);
+      \shade[left color=gold!18!vellum, right color=ash!22!vellum,
+        opacity=0.22] (-3.80,-0.90) rectangle (3.80,0.80);
+      % the grey of the yard laid along its lower third, and the frost at the foot
+      \shade[bottom color=ash!40!vellum, top color=vellum, opacity=0.40]
+        (-3.80,-0.90) rectangle (3.80,-0.20);
+      % ———— the two rules of the frame, and the corners cut across ————
+      \draw[faded!70, line width=0.70pt, opacity=0.62]
+        (-3.60,0.62) -- (3.60,0.62) -- (3.80,0.42) -- (3.80,-0.52)
+        -- (3.60,-0.72) -- (-3.60,-0.72) -- (-3.80,-0.52)
+        -- (-3.80,0.42) -- cycle;
+      \draw[faded!70, line width=0.40pt, opacity=0.44]
+        (-3.54,0.56) -- (3.54,0.56) -- (3.72,0.38) -- (3.72,-0.48)
+        -- (3.54,-0.66) -- (-3.54,-0.66) -- (-3.72,-0.48)
+        -- (-3.72,0.38) -- cycle;
+      % nothing is written in it
+    \end{scope}
+    % the lip of the stone, catching the light all along the top
+    \draw[vellum!60!white, line width=1.10pt, opacity=0.80, line cap=round]
+      (-3.50,0.72) -- (3.50,0.72);
+    \draw[faded!60!vellum, line width=0.60pt, opacity=0.40, line cap=round]
+      (-3.50,-0.82) -- (3.50,-0.82);
+
+    % ———— the frost coming up against its foot and stopping there ————
+    \foreach \tx/\tl in {-3.30/0.040, -3.06/0.052, -2.82/0.036,
+      -2.56/0.048, -2.28/0.032, -1.98/0.044, -1.66/0.030,
+      -1.32/0.042, -0.98/0.032, -0.62/0.046, -0.26/0.030,
+      0.10/0.042, 0.46/0.032, 0.80/0.046, 1.14/0.030,
+      1.48/0.042, 1.82/0.032, 2.14/0.046, 2.44/0.030,
+      2.74/0.042, 3.02/0.032, 3.28/0.044}{
+      \draw[faded!45!vellum, line width=0.36pt, opacity=0.66, line cap=round]
+        (\tx,-0.84) -- ++(0.006,\tl);
+      \draw[faded!45!vellum, line width=0.30pt, opacity=0.40, line cap=round]
+        (\tx+0.020,-0.86) -- ++(0.004,-\tl);
+    }
+    % two knots of rime, knit where the stone meets the ground
+    \foreach \cx/\cy/\cr in {-3.00/-0.86/0.058, 2.90/-0.86/0.048}{
+      \foreach \a in {0,60,120}{
+        \draw[faded!45!vellum, line width=0.38pt, opacity=0.62, line cap=round]
+          (\cx,\cy) ++(\a:\cr) -- ++(\a+180:2*\cr);
+      }
+    }
+
+    % ============================================================
+    % —— the clerk's prints, up the road, half filled with rime ——
+    % ============================================================
+    \foreach \px/\py/\pa/\ps in {-2.62/-1.02/22/1.00, -3.40/-0.90/22/0.98,
+      -4.16/-0.78/22/0.96, -4.90/-0.66/22/0.94}{
+      \begin{scope}[shift={(\px,\py)}, rotate=\pa, scale=\ps]
+        \draw[faded!50!vellum, line width=0.44pt, opacity=0.62]
+          (0.17,0.000) .. controls (0.17,0.052) and (0.12,0.072) ..
+          (0.05,0.068) .. controls (0.00,0.064) and (-0.03,0.044) ..
+          (-0.04,0.042) .. controls (-0.09,0.050) and (-0.15,0.040) ..
+          (-0.15,0.000) .. controls (-0.15,-0.040) and (-0.09,-0.050) ..
+          (-0.04,-0.042) .. controls (-0.03,-0.044) and (0.00,-0.064) ..
+          (0.05,-0.068) .. controls (0.12,-0.072) and (0.17,-0.052) ..
+          (0.17,0.000) -- cycle;
+        % rime standing across the hollow of it
+        \draw[vellum!40!white, line width=0.60pt, opacity=0.92, line cap=round]
+          (-0.070,0.048) -- (0.100,0.024);
+        \draw[vellum!40!white, line width=0.52pt, opacity=0.80, line cap=round]
+          (-0.110,0.016) -- (-0.060,0.006);
+        \draw[vellum!40!white, line width=0.44pt, opacity=0.60, line cap=round]
+          (0.040,-0.052) -- (0.110,-0.034);
+      \end{scope}
+    }
+
+    % ============================================================
+    % —— the woman's prints, come down, and their heels crusted ——
+    % ============================================================
+    \foreach \px/\py/\pa/\ps in {2.60/-0.98/202/1.00, 3.38/-1.10/202/0.98,
+      4.14/-1.22/202/0.96, 4.88/-1.34/202/0.94}{
+      \begin{scope}[shift={(\px,\py)}, rotate=\pa, scale=\ps]
+        \fill[faded!55!night, opacity=0.34]
+          (0.17,0.000) .. controls (0.17,0.052) and (0.12,0.072) ..
+          (0.05,0.068) .. controls (0.00,0.064) and (-0.03,0.044) ..
+          (-0.04,0.042) .. controls (-0.09,0.050) and (-0.15,0.040) ..
+          (-0.15,0.000) .. controls (-0.15,-0.040) and (-0.09,-0.050) ..
+          (-0.04,-0.042) .. controls (-0.03,-0.044) and (0.00,-0.064) ..
+          (0.05,-0.068) .. controls (0.12,-0.072) and (0.17,-0.052) ..
+          (0.17,0.000) -- cycle;
+        % the ice that has taken the heel in small teeth
+        \foreach \ax/\ay/\bx/\by in {-0.146/-0.028/-0.100/-0.010,
+          -0.142/0.032/-0.098/0.014, -0.036/-0.060/-0.020/-0.026}{
+          \draw[vellum!40!white, line width=0.52pt, opacity=0.94,
+            line cap=round] (\ax,\ay) -- (\bx,\by);
+        }
+      \end{scope}
+    }
+
+    % ———— the cold set down over all of it ————
+    \shade[inner color=vellum, outer color=night!34!ash, opacity=0.18]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— the bare place, and nobody standing in it ——
+    \node[font=\FellFont\itshape\small, text=faded]
+      at (0.00,-1.630) {nobody standing in it};
+  \end{scope}
+\end{tikzpicture}
