@@ -1,0 +1,317 @@
+\documentclass[border=3pt]{standalone}
+\usepackage{fontspec,xcolor,tikz,pgfornament}
+\usetikzlibrary{calc,shapes,shapes.geometric,shapes.symbols,decorations.pathmorphing,decorations.pathreplacing,
+  decorations.markings,decorations.text,patterns,fadings,shadows,arrows.meta,positioning,intersections,backgrounds}
+\setmainfont{EBGaramond}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.otf,UprightFont=*-Regular,ItalicFont=*-Italic]
+\newfontfamily\CinzelFont{Cinzel}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold]
+\newfontfamily\CinzelDeco{CinzelDecorative}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold]
+\newfontfamily\FellFont{IMFeEN}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.otf,UprightFont=*rm28P,ItalicFont=*it28P]
+\newfontfamily\FellSC{IMFeENsc28P}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.otf]
+\definecolor{ink}{HTML}{2B1B0E}\definecolor{rubric}{HTML}{7E1F14}\definecolor{gold}{HTML}{9A7432}
+\definecolor{faded}{HTML}{6E5B42}\definecolor{blood}{HTML}{5C0B0B}\definecolor{moss}{HTML}{4A5A2E}
+\definecolor{night}{HTML}{1F2A3A}\definecolor{ash}{HTML}{8C857B}\definecolor{vellum}{HTML}{EFE2C4}
+\colorlet{ornament}{gold!85!ink}
+\definecolor{goldhi}{HTML}{F3DC93}\definecolor{golddk}{HTML}{8A6A28}\definecolor{tooling}{HTML}{1E0905}
+\begin{document}
+\begin{tikzpicture}
+  % The chapter's heart: greenware in a cloth. Four pots and a dish, still cold
+  % and damp to the hand, one pot turned on its side so the thrower's thumb
+  % shows in the foot; the grey cloth knotted at a corner and open at the rest.
+  % The board's damp ring has gone into the flags around it and is nearly drunk
+  % by the stone. Nothing here was fired, and the frost — the one thing in this
+  % yard that keeps clay green — is setting on the rims.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ———— the flags, and the cold standing on them ————
+    \fill[ash!40!vellum] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[top color=night!28!ash!52!vellum, bottom color=ash!20!vellum,
+      opacity=0.86] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=vellum, outer color=night!26!ash!72!vellum,
+      opacity=0.22] (-5.25,-1.80) rectangle (5.25,1.80);
+    % a low grey light lying along the left, not yet on anything
+    \shade[inner color=vellum, outer color=ash!32!vellum, opacity=0.18]
+      (-3.60,0.66) ellipse [x radius=3.00, y radius=1.36];
+
+    % ———— the joints of the flags, going away ————
+    \foreach \jy/\jo in {1.34/0.18, 0.92/0.17, 0.52/0.15, 0.10/0.13,
+      -0.34/0.12, -0.80/0.11, -1.28/0.10, -1.66/0.09}{
+      \draw[faded!40!ink, line width=0.34pt, opacity=\jo, line cap=round]
+        (-5.25,\jy) .. controls (-1.80,{\jy+0.016}) and (1.60,{\jy-0.014})
+        .. (5.25,{\jy+0.008});
+    }
+    \foreach \jx/\jy in {-4.46/1.02, -3.10/0.62, -1.72/0.20, -0.36/-0.22,
+      1.02/-0.64, 2.44/-1.06, 3.86/-1.50, -3.78/0.10, -2.42/-0.32,
+      -1.02/-0.74, 0.40/-1.16, 1.84/-1.58}{
+      \draw[faded!36!ink, line width=0.30pt, opacity=0.11, line cap=round]
+        (\jx,\jy+0.062) -- ++(0.010,-0.124);
+    }
+
+    % ———— the damp ring of the board, almost drunk by the stone ————
+    \draw[ink!54!night, line width=1.80pt, opacity=0.13]
+      (0.10,-0.16) ellipse [x radius=4.08, y radius=1.42];
+    \draw[ink!52!night, line width=1.10pt, opacity=0.10]
+      (-0.06,-0.22) ellipse [x radius=3.94, y radius=1.32];
+    % the part the sun has already taken
+    \shade[inner color=vellum, outer color=ash!30!vellum, opacity=0.12]
+      (3.64,0.26) ellipse [x radius=1.66, y radius=1.18];
+
+    % ———— the frost come up the flags at the wall's foot ————
+    \foreach \cx/\cy/\ck/\co in {-4.96/1.60/0.078/0.56, -4.57/1.34/0.062/0.46,
+      -4.11/1.62/0.070/0.50, -3.63/1.38/0.056/0.42, 3.72/1.56/0.072/0.50,
+      4.18/1.32/0.060/0.44, 4.62/1.62/0.076/0.54, 4.99/1.34/0.058/0.42}{
+      \draw[vellum!45!white, line width=0.30pt, opacity=\co, line cap=round]
+        (\cx,\cy) -- ++(74:\ck);
+      \draw[vellum!45!white, line width=0.27pt, opacity={\co*0.84},
+        line cap=round] ({\cx+0.016},{\cy-0.004}) -- ++(99:{0.76*\ck});
+      \draw[vellum!45!white, line width=0.25pt, opacity={\co*0.70},
+        line cap=round] ({\cx-0.014},{\cy-0.006}) -- ++(52:{0.60*\ck});
+    }
+
+    % ———— the shadow the bundle lays down, and then the cloth ————
+    \fill[night, opacity=0.24]
+      (0.10,-0.24) ellipse [x radius=3.58, y radius=1.02];
+    \fill[night, opacity=0.10]
+      (0.18,-0.34) ellipse [x radius=3.80, y radius=1.10];
+
+    \fill[ash!56!vellum]
+      (-3.62,0.34)
+      .. controls (-3.52,0.62) and (-3.14,0.72) .. (-2.52,0.72)
+      .. controls (-1.50,0.72) and (-0.40,0.66) .. (0.60,0.66)
+      .. controls (1.60,0.66) and (2.44,0.70) .. (3.02,0.68)
+      .. controls (3.34,0.67) and (3.50,0.56) .. (3.52,0.34)
+      .. controls (3.54,0.04) and (3.42,-0.34) .. (3.20,-0.66)
+      .. controls (3.02,-0.92) and (2.76,-1.02) .. (2.28,-1.04)
+      .. controls (1.10,-1.08) and (-0.30,-1.06) .. (-1.50,-1.04)
+      .. controls (-2.42,-1.02) and (-3.08,-1.08) .. (-3.46,-0.92)
+      .. controls (-3.68,-0.82) and (-3.74,-0.54) .. (-3.74,-0.28)
+      .. controls (-3.74,0.00) and (-3.70,0.16) .. (-3.62,0.34) -- cycle;
+
+    \begin{scope}
+      \clip
+        (-3.62,0.34)
+        .. controls (-3.52,0.62) and (-3.14,0.72) .. (-2.52,0.72)
+        .. controls (-1.50,0.72) and (-0.40,0.66) .. (0.60,0.66)
+        .. controls (1.60,0.66) and (2.44,0.70) .. (3.02,0.68)
+        .. controls (3.34,0.67) and (3.50,0.56) .. (3.52,0.34)
+        .. controls (3.54,0.04) and (3.42,-0.34) .. (3.20,-0.66)
+        .. controls (3.02,-0.92) and (2.76,-1.02) .. (2.28,-1.04)
+        .. controls (1.10,-1.08) and (-0.30,-1.06) .. (-1.50,-1.04)
+        .. controls (-2.42,-1.02) and (-3.08,-1.08) .. (-3.46,-0.92)
+        .. controls (-3.68,-0.82) and (-3.74,-0.54) .. (-3.74,-0.28)
+        .. controls (-3.74,0.00) and (-3.70,0.16) .. (-3.62,0.34) -- cycle;
+
+      % the cloth lighter at the back where it is pulled smooth, darker at the
+      % front where it has been gathered and carried
+      \shade[top color=ash!22!vellum, bottom color=ink!44!faded, opacity=0.46]
+        (-4.00,-1.20) rectangle (3.80,0.80);
+      \shade[left color=vellum, right color=ash!40!faded, opacity=0.26]
+        (-4.00,-1.20) rectangle (3.80,0.80);
+
+      % —— the weave: few threads, because the cloth is coarse ——
+      \foreach \wy/\wo in {0.56/0.10, 0.40/0.09, 0.22/0.10, 0.04/0.09,
+        -0.16/0.10, -0.38/0.09, -0.60/0.10, -0.82/0.09}{
+        \draw[ash!20!ink, line width=0.70pt, opacity=\wo, line cap=round]
+          (-3.90,\wy) .. controls (-1.20,{\wy+0.020}) and (1.20,{\wy-0.018})
+          .. (3.68,{\wy+0.010});
+      }
+
+      % —— the folds: the board's corners pressed into it, then taken out ——
+      \draw[ink!46!faded, line width=0.60pt, opacity=0.26, line cap=round]
+        (-3.10,0.72) .. controls (-2.40,0.30) and (-2.20,-0.20) .. (-2.60,-0.86);
+      \draw[vellum, line width=0.44pt, opacity=0.24, line cap=round]
+        (-3.02,0.70) .. controls (-2.32,0.28) and (-2.12,-0.22) .. (-2.52,-0.88);
+      \draw[ink!46!faded, line width=0.56pt, opacity=0.24, line cap=round]
+        (-0.16,0.66) .. controls (0.10,0.24) and (0.06,-0.30) .. (-0.02,-1.04);
+      \draw[ink!46!faded, line width=0.50pt, opacity=0.20, line cap=round]
+        (1.90,0.70) .. controls (2.10,0.24) and (2.16,-0.28) .. (2.22,-1.00);
+      \draw[ink!46!faded, line width=0.44pt, opacity=0.16, line cap=round]
+        (-3.60,0.02) .. controls (-2.50,-0.10) and (-1.60,0.02) .. (-1.20,0.22);
+      \draw[ink!46!faded, line width=0.40pt, opacity=0.14, line cap=round]
+        (0.72,-0.10) .. controls (1.60,-0.24) and (2.40,-0.16) .. (3.06,-0.02);
+      % the creases left by the pots standing on it while it was damp
+      \foreach \cx/\cy/\cr/\co in {-1.90/-0.62/0.40/0.18, -0.92/-0.50/0.36/0.16,
+        -1.52/0.04/0.34/0.14, -0.50/-0.08/0.32/0.14, 1.34/-0.20/0.44/0.14}{
+        \draw[ink!50!faded, line width=0.40pt, opacity=\co, line cap=round]
+          ({\cx-\cr},{\cy+0.06}) .. controls ({\cx-0.10*\cr},{\cy-0.10})
+          and ({\cx+0.10*\cr},{\cy-0.10}) .. ({\cx+\cr},{\cy+0.04});
+      }
+      % the damp the ware has left in the cloth, going darker
+      \foreach \cx/\cy in {-1.90/-0.64, -0.92/-0.52, -1.52/0.02, -0.50/-0.10,
+        1.34/-0.22}{
+        \fill[ink!44!night, opacity=0.14]
+          (\cx,\cy) ellipse [x radius=0.46, y radius=0.15];
+      }
+      \fill[ink!44!night, opacity=0.10] (0.30,-0.62)
+        ellipse [x radius=0.50, y radius=0.20];
+    \end{scope}
+
+    % the cloth's own edge, near lip dark and far lip taking the grey
+    \draw[ink!50!faded, line width=0.52pt, opacity=0.34, line cap=round,
+      smooth]
+      (-3.62,0.34)
+      .. controls (-3.52,0.62) and (-3.14,0.72) .. (-2.52,0.72)
+      .. controls (-1.50,0.72) and (-0.40,0.66) .. (0.60,0.66)
+      .. controls (1.60,0.66) and (2.44,0.70) .. (3.02,0.68)
+      .. controls (3.34,0.67) and (3.50,0.56) .. (3.52,0.34)
+      .. controls (3.54,0.04) and (3.42,-0.34) .. (3.20,-0.66)
+      .. controls (3.02,-0.92) and (2.76,-1.02) .. (2.28,-1.04)
+      .. controls (1.10,-1.08) and (-0.30,-1.06) .. (-1.50,-1.04)
+      .. controls (-2.42,-1.02) and (-3.08,-1.08) .. (-3.46,-0.92)
+      .. controls (-3.68,-0.82) and (-3.74,-0.54) .. (-3.74,-0.28)
+      .. controls (-3.74,0.00) and (-3.70,0.16) .. (-3.62,0.34);
+    \draw[vellum, line width=0.40pt, opacity=0.30, line cap=round]
+      (-2.52,0.72) .. controls (-1.50,0.72) and (-0.40,0.66) .. (0.60,0.66);
+
+    % ============================================================
+    % —— one corner drawn up and knotted, for a handle ——
+    % ============================================================
+    \fill[night, opacity=0.22] (3.44,0.46) ellipse [x radius=0.24, y radius=0.13];
+    \fill[ash!54!faded] (3.42,0.42) ellipse [x radius=0.190, y radius=0.118];
+    \fill[ash!34!faded] (3.42,0.42) ellipse [x radius=0.122, y radius=0.072];
+    \draw[ash!28!ink, line width=0.34pt, opacity=0.44]
+      (3.42,0.42) ellipse [x radius=0.190, y radius=0.118];
+    \draw[ash!44!faded, line width=0.44pt, opacity=0.56, line cap=round]
+      (3.32,0.32) .. controls (3.20,0.18) and (3.08,0.06) .. (3.04,-0.04);
+    \draw[ash!44!faded, line width=0.36pt, opacity=0.46, line cap=round]
+      (3.48,0.30) .. controls (3.46,0.14) and (3.34,0.02) .. (3.26,-0.10);
+
+    % ============================================================
+    % —— the dish, standing behind the rest ——
+    % ============================================================
+    \begin{scope}[shift={(1.34,-0.24)}, scale=0.92]
+      \fill[night, opacity=0.20] (0.02,-0.14) ellipse [x radius=0.50, y radius=0.12];
+      \fill[moss!38!vellum]
+        (-0.50,0.02) .. controls (-0.48,0.18) and (-0.26,0.26) .. (0,0.26)
+        .. controls (0.26,0.26) and (0.48,0.18) .. (0.50,0.02)
+        .. controls (0.26,-0.04) and (-0.26,-0.04) .. (-0.50,0.02) -- cycle;
+      \begin{scope}
+        \clip
+          (-0.50,0.02) .. controls (-0.48,0.18) and (-0.26,0.26) .. (0,0.26)
+          .. controls (0.26,0.26) and (0.48,0.18) .. (0.50,0.02)
+          .. controls (0.26,-0.04) and (-0.26,-0.04) .. (-0.50,0.02) -- cycle;
+        \shade[left color=vellum, right color=ink!58!moss, opacity=0.48]
+          (-0.54,-0.08) rectangle (0.54,0.30);
+      \end{scope}
+      \fill[moss!28!vellum] (0,0.255) ellipse [x radius=0.50, y radius=0.098];
+      \fill[moss!54!ink, opacity=0.74] (0,0.255) ellipse [x radius=0.412, y radius=0.068];
+      \draw[moss!22!vellum, line width=0.34pt, opacity=0.70]
+        (0,0.255) ellipse [x radius=0.50, y radius=0.098];
+      \draw[vellum, line width=0.40pt, opacity=0.34, line cap=round]
+        (-0.44,0.045) .. controls (-0.24,0.004) and (0.10,0.004) .. (0.28,0.030);
+    \end{scope}
+
+    % ============================================================
+    % —— the pots: four of them, thrown and left green ——
+    % ============================================================
+    \foreach \px/\py/\ps in {-1.52/-0.02/0.82, -0.50/-0.12/0.86,
+      -1.90/-0.68/0.94, -0.92/-0.56/0.88}{
+      \begin{scope}[shift={(\px,\py)}, scale=\ps]
+        % what it darkens under itself
+        \fill[night, opacity=0.22] (0.02,-0.01) ellipse [x radius=0.40, y radius=0.082];
+        \fill[ink!40!moss, opacity=0.12] (0.02,-0.02) ellipse [x radius=0.50, y radius=0.11];
+
+        % —— the body, still soft at the shoulder ——
+        \fill[moss!36!vellum]
+          (-0.22,0.03) .. controls (-0.40,0.16) and (-0.42,0.50) .. (-0.32,0.76)
+          .. controls (-0.22,0.86) and (0.22,0.86) .. (0.32,0.76)
+          .. controls (0.42,0.50) and (0.40,0.16) .. (0.22,0.03)
+          .. controls (0.10,-0.02) and (-0.10,-0.02) .. (-0.22,0.03) -- cycle;
+        \begin{scope}
+          \clip
+            (-0.22,0.03) .. controls (-0.40,0.16) and (-0.42,0.50) .. (-0.32,0.76)
+            .. controls (-0.22,0.86) and (0.22,0.86) .. (0.32,0.76)
+            .. controls (0.42,0.50) and (0.40,0.16) .. (0.22,0.03)
+            .. controls (0.10,-0.02) and (-0.10,-0.02) .. (-0.22,0.03) -- cycle;
+          \shade[left color=vellum, right color=ink!60!moss, opacity=0.50]
+            (-0.46,-0.06) rectangle (0.46,0.90);
+          \shade[top color=moss!22!vellum, bottom color=ink!50!night, opacity=0.24]
+            (-0.46,-0.06) rectangle (0.46,0.90);
+        \end{scope}
+        \draw[moss!50!ink, line width=0.30pt, opacity=0.50]
+          (-0.22,0.03) .. controls (-0.40,0.16) and (-0.42,0.50) .. (-0.32,0.76)
+          .. controls (-0.22,0.86) and (0.22,0.86) .. (0.32,0.76)
+          .. controls (0.42,0.50) and (0.40,0.16) .. (0.22,0.03)
+          .. controls (0.10,-0.02) and (-0.10,-0.02) .. (-0.22,0.03);
+
+        % —— the mouth, and the dark in it ——
+        \fill[moss!30!vellum] (0,0.795) ellipse [x radius=0.335, y radius=0.086];
+        \fill[moss!56!ink, opacity=0.82] (0,0.795) ellipse [x radius=0.266, y radius=0.058];
+        \draw[moss!22!vellum, line width=0.36pt, opacity=0.72]
+          (0,0.795) ellipse [x radius=0.335, y radius=0.086];
+        % the ring of its foot, and the light along its shoulder
+        \draw[moss!48!ink, line width=0.32pt, opacity=0.42, line cap=round]
+          (-0.19,0.055) .. controls (-0.10,0.020) and (0.10,0.020) .. (0.19,0.055);
+        \draw[vellum, line width=0.42pt, opacity=0.34, line cap=round]
+          (-0.335,0.56) .. controls (-0.30,0.72) and (-0.16,0.82) .. (-0.02,0.845);
+      \end{scope}
+    }
+
+    % ============================================================
+    % —— and one turned on its side, the foot to the hand ——
+    % ============================================================
+    \begin{scope}[shift={(0.34,-0.66)}, rotate=-7, scale=0.96]
+      \fill[night, opacity=0.22] (-0.02,-0.29) ellipse [x radius=0.44, y radius=0.10];
+      \fill[moss!36!vellum]
+        (-0.34,0.24) .. controls (-0.12,0.33) and (0.14,0.30) .. (0.34,0.22)
+        .. controls (0.40,0.10) and (0.40,-0.10) .. (0.34,-0.22)
+        .. controls (0.14,-0.30) and (-0.12,-0.33) .. (-0.34,-0.24)
+        .. controls (-0.38,-0.12) and (-0.38,0.12) .. (-0.34,0.24) -- cycle;
+      \begin{scope}
+        \clip
+          (-0.34,0.24) .. controls (-0.12,0.33) and (0.14,0.30) .. (0.34,0.22)
+          .. controls (0.40,0.10) and (0.40,-0.10) .. (0.34,-0.22)
+          .. controls (0.14,-0.30) and (-0.12,-0.33) .. (-0.34,-0.24)
+          .. controls (-0.38,-0.12) and (-0.38,0.12) .. (-0.34,0.24) -- cycle;
+        \shade[top color=moss!24!vellum, bottom color=ink!56!moss, opacity=0.50]
+          (-0.44,-0.38) rectangle (0.44,0.38);
+      \end{scope}
+      % the mouth, turned away up the flags
+      \fill[moss!30!vellum] (0.345,0.00) ellipse [x radius=0.056, y radius=0.212];
+      \fill[moss!56!ink, opacity=0.82] (0.345,0.00) ellipse [x radius=0.038, y radius=0.166];
+      % the foot faced round, and the thrower's thumb in it
+      \fill[moss!46!vellum] (-0.345,0.00) ellipse [x radius=0.072, y radius=0.244];
+      \fill[moss!26!vellum, opacity=0.80] (-0.350,0.010) ellipse [x radius=0.048, y radius=0.162];
+      \draw[moss!50!ink, line width=0.30pt, opacity=0.56]
+        (-0.345,0.00) ellipse [x radius=0.072, y radius=0.244];
+      \fill[moss!54!ink, opacity=0.13] (-0.352,0.012) ellipse [x radius=0.030, y radius=0.070];
+      \draw[moss!54!ink, line width=0.34pt, opacity=0.40, line cap=round]
+        (-0.352,0.062) .. controls (-0.322,0.076) and (-0.320,0.020) .. (-0.350,-0.030);
+      % the light lying along its back
+      \draw[vellum, line width=0.40pt, opacity=0.38, line cap=round]
+        (-0.24,0.246) .. controls (-0.02,0.316) and (0.16,0.290) .. (0.30,0.224);
+    \end{scope}
+
+    % ============================================================
+    % —— the frost setting on the rims, because no fire will ——
+    % ============================================================
+    \foreach \fx/\fy/\fk/\fo in {-1.86/0.13/0.050/0.50, -1.60/-0.08/0.044/0.44,
+      -0.98/0.16/0.048/0.46, -0.44/0.11/0.042/0.42, -0.80/0.02/0.038/0.38,
+      0.28/-0.44/0.046/0.42, 0.62/-0.52/0.040/0.38, 1.18/-0.34/0.050/0.44,
+      1.72/-0.40/0.038/0.36, -1.42/0.22/0.036/0.34}{
+      \draw[vellum!50!white, line width=0.30pt, opacity=\fo, line cap=round]
+        (\fx,\fy) -- ++(78:\fk);
+      \draw[vellum!50!white, line width=0.26pt, opacity={\fo*0.72},
+        line cap=round] ({\fx+0.014},{\fy-0.004}) -- ++(104:{0.72*\fk});
+    }
+
+    % ———— the grain of the cold air over the whole of it ————
+    \foreach \gx/\gy/\gr/\go in {-4.92/0.52/0.008/0.24, -4.24/1.02/0.007/0.18,
+      -3.46/-1.30/0.008/0.18, -2.70/0.86/0.007/0.16, -1.96/1.34/0.008/0.18,
+      -1.10/1.02/0.007/0.16, -0.26/1.28/0.008/0.16, 0.66/-1.24/0.007/0.18,
+      1.62/-1.16/0.008/0.18, 2.44/1.06/0.007/0.16, 3.30/-1.34/0.008/0.18,
+      4.16/0.72/0.007/0.20, 4.86/-0.72/0.008/0.18, 3.74/1.32/0.007/0.18}{
+      \fill[ash!56!vellum, opacity=\go] (\gx,\gy) circle (\gr);
+    }
+
+    % —— the cold set down over all of it ——
+    \shade[inner color=vellum, outer color=night, opacity=0.16]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— and what the woman said, which will come true ——
+    
+  \end{scope}
+\end{tikzpicture}
+
+\end{document}

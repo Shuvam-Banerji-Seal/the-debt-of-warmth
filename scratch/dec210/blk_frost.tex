@@ -1,0 +1,39 @@
+\documentclass[border=3pt]{standalone}
+\usepackage{fontspec,xcolor,tikz,pgfornament}
+\usetikzlibrary{calc,shapes,shapes.geometric,shapes.symbols,decorations.pathmorphing,decorations.pathreplacing,
+  decorations.markings,decorations.text,patterns,fadings,shadows,arrows.meta,positioning,intersections,backgrounds}
+\setmainfont{EBGaramond}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.otf,UprightFont=*-Regular,ItalicFont=*-Italic]
+\newfontfamily\CinzelFont{Cinzel}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold]
+\newfontfamily\CinzelDeco{CinzelDecorative}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold]
+\newfontfamily\FellFont{IMFeEN}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.otf,UprightFont=*rm28P,ItalicFont=*it28P]
+\newfontfamily\FellSC{IMFeENsc28P}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.otf]
+\definecolor{ink}{HTML}{2B1B0E}\definecolor{rubric}{HTML}{7E1F14}\definecolor{gold}{HTML}{9A7432}
+\definecolor{faded}{HTML}{6E5B42}\definecolor{blood}{HTML}{5C0B0B}\definecolor{moss}{HTML}{4A5A2E}
+\definecolor{night}{HTML}{1F2A3A}\definecolor{ash}{HTML}{8C857B}\definecolor{vellum}{HTML}{EFE2C4}
+\colorlet{ornament}{gold!85!ink}
+\definecolor{goldhi}{HTML}{F3DC93}\definecolor{golddk}{HTML}{8A6A28}\definecolor{tooling}{HTML}{1E0905}
+\begin{document}
+\begin{tikzpicture}
+      \draw[vellum!50!white, line width=0.26pt, opacity={\fo*0.72},
+        line cap=round] ({\fx+0.014},{\fy-0.004}) -- ++(104:{0.72*\fk});
+    }
+
+    % ———— the grain of the cold air over the whole of it ————
+    \foreach \gx/\gy/\gr/\go in {-4.92/0.52/0.008/0.24, -4.24/1.02/0.007/0.18,
+      -3.46/-1.30/0.008/0.18, -2.70/0.86/0.007/0.16, -1.96/1.34/0.008/0.18,
+      -1.10/1.02/0.007/0.16, -0.26/1.28/0.008/0.16, 0.66/-1.24/0.007/0.18,
+      1.62/-1.16/0.008/0.18, 2.44/1.06/0.007/0.16, 3.30/-1.34/0.008/0.18,
+      4.16/0.72/0.007/0.20, 4.86/-0.72/0.008/0.18, 3.74/1.32/0.007/0.18}{
+      \fill[ash!56!vellum, opacity=\go] (\gx,\gy) circle (\gr);
+    }
+
+    % —— the cold set down over all of it ——
+    \shade[inner color=vellum, outer color=night, opacity=0.16]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— and what the woman said, which will come true ——
+    \node[font=\FellFont\itshape\small, text=vellum, opacity=0.62]
+      at (0.60,-1.560) {the frost'll keep green a week};
+  \end{scope}
+\end{tikzpicture}
+\end{document}

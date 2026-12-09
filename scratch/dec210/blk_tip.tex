@@ -1,0 +1,52 @@
+\documentclass[border=3pt]{standalone}
+\usepackage{fontspec,xcolor,tikz,pgfornament}
+\usetikzlibrary{calc,shapes,shapes.geometric,shapes.symbols,decorations.pathmorphing,decorations.pathreplacing,
+  decorations.markings,decorations.text,patterns,fadings,shadows,arrows.meta,positioning,intersections,backgrounds}
+\setmainfont{EBGaramond}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.otf,UprightFont=*-Regular,ItalicFont=*-Italic]
+\newfontfamily\CinzelFont{Cinzel}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold]
+\newfontfamily\CinzelDeco{CinzelDecorative}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold]
+\newfontfamily\FellFont{IMFeEN}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.otf,UprightFont=*rm28P,ItalicFont=*it28P]
+\newfontfamily\FellSC{IMFeENsc28P}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.otf]
+\definecolor{ink}{HTML}{2B1B0E}\definecolor{rubric}{HTML}{7E1F14}\definecolor{gold}{HTML}{9A7432}
+\definecolor{faded}{HTML}{6E5B42}\definecolor{blood}{HTML}{5C0B0B}\definecolor{moss}{HTML}{4A5A2E}
+\definecolor{night}{HTML}{1F2A3A}\definecolor{ash}{HTML}{8C857B}\definecolor{vellum}{HTML}{EFE2C4}
+\colorlet{ornament}{gold!85!ink}
+\definecolor{goldhi}{HTML}{F3DC93}\definecolor{golddk}{HTML}{8A6A28}\definecolor{tooling}{HTML}{1E0905}
+\begin{document}
+\begin{tikzpicture}
+    \begin{scope}[shift={(0.34,-0.66)}, rotate=-7, scale=0.96]
+      \fill[night, opacity=0.22] (-0.02,-0.29) ellipse [x radius=0.44, y radius=0.10];
+      \fill[moss!36!vellum]
+        (-0.34,0.24) .. controls (-0.12,0.33) and (0.14,0.30) .. (0.34,0.22)
+        .. controls (0.40,0.10) and (0.40,-0.10) .. (0.34,-0.22)
+        .. controls (0.14,-0.30) and (-0.12,-0.33) .. (-0.34,-0.24)
+        .. controls (-0.38,-0.12) and (-0.38,0.12) .. (-0.34,0.24) -- cycle;
+      \begin{scope}
+        \clip
+          (-0.34,0.24) .. controls (-0.12,0.33) and (0.14,0.30) .. (0.34,0.22)
+          .. controls (0.40,0.10) and (0.40,-0.10) .. (0.34,-0.22)
+          .. controls (0.14,-0.30) and (-0.12,-0.33) .. (-0.34,-0.24)
+          .. controls (-0.38,-0.12) and (-0.38,0.12) .. (-0.34,0.24) -- cycle;
+        \shade[top color=moss!24!vellum, bottom color=ink!56!moss, opacity=0.50]
+          (-0.44,-0.38) rectangle (0.44,0.38);
+      \end{scope}
+      % the mouth, turned away up the flags
+      \fill[moss!30!vellum] (0.345,0.00) ellipse [x radius=0.056, y radius=0.212];
+      \fill[moss!56!ink, opacity=0.82] (0.345,0.00) ellipse [x radius=0.038, y radius=0.166];
+      % the foot faced round, and the thrower's thumb in it
+      \fill[moss!46!vellum] (-0.345,0.00) ellipse [x radius=0.072, y radius=0.244];
+      \fill[moss!26!vellum, opacity=0.80] (-0.350,0.010) ellipse [x radius=0.048, y radius=0.162];
+      \draw[moss!50!ink, line width=0.30pt, opacity=0.56]
+        (-0.345,0.00) ellipse [x radius=0.072, y radius=0.244];
+      \fill[moss!54!ink, opacity=0.13] (-0.352,0.012) ellipse [x radius=0.030, y radius=0.070];
+      \draw[moss!54!ink, line width=0.34pt, opacity=0.40, line cap=round]
+        (-0.352,0.062) .. controls (-0.322,0.076) and (-0.320,0.020) .. (-0.350,-0.030);
+      % the light lying along its back
+      \draw[vellum, line width=0.40pt, opacity=0.38, line cap=round]
+        (-0.24,0.246) .. controls (-0.02,0.316) and (0.16,0.290) .. (0.30,0.224);
+    \end{scope}
+
+    % ============================================================
+    % —— the frost setting on the rims, because no fire will ——
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,11 @@
+\documentclass[border=3pt]{standalone}
+\usepackage{xcolor,tikz}
+\definecolor{ink}{HTML}{2B1B0E}\definecolor{faded}{HTML}{6E5B42}\definecolor{moss}{HTML}{4A5A2E}
+\definecolor{night}{HTML}{1F2A3A}\definecolor{ash}{HTML}{8C857B}\definecolor{vellum}{HTML}{EFE2C4}
+\begin{document}
+\begin{tikzpicture}
+\fill[ash!40!vellum] (-5.25,-1.8) rectangle (5.25,1.8);
+\draw[ink!54!night, line width=1.8pt, opacity=0.13] (0.1,-0.16) ellipse [x radius=4.08, y radius=1.42];
+\fill[ash!56!vellum] (-3.62,0.34) .. controls (-3.52,0.62) and (-3.14,0.72) .. (-2.52,0.72) .. controls (-1.50,0.72) and (-0.40,0.66) .. (0.60,0.66) .. controls (1.60,0.66) and (2.44,0.70) .. (3.02,0.68) .. controls (3.34,0.67) and (3.50,0.56) .. (3.52,0.34) .. controls (3.54,0.04) and (3.42,-0.34) .. (3.20,-0.66) .. controls (3.02,-0.92) and (2.76,-1.02) .. (2.28,-1.04) .. controls (1.10,-1.08) and (-0.30,-1.06) .. (-1.50,-1.04) .. controls (-2.42,-1.02) and (-3.08,-1.08) .. (-3.46,-0.92) .. controls (-3.68,-0.82) and (-3.74,-0.54) .. (-3.74,-0.28) .. controls (-3.74,0.00) and (-3.70,0.16) .. (-3.62,0.34) -- cycle;
+\end{tikzpicture}
+\end{document}

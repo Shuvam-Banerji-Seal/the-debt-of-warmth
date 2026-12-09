@@ -1,0 +1,212 @@
+\documentclass[border=3pt]{standalone}
+\usepackage{fontspec,xcolor,tikz,pgfornament}
+\usetikzlibrary{calc,shapes,shapes.geometric,shapes.symbols,decorations.pathmorphing,decorations.pathreplacing,
+  decorations.markings,decorations.text,patterns,fadings,shadows,arrows.meta,positioning,intersections,backgrounds}
+\setmainfont{EBGaramond}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.otf,UprightFont=*-Regular,ItalicFont=*-Italic]
+\newfontfamily\CinzelFont{Cinzel}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold]
+\newfontfamily\CinzelDeco{CinzelDecorative}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold]
+\newfontfamily\FellFont{IMFeEN}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.otf,UprightFont=*rm28P,ItalicFont=*it28P]
+\newfontfamily\FellSC{IMFeENsc28P}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.otf]
+\definecolor{ink}{HTML}{2B1B0E}\definecolor{rubric}{HTML}{7E1F14}\definecolor{gold}{HTML}{9A7432}
+\definecolor{faded}{HTML}{6E5B42}\definecolor{blood}{HTML}{5C0B0B}\definecolor{moss}{HTML}{4A5A2E}
+\definecolor{night}{HTML}{1F2A3A}\definecolor{ash}{HTML}{8C857B}\definecolor{vellum}{HTML}{EFE2C4}
+\colorlet{ornament}{gold!85!ink}
+\definecolor{goldhi}{HTML}{F3DC93}\definecolor{golddk}{HTML}{8A6A28}\definecolor{tooling}{HTML}{1E0905}
+\begin{document}
+\begin{tikzpicture}
+  % The chapter's heart: the place at the yard's mouth where the word was said
+  % — a flag worn smooth by standing, and now empty. Rime stands all round it
+  % in needles and six-armed stars, and the frost keeps off the bare stone, not
+  % for any warmth in it but because feet were there. One trail of prints comes
+  % down from the left, shallow and rimed; one goes up to the right, gone to a
+  % smudge. Between them the stone holds nothing and nobody stands in it.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ———— the cold of the yard before the sun is up ————
+    \fill[ash!36!vellum] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[top color=night!32!ash!54!vellum, bottom color=ash!18!vellum,
+      opacity=0.88] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=vellum, outer color=night!30!ash!74!vellum,
+      opacity=0.24] (-5.25,-1.80) rectangle (5.25,1.80);
+    % a low grey light standing off to the left
+    \shade[inner color=vellum, outer color=ash!34!vellum, opacity=0.20]
+      (-3.40,0.10) ellipse [x radius=3.20, y radius=1.30];
+
+    % ———— the foot of the wall, and the shadow it lays down ————
+    \fill[ink!80!night]
+      (-5.25,1.16) -- (5.25,1.28) -- (5.25,1.80) -- (-5.25,1.80) -- cycle;
+    \shade[top color=ink!88!night, bottom color=ash!24!vellum, opacity=0.92]
+      (-5.25,1.16) -- (5.25,1.28) -- (5.25,1.80) -- (-5.25,1.80) -- cycle;
+    \shade[top color=ink!70!night, bottom color=vellum, opacity=0.18]
+      (-5.25,0.58) rectangle (5.25,1.24);
+    % one mortar course in it, and two upright joints
+    \draw[vellum, line width=0.40pt, opacity=0.20, line cap=round]
+      (-5.25,1.52) .. controls (-1.80,1.58) and (1.60,1.54) .. (5.25,1.60);
+    \draw[vellum, line width=0.34pt, opacity=0.14, line cap=round]
+      (-3.10,1.22) -- (-3.16,1.80);
+    \draw[vellum, line width=0.34pt, opacity=0.14, line cap=round]
+      (1.90,1.30) -- (1.84,1.80);
+    % the rime standing along the wall's foot, and the light on it
+    \draw[vellum, line width=1.10pt, opacity=0.26, line cap=round]
+      (-5.25,1.175) .. controls (-1.80,1.22) and (1.60,1.28) .. (5.25,1.295);
+    \draw[vellum!50!white, line width=0.42pt, opacity=0.52, line cap=round]
+      (-5.25,1.185) .. controls (-1.80,1.23) and (1.60,1.29) .. (5.25,1.305);
+
+    % ———— the joints of the flags, going away ————
+    \foreach \jy/\jo in {0.96/0.24, 0.64/0.21, 0.33/0.19, 0.02/0.17,
+      -0.30/0.15, -0.64/0.13, -1.02/0.12, -1.44/0.10}{
+      \draw[faded!40!ink, line width=0.34pt, opacity=\jo, line cap=round]
+        (-5.25,\jy) .. controls (-1.80,{\jy+0.020}) and (1.60,{\jy-0.018})
+        .. (5.25,{\jy+0.012});
+    }
+    \foreach \jx/\jy in {-4.44/0.80, -3.06/0.48, -1.74/0.17, -0.32/-0.14,
+      1.02/-0.47, 2.38/-0.83, 3.64/-1.23, -3.88/0.17, -2.46/-0.14,
+      -1.12/-0.47, 0.36/-0.83, 1.74/-1.23, 3.06/-1.63}{
+      \draw[faded!38!ink, line width=0.30pt, opacity=0.13, line cap=round]
+        (\jx,\jy+0.075) -- ++(0.012,-0.150);
+    }
+
+    % ———— rime: needles standing up off the stone ————
+    \foreach \cx/\cy/\ck/\co in {%
+      -4.86/0.94/0.078/0.62, -4.18/0.58/0.070/0.54,
+      -3.60/1.00/0.064/0.58, -3.02/0.34/0.068/0.50,
+      -2.38/0.80/0.060/0.56, -1.76/0.42/0.072/0.48,
+      -1.28/0.96/0.056/0.52, 1.50/0.64/0.068/0.50,
+      2.08/0.24/0.062/0.46, 2.68/0.76/0.070/0.52,
+      3.32/0.34/0.060/0.46, 3.96/0.60/0.066/0.50,
+      4.62/0.26/0.074/0.58, -4.58/-0.26/0.062/0.50,
+      -3.84/-0.64/0.068/0.46, 1.62/-0.26/0.064/0.44,
+      2.36/-0.62/0.060/0.42, 3.08/-0.20/0.068/0.46,
+      -4.88/-0.94/0.064/0.48, -3.38/-0.90/0.068/0.44,
+      3.04/-0.96/0.058/0.42, 4.58/-0.98/0.066/0.46}{
+      \draw[vellum!45!white, line width=0.30pt, opacity=\co, line cap=round]
+        (\cx,\cy) -- ++(76:\ck);
+      \draw[vellum!45!white, line width=0.28pt, opacity={\co*0.86},
+        line cap=round] ({\cx+0.018},{\cy-0.004}) -- ++(101:{0.78*\ck});
+      \draw[vellum!45!white, line width=0.26pt, opacity={\co*0.72},
+        line cap=round] ({\cx-0.016},{\cy-0.006}) -- ++(54:{0.62*\ck});
+    }
+    % —— and the few that knit whole ——
+    \foreach \sx/\sy/\sr/\so in {-4.44/0.24/0.115/0.56, -2.96/0.62/0.090/0.48,
+      -1.52/0.66/0.100/0.44, 2.30/0.44/0.105/0.46, 3.62/0.18/0.095/0.42,
+      4.24/0.86/0.100/0.44, -3.20/-1.24/0.095/0.40, 1.44/-1.28/0.090/0.38}{
+      \foreach \a in {0,60,120}{
+        \draw[vellum!45!white, line width=0.34pt, opacity=\so, line cap=round]
+          (\sx,\sy) ++(\a:\sr) -- ++(\a+180:{2*\sr});
+      }
+    }
+    % —— the grit of it, lying where it fell ——
+    \foreach \gx/\gy/\gr/\go in {-4.62/0.40/0.011/0.40, -3.86/0.42/0.009/0.32,
+      -3.24/0.70/0.010/0.34, -2.60/0.30/0.009/0.28, -1.96/0.72/0.011/0.32,
+      -1.34/0.30/0.009/0.28, 1.36/0.20/0.010/0.30, 2.02/0.56/0.009/0.28,
+      2.74/0.22/0.011/0.30, 3.46/0.58/0.009/0.26, 4.20/0.24/0.010/0.30,
+      4.84/0.52/0.009/0.26, -4.42/-0.52/0.010/0.28, -3.44/-0.36/0.009/0.26,
+      -2.52/-0.72/0.010/0.26, 1.40/-0.58/0.009/0.24, 2.16/-0.30/0.010/0.26,
+      3.14/-0.56/0.009/0.24, 3.92/-0.26/0.010/0.26, 4.70/-0.44/0.009/0.24,
+      -4.70/-1.30/0.010/0.24, -2.04/-1.34/0.009/0.22, 0.84/-1.42/0.010/0.22,
+      3.20/-1.46/0.009/0.22}{
+      \fill[vellum!50!white, opacity=\go] (\gx,\gy) circle (\gr);
+    }
+
+    % ============================================================
+    % —— the bare place: a flag worn smooth, and the frost off it ——
+    % ============================================================
+    \begin{scope}
+      \clip
+        (-1.02,-0.30)
+        .. controls (-0.86,-0.48) and (0.86,-0.50) .. (1.20,-0.34)
+        .. controls (1.30,-0.18) and (1.28,0.10) .. (1.14,0.22)
+        .. controls (0.68,0.32) and (-0.62,0.34) .. (-0.94,0.24)
+        .. controls (-1.10,0.10) and (-1.10,-0.16) .. (-1.02,-0.30) -- cycle;
+      \fill[gold!30!faded] (-1.16,-0.54) rectangle (1.32,0.40);
+      \shade[top color=gold!46!vellum, bottom color=ink!58!night, opacity=0.50]
+        (-1.16,-0.54) rectangle (1.32,0.40);
+      % the hollow the standing made, a shade darker than the rest
+      \shade[inner color=ink!60!night, outer color=gold!34!faded, opacity=0.20]
+        (0.06,-0.06) ellipse [x radius=0.66, y radius=0.20];
+      \fill[ink!54!night, opacity=0.08]
+        (0.06,-0.06) ellipse [x radius=0.46, y radius=0.14];
+      % two scuffs, where a boot turned on it and did not stay
+      \draw[faded!34!ink, line width=0.50pt, opacity=0.16, line cap=round]
+        (-0.66,-0.16) .. controls (-0.40,-0.24) and (-0.10,-0.26) .. (0.12,-0.20);
+      \draw[faded!34!ink, line width=0.42pt, opacity=0.12, line cap=round]
+        (0.28,0.06) .. controls (0.52,-0.02) and (0.70,-0.06) .. (0.82,-0.14);
+      % nothing else. no word, no figure, no hand
+    \end{scope}
+    % its two lips: the near one dark, the far one taking the grey
+    \draw[ink!48!faded, line width=0.55pt, opacity=0.30, line cap=round]
+      (-1.02,-0.30) .. controls (-0.86,-0.48) and (0.86,-0.50) .. (1.20,-0.34);
+    \draw[vellum, line width=0.70pt, opacity=0.40, line cap=round]
+      (-0.94,0.24) .. controls (-0.62,0.34) and (0.68,0.32) .. (1.14,0.22);
+
+    % —— the rime keeping off it, in a ragged ring ——
+    \foreach \rx/\ry/\ra/\rl/\ro in {-0.98/0.30/100/0.070/0.55,
+      -0.52/0.34/86/0.062/0.48, 0.06/0.34/92/0.068/0.52,
+      0.62/0.31/78/0.058/0.46, 1.12/0.26/64/0.066/0.50,
+      1.24/0.06/20/0.070/0.52, 1.22/-0.24/-28/0.062/0.46,
+      0.86/-0.44/-64/0.058/0.44, 0.24/-0.50/-90/0.066/0.48,
+      -0.40/-0.48/-104/0.060/0.46, -0.88/-0.38/-124/0.068/0.50,
+      -1.06/-0.06/172/0.062/0.46}{
+      \draw[vellum!45!white, line width=0.34pt, opacity=\ro, line cap=round]
+        (\rx,\ry) -- ++(\ra:\rl);
+      \draw[vellum!45!white, line width=0.26pt, opacity={\ro*0.70},
+        line cap=round] ({\rx+0.026},{\ry+0.006}) -- ++(\ra+16:{0.66*\rl});
+    }
+
+    % ============================================================
+    % —— the woman's prints, coming down, shallow and rimed ——
+    % ============================================================
+    \foreach \px/\py/\prx/\pry/\po in {%
+      -4.92/0.88/0.165/0.080/0.34, -4.44/0.74/0.162/0.078/0.36,
+      -3.96/0.60/0.160/0.078/0.34, -3.48/0.46/0.158/0.075/0.36,
+      -3.00/0.32/0.156/0.075/0.34, -2.52/0.18/0.153/0.072/0.36,
+      -2.04/0.04/0.150/0.070/0.34, -1.58/-0.10/0.146/0.068/0.32}{
+      \fill[ink!58!night, opacity=\po] (\px,\py)
+        ellipse [x radius=\prx, y radius=\pry];
+      \fill[ink!58!night, opacity={\po*0.55}]
+        ({\px+0.34*\prx},{\py-0.12*\pry})
+        ellipse [x radius={0.55*\prx}, y radius={0.68*\pry}];
+      \draw[vellum!50!white, line width=0.34pt, opacity=0.60, line cap=round]
+        ({\px-0.80*\prx},{\py+0.40*\pry})
+        .. controls ({\px-0.34*\prx},{\py+1.08*\pry})
+        and ({\px+0.34*\prx},{\py+1.04*\pry})
+        .. ({\px+0.82*\prx},{\py+0.46*\pry});
+      \fill[vellum!50!white, opacity=0.40]
+        ({\px-0.84*\prx},{\py-0.64*\pry}) circle (0.011);
+    }
+
+    % ============================================================
+    % —— the clerk's prints, going up, gone to a smudge ——
+    % ============================================================
+    \foreach \px/\py/\prx/\pry/\po in {%
+      1.52/0.30/0.135/0.066/0.24, 1.98/0.42/0.126/0.062/0.26,
+      2.44/0.53/0.118/0.058/0.24, 2.88/0.63/0.110/0.054/0.26,
+      3.30/0.72/0.103/0.050/0.24, 3.70/0.80/0.096/0.047/0.22,
+      4.04/0.87/0.090/0.044/0.20}{
+      \fill[ink!56!night, opacity=\po] (\px,\py)
+        ellipse [x radius=\prx, y radius=\pry];
+      \fill[ink!56!night, opacity={\po*0.50}]
+        ({\px+0.36*\prx},{\py-0.10*\pry})
+        ellipse [x radius={0.55*\prx}, y radius={0.68*\pry}];
+      \draw[vellum!50!white, line width=0.30pt, opacity=0.46, line cap=round]
+        ({\px-0.80*\prx},{\py+0.40*\pry})
+        .. controls ({\px-0.34*\prx},{\py+1.08*\pry})
+        and ({\px+0.34*\prx},{\py+1.04*\pry})
+        .. ({\px+0.82*\prx},{\py+0.46*\pry});
+    }
+
+    % ———— the cold lying along the near ground, and over all of it ————
+    \shade[bottom color=ink!84!night, top color=vellum, opacity=0.30]
+      (-5.25,-1.80) rectangle (5.25,-0.84);
+    \shade[inner color=vellum, outer color=night, opacity=0.16]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— and it is bare, and can be stood on ——
+    \node[font=\FellFont\itshape\small, text=vellum, opacity=0.62,
+      anchor=east] at (4.94,-1.54) {a saying can be stood on};
+  \end{scope}
+\end{tikzpicture}
+
+\end{document}

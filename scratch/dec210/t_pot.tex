@@ -1,0 +1,66 @@
+\documentclass[border=3pt]{standalone}
+\usepackage{fontspec,xcolor,tikz,pgfornament}
+\usetikzlibrary{calc,shapes,shapes.geometric,shapes.symbols,decorations.pathmorphing,decorations.pathreplacing,
+  decorations.markings,decorations.text,patterns,fadings,shadows,arrows.meta,positioning,intersections,backgrounds}
+\setmainfont{EBGaramond}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.otf,UprightFont=*-Regular,ItalicFont=*-Italic]
+\newfontfamily\CinzelFont{Cinzel}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold]
+\newfontfamily\CinzelDeco{CinzelDecorative}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold]
+\newfontfamily\FellFont{IMFeEN}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.otf,UprightFont=*rm28P,ItalicFont=*it28P]
+\newfontfamily\FellSC{IMFeENsc28P}[Path=/mnt/Expansion/can-llms-write/fonts/,Extension=.otf]
+\definecolor{ink}{HTML}{2B1B0E}\definecolor{rubric}{HTML}{7E1F14}\definecolor{gold}{HTML}{9A7432}
+\definecolor{faded}{HTML}{6E5B42}\definecolor{blood}{HTML}{5C0B0B}\definecolor{moss}{HTML}{4A5A2E}
+\definecolor{night}{HTML}{1F2A3A}\definecolor{ash}{HTML}{8C857B}\definecolor{vellum}{HTML}{EFE2C4}
+\colorlet{ornament}{gold!85!ink}
+\definecolor{goldhi}{HTML}{F3DC93}\definecolor{golddk}{HTML}{8A6A28}\definecolor{tooling}{HTML}{1E0905}
+\begin{document}
+\begin{tikzpicture}
+    \foreach \px/\py/\ps in {-1.52/-0.02/0.82, -0.50/-0.12/0.86,
+      -1.90/-0.68/0.94, -0.92/-0.56/0.88}{
+      \begin{scope}[shift={(\px,\py)}, scale=\ps]
+        % what it darkens under itself
+        \fill[night, opacity=0.22] (0.02,-0.01) ellipse [x radius=0.40, y radius=0.082];
+        \fill[ink!40!moss, opacity=0.12] (0.02,-0.02) ellipse [x radius=0.50, y radius=0.11];
+
+        % —— the body, still soft at the shoulder ——
+        \fill[moss!36!vellum]
+          (-0.22,0.03) .. controls (-0.40,0.16) and (-0.42,0.50) .. (-0.32,0.76)
+          .. controls (-0.22,0.86) and (0.22,0.86) .. (0.32,0.76)
+          .. controls (0.42,0.50) and (0.40,0.16) .. (0.22,0.03)
+          .. controls (0.10,-0.02) and (-0.10,-0.02) .. (-0.22,0.03) -- cycle;
+        \begin{scope}
+          \clip
+            (-0.22,0.03) .. controls (-0.40,0.16) and (-0.42,0.50) .. (-0.32,0.76)
+            .. controls (-0.22,0.86) and (0.22,0.86) .. (0.32,0.76)
+            .. controls (0.42,0.50) and (0.40,0.16) .. (0.22,0.03)
+            .. controls (0.10,-0.02) and (-0.10,-0.02) .. (-0.22,0.03) -- cycle;
+          \shade[left color=vellum, right color=ink!60!moss, opacity=0.50]
+            (-0.46,-0.06) rectangle (0.46,0.90);
+          \shade[top color=moss!22!vellum, bottom color=ink!50!night, opacity=0.24]
+            (-0.46,-0.06) rectangle (0.46,0.90);
+        \end{scope}
+        \draw[moss!50!ink, line width=0.30pt, opacity=0.50]
+          (-0.22,0.03) .. controls (-0.40,0.16) and (-0.42,0.50) .. (-0.32,0.76)
+          .. controls (-0.22,0.86) and (0.22,0.86) .. (0.32,0.76)
+          .. controls (0.42,0.50) and (0.40,0.16) .. (0.22,0.03)
+          .. controls (0.10,-0.02) and (-0.10,-0.02) .. (-0.22,0.03);
+
+        % —— the mouth, and the dark in it ——
+        \fill[moss!30!vellum] (0,0.795) ellipse [x radius=0.335, y radius=0.086];
+        \fill[moss!56!ink, opacity=0.82] (0,0.795) ellipse [x radius=0.266, y radius=0.058];
+        \draw[moss!22!vellum, line width=0.36pt, opacity=0.72]
+          (0,0.795) ellipse [x radius=0.335, y radius=0.086];
+        % the ring of its foot, and the light along its shoulder
+        \draw[moss!48!ink, line width=0.32pt, opacity=0.42, line cap=round]
+          (-0.19,0.055) .. controls (-0.10,0.020) and (0.10,0.020) .. (0.19,0.055);
+        \draw[vellum, line width=0.42pt, opacity=0.34, line cap=round]
+          (-0.335,0.56) .. controls (-0.30,0.72) and (-0.16,0.82) .. (-0.02,0.845);
+      \end{scope}
+    }
+
+    % ============================================================
+    % —— and one turned on its side, the foot to the hand ——
+    % ============================================================
+    \begin{scope}[shift={(0.34,-0.66)}, rotate=-7, scale=0.96]
+      \fill[night, opacity=0.22] (-0.02,-0.29) ellipse [x radius=0.44, y radius=0.10];
+\end{tikzpicture}
+\end{document}
