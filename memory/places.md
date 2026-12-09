@@ -435,7 +435,7 @@ On Tallow 22, Y.H. 813 a kiln-master come up from this terrace on the wrong wind
 ### The terrace
 **Kind:** street, terrace. **Region:** High Kiln and the upper town, Sill.
 The steep paved street and its terraces climbing north from the Cross and the Clay Yard up to High Kiln and the glaze houses, with the better-kept houses of the yard-owning families set along it. It is the ground the district's work is carried up to and sold on: a bowl bought at the Cross for three bits for five can be sold here for a bit and a half, and the man who carried it up is a fair man who must live.
-**Relations:** Runs north and uphill from \place{the Cross} past \place{the Clay Yard} to \place{High Kiln}; roughly 200 paces from the Cross to the top of the terrace; already drawn on `atlas/the-clay-yard`, `atlas/high-kiln` and `atlas/home-settlement`. The close ground of its upper reach — the washing-house, the upper and middle yards, the terrace houses, the broken lip and the two flights of nineteen — is drawn on `atlas/the-washing-house`.
+**Relations:** Runs north and uphill from \place{the Cross} past \place{the Clay Yard} to \place{High Kiln}; roughly 200 paces from the Cross to the top of the terrace; already drawn on `atlas/the-clay-yard`, `atlas/high-kiln` and `atlas/home-settlement`. The close ground of its upper reach — the washing-house, the upper and middle yards, the terrace houses, the broken lip and the two flights of nineteen — is drawn on `atlas/the-washing-house`, and the whole climb from the river to High Kiln, in section, on `atlas/the-climb`.
 
 ### The Glaze Room
 **Kind:** workshop. **Region:** High Kiln, Sill.
@@ -698,6 +698,8 @@ On the mid-morning of Bone 19, Y.H. 814 (Day 683) a woman of the middle yard sto
 ### the deep seam
 **Kind:** clay stratum, working. **Region:** the terrace and the kilns above Low Kiln, Sill.
 The lower clay of the district, pale and fine and slow to dry, worked at the kilns up the terrace and **not** dug from the small yards below. It is the clay the buyer's kiln fires, the clay that comes home dried to a wheel-keeper's wrist, and the clay a neighbour can name at a glance across a doorstone. Its exact face, its owners and the kiln that fires it have not been shown; the district knows the seam by its colour and by the fact that a yard's own clay is never that colour. See **Deep-seam clay** in the glossary. **Relations:** Up the terrace from Low Kiln, above the nineteen steps; the Vail pit and the Clay Yard below work a different seam entirely.
+
+*The two clays and the climb between them drawn on `atlas/the-climb`: the ground from the Ilm below the hard sill to the barley strip above High Kiln, stood on its end, with the yard's grey clay worked out and the pale sand at the second foot on the low side of the section, and the deep seam under the terrace entered by report and not by survey, its depth no man's figure. Surveyed and inked in Y.H. 814, the month of Bone. Direction is up the climb, from the river to the ridge.*
 
 ### the middle yard's door
 **Kind:** door, threshold. **Region:** the east wall of the middle yard, the Clay Yard, Low Kiln.
