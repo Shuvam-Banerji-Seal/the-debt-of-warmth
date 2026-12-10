@@ -4,21 +4,23 @@
 
 ## Day accounting
 
+**Correction (Ch 214):** the month after Bone is **Ash**, the dark month (year days 301–330), not Seed. Days 695–704 are Ash 1–10, and the reading on Day 704 is the year's thirty-first. `bible/calendar.md` is binding; the day-table, scene headings and dating in this file have been corrected to Ash.
+
 The ten-day tend runs Firstday through Tenthday. **Markets and readings fall on the tenth, twentieth and thirtieth only** (see **Account-day** in the glossary).
 
 - 692 = Bone 28, **Eighthday** — the chapter behind (the name in three mouths, the stranger's day, the boundary, the nail in the cloth)
 - 693 = Bone 29, **Ninthday**
 - 694 = Bone 30, **Tenthday** — the month's third and last Account-day and the year's **thirtieth reading** (forty-second subtraction)
-- 695 = Seed 1, **Firstday** — the new month; the greenware woman's turn-of-the-month asking
-- 696 = Seed 2, **Secondday**
-- 697 = Seed 3, **Thirdday**
-- 698 = Seed 4, **Fourthday**
-- 699 = Seed 5, **Fifthday**
-- 700 = Seed 6, **Sixthday** — seven hundred days; **nobody says the number**
-- 701 = Seed 7, **Seventhday**
-- 702 = Seed 8, **Eighthday**
-- 703 = Seed 9, **Ninthday**
-- 704 = Seed 10, **Tenthday** — Seed's first Account-day and the year's thirty-first reading
+- 695 = Ash 1, **Firstday** — the new month; the greenware woman's turn-of-the-month asking
+- 696 = Ash 2, **Secondday**
+- 697 = Ash 3, **Thirdday**
+- 698 = Ash 4, **Fourthday**
+- 699 = Ash 5, **Fifthday**
+- 700 = Ash 6, **Sixthday** — seven hundred days; **nobody says the number**
+- 701 = Ash 7, **Seventhday**
+- 702 = Ash 8, **Eighthday**
+- 703 = Ash 9, **Ninthday**
+- 704 = Ash 10, **Tenthday** — Ash's first Account-day and the year's thirty-first reading
 
 Chapters: **214** takes 693–694 (answers 961–964); **215** takes 695–697 (965–970); **216** takes 698–700 (971–976); **217** takes 701–703 (977–982); **218** takes 704–706 (983–988). No day may be skipped, poured into another or summarised; each lived day gets at least 800 words, daymarks on the first, third and fifth scenes and the dropcap on the first scene only. A normal chapter covers one to three days; a passage chapter at most seven.
 
@@ -52,7 +54,7 @@ At the turn of the night of **Bone 28 (Day 692)**, answer **960** in the cloth, 
 
 *Fourth, the clerk's sentence comes back as a thing and not a paper.* A mouth says the young man who came with the slate in Bone 14 has been seen at the Cross with **a fresh-cut nib and a fair copy in his coat**, or that he was heard to say of a house in the Clay Yard, *I put it as it was given.* **Do not let the copy be read, quoted or produced.** *(T126 advanced; T118/T120 carried.)*
 
-*Fifth, the month turns without a boundary.* Seed 1 comes with no bell, no market, no reading; the flags are bare and swept; the cold does not turn. The yard speaks of the turn as a settling of accounts and a mouth says the Vail's year went out with its board even and its name on another man's slate. **Do not let the year be declared, closed or forgiven.** *(T009/T013/T092 advanced; T107/T116/T123 held.)*
+*Fifth, the month turns without a boundary.* Ash 1 comes with no bell, no market, no reading; the flags are bare and swept; the cold does not turn. The yard speaks of the turn as a settling of accounts and a mouth says the Vail's year went out with its board even and its name on another man's slate. **Do not let the year be declared, closed or forgiven.** *(T009/T013/T092 advanced; T107/T116/T123 held.)*
 
 *Sixth, the wheel is asked about in the voice of the year's end.* A mouth says a wheel sold before the month turns fetches a better price than one sold after, because a buyer counting a year will pay for a thing that has outlasted it. Nobody comes with wood or coin. *(T125 carried.)*
 
@@ -64,13 +66,13 @@ At the turn of the night of **Bone 28 (Day 692)**, answer **960** in the cloth, 
 
 ---
 
-## Chapter 215 — Seed 1–3 (Days 695–697) — the month turns and the woman comes anyway
+## Chapter 215 — Ash 1–3 (Days 695–697) — the month turns and the woman comes anyway
 
-**Opening moment.** The small hours of **Seed 1 (Day 695)**, on **answer 964** and the count exact at **694**. The new month has no boundary drawn: no bell, no market, no reading, the square empty, the cold not turned. The flags at the yard's mouth are bare and swept. **The half-door of the shed stands open a hand's width, and the two palm prints in the frost have begun to take the weather — a film of fine grey at their edges, no longer fresh things.**
+**Opening moment.** The small hours of **Ash 1 (Day 695)**, on **answer 964** and the count exact at **694**. The new month has no boundary drawn: no bell, no market, no reading, the square empty, the cold not turned. The flags at the yard's mouth are bare and swept. **The half-door of the shed stands open a hand's width, and the two palm prints in the frost have begun to take the weather — a film of fine grey at their edges, no longer fresh things.**
 
 **Intents.**
 
-*First, the greenware woman comes, and the mouth is not up.* Bone 30 turned into Seed 1 with the ring still in pieces and the kiln still cold, so **she comes with one pot and not four** — a single green pot, small, carried in a cloth — and says before she is asked that she knows the mouth is not up. Her question is the chapter's turn: not whether the house will fire, but **whether the house will keep the pot until it can** — shelter, not carriage, and no day named. Sella looks for the place where a no could stand and **finds one**, and says it; the woman takes it without anger and goes up. **Do not let the pot stay.** *(T124 advanced; T125 carried; T112 held.)*
+*First, the greenware woman comes, and the mouth is not up.* Bone 30 turned into Ash 1 with the ring still in pieces and the kiln still cold, so **she comes with one pot and not four** — a single green pot, small, carried in a cloth — and says before she is asked that she knows the mouth is not up. Her question is the chapter's turn: not whether the house will fire, but **whether the house will keep the pot until it can** — shelter, not carriage, and no day named. Sella looks for the place where a no could stand and **finds one**, and says it; the woman takes it without anger and goes up. **Do not let the pot stay.** *(T124 advanced; T125 carried; T112 held.)*
 
 *Second, a mouth tries to close the year and the house lets it be said.* At the trough and the flags the yard settles accounts nobody asked it to settle. One mouth says **“A year's a year. It doesn't want reading twice”** and another corrects it; the house neither confirms nor denies. **Do not let the year be declared closed.** *(T107/T116/T123 held; T126 carried.)*
 
@@ -82,39 +84,39 @@ At the turn of the night of **Bone 28 (Day 692)**, answer **960** in the cloth, 
 
 *Sixth, the name at the well is now a story with a man in it.* A mouth says the man who wore the Vail at the watch wall has been seen working at the drain or the wall, and that a man under a house's name is a man the house can be sent for. Sella gives the well the wind. **Do not let the man be faced or named.** *(T131 advanced, not paid.)*
 
-*Seventh, keepings.* Count 695–697 exact; the fifth missing; Garl unspoken 697 days; the mark cold; no firing; no wood; the new month without a boundary; the second bit in the purse; the ash gone from the flags and still in the crook of the iron; **Seed 10 (Day 704) is not to be named** — the next reading is seven mornings off and is not brought early.
+*Seventh, keepings.* Count 695–697 exact; the fifth missing; Garl unspoken 697 days; the mark cold; no firing; no wood; the new month without a boundary; the second bit in the purse; the ash gone from the flags and still in the crook of the iron; **Ash 10 (Day 704) is not to be named** — the next reading is seven mornings off and is not brought early.
 
 **Last image.** A small green pot going back up the flags in a cloth, and behind it a bare swept flag, and above it a window with no light in it and a closed door the boy has never seen opened.
 
 ---
 
-## Chapter 216 — Seed 4–6 (Days 698–700) — the asking gets a day
+## Chapter 216 — Ash 4–6 (Days 698–700) — the asking gets a day
 
-**Opening moment.** The small hours of **Seed 4 (Day 698)**, on **answer 970** and the count exact at **697**. The purse has one bit in it and the bit has a weight. The green pot has gone home in its cloth and the flag it stood on is bare. **The near hook is bare; the boots stand by the hearth with the toes to the fire; the half-door is open a hand's width and the two prints have gone grey at their edges.** A mouth at the well says the terrace's man has been given a day for the asking — **the sixth of Seed** — and nobody under the roof says so.
+**Opening moment.** The small hours of **Ash 4 (Day 698)**, on **answer 970** and the count exact at **697**. The purse has one bit in it and the bit has a weight. The green pot has gone home in its cloth and the flag it stood on is bare. **The near hook is bare; the boots stand by the hearth with the toes to the fire; the half-door is open a hand's width and the two prints have gone grey at their edges.** A mouth at the well says the terrace's man has been given a day for the asking — **the sixth of Ash** — and nobody under the roof says so.
 
 **Intents.**
 
-*First, the asking comes back with a date and a shape.* The voice at the flags is a boy with a slate and no coat of his own, and he does not come onto the doorstone: he names **a day (the sixth of Seed)**, **a hand (not the house's)**, and **what the terrace will send down the steps at the end of it (a load, measured at the kiln, of the wood already stacked up there)**. In the yard's arithmetic it is the best offer the house has ever had, and it is the wheel's hire and not its sale. **Sella takes it away and gives nothing back but the weather, and the boy hears the whole of it and understands that his mother is being offered her son.** Do not let the house accept; do not let it refuse in words. *(T133 advanced hard; T125, T112 carried.)*
+*First, the asking comes back with a date and a shape.* The voice at the flags is a boy with a slate and no coat of his own, and he does not come onto the doorstone: he names **a day (the sixth of Ash)**, **a hand (not the house's)**, and **what the terrace will send down the steps at the end of it (a load, measured at the kiln, of the wood already stacked up there)**. In the yard's arithmetic it is the best offer the house has ever had, and it is the wheel's hire and not its sale. **Sella takes it away and gives nothing back but the weather, and the boy hears the whole of it and understands that his mother is being offered her son.** Do not let the house accept; do not let it refuse in words. *(T133 advanced hard; T125, T112 carried.)*
 
-*Second, the second bit buys what cannot be eaten.* On Seed 5 Sella takes the bit to the market's lower edge and buys **a candle end and a paper of salt** — the first money in that house ever spent on anything that is not food, and the first candle since Frost. The candle is lit once, at the wash, and nobody says why. **A coin spent on light is the house beginning to spend on itself, and it frightens her more than hunger does.** *(T077/T104 advanced.)*
+*Second, the second bit buys what cannot be eaten.* On Ash 5 Sella takes the bit to the market's lower edge and buys **a candle end and a paper of salt** — the first money in that house ever spent on anything that is not food, and the first candle since Frost. The candle is lit once, at the wash, and nobody says why. **A coin spent on light is the house beginning to spend on itself, and it frightens her more than hunger does.** *(T077/T104 advanced.)*
 
 *Third, Jorra lies by not speaking.* Asked at the rail or by a neighbour where he has been going, he says something true that does not answer: **“Where there's a day.”** The boy hears the shape of the omission and files it; nobody under the roof calls it a lie. *(T109/T121 advanced; T128 carried.)*
 
 *Fourth, Ilva gives him the rope's end.* At the well she gives him the second rope's end, spliced to a thimble, and one fact: **“A splice holds till it's asked to hold twice.”** He takes it and says nothing, and she draws her water. **The second object given and kept, and nobody remarks it.** *(T109/T121 advanced; T080 carried; the romance, slow.)*
 
-*Fifth, the terrace's day comes and the house does not go up it.* On the sixth of Seed the yard is quiet and nobody goes up the nineteen steps. Let the day be lived at full length — the trough, the well, the kindling, the bread that is nearly gone — and let the light stand at dusk and go out by full dark. **The flight holds no print at all: nobody goes up, and nobody comes down.** The offering is left to lie. *(T133 advanced, not paid.)*
+*Fifth, the terrace's day comes and the house does not go up it.* On the sixth of Ash the yard is quiet and nobody goes up the nineteen steps. Let the day be lived at full length — the trough, the well, the kindling, the bread that is nearly gone — and let the light stand at dusk and go out by full dark. **The flight holds no print at all: nobody goes up, and nobody comes down.** The offering is left to lie. *(T133 advanced, not paid.)*
 
 *Sixth, the body.* **The hand will not lie flat on the board** — the little finger stands out and the palm's edge draws up, so that she must turn it to wash the heel. No pain; no cure. *(T093/T094.)*
 
-*Seventh, keepings.* Count 698–700 exact; the fifth missing; **Garl unspoken 700 days — seven hundred, a round number nobody says**; the mark cold; no wood; the purse flat again after the candle; the slate a quarter turned; **Seed 10 (Day 704), the new month's first reading, four mornings off.**
+*Seventh, keepings.* Count 698–700 exact; the fifth missing; **Garl unspoken 700 days — seven hundred, a round number nobody says**; the mark cold; no wood; the purse flat again after the candle; the slate a quarter turned; **Ash 10 (Day 704), the new month's first reading, four mornings off.**
 
 **Last image.** A bare flag at the yard's mouth, a candle end burnt down on the pot board, and the nineteen steps holding no print at all.
 
 ---
 
-## Chapter 217 — Seed 7–9 (Days 701–703) — the wall's fortnight ends
+## Chapter 217 — Ash 7–9 (Days 701–703) — the wall's fortnight ends
 
-**Opening moment.** The small hours of **Seed 7 (Day 701)**, on **answer 976** and the count exact at **700**. **Seven hundred days** have gone under that roof and nobody says the number. The candle end stands burnt down on the pot board; the purse is flat; the last bannock crumb is gone. Out in the yard **the wind has come round to the south and stayed there**, and the ruts have begun to give — the first true softness of the year, not the false hour of Bone 25. **The half-door stands open and the two prints have gone out of the frost altogether where a boot-heel of somebody else has been.**
+**Opening moment.** The small hours of **Ash 7 (Day 701)**, on **answer 976** and the count exact at **700**. **Seven hundred days** have gone under that roof and nobody says the number. The candle end stands burnt down on the pot board; the purse is flat; the last bannock crumb is gone. Out in the yard **the wind has come round to the south and stayed there**, and the ruts have begun to give — the first true softness of the year, not the false hour of Bone 25. **The half-door stands open and the two prints have gone out of the frost altogether where a boot-heel of somebody else has been.**
 
 **Intents.**
 
@@ -132,19 +134,19 @@ At the turn of the night of **Bone 28 (Day 692)**, answer **960** in the cloth, 
 
 *Seventh, the body.* **The nail of the middle finger comes away along half its edge and lies in the fold**, and the fold is put right and the cloth laid down. No blood; no pain. *(T093/T094.)*
 
-*Eighth, keepings.* Count 701–703 exact; the fifth missing; Garl unspoken 703 days; the mark still cold; the last of the bread gone and the shelf counting two bare places; **Seed 10 (Day 704) one morning off** and not brought early.
+*Eighth, keepings.* Count 701–703 exact; the fifth missing; Garl unspoken 703 days; the mark still cold; the last of the bread gone and the shelf counting two bare places; **Ash 10 (Day 704) one morning off** and not brought early.
 
 **Last image.** A man coming down the clay road at dusk with one hand held out from his body, and behind him the road gone soft and holding the print of his boots.
 
 ---
 
-## Chapter 218 — Seed 10–12 (Days 704–706) — the first reading of the new month
+## Chapter 218 — Ash 10–12 (Days 704–706) — the first reading of the new month
 
-**Opening moment.** The small hours of **Seed 10 (Day 704)**, on **answer 982** and the count exact at **703**. A man's hand that will not open has lain in the middle yard for one night, and nobody has been to look at it. The purse is flat; the shelf counts two bare places; the wind is south and the ruts are soft. **The Vail leaf is still passed over and the hire-slate's space is still a space, and a mouth has begun to say that a house whose name is on a watch's board does not need a leaf of its own.**
+**Opening moment.** The small hours of **Ash 10 (Day 704)**, on **answer 982** and the count exact at **703**. A man's hand that will not open has lain in the middle yard for one night, and nobody has been to look at it. The purse is flat; the shelf counts two bare places; the wind is south and the ruts are soft. **The Vail leaf is still passed over and the hire-slate's space is still a space, and a mouth has begun to say that a house whose name is on a watch's board does not need a leaf of its own.**
 
 **Intents (provisional, to be revised when 217 closes).**
 
-*First, the reading.* Seed 10 at the Cross: the year's thirty-first reading, the forty-third subtraction, *one in twelve* twice, the levy called and denied, the Vail leaf passed over a **ninth** time — and this time a mouth says it aloud in the square while the house's basket stands in the shadow. *(T015/T041/T047 advanced.)*
+*First, the reading.* Ash 10 at the Cross: the year's thirty-first reading, the forty-third subtraction, *one in twelve* twice, the levy called and denied, the Vail leaf passed over a **ninth** time — and this time a mouth says it aloud in the square while the house's basket stands in the shadow. *(T015/T041/T047 advanced.)*
 
 *Second, the woman chooses her brother.* The middle-yard woman comes to the flags and does not ask for a coat, a word or a basket: she asks whether the house will go up the steps to the terrace and ask after her brother's hand, since the house's name is on a board and a house that stands for a man can be sent to about. Sella cannot go and says the weather; the woman goes up and **does not come down again for a while.** *(T131 advanced; the betrayal of the house begins as a woman choosing her brother over a word, and she is right to.)*
 
@@ -156,7 +158,7 @@ At the turn of the night of **Bone 28 (Day 692)**, answer **960** in the cloth, 
 
 ## Continuity rules for these chapters
 
-1. **Days 693 onward only**, in order, no gaps. Bone 30 (Day 694) is the year's thirtieth reading; Seed 1 (Day 695) comes with no bell, market or boundary; Seed 10 (Day 704) stands beyond 217.
+1. **Days 693 onward only**, in order, no gaps. Bone 30 (Day 694) is the year's thirtieth reading; Ash 1 (Day 695) comes with no bell, market or boundary; Ash 10 (Day 704) stands beyond 217.
 
 2. **Point of view stays with Dan/Corin** — close third-person past tense; no Court scene, no collection interior, no back-room interior, no Debt Loft entered, no wash-room entered, no kiln up the terrace entered, no door up the terrace opened. Every walk-on is a shape with no name, face, interior, slate, figure or errand beyond the word on the page.
 
