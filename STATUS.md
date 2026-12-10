@@ -2,7 +2,7 @@
 
 - Chapters complete: **212**
 - Words of story: **4,186,973**
-- Current chapter: 212 (step: publish, scene 7)
+- Current chapter: 213 (step: plan, scene 1)
 - Last chapter: A Measure Short (Days 687–689 · Bone 23–25, Y.H. 814)
 - Author calls so far: 2340 (tokens in 436,529,948, out 61,704,555)
 - Updated: 2026-12-10 16:54
