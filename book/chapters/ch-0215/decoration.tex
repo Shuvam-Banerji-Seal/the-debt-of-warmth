@@ -1,0 +1,287 @@
+\begin{tikzpicture}
+  % The chapter's heart: a green pot, unfired and still damp, standing in its
+  % grey cloth with the corners turned back to the sky — foot turned true, wall
+  % even to the thumb, rim faced. The cold has come up out of the flags into the
+  % foot, and the first crack of it is drawn there in frost and not yet in the
+  % clay: a thing kept in a cold house is not kept, it is broken slowly. Off at
+  % the right, where the block stood, the basin's rim is a ring of frost.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ———— the cold morning, and the small sun lying thin in it ————
+    \fill[vellum] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=gold!18!vellum, outer color=vellum, opacity=0.40]
+      (-2.80,1.20) ellipse [x radius=6.40, y radius=3.30];
+    % the cold standing off to the right, where the terrace window is black
+    \fill[ash!20!night!8!vellum, opacity=0.34, path fading=west]
+      (0.80,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— the flags, and the joints of them ————
+    % ============================================================
+    \fill[ash!20!vellum] (-5.25,-1.80) rectangle (5.25,-1.10);
+    \shade[top color=ash!26!vellum, bottom color=ash!40!night, opacity=0.18]
+      (-5.25,-1.80) rectangle (5.25,-1.10);
+    \draw[night!50!faded, line width=0.44pt, opacity=0.28, line cap=round]
+      (-5.25,-1.10) .. controls (-2.20,-1.08) and (1.60,-1.05)
+      .. (5.25,-1.02);
+    \draw[vellum!74!white, line width=0.40pt, opacity=0.34, line cap=round]
+      (-5.25,-1.14) .. controls (-2.20,-1.12) and (1.60,-1.09)
+      .. (5.25,-1.06);
+    \draw[night!52!faded, line width=0.38pt, opacity=0.20, line cap=round]
+      (-5.25,-1.46) .. controls (-2.30,-1.44) and (1.40,-1.38)
+      .. (5.25,-1.32);
+    \draw[night!52!faded, line width=0.32pt, opacity=0.14, line cap=round]
+      (-5.25,-1.74) .. controls (-1.90,-1.72) and (2.10,-1.66)
+      .. (5.25,-1.60);
+    \foreach \jx/\jy in {-4.10/-1.28, -2.20/-1.58, 1.06/-1.44, 2.72/-1.20}{
+      \draw[night!50!faded, line width=0.32pt, opacity=0.15, line cap=round]
+        (\jx,\jy+0.070) -- ++(0.014,-0.140);
+    }
+    % the flags swept bare, in long shallow passes
+    \foreach \ky in {-1.26, -1.56}{
+      \draw[vellum!70!white, line width=0.42pt, opacity=0.20, line cap=round]
+        (-5.20,\ky) .. controls (-2.20,{\ky+0.026}) and (1.60,{\ky-0.018})
+        .. (5.20,\ky);
+    }
+    % —— the drain's grey, lying thin along the low left ————
+    \draw[faded!54!ash, line width=1.10pt, opacity=0.38, line cap=round]
+      (-5.22,-1.68) .. controls (-4.40,-1.65) and (-3.90,-1.62)
+      .. (-3.44,-1.60);
+    \draw[ash!40!faded, line width=0.40pt, opacity=0.20, line cap=round]
+      (-5.10,-1.62) .. controls (-4.40,-1.60) and (-3.96,-1.57)
+      .. (-3.58,-1.55);
+
+    % ============================================================
+    % —— the cloth, opened out flat, two corners turned back ————
+    % ============================================================
+    % what it takes out of the flags
+    \fill[night!42!ash, opacity=0.10]
+      (-3.20,-1.04) .. controls (-2.20,-0.96) and (-1.30,-0.94)
+      .. (-0.70,-0.96) .. controls (0.10,-0.98) and (0.30,-1.10)
+      .. (0.36,-1.20) .. controls (0.20,-1.36) and (-0.50,-1.52)
+      .. (-1.35,-1.52) .. controls (-2.20,-1.50) and (-3.00,-1.34)
+      .. (-3.20,-1.20) .. controls (-3.26,-1.12) and (-3.26,-1.08)
+      .. (-3.20,-1.04) -- cycle;
+    \fill[ash!46!faded]
+      (-3.14,-1.02) .. controls (-2.20,-0.94) and (-1.30,-0.92)
+      .. (-0.70,-0.94) .. controls (0.06,-0.96) and (0.26,-1.06)
+      .. (0.32,-1.16) .. controls (0.16,-1.30) and (-0.50,-1.44)
+      .. (-1.35,-1.44) .. controls (-2.16,-1.42) and (-2.94,-1.28)
+      .. (-3.12,-1.16) .. controls (-3.18,-1.10) and (-3.18,-1.06)
+      .. (-3.14,-1.02) -- cycle;
+    \draw[ink!48!faded, line width=0.50pt, opacity=0.22, line cap=round]
+      (-3.14,-1.02) .. controls (-2.20,-0.94) and (-1.30,-0.92)
+      .. (-0.70,-0.94) .. controls (0.06,-0.96) and (0.26,-1.06)
+      .. (0.32,-1.16) .. controls (0.16,-1.30) and (-0.50,-1.44)
+      .. (-1.35,-1.44) .. controls (-2.16,-1.42) and (-2.94,-1.28)
+      .. (-3.12,-1.16) .. controls (-3.18,-1.10) and (-3.18,-1.06)
+      .. (-3.14,-1.02) -- cycle;
+    \begin{scope}
+      \clip
+        (-3.14,-1.02) .. controls (-2.20,-0.94) and (-1.30,-0.92)
+        .. (-0.70,-0.94) .. controls (0.06,-0.96) and (0.26,-1.06)
+        .. (0.32,-1.16) .. controls (0.16,-1.30) and (-0.50,-1.44)
+        .. (-1.35,-1.44) .. controls (-2.16,-1.42) and (-2.94,-1.28)
+        .. (-3.12,-1.16) .. controls (-3.18,-1.10) and (-3.18,-1.06)
+        .. (-3.14,-1.02) -- cycle;
+      \shade[left color=ash!22!vellum, right color=ink!46!faded, opacity=0.54]
+        (-3.30,-1.56) rectangle (0.46,-0.86);
+      \shade[top color=gold!16!vellum, bottom color=ink!26!ash, opacity=0.14]
+        (-3.30,-1.56) rectangle (0.46,-0.86);
+      % the weight of it, creasing out from under the foot
+      \foreach \fx/\fy/\ax/\ay/\gx/\gy in {-1.94/-1.04/-2.44/-1.04/-3.02/-1.14,
+        -1.90/-1.04/-2.34/-1.20/-2.80/-1.32,
+        -1.26/-1.06/-1.24/-1.22/-0.80/-1.36,
+        -0.96/-1.04/-0.40/-1.12/0.14/-1.16}{
+        \draw[ink!44!faded, line width=0.46pt, opacity=0.28, line cap=round]
+          (\fx,\fy) .. controls (\ax,\ay) and ({\gx+0.12},{\gy+0.04})
+          .. (\gx,\gy);
+        \draw[vellum!56!white, line width=0.38pt, opacity=0.24, line cap=round]
+          (\fx,{\fy-0.046}) .. controls (\ax,{\ay-0.036})
+          and ({\gx+0.10},{\gy+0.006}) .. ({\gx-0.02},{\gy-0.030});
+      }
+      % the near edge, doubled under and lying on the flags
+      \fill[ash!26!faded, opacity=0.40]
+        (-2.94,-1.26) .. controls (-2.30,-1.38) and (-1.70,-1.44)
+        .. (-1.30,-1.44) .. controls (-1.76,-1.44) and (-2.36,-1.40)
+        .. (-3.12,-1.18) -- cycle;
+      \fill[night!44!ash, opacity=0.14]
+        (-2.70,-1.44) .. controls (-2.10,-1.50) and (-0.80,-1.52)
+        .. (-0.20,-1.36) .. controls (-0.80,-1.50) and (-2.10,-1.48)
+        .. (-2.70,-1.44) -- cycle;
+    \end{scope}
+
+    % —— the left corner, turned back the way she turned it ————
+    \fill[ash!12!vellum]
+      (-3.14,-1.02) .. controls (-2.98,-1.12) and (-2.86,-1.22)
+      .. (-2.86,-1.30) .. controls (-3.02,-1.28) and (-3.14,-1.18)
+      .. (-3.18,-1.06) -- cycle;
+    \draw[ink!46!faded, line width=0.44pt, opacity=0.30, line cap=round]
+      (-2.86,-1.30) .. controls (-3.00,-1.26) and (-3.12,-1.16)
+      .. (-3.14,-1.02);
+    \draw[ink!44!faded, line width=0.40pt, opacity=0.20, line cap=round]
+      (-2.90,-1.34) .. controls (-3.02,-1.30) and (-3.12,-1.22)
+      .. (-3.18,-1.14);
+    % —— and the right one ————
+    \fill[ash!12!vellum]
+      (0.32,-1.16) .. controls (0.28,-1.04) and (0.20,-0.96)
+      .. (0.06,-0.96) .. controls (0.00,-1.04) and (0.02,-1.14)
+      .. (0.06,-1.22) -- cycle;
+    \draw[ink!46!faded, line width=0.44pt, opacity=0.30, line cap=round]
+      (0.32,-1.16) .. controls (0.26,-1.04) and (0.16,-0.96)
+      .. (0.06,-0.96);
+    \draw[ink!44!faded, line width=0.40pt, opacity=0.20, line cap=round]
+      (0.34,-1.24) .. controls (0.26,-1.14) and (0.14,-1.06)
+      .. (0.02,-1.06);
+
+    % ============================================================
+    % —— the pot: unfired, damp, fat in the belly, a true foot ————
+    % ============================================================
+    % the light it keeps out of itself, thrown right and low
+    \fill[night!44!ash, opacity=0.11]
+      (-0.36,-1.12) ellipse [x radius=1.00, y radius=0.13];
+    \fill[night!44!ash, opacity=0.14]
+      (-0.62,-1.09) ellipse [x radius=0.76, y radius=0.09];
+    \fill[night!46!ash, opacity=0.40]
+      (-1.45,-1.032) ellipse [x radius=0.58, y radius=0.050];
+    \fill[night!52!ash, opacity=0.26]
+      (-1.45,-1.010) ellipse [x radius=0.40, y radius=0.030];
+
+    \fill[moss!52!faded]
+      (-1.79,-1.05)
+      .. controls (-2.26,-1.02) and (-2.47,-0.58) .. (-2.47,0.02)
+      .. controls (-2.48,0.48) and (-2.24,0.70) .. (-2.10,0.80)
+      .. controls (-2.06,0.85) and (-2.05,0.90) .. (-2.05,0.92)
+      -- (-0.85,0.92)
+      .. controls (-0.85,0.92) and (-0.84,0.85) .. (-0.80,0.80)
+      .. controls (-0.66,0.70) and (-0.42,0.48) .. (-0.43,0.02)
+      .. controls (-0.44,-0.58) and (-0.64,-1.02) .. (-1.11,-1.05)
+      -- cycle;
+    \begin{scope}
+      \clip
+        (-1.79,-1.05)
+        .. controls (-2.26,-1.02) and (-2.47,-0.58) .. (-2.47,0.02)
+        .. controls (-2.48,0.48) and (-2.24,0.70) .. (-2.10,0.80)
+        .. controls (-2.06,0.85) and (-2.05,0.90) .. (-2.05,0.92)
+        -- (-0.85,0.92)
+        .. controls (-0.85,0.92) and (-0.84,0.85) .. (-0.80,0.80)
+        .. controls (-0.66,0.70) and (-0.42,0.48) .. (-0.43,0.02)
+        .. controls (-0.44,-0.58) and (-0.64,-1.02) .. (-1.11,-1.05)
+        -- cycle;
+      \shade[left color=moss!56!vellum, right color=ink!62!faded, opacity=0.56]
+        (-2.58,-1.14) rectangle (-0.34,0.98);
+      \shade[top color=gold!22!vellum, bottom color=ink!36!faded, opacity=0.14]
+        (-2.58,-1.14) rectangle (-0.34,0.98);
+      % the grey it has taken out of the air, uneven, at the belly
+      \fill[moss!44!ash, opacity=0.14]
+        (-1.24,-0.18) ellipse [x radius=0.70, y radius=0.36];
+      \fill[moss!36!ash, opacity=0.12]
+        (-1.68,0.26) ellipse [x radius=0.42, y radius=0.30];
+      \fill[moss!36!ash, opacity=0.10]
+        (-0.96,-0.50) ellipse [x radius=0.46, y radius=0.22];
+      \foreach \bx/\by/\br/\bo in {-1.82/0.00/0.015/0.18, -1.50/-0.14/0.013/0.17,
+        -1.14/0.00/0.014/0.16, -0.86/-0.22/0.012/0.14, -1.66/-0.34/0.014/0.16,
+        -1.28/-0.40/0.012/0.15, -1.20/0.30/0.011/0.13, -2.06/-0.24/0.013/0.14,
+        -1.90/0.34/0.011/0.13, -0.98/0.44/0.011/0.12, -1.52/0.52/0.012/0.11}{
+        \fill[ash!44!moss, opacity=\bo] (\bx,\by) circle (\br);
+      }
+      % the damp, holding one thin sheen down the light side
+      \draw[vellum!52!moss, line width=1.40pt, opacity=0.10, line cap=round]
+        (-2.28,-0.12) .. controls (-2.28,0.22) and (-2.16,0.48) .. (-1.98,0.64);
+      \draw[vellum!44!moss, line width=0.44pt, opacity=0.14, line cap=round]
+        (-2.14,-0.22) .. controls (-2.14,0.12) and (-2.04,0.42) .. (-1.88,0.60);
+      % the throwing rings, faint, round the whole of it
+      \foreach \ry in {-0.84, -0.62, -0.28, 0.12, 0.46, 0.70}{
+        \draw[ink!46!moss, line width=0.26pt, opacity=0.11, line cap=round]
+          (-2.44,\ry) .. controls (-1.86,{\ry-0.06}) and (-1.00,{\ry-0.06})
+          .. (-0.46,\ry);
+      }
+      % where the thumb went in at the foot
+      \fill[ink!54!moss, opacity=0.34]
+        (-1.45,-1.014) ellipse [x radius=0.140, y radius=0.036];
+      \draw[moss!38!vellum, line width=0.34pt, opacity=0.22, line cap=round]
+        (-1.59,-1.030) .. controls (-1.47,-0.994) and (-1.30,-0.998)
+        .. (-1.22,-1.024);
+    \end{scope}
+
+    % —— the foot, turned true and set down flat ————
+    \draw[moss!34!faded, line width=1.00pt, opacity=0.50, line cap=round]
+      (-1.83,-0.978) .. controls (-1.50,-0.926) and (-1.06,-0.926)
+      .. (-0.74,-0.978);
+    \draw[ink!42!moss, line width=0.46pt, opacity=0.24, line cap=round]
+      (-1.84,-1.022) .. controls (-1.50,-0.972) and (-1.06,-0.972)
+      .. (-0.73,-1.022);
+
+    % —— the rim, faced and true, thick on the near lip ————
+    \fill[moss!40!faded] (-1.45,0.900) ellipse [x radius=0.780, y radius=0.185];
+    \fill[night!66!moss] (-1.45,0.914) ellipse [x radius=0.630, y radius=0.148];
+    \shade[inner color=night!84!ink, outer color=night!44!moss, opacity=0.94]
+      (-1.45,0.914) ellipse [x radius=0.600, y radius=0.136];
+    \draw[moss!28!faded, line width=1.30pt, opacity=0.80]
+      (-1.45,0.900) ellipse [x radius=0.780, y radius=0.185];
+    \draw[moss!36!ash, line width=0.32pt, opacity=0.34, line cap=round]
+      (-2.02,0.960) .. controls (-1.84,1.034) and (-1.28,1.058)
+      .. (-0.96,1.036);
+
+    % ============================================================
+    % —— the crack, drawn in frost and not yet in the clay ————
+    % ============================================================
+    \draw[vellum!92!white, line width=0.46pt, opacity=0.64, line cap=round]
+      (-1.62,-1.01) .. controls (-1.66,-0.84) and (-1.74,-0.70) .. (-1.76,-0.50);
+    \draw[vellum!92!white, line width=0.38pt, opacity=0.52, line cap=round]
+      (-1.76,-0.50) .. controls (-1.80,-0.40) and (-1.78,-0.34) .. (-1.80,-0.26);
+    \draw[vellum!92!white, line width=0.32pt, opacity=0.42, line cap=round]
+      (-1.76,-0.50) .. controls (-1.70,-0.42) and (-1.68,-0.38) .. (-1.66,-0.30);
+
+    % ============================================================
+    % —— the cold up out of the ground, not down out of the air ————
+    % ============================================================
+    \foreach \qx/\qy/\qr/\qo in {-2.62/-1.20/0.030/0.42, -1.45/-1.10/0.032/0.48,
+      -0.42/-1.22/0.028/0.40, -3.10/-1.32/0.026/0.32, 0.16/-1.36/0.024/0.30}{
+      \foreach \a in {0,60,120}{
+        \draw[vellum!78!white, line width=0.30pt, opacity=\qo, line cap=round]
+          (\qx,\qy) ++(\a:\qr) -- ++(\a+180:{1.9*\qr});
+      }
+    }
+    % a splinter or two standing against the foot
+    \foreach \sx/\sy/\ln in {-2.02/-1.06/0.13, -0.86/-1.07/0.11}{
+      \draw[vellum!76!white, line width=0.32pt, opacity=0.34, line cap=round]
+        (\sx,\sy) -- ++(78:\ln);
+      \draw[vellum!76!white, line width=0.26pt, opacity=0.26, line cap=round]
+        ({\sx+0.022},{\sy-0.008}) -- ++(104:{0.66*\ln});
+    }
+    % the frost's grain standing on the bare flags
+    \foreach \sx/\sy/\so in {-4.58/-1.32/0.24, -3.70/-1.48/0.20, -4.92/-1.20/0.20,
+      0.86/-1.28/0.20, 1.60/-1.48/0.18, 2.30/-1.40/0.18, 4.40/-1.32/0.20,
+      4.90/-1.50/0.16, 0.34/-1.60/0.16, 3.84/-1.56/0.16}{
+      \fill[vellum!72!white, opacity=\so] (\sx,\sy) circle (0.011);
+      \draw[vellum!72!white, line width=0.24pt, opacity={\so*0.7},
+        line cap=round] (\sx,\sy) -- ++(0.026,0.006);
+    }
+
+    % ============================================================
+    % —— where the block stood: the basin's rim, in frost only ————
+    % ============================================================
+    \fill[ash!44!vellum, opacity=0.18]
+      (3.34,-1.16) ellipse [x radius=0.88, y radius=0.26];
+    \draw[vellum!62!white, line width=1.00pt, opacity=0.58]
+      (3.34,-1.16) ellipse [x radius=0.66, y radius=0.170];
+    \draw[vellum!74!white, line width=0.44pt, opacity=0.44]
+      (3.34,-1.16) ellipse [x radius=0.60, y radius=0.146];
+    % the chipped rim, printed as a tooth standing a finger higher
+    \draw[vellum!66!white, line width=0.62pt, opacity=0.44, line cap=round]
+      (2.70,-1.18) -- (2.68,-1.05);
+    \draw[vellum!74!white, line width=0.34pt, opacity=0.30, line cap=round]
+      (2.64,-1.175) -- (2.62,-1.045);
+
+    % —— the cold set down over the whole of it ————
+    \shade[inner color=vellum, outer color=night!26!ash, opacity=0.08]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— what the no was, said flatly ————
+    \node[font=\FellFont\itshape\scriptsize, text=faded, opacity=0.90]
+      at (3.16,0.420) {a warm wall, or a slow breaking};
+  \end{scope}
+\end{tikzpicture}
