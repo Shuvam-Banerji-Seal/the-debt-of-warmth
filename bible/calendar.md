@@ -42,6 +42,12 @@ Other named days:
 - **the Hearth Drawing**, Stone 12. The first collection of the year; a collector may draw from the dying and from the newly born on the same day.
 - **the Fish Blessing**, Ilmen 15. The hearth-maids bless the weirs and the eel traps. In Sill this is done at the Weir, one league upriver. The date is reconciled to the day-count in §III (Day 44, Ilmen 15, Y.H. 813, the Fish Blessing at the Weir); the older Reed 15 gloss was a planting marker and is retired.
 
+### Ash, the dark month
+
+Ash is the eleventh month and the only one whose first day is not marked. On Ash 1, Y.H. 814 (Day 695) at Low Kiln there was **no bell rung, no market held and no boundary drawn** along the morning: the month came in the way the cold comes in, without a mouth to meet it, and nobody under the Vail roof said its name. The tenth-day Account-days of Ash still fall and are still read — Ash 10 (Day 704) is the year's thirty-first reading — but the month's own opening is not an observance anywhere in Sill, and a household that named it would be thought to be counting.
+
+Because it is the longest and the leanest month, the district gives it two names in the same breath and neither is official: **the month a house counts its dead**, and **the month it counts its wood**. A poor house that has neither says the second count is the first. Neither phrase is written in any notice, and no Court clerk would enter it.
+
 ### Weeks
 
 A week is a **tend**, ten days long. Every month contains three whole tends: days 1–10, 11–20 and 21–30. The tenth day of each tend is Account-day. The tend-days are Firstday, Secondday, Thirdday, Fourthday, Fifthday, Sixthday, Seventhday, Eighthday, Ninthday and Tenthday.
