@@ -1,6 +1,6 @@
 ---
 title: "The Ninth Stone, Being the Drinking-Song of the Clay Road Carters, Sung at the Halfway Stone with the Cup Going Round Against the Road, the Stones Counted Out and the Ninth Not Sung but Knocked, the Horse's Share Kept Back, a Factor's Clerk's Figures Standing Above, a Carter's Boy's Charcoal Underneath, and One Line at the Foot in a Hand Nobody Will Own"
-kind: "A carter's drinking-song of the Clay Road between Sill and Greybank, in the road speech of the yards; sung standing at the ninth milestone with the load on and the cup going round against the road, one verse to a stone, the ninth knocked and not sung, and the last verse kept for the turn for home; the song in the ale-wife's charcoal, a factor's clerk's corrections in narrow upright Ledgerhand above, a carter's boy's gloss underneath, and one line at the foot in a hand nobody will claim"
+kind: "A carter's drinking-song of the Clay Road between Sill and Greybank, in the road speech of the yards; sung standing at the ninth milestone with the load on and the cup going round against the road, one verse to a stone, the ninth knocked and not sung, and the last verse kept for the homeward turn; the song in the ale-wife's charcoal, a factor's clerk's corrections in narrow upright Ledgerhand above, a carter's boy's gloss underneath, and one line at the foot in a hand nobody will claim"
 provenance: "Sung at the ninth stone on the Clay Road, halfway between Sill and Greybank, through the harvest of Y.H. 812, the Thin Year, and set down there in Grain of that year by Tib, who keeps the cup at the ninth stone and has poured for carters nineteen years; written in charcoal on the back of a way-tally spoiled at the ford, folded in a horse-blanket, and copied at Greybank in Smoke of Y.H. 812 onto the back of a factor's voided weigh-slip. It survives with a ring of small ale gone brown at the head, a horseshoe nail holed through the fold, a grey hair from a horse's mane laid across the second verse, a grain of barley shut in the gutter, a red smear of ford clay at the third, a white salt bloom along the outer fold, a spark-hole from the brazier, a knuckle-hole worn through the lower corner, a chip of the ninth stone pressed into the crease, a grey Ash print along the outer fold that nobody will own, the clerk's upright hand above, the boy's charcoal underneath, and the line at the foot"
 relates_to: [the Clay Road, Sill, Greybank, the ninth stone, the ford, the barley flats, the long hill, the toll-house, the wet clay, the weigh-house, the weigh-beam, the factor at Greybank, the Cross, the bell at the Cross, tile, salt, barley, eels, peat, iron, small ale, the cup, the horse, the cart, the load, the mark, the bit, the tally, the way-tally, the weigh-slip, Ledgerhand, Grathic, the Ash, the Last Day, the Thin Year, Grain, Smoke, Y.H. 812]
 ---
@@ -117,7 +117,7 @@ The ale-ring at the head is mine. I set the cup down on the leaf to hold it flat
 
 Here the singer stops. He lays his knuckle on the stone and the company knocks twice. The ninth is not a verse. It is the stone you are at, and it has no far side until you have passed it.
 
-# The last verse, kept for the turn for home
+# The last verse, kept for the homeward turn
 
 *Said with the cup mouth-down on the stone, the load off, and the road behind. No refrain after it.*
 
