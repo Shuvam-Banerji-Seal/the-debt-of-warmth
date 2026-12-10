@@ -1,0 +1,263 @@
+\begin{tikzpicture}
+  % The chapter's heart: one copper bit lying on the pot board with a hand's
+  % width of bare wood all round it, and right of it, worn into the same plank,
+  % the pale ring the pot's foot has made, empty now that the pot is up on the
+  % wire. A thing with a value that nobody has taken; a shape with nothing
+  % standing in it. Above them the room is dark but for the fire, which has
+  % taken its four low pulls and is holding the silence where the fifth should
+  % stand.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ———— the room at the turn of the night ————
+    \fill[night!80!ink] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[top color=ink!95!night, bottom color=night!56!ink, opacity=0.92]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    % the fire's low breath, standing up off the left and going into the dark
+    \foreach \g/\o in {0/0.050, 1/0.038, 2/0.028, 3/0.019, 4/0.012, 5/0.007}{
+      \fill[gold!46!rubric, opacity=\o]
+        ({-4.90+0.10*\g},{-0.66+0.14*\g})
+        ellipse [x radius={2.20+0.70*\g}, y radius={1.50+0.42*\g}];
+    }
+    % one pale place on the wall where the fire reaches, and no other
+    \shade[inner color=gold!40!faded, outer color=ink!90!night, opacity=0.30]
+      (-4.30,0.30) ellipse [x radius=2.60, y radius=1.70];
+
+    % ============================================================
+    % —— the pot board: one plank, and the fire on its left ——
+    % ============================================================
+    \fill[faded!52!ink]
+      (-5.25,-0.100) .. controls (-1.60,-0.086) and (1.90,-0.074)
+      .. (5.25,-0.062)
+      -- (5.25,-1.020) .. controls (1.90,-1.002) and (-1.60,-0.982)
+      .. (-5.25,-0.962) -- cycle;
+    \begin{scope}
+      \clip
+        (-5.25,-0.100) .. controls (-1.60,-0.086) and (1.90,-0.074)
+        .. (5.25,-0.062)
+        -- (5.25,-1.020) .. controls (1.90,-1.002) and (-1.60,-0.982)
+        .. (-5.25,-0.962) -- cycle;
+      \shade[left color=gold!26!faded, right color=ink!95!night]
+        (-5.25,-1.05) rectangle (5.25,-0.04);
+      \shade[top color=ink!88!night, bottom color=gold!10!faded, opacity=0.50]
+        (-5.25,-1.05) rectangle (5.25,-0.04);
+      \shade[top color=ink!30!night, bottom color=ink!86!night, opacity=0.30]
+        (-5.25,-1.06) rectangle (5.25,-0.78);
+      % the fire's one wedge of light, lying where the bit was set, and the
+      % length of the plank going out of it to either hand
+      \shade[inner color=gold!34!faded, outer color=ink!94!night, opacity=0.52]
+        (-2.40,-0.44) ellipse [x radius=9.00, y radius=3.00];
+
+      % —— the ring the pot's foot has worn in the wood, and the wood gone
+      % pale and soft under it; the pot is up on the wire tonight, and the
+      % ring is a shape with nothing standing in it ——
+      \foreach \g in {0,1,2}{
+        \fill[gold!48!vellum, opacity=0.042]
+          (2.520,-0.548) ellipse [x radius={0.620+0.062*\g},
+          y radius={0.240+0.024*\g}];
+      }
+      \fill[ink!36!faded, opacity=0.055]
+        (2.520,-0.552) ellipse [x radius=0.640, y radius=0.244];
+      \draw[gold!56!vellum, line width=0.70pt, opacity=0.17, line cap=round]
+        (2.520,-0.548) arc [x radius=0.726, y radius=0.280, start angle=22,
+        end angle=118];
+      \draw[gold!56!vellum, line width=0.50pt, opacity=0.13, line cap=round]
+        (2.520,-0.548) arc [x radius=0.700, y radius=0.268, start angle=206,
+        end angle=348];
+
+      % —— the mottling of old wood, no two patches the same ——
+      \foreach \mx/\my/\mr/\mt in {-3.40/-0.400/1.30/0.030,
+        -0.60/-0.660/1.60/0.026, 2.20/-0.340/1.40/0.024,
+        4.20/-0.700/1.10/0.028}{
+        \fill[ink!30!faded, opacity=\mt]
+          (\mx,\my) ellipse [x radius=\mr, y radius={0.44*\mr}];
+      }
+
+      % —— the grain: few lines, wide apart, and none of them straight ——
+      \foreach \gy/\ga/\gb/\go in {%
+        -0.186/0.022/-0.016/0.26, -0.292/0.014/0.020/0.20,
+        -0.386/0.024/-0.018/0.28, -0.482/0.012/0.020/0.18,
+        -0.588/0.022/-0.014/0.26, -0.690/0.014/0.018/0.20,
+        -0.786/0.024/-0.016/0.26, -0.894/0.016/0.016/0.22}{
+        \draw[ink!52!faded, line width=0.44pt, opacity=\go, line cap=round]
+          (-5.25,\gy) .. controls (-2.10,{\gy+\ga}) and (1.30,{\gy+\gb})
+          .. (5.25,{\gy+0.030-\ga});
+      }
+      % two of the grain's lines, going slow and wide
+      \draw[ink!46!faded, line width=0.95pt, opacity=0.26, line cap=round]
+        (-5.25,-0.336) .. controls (-2.20,-0.296) and (0.40,-0.362)
+        .. (2.60,-0.346) .. controls (3.80,-0.336) and (4.52,-0.328)
+        .. (5.25,-0.320);
+      \draw[ink!46!faded, line width=0.80pt, opacity=0.22, line cap=round]
+        (-5.25,-0.826) .. controls (-2.40,-0.860) and (0.20,-0.794)
+        .. (2.40,-0.816) .. controls (3.60,-0.830) and (4.30,-0.838)
+        .. (5.25,-0.848);
+      % a knot of the grain, far off at the right end
+      \foreach \w/\o in {0.080/0.16, 0.160/0.12, 0.240/0.08}{
+        \draw[ink!50!faded, line width=0.36pt, opacity=\o, line cap=round]
+          (4.06,-0.500) .. controls ({4.06-\w},-0.300) and ({4.06-\w},-0.700)
+          .. (4.06,-0.500);
+      }
+      \fill[faded!44!ink, opacity=0.30]
+        (4.06,-0.500) ellipse [x radius=0.060, y radius=0.032];
+
+      % —— the wear of it: little cuts, bruises, and the pale of hands ——
+      \foreach \ax/\ay/\bx/\by/\ao in {%
+        -4.62/-0.216/-4.30/-0.224/0.10, -3.90/-0.352/-3.46/-0.340/0.08,
+        -2.92/-0.244/-2.60/-0.252/0.09, -2.30/-0.452/-1.96/-0.444/0.07,
+        -1.42/-0.300/-1.08/-0.310/0.08, -0.72/-0.480/-0.30/-0.472/0.07,
+        0.16/-0.232/0.62/-0.240/0.09, 0.94/-0.396/1.34/-0.388/0.07,
+        1.86/-0.256/2.24/-0.264/0.08, 2.66/-0.440/3.02/-0.432/0.06,
+        3.34/-0.300/3.72/-0.308/0.07, 4.08/-0.476/4.44/-0.468/0.05,
+        -4.10/-0.684/-3.72/-0.692/0.07, -2.66/-0.760/-2.30/-0.752/0.06,
+        -0.44/-0.700/-0.06/-0.708/0.07, 1.10/-0.772/1.48/-0.764/0.06,
+        2.42/-0.688/2.80/-0.696/0.06, 3.60/-0.760/3.96/-0.752/0.05}{
+        \draw[gold!40!vellum, line width=0.30pt, opacity=\ao, line cap=round]
+          (\ax,\ay) -- (\bx,\by);
+      }
+      \foreach \dx/\dy/\dr in {-3.24/-0.606/0.030, -1.72/-0.226/0.024,
+        0.44/-0.640/0.028, 1.62/-0.344/0.022, 2.98/-0.590/0.026,
+        -4.44/-0.470/0.022}{
+        \fill[ink!50!faded, opacity=0.10]
+          (\dx,\dy) ellipse [x radius={\dr*1.6}, y radius=\dr];
+      }
+      % —— the near third, worn pale where hands have gone ——
+      \fill[vellum, opacity=0.045]
+        (-5.25,-0.818) .. controls (-2.20,-0.846) and (0.60,-0.790)
+        .. (2.80,-0.802) .. controls (3.90,-0.808) and (4.60,-0.816)
+        .. (5.25,-0.824)
+        -- (5.25,-1.050) .. controls (4.60,-1.042) and (3.90,-1.034)
+        .. (2.80,-1.028) .. controls (0.60,-1.012) and (-2.20,-1.002)
+        .. (-5.25,-0.990) -- cycle;
+    \end{scope}
+
+    % the far lip of it, catching the fire; the near lip, gone dark
+    \foreach \ax/\bx/\aya/\ayb/\ayc/\ao in {%
+      -5.25/-3.40/-0.100/-0.092/-0.090/0.22,
+      -3.46/-1.20/-0.090/-0.080/-0.086/0.26,
+      -1.26/0.90/-0.086/-0.076/-0.080/0.18,
+      0.96/3.10/-0.075/-0.070/-0.072/0.22,
+      3.16/5.25/-0.069/-0.062/-0.066/0.14}{
+      \draw[vellum, line width=0.75pt, opacity=\ao, line cap=round]
+        (\ax,\aya) .. controls ({\ax+0.35*(\bx-\ax)},\ayb)
+        and ({\ax+0.7*(\bx-\ax)},\ayc) .. (\bx,\aya);
+    }
+    \draw[ink!46!faded, line width=0.50pt, opacity=0.32, line cap=round]
+      (-5.25,-0.962) .. controls (-1.60,-0.982) and (1.90,-1.002)
+      .. (5.25,-1.020);
+
+    % ———— the thickness of it, standing over the dark ————
+    \begin{scope}
+      \clip
+        (-5.25,-0.962) .. controls (-1.60,-0.982) and (1.90,-1.002)
+        .. (5.25,-1.020)
+        -- (5.25,-1.216) .. controls (1.90,-1.196) and (-1.60,-1.176)
+        .. (-5.25,-1.156) -- cycle;
+      \shade[top color=gold!14!faded, bottom color=ink!95!night]
+        (-5.25,-1.25) rectangle (5.25,-0.95);
+      \shade[left color=gold!30!faded, right color=ink!88!night, opacity=0.42]
+        (-5.25,-1.25) rectangle (5.25,-0.95);
+      \foreach \sy/\so in {-1.046/0.14, -1.102/0.10, -1.158/0.06}{
+        \draw[ink!50!faded, line width=0.32pt, opacity=\so, line cap=round]
+          (-5.25,\sy) .. controls (-2.20,{\sy+0.006}) and (1.60,{\sy+0.014})
+          .. (5.25,{\sy+0.020});
+      }
+    \end{scope}
+    \draw[vellum, line width=0.34pt, opacity=0.14, line cap=round]
+      (-5.25,-0.974) .. controls (-1.60,-0.994) and (1.90,-1.014)
+      .. (5.25,-1.034);
+
+    % two nail heads at its ends, and the dark under the board
+    \foreach \nx/\ny in {-4.86/-1.064, 4.86/-1.140}{
+      \fill[night, opacity=0.60] (\nx,\ny+0.008) circle (0.044);
+      \fill[ink!74!faded] (\nx,\ny) circle (0.040);
+      \fill[vellum, opacity=0.18] (\nx-0.011,\ny+0.013) circle (0.014);
+    }
+    \shade[top color=night!52!ink, bottom color=ink!95!night, opacity=0.70]
+      (-5.25,-1.80) rectangle (5.25,-1.18);
+
+    % —— and the fire, come round the near end of the board ——
+    \foreach \g/\o in {0/0.038, 1/0.022, 2/0.013, 3/0.007}{
+      \fill[gold!46!rubric, opacity=\o]
+        ({-5.10+0.06*\g},{-1.66+0.04*\g})
+        ellipse [x radius={0.96+0.38*\g}, y radius={0.20+0.09*\g}];
+    }
+
+    \begin{scope}[scale=1.24, shift={(0.548,0.0571)}]
+    % ============================================================
+    % —— the bit: copper, worn thin, set down where the fire is ——
+    % ============================================================
+    % what it darkens under itself, thrown a little to the right
+    \foreach \g in {0,1,2,3,4,5,6,7,8,9}{
+      \fill[ink!74!night, opacity=0.040]
+        ({-2.060+0.026*\g},{-0.400-0.010*\g})
+        ellipse [x radius={0.548+0.088*\g}, y radius={0.254+0.036*\g}];
+    }
+
+    \fill[gold!42!rubric!24!ink]
+      (-2.150,-0.385) ellipse [x radius=0.542, y radius=0.250];
+    \begin{scope}
+      \clip (-2.150,-0.385) ellipse [x radius=0.542, y radius=0.250];
+      % the face, taking the fire on its left and falling dark to the right
+      \shade[left color=gold!52!rubric!24!ink,
+        right color=gold!26!rubric!56!ink, opacity=0.94]
+        (-2.72,-0.66) rectangle (-1.58,-0.12);
+      \shade[top color=gold!44!rubric!10!vellum, bottom color=gold!22!rubric!50!ink,
+        opacity=0.16] (-2.72,-0.66) rectangle (-1.58,-0.12);
+      % the shallow bend: one half lifted out of the fire, one half let down
+      % into the dark, and no crease anybody could call a crease
+      \draw[gold!24!rubric!52!ink, line width=2.20pt, opacity=0.10,
+        line cap=round]
+        (-1.880,-0.285) .. controls (-1.820,-0.385) and (-1.860,-0.505)
+        .. (-1.930,-0.565);
+      \draw[gold!62!vellum, line width=1.60pt, opacity=0.10, line cap=round]
+        (-2.200,-0.275) .. controls (-2.060,-0.385) and (-2.110,-0.505)
+        .. (-2.220,-0.595);
+      \draw[gold!22!rubric!46!ink, line width=0.50pt, opacity=0.12,
+        line cap=round]
+        (-2.104,-0.157) .. controls (-1.986,-0.267) and (-2.010,-0.513)
+        .. (-2.112,-0.619);
+      % the ghost of what was struck in it, worn nearly to nothing
+      \draw[gold!30!rubric!22!ink, line width=0.44pt, opacity=0.075]
+        (-2.230,-0.380) ellipse [x radius=0.236, y radius=0.104];
+      % and the small cold light it still answers the fire with
+      \fill[gold!58!vellum, opacity=0.10]
+        (-2.488,-0.463) ellipse [x radius=0.084, y radius=0.022];
+    \end{scope}
+
+    % the rim, with the milling gone off most of it
+    \draw[gold!20!rubric!36!ink, line width=0.78pt, opacity=0.80]
+      (-2.150,-0.385) ellipse [x radius=0.542, y radius=0.250];
+    \draw[gold!52!rubric!14!vellum, line width=0.28pt, opacity=0.14]
+      (-2.150,-0.385) ellipse [x radius=0.508, y radius=0.234];
+    \draw[gold!70!vellum, line width=0.48pt, opacity=0.30, line cap=round]
+      (-2.246,-0.559) .. controls (-2.430,-0.539) and (-2.570,-0.463)
+      .. (-2.610,-0.421);
+    \draw[vellum, line width=0.34pt, opacity=0.26, line cap=round]
+      (-2.300,-0.594) .. controls (-2.470,-0.574) and (-2.580,-0.512)
+      .. (-2.606,-0.478);
+    \foreach \a in {14,24,...,64, 112,122,...,162, 240,250,...,292}{
+      \pgfmathsetmacro{\px}{-2.150+0.526*cos(\a)}
+      \pgfmathsetmacro{\py}{-0.385+0.241*sin(\a)}
+      \draw[gold!32!rubric!30!ink, line width=0.30pt, opacity=0.24,
+        line cap=round] (\px,\py) -- ++(\a+180:0.028);
+    }
+
+    \end{scope}
+
+    % ============================================================
+    % —— the ash of the fire going up through the dark ——
+    % ============================================================
+    \foreach \dx/\dy/\dr/\do in {-4.62/0.50/0.011/0.22, -3.94/0.98/0.009/0.15,
+      -3.20/0.36/0.010/0.18, -2.52/0.90/0.008/0.12, -1.86/0.28/0.009/0.14,
+      -1.24/0.66/0.008/0.11, -4.30/-0.24/0.010/0.16, -3.52/-0.72/0.009/0.13,
+      -2.76/-0.16/0.008/0.11, -1.44/-0.92/0.010/0.14}{
+      \fill[gold!56!vellum, opacity=\do] (\dx,\dy) circle (\dr);
+    }
+
+    % —— a shape with nothing in it, and nobody has taken the bit ——
+    \node[font=\FellFont\itshape\small, text=vellum, opacity=0.46]
+      at (0.060,1.090) {a shape with nothing in it};
+  \end{scope}
+\end{tikzpicture}
