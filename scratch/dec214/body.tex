@@ -1,0 +1,272 @@
+\begin{tikzpicture}
+  % The chapter's heart: the yard broom, stood back against the wall with its head
+  % up and its bristles in the frost, on the morning the flags were swept by a hand
+  % that does not live in the house. The stone behind it is clean — swept in long
+  % shallow passes, and pale where another house's ash lay since Frost — and the
+  % grey of that ash lies along the lip at the foot in a thin line, and stops.
+  % Nothing here was swept by anyone under this roof.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ———— the stone, and the cold of the morning in it ————
+    \fill[ash!42!vellum] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[top color=ash!26!night!18!vellum, bottom color=ash!38!night!10!vellum,
+      opacity=0.90] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=vellum, outer color=ash!40!vellum, opacity=0.16]
+      (-1.20,1.10) ellipse [x radius=7.40, y radius=3.60];
+
+    % —— the joints of the flags ————
+    \foreach \jy/\jo in {1.06/0.16, 0.58/0.13, 0.10/0.11, -0.40/0.09}{
+      \draw[night!52!faded, line width=0.34pt, opacity=\jo, line cap=round]
+        (-5.25,\jy) .. controls (-1.80,{\jy+0.020}) and (1.60,{\jy-0.018})
+        .. (5.25,{\jy+0.012});
+    }
+    \foreach \jx/\jy in {-4.30/0.84, -2.90/0.34, 1.60/0.86, 2.90/0.36,
+      4.10/0.92, -3.60/-0.14, 3.90/-0.10}{
+      \draw[night!50!faded, line width=0.30pt, opacity=0.10, line cap=round]
+        (\jx,\jy+0.060) -- ++(0.010,-0.120);
+    }
+
+    % ============================================================
+    % —— what the sweeping left: shallow ridges, all one way ————
+    % ============================================================
+    \foreach \k in {0,...,11}{
+      \pgfmathsetmacro{\yb}{-1.02+0.212*\k}
+      \pgfmathsetmacro{\sl}{0.016+0.0022*\k}
+      \pgfmathsetmacro{\ya}{\yb+\sl*(-5.25)}
+      \pgfmathsetmacro{\ye}{\yb+\sl*(5.25)}
+      \draw[night!54!ash, line width=0.46pt, opacity=0.30, line cap=round]
+        (-5.30,{\ya-0.048}) .. controls (-2.00,{\ya+0.030})
+        and (1.80,{\ye-0.020}) .. (5.30,{\ye-0.030});
+      \draw[vellum!88!white, line width=0.46pt, opacity=0.58, line cap=round]
+        (-5.30,\ya) .. controls (-2.00,{\ya+0.040}) and (1.80,{\ye-0.010})
+        .. (5.30,{\ye+0.010});
+    }
+    % a second, lighter set between them, and dying out early
+    \foreach \k in {0,...,9}{
+      \pgfmathsetmacro{\yb}{-0.92+0.212*\k}
+      \pgfmathsetmacro{\xeend}{2.60+0.60*sin(1.7*\k)}
+      \draw[vellum!78!white, line width=0.38pt, opacity=0.34, line cap=round]
+        (-5.30,\yb) .. controls (-2.40,{\yb+0.030}) and (-0.20,{\yb-0.020})
+        .. (\xeend,{\yb+0.010});
+    }
+
+    % —— the pale place, in the shape the ash kept ————
+    \begin{scope}[shift={(1.62,0.28)}, rotate=-4]
+      \fill[vellum!92!ash, opacity=0.34]
+        (0,0) ellipse [x radius=1.30, y radius=0.46];
+      \fill[vellum!96!ash, opacity=0.62]
+        (0,0) ellipse [x radius=1.14, y radius=0.39];
+      \fill[vellum!92!ash, opacity=0.46]
+        (-0.04,0.02) ellipse [x radius=0.88, y radius=0.27];
+      % the last grey of the ash at the low rim
+      % the ash left at the low edge of the bare place
+      \draw[faded!46!ash, line width=0.50pt, opacity=0.26, line cap=round]
+        (-0.76,-0.20) .. controls (-0.44,-0.28) and (-0.10,-0.28)
+        .. (0.16,-0.25);
+    \end{scope}
+
+    % —— the frost's grain, and the rime standing where the wind stood still ———
+    \foreach \sx/\sy/\so in {-4.86/1.20/0.24, -4.14/0.42/0.22,
+      -3.42/1.30/0.20, -2.40/0.62/0.18, -4.40/-0.52/0.20,
+      -3.10/-0.30/0.16, 3.10/1.18/0.18, 4.10/0.56/0.16,
+      4.70/1.26/0.16, 3.60/-0.24/0.14, 2.40/-0.64/0.14}{
+      \fill[vellum!72!white, opacity=\so] (\sx,\sy) circle (0.011);
+      \draw[vellum!72!white, line width=0.24pt, opacity={\so*0.7},
+        line cap=round] (\sx,\sy) -- ++(0.026,0.006);
+    }
+    \foreach \cx/\cy/\ck/\co in {-4.94/1.54/0.062/0.46,
+      -4.42/1.30/0.052/0.38, -3.84/1.56/0.048/0.32,
+      4.02/1.52/0.048/0.34, 4.70/1.28/0.044/0.30,
+      -4.70/-0.94/0.042/0.26}{
+      \draw[vellum!58!white, line width=0.30pt, opacity=\co, line cap=round]
+        (\cx,\cy) -- ++(76:\ck);
+      \draw[vellum!58!white, line width=0.28pt, opacity={\co*0.82},
+        line cap=round] ({\cx+0.016},{\cy-0.004}) -- ++(100:{0.76*\ck});
+      \draw[vellum!58!white, line width=0.26pt, opacity={\co*0.68},
+        line cap=round] ({\cx-0.014},{\cy-0.006}) -- ++(54:{0.58*\ck});
+    }
+
+    % ============================================================
+    % —— the broom: head up against the wall, bristles in the frost —
+    % ============================================================
+    \begin{scope}[shift={(-2.30,-0.02)}, rotate=26]
+      % what it throws down on the stone, low and to the right
+      \fill[night!38!ash, opacity=0.10]
+        (-0.62,-1.24) .. controls (-0.10,-1.36) and (0.60,-1.34)
+        .. (0.86,-1.22) .. controls (0.60,-1.16) and (-0.10,-1.16)
+        .. (-0.62,-1.24) -- cycle;
+      % the handle's shadow, one soft edge of it
+      \fill[night!36!ash, opacity=0.07]
+        (0.128,3.90) .. controls (0.150,2.40) and (0.160,1.20)
+        .. (0.104,-0.02) .. controls (0.170,1.20) and (0.176,2.40)
+        .. (0.176,3.90) -- cycle;
+
+      % ———— the handle: birch, cut square at the top, faintly bowed ————
+      \fill[faded!34!ink]
+        (-0.062,-0.06) .. controls (-0.030,1.20) and (-0.004,2.40)
+        .. (0.014,3.92) -- (0.132,3.90)
+        .. controls (0.118,2.38) and (0.102,1.20) .. (0.082,-0.06) -- cycle;
+      \begin{scope}
+        \clip
+          (-0.062,-0.06) .. controls (-0.030,1.20) and (-0.004,2.40)
+          .. (0.014,3.92) -- (0.132,3.90)
+          .. controls (0.118,2.38) and (0.102,1.20) .. (0.082,-0.06) -- cycle;
+        \shade[left color=faded!62!vellum, right color=ink!74!faded, opacity=0.62]
+          (-0.09,-0.10) rectangle (0.17,3.96);
+        % the bark's few dark flecks
+        \foreach \by/\bw in {0.34/0.044, 0.68/0.030, 1.12/0.040,
+          1.56/0.034, 2.02/0.046, 2.44/0.028, 2.92/0.040, 3.40/0.032}{
+          \draw[ink!66!faded, line width=0.26pt, opacity=0.40, line cap=round]
+            ({-0.040+0.018*sin(3.1*\by)},\by) -- ++(\bw,0.004);
+        }
+      \end{scope}
+      \draw[ink!70!faded, line width=0.28pt, opacity=0.55, line cap=round]
+        (-0.062,-0.06) .. controls (-0.030,1.20) and (-0.004,2.40) .. (0.014,3.92);
+      \draw[faded!56!vellum, line width=0.34pt, opacity=0.42, line cap=round]
+        (0.132,3.90) .. controls (0.118,2.38) and (0.102,1.20) .. (0.082,-0.06);
+
+      % ———— the head: the bundle, one dark shape, uneven at the tips ————
+      \fill[gold!38!faded]
+        (0.086,-0.10)
+        .. controls (0.20,-0.30) and (0.46,-0.48) .. (0.56,-0.64)
+        .. controls (0.62,-0.76) and (0.64,-0.86) .. (0.58,-0.92)
+        .. controls (0.64,-1.02) and (0.52,-1.08) .. (0.40,-1.06)
+        .. controls (0.26,-1.04) and (0.16,-1.12) .. (0.02,-1.08)
+        .. controls (-0.14,-1.04) and (-0.26,-1.14) .. (-0.42,-1.08)
+        .. controls (-0.56,-1.04) and (-0.68,-1.08) .. (-0.74,-1.02)
+        .. controls (-0.70,-0.78) and (-0.58,-0.44) .. (-0.090,-0.10)
+        -- cycle;
+      \begin{scope}
+        \clip
+          (0.086,-0.10)
+          .. controls (0.20,-0.30) and (0.46,-0.48) .. (0.56,-0.64)
+          .. controls (0.62,-0.76) and (0.64,-0.86) .. (0.58,-0.92)
+          .. controls (0.64,-1.02) and (0.52,-1.08) .. (0.40,-1.06)
+          .. controls (0.26,-1.04) and (0.16,-1.12) .. (0.02,-1.08)
+          .. controls (-0.14,-1.04) and (-0.26,-1.14) .. (-0.42,-1.08)
+          .. controls (-0.56,-1.04) and (-0.68,-1.08) .. (-0.74,-1.02)
+          .. controls (-0.70,-0.78) and (-0.58,-0.44) .. (-0.090,-0.10)
+          -- cycle;
+        \shade[top color=ink!66!faded, bottom color=gold!46!faded, opacity=0.76]
+          (-0.80,-1.16) rectangle (0.76,-0.04);
+        % the straws, seen as the dark between them
+        \foreach \i in {0,...,15}{
+          \pgfmathsetmacro{\an}{196+152*\i/15}
+          \draw[ink!62!faded, line width=0.44pt, opacity=0.34, line cap=round]
+            ({0.020+0.05*cos(\an)},{-0.12})
+            .. controls ({0.40*cos(\an)},{0.40*sin(\an)-0.24})
+            and ({0.72*cos(\an)},{0.72*sin(\an)-0.16})
+            .. ({0.94*cos(\an)},{0.94*sin(\an)-0.06});
+        }
+        % and the pale of the ones that catch the light
+        \foreach \i in {0,...,11}{
+          \pgfmathsetmacro{\an}{200+144*\i/11}
+          \draw[faded!60!vellum, line width=0.34pt, opacity=0.54, line cap=round]
+            ({0.030+0.05*cos(\an)},{-0.12})
+            .. controls ({0.42*cos(\an)},{0.42*sin(\an)-0.22})
+            and ({0.74*cos(\an)},{0.74*sin(\an)-0.14})
+            .. ({0.96*cos(\an)},{0.96*sin(\an)-0.04});
+        }
+      \end{scope}
+      % —— the last few inches of the straws, uneven, below the hem
+      \foreach \txs/\tys/\ang/\len in {0.46/-1.04/-84/0.22,
+        0.34/-1.09/-88/0.28, 0.22/-1.06/-80/0.20,
+        0.10/-1.09/-92/0.26, -0.02/-1.04/-86/0.21,
+        -0.16/-1.09/-95/0.27, -0.30/-1.05/-82/0.19,
+        -0.44/-1.07/-90/0.24, -0.56/-1.03/-78/0.18,
+        -0.66/-0.99/-88/0.22}{
+        \draw[gold!46!faded, line width=0.36pt, opacity=0.58, line cap=round]
+          (\txs,\tys) -- ++(\ang:\len);
+      }
+      % the stray straws, broken out of the bundle
+      \foreach \ax/\ay/\bx/\by/\cx/\cy in {0.52/-0.56/0.84/-0.68/1.02/-0.86,
+        -0.56/-0.52/-0.84/-0.70/-1.02/-0.90}{
+        \draw[gold!44!faded, line width=0.38pt, opacity=0.46, line cap=round]
+          (\ax,\ay) .. controls (\bx,\by) .. (\cx,\cy);
+      }
+      % the withy it is bound with, and the two ends of it
+      \foreach \w in {0,1,2,3}{
+        \pgfmathsetmacro{\way}{-0.030-0.040*\w}
+        \draw[faded!34!ink, line width=2.10pt, opacity=0.86, line cap=round]
+          (-0.070,\way) .. controls (0.006,{\way-0.008})
+          and (0.064,{\way-0.004}) .. (0.086,{\way+0.004});
+        \draw[faded!52!vellum, line width=0.56pt, opacity=0.46, line cap=round]
+          (-0.070,{\way+0.026}) -- (0.086,{\way+0.030});
+      }
+      \draw[faded!32!ink, line width=0.70pt, opacity=0.80, line cap=round]
+        (0.086,-0.062) .. controls (0.156,-0.024) and (0.176,0.044)
+        .. (0.146,0.084);
+      \draw[faded!32!ink, line width=0.62pt, opacity=0.70, line cap=round]
+        (-0.070,-0.106) .. controls (-0.128,-0.148) and (-0.158,-0.220)
+        .. (-0.152,-0.276);
+      % the cut ends sticking up out of the binding
+      \foreach \i in {0,...,5}{
+        \pgfmathsetmacro{\bx}{-0.075+0.032*\i}
+        \pgfmathsetmacro{\ex}{0.030+0.012*sin(2.1*\i)}
+        \draw[gold!46!faded, line width=0.42pt, opacity=0.60, line cap=round]
+          (\bx,0.006) -- ++(\ex,0.060);
+      }
+      % —— and the frost the bristles have taken at their ends ————
+      \foreach \fx/\fy/\fr/\fo in {0.44/-1.00/0.028/0.44,
+        -0.10/-1.08/0.026/0.38, -0.56/-0.96/0.022/0.32,
+        0.24/-1.04/0.020/0.28}{
+        \foreach \a in {0,60,120}{
+          \draw[vellum!76!white, line width=0.26pt, opacity=\fo, line cap=round]
+            (\fx,\fy) ++(\a:\fr) -- ++(\a+180:{1.7*\fr});
+        }
+      }
+    \end{scope}
+
+    % ============================================================
+    % —— the lip, and the drain under it ————
+    % ============================================================
+    \begin{scope}
+      \clip
+        (-5.30,-1.34) .. controls (-2.20,-1.30) and (1.60,-1.20)
+        .. (5.30,-1.06) -- (5.30,-1.96) -- (-5.30,-1.96) -- cycle;
+      \fill[night!74!faded] (-5.30,-1.96) rectangle (5.30,-1.02);
+      \shade[top color=night!50!faded, bottom color=night!88!ink, opacity=0.90]
+        (-5.30,-1.96) rectangle (5.30,-1.02);
+      \draw[vellum!56!ash, line width=1.00pt, opacity=0.40, line cap=round]
+        (-5.22,-1.44) .. controls (-2.20,-1.40) and (1.60,-1.30)
+        .. (5.22,-1.16);
+      % —— the grey of it, gone over the edge and lying thin ————
+      \draw[faded!58!ash, line width=1.30pt, opacity=0.70, line cap=round]
+        (-4.90,-1.52) .. controls (-2.00,-1.48) and (1.60,-1.38)
+        .. (4.94,-1.24);
+      \draw[ash!46!faded, line width=0.46pt, opacity=0.32, line cap=round]
+        (-4.60,-1.64) .. controls (-1.70,-1.60) and (1.80,-1.50)
+        .. (4.66,-1.36);
+      % gathered a little where the strokes stopped
+      \foreach \kx/\ky/\kr in {2.10/-1.256/0.048, 2.30/-1.250/0.034,
+        1.88/-1.262/0.026, 2.48/-1.244/0.022}{
+        \fill[faded!56!ash, opacity=0.74]
+          (\kx,\ky) ellipse [x radius={\kr*2.4}, y radius=\kr];
+      }
+      \foreach \gx/\gy/\gr/\go in {-4.20/-1.46/0.010/0.42,
+        -3.10/-1.52/0.009/0.36, -1.20/-1.56/0.009/0.38,
+        0.20/-1.56/0.009/0.34, 3.60/-1.42/0.009/0.32,
+        4.60/-1.30/0.008/0.30}{
+        \fill[ash!42!faded, opacity=\go] (\gx,\gy) circle (\gr);
+      }
+    \end{scope}
+    \draw[night!72!ink, line width=1.00pt, opacity=0.60, line cap=round]
+      (-5.30,-1.34) .. controls (-2.20,-1.30) and (1.60,-1.20) .. (5.30,-1.06);
+    \draw[vellum!62!ash, line width=0.50pt, opacity=0.52, line cap=round]
+      (-5.30,-1.40) .. controls (-2.20,-1.36) and (1.60,-1.26) .. (5.30,-1.12);
+    \foreach \cx/\cy/\cd in {-4.52/-1.318/0.048, -3.20/-1.302/0.042,
+      -1.58/-1.280/0.046, 0.36/-1.256/0.040, 1.96/-1.230/0.044,
+      3.42/-1.200/0.038, 4.72/-1.164/0.034}{
+      \draw[night!84!ink, line width=0.38pt, opacity=0.46, line cap=round]
+        (\cx,\cy) -- ++(0.070,-\cd);
+      \draw[vellum!60!ash, line width=0.32pt, opacity=0.46, line cap=round]
+        (\cx+0.006,\cy+0.042) -- ++(0.060,0.004);
+    }
+
+    % —— and what the sweeping is, said flatly ————
+    \node[font=\FellFont\itshape\small, text=faded, opacity=0.88]
+      at (3.060,1.360) {ash goes where it is put};
+  \end{scope}
+\end{tikzpicture}
