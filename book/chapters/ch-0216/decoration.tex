@@ -1,0 +1,135 @@
+\begin{tikzpicture}
+  % The chapter's heart: the flight of nineteen steps up to the terrace, in
+  % frost, at the turn of the evening of the day the voice named. The hollow
+  % worn in the middle of every tread is full of frost and holds no print at
+  % all. The stone below is dark and the air above is darker; one small steady
+  % light stands at the head of the flight, and nobody goes up to it.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— dusk in Ash: the air thick and still, the cold up out of the ground
+    % ============================================================
+    \fill[night!52!ink] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=gold!32!faded, outer color=night!52!ink, opacity=0.15]
+      (-4.90,-1.30) ellipse [x radius=6.00, y radius=2.90];
+    % the terrace's dark standing thick at the upper right
+    \begin{scope}[rotate=-8]
+      \fill[night!82!ink, opacity=0.50, path fading=west]
+        (0.10,-3.40) rectangle (6.90,3.40);
+    \end{scope}
+
+    % —— the frost hanging in the air, fine as salt, going out with the light ——
+    \foreach \fx/\fy/\fo in {-4.86/0.90/0.14, -4.30/1.36/0.12,
+      -3.66/0.58/0.13, -4.76/-0.36/0.11, -2.92/1.02/0.11,
+      -2.16/0.40/0.09, -1.56/1.20/0.08, -4.06/1.64/0.09}{
+      \fill[vellum!62!white, opacity=\fo] (\fx,\fy) circle (0.010);
+    }
+
+    % ============================================================
+    % —— the stone of the flight, and the dark gathered at its foot
+    % ============================================================
+    \foreach \i in {1,...,19}{
+      \pgfmathsetmacro{\xi}{-5.00+0.60*(\i-1)-0.010*\i*(\i-1)}
+      \pgfmathsetmacro{\yi}{-1.02+0.132*\i-0.0021*\i*(\i+1)}
+      \pgfmathsetmacro{\wi}{0.60-0.020*\i}
+      \pgfmathsetmacro{\tn}{47+3*mod(\i,3)}
+      \fill[ink!\tn!night] (\xi,-1.86) rectangle ({\xi+\wi},{\yi});
+    }
+    % and the platform the flight comes up to, going on to the right
+    \fill[ink!50!night] (2.60,-1.86) rectangle (5.25,0.690);
+    % the foot of it lost in the cold that comes up out of the ground
+    \shade[inner color=night!64!ink, outer color=night!52!ink, opacity=0.50]
+      (0.10,-2.30) ellipse [x radius=7.20, y radius=1.50];
+    % and the courses of the masonry under the treads, going the long way
+    \foreach \ky/\kx/\ko in {-1.28/-4.20/0.20, -1.52/-3.30/0.17,
+      -1.76/-2.40/0.14}{
+      \draw[ash!44!night, line width=0.46pt, opacity=\ko, line cap=round]
+        (\kx,\ky) -- (5.25,{\ky-0.010});
+      \draw[night!92!ink, line width=0.34pt, opacity={\ko*0.85},
+        line cap=round] (\kx,{\ky-0.040}) -- (5.25,{\ky-0.050});
+    }
+    % the coping of the terrace, and the frost that has taken along it
+    \draw[ink!92!night, line width=1.20pt, opacity=0.52, line cap=round]
+      (2.48,0.688) -- (3.30,0.682);
+    \draw[ash!56!night, line width=0.44pt, opacity=0.30, line cap=round]
+      (2.48,0.684) -- (3.30,0.678);
+    \draw[ink!92!night, line width=1.00pt, opacity=0.30, line cap=round]
+      (3.30,0.682) -- (4.30,0.678);
+    \draw[ink!92!night, line width=0.80pt, opacity=0.14, line cap=round]
+      (4.30,0.678) -- (5.30,0.676);
+    \foreach \kx/\ko in {2.62/0.24, 2.92/0.20, 3.22/0.17, 3.58/0.13,
+      4.02/0.10}{
+      \draw[vellum!70!white, line width=0.26pt, opacity=\ko, line cap=round]
+        (\kx,0.684) -- ++(0.10,{-0.001});
+    }
+
+    % ============================================================
+    % —— nineteen treads, and the hollow worn in the middle of each
+    % ============================================================
+    \foreach \i in {1,...,19}{
+      \pgfmathsetmacro{\xi}{-5.00+0.60*(\i-1)-0.010*\i*(\i-1)}
+      \pgfmathsetmacro{\yi}{-1.02+0.132*\i-0.0021*\i*(\i+1)}
+      \pgfmathsetmacro{\wi}{0.60-0.020*\i}
+      \pgfmathsetmacro{\xm}{\xi+0.5*\wi}
+      \pgfmathsetmacro{\dip}{0.024+0.072*\wi}
+      \pgfmathsetmacro{\rj}{0.132-0.0042*(\i+1)}
+      \pgfmathsetmacro{\fo}{0.62-0.012*\i}
+      % the riser of the step above, catching the last of the sky
+      \fill[ash!30!night, opacity=0.34]
+        ({\xi+\wi},{\yi}) rectangle ({\xi+\wi+0.034},{\yi+\rj});
+      \draw[night!94!ink, line width=1.05pt, opacity=0.52, line cap=round]
+        ({\xi+\wi+0.034},{\yi-0.004}) -- ({\xi+\wi+0.034},{\yi+\rj});
+      \draw[vellum!60!ash, line width=0.30pt, opacity={\fo*0.42},
+        line cap=round]
+        ({\xi+\wi},{\yi}) -- ({\xi+\wi},{\yi+\rj});
+      % the joint of the stone under the tread, going down out of the light
+      \ifodd\i
+        \pgfmathsetmacro{\jo}{0.17+0.07*mod(\i,4)}
+        \draw[ash!32!night, line width=0.32pt, opacity=0.15, line cap=round]
+          ({\xi+0.28*\wi},{\yi-0.04})
+          -- ({\xi+0.30*\wi},{\yi-\jo});
+      \fi
+      % the tread, worn to a shallow hollow in the middle of it
+      \draw[vellum!70!white, line width=0.52pt, opacity=\fo, line cap=round]
+        ({\xi},{\yi}) .. controls ({\xm-0.18*\wi},{\yi-\dip})
+        and ({\xm+0.18*\wi},{\yi-\dip}) .. ({\xi+\wi},{\yi});
+      % the frost lying in the hollow, and not one print in any of them
+      \fill[vellum!74!white, opacity={\fo*0.55}]
+        ({\xm},{\yi-0.62*\dip})
+        ellipse [x radius={0.30*\wi}, y radius={0.40*\dip}];
+      \draw[vellum!86!white, line width=0.22pt, opacity={\fo*0.45},
+        line cap=round]
+        ({\xm-0.16*\wi},{\yi-0.66*\dip}) -- ++({0.14*\wi},0.004);
+      \draw[vellum!86!white, line width=0.20pt, opacity={\fo*0.34},
+        line cap=round]
+        ({\xm+0.08*\wi},{\yi-0.72*\dip}) -- ++({0.09*\wi},0.003);
+    }
+
+    % —— and the frost standing in crystals where the cold set down first ——
+    \foreach \cx/\cy/\cr/\co in {-2.20/-0.316/0.050/0.40,
+      -0.48/0.069/0.044/0.34, 0.88/0.387/0.038/0.28, 1.92/0.638/0.032/0.22}{
+      \foreach \a in {0,60,120}{
+        \draw[vellum!84!white, line width=0.26pt, opacity=\co, line cap=round]
+          (\cx,\cy) ++(\a:\cr) -- ++(\a+180:{1.8*\cr});
+      }
+    }
+
+    % ============================================================
+    % —— the light at the head of the flight, and nobody's shape in it
+    % ============================================================
+    \foreach \lr/\lo in {0.44/0.016, 0.33/0.024, 0.24/0.032, 0.16/0.044}{
+      \fill[gold!50!rubric, opacity=\lo] (3.52,1.14) circle (\lr);
+    }
+    \fill[gold!58!vellum, opacity=0.46]
+      (3.52,1.14) ellipse [x radius=0.062, y radius=0.086];
+    \fill[gold!82!vellum, opacity=0.86]
+      (3.52,1.135) ellipse [x radius=0.040, y radius=0.062];
+    \fill[vellum, opacity=0.60] (3.512,1.118) circle (0.019);
+
+    % —— and what the empty hollows are, said flatly ——
+    \node[font=\FellFont\itshape\small, text=vellum!50!faded, opacity=0.90]
+      at (-3.06,1.24) {a named day and a step not trod};
+  \end{scope}
+\end{tikzpicture}

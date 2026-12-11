@@ -1,11 +1,11 @@
 # The Debt of Warmth: press status
 
-- Chapters complete: **215**
-- Words of story: **4,241,987**
-- Current chapter: 216 (step: plan, scene 1)
-- Last chapter: The Slow Breaking (Days 695–697 · Ash 1–3, Y.H. 814)
-- Author calls so far: 2372 (tokens in 443,302,862, out 63,127,821)
-- Updated: 2026-12-11 05:04
+- Chapters complete: **216**
+- Words of story: **4,259,496**
+- Current chapter: 216 (step: publish, scene 7)
+- Last chapter: The Week After the Turn (Days 698–700 · Ash 4–6, Y.H. 814)
+- Author calls so far: 2382 (tokens in 444,698,174, out 63,488,415)
+- Updated: 2026-12-11 07:24
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also
