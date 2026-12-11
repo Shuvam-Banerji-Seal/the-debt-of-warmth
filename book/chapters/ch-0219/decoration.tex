@@ -1,0 +1,232 @@
+\begin{tikzpicture}
+  % The chapter's heart: a word that no hand wrote, standing up on a doorstone
+  % in the cold, in front of a shut door. Its letters are frost --- pale needles
+  % grown out of the stone in the night, each one on its own foot, no two of them
+  % touching, and not one of them to be put in a box or folded away. The door is
+  % drawn to a finger's width of the swelled frame and the sliver of room-dark
+  % stands at its edge; the house behind keeps not saying whether the word
+  % stands. Far left and low, a lidded box with one bright seam of paper caught
+  % in it, and that paper is the whole of what was written. Far right, the salt
+  % crock, upright, its lid on, the house's one store kept back from the flags.
+  % Nobody is in the doorway and nothing is written anywhere.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— cold air over cold stone, and the light still off the west ————
+    % ============================================================
+    \fill[ash!26!night] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=vellum!28!ash!42!night, outer color=ash!26!night,
+      opacity=0.55] (-1.00,0.46) ellipse [x radius=7.60, y radius=3.40];
+    \fill[night!78!ink, opacity=0.32, path fading=south]
+      (-5.25,0.40) rectangle (5.25,1.86);
+    \fill[gold!30!vellum, opacity=0.13, path fading=east]
+      (-5.25,-0.56) rectangle (-0.30,0.60);
+    \fill[night!76!ink, opacity=0.28, path fading=west]
+      (3.30,-0.56) rectangle (5.25,1.86);
+    % the cold standing just over the flags, where the weather works
+    \shade[inner color=vellum!30!ash!20!night, outer color=ash!26!night,
+      opacity=0.24] (-1.20,-0.40) ellipse [x radius=7.20, y radius=1.10];
+
+    % —— dry skeins of wind going over, high, with no weight in them ————
+    \draw[ash!54!night, line width=0.90pt, opacity=0.15, line cap=round]
+      (-4.92,1.44) .. controls (-3.60,1.50) and (-2.40,1.36) .. (-1.30,1.42);
+    \draw[ash!56!night, line width=0.66pt, opacity=0.11, line cap=round]
+      (-4.56,1.24) .. controls (-3.40,1.30) and (-2.60,1.18) .. (-1.86,1.22);
+    \draw[ash!56!night, line width=0.52pt, opacity=0.08, line cap=round]
+      (2.20,1.62) .. controls (3.20,1.66) and (4.10,1.56) .. (5.14,1.60);
+
+    % ============================================================
+    % —— the flags, and the doorstone set into the middle of them ————
+    % ============================================================
+    \fill[ink!46!night] (-5.25,-1.80) rectangle (5.25,-0.56);
+    \foreach \ax/\bx/\tn in {-5.25/-4.24/42, -4.24/-3.10/48, -3.10/-1.72/52,
+      1.72/2.92/49, 2.92/4.10/44, 4.10/5.25/40}{
+      \fill[ink!\tn!night] (\ax,-1.80) rectangle (\bx,-0.56);
+    }
+    % the doorstone itself, one stone, worn pale where the weather works at it
+    \fill[ink!58!night] (-1.72,-1.80) rectangle (1.72,-0.56);
+    \fill[ash!40!night, opacity=0.24] (-1.70,-0.70) rectangle (1.70,-0.58);
+    % the joints, and the lip of each joint catching the west light
+    \foreach \jx/\jo in {-4.24/0.42, -3.10/0.36, -1.72/0.46, 1.72/0.46,
+      2.92/0.34, 4.10/0.28}{
+      \draw[night!88!ink, line width=0.90pt, opacity=\jo]
+        (\jx,-1.80) -- (\jx,-0.58);
+      \draw[ash!64!night, line width=0.40pt, opacity={\jo*0.62}]
+        (\jx,-1.78) -- (\jx,-0.66);
+    }
+    % the long courses of the stone, going the long way under the light
+    \foreach \cy/\co in {-0.94/0.14, -1.28/0.11, -1.62/0.08}{
+      \draw[ash!46!night, line width=0.40pt, opacity=\co, line cap=round]
+        (-5.25,\cy) .. controls (-2.40,{\cy+0.02}) and (2.40,{\cy-0.02}) .. (5.25,{\cy+0.01});
+    }
+    % the long top edge, and the light lying along it as far as the doorstone
+    \draw[vellum!54!ash, line width=0.90pt, opacity=0.36, line cap=round]
+      (-5.25,-0.562) .. controls (-3.00,-0.548) and (-2.10,-0.566)
+      .. (-1.74,-0.558);
+    \draw[vellum!58!ash, line width=0.70pt, opacity=0.24, line cap=round]
+      (1.74,-0.558) .. controls (2.60,-0.566) and (3.60,-0.548)
+      .. (4.30,-0.560) .. controls (4.70,-0.566) and (5.00,-0.558) .. (5.25,-0.562);
+    % the hollow the feet have worn at the doorstone's lip, and no print in it
+    \shade[inner color=night!80!ink, outer color=ink!58!night, opacity=0.28]
+      (0.02,-0.596) ellipse [x radius=1.44, y radius=0.10];
+    \draw[ash!48!night, line width=0.40pt, opacity=0.18, line cap=round]
+      (-1.30,-0.588) .. controls (-0.60,-0.606) and (0.60,-0.606) .. (1.30,-0.588);
+    % grain and old stains in the stone, going down out of the light
+    \foreach \sx/\sy/\sr/\so in {-4.62/-1.02/0.014/0.18, -4.30/-1.46/0.011/0.13,
+      -3.52/-0.86/0.010/0.13, -2.46/-1.22/0.012/0.12, -0.96/-1.54/0.010/0.11,
+      0.72/-1.28/0.011/0.11, 2.26/-1.02/0.010/0.12, 3.30/-1.42/0.012/0.13,
+      4.02/-0.88/0.010/0.11, 4.76/-1.24/0.011/0.11}{
+      \fill[night!84!ink, opacity=\so] (\sx,\sy) ellipse [x radius={\sr*1.6}, y radius=\sr];
+    }
+    % a hairline in the right-hand slab, and the pale ice caught in it
+    \draw[night!88!ink, line width=0.34pt, opacity=0.22, line cap=round]
+      (3.16,-0.62) .. controls (3.30,-0.80) and (3.22,-1.02) .. (3.40,-1.18);
+    \draw[ash!46!night, line width=0.30pt, opacity=0.20, line cap=round]
+      (3.30,-0.72) .. controls (3.44,-0.90) and (3.36,-1.06) .. (3.52,-1.20);
+    % and the sheen where the melt stood and set, with nothing crossed over it
+    \shade[inner color=vellum!44!ash, outer color=ink!50!night, opacity=0.18]
+      (2.62,-1.20) ellipse [x radius=0.74, y radius=0.16];
+
+    % ============================================================
+    % —— the door: drawn to a finger's width of the swelled frame ————
+    % ============================================================
+    % the room's dark standing in the gap, and the door's own face beside it
+    \fill[night!97!ink] (1.54,-0.56) rectangle (1.66,1.36);
+    \fill[ink!82!gold] (-1.62,-0.56) rectangle (1.54,1.34);
+    \fill[night!54!ink, opacity=0.34] (-1.62,-0.56) rectangle (1.54,1.34);
+    % the leaf's planks, and the wet shine down each of them
+    \foreach \px/\po in {-1.12/0.34, -0.60/0.28, -0.08/0.34, 0.44/0.26,
+      0.92/0.30}{
+      \draw[ink!95!gold, line width=0.72pt, opacity=\po] (\px,-0.56) -- (\px,1.34);
+      \draw[gold!50!ink, line width=0.30pt, opacity={\po*0.62}]
+        ({\px+0.014},-0.52) -- ({\px+0.014},1.30);
+    }
+    % a rail across the leaf, low, and the shadow it lays
+    \draw[ink!90!gold, line width=0.70pt, opacity=0.30] (-1.62,-0.16) -- (1.54,-0.16);
+    \draw[gold!48!ink, line width=0.28pt, opacity=0.16] (-1.60,-0.146) -- (1.52,-0.146);
+    % the closing stile, rimed, so the gap is a width and not a nothing
+    \draw[white!55!ash, line width=0.56pt, opacity=0.34] (1.54,-0.54) -- (1.54,1.32);
+    \draw[night!99!ink, line width=0.50pt, opacity=0.34] (1.525,-0.54) -- (1.525,1.30);
+    % the jambs of dressed stone, and the lintel over them
+    \fill[ash!34!night] (-1.80,-0.56) rectangle (-1.62,1.36);
+    \fill[ash!34!night] (1.62,-0.56) rectangle (1.82,1.36);
+    \fill[ash!36!night] (-1.86,1.36) rectangle (1.88,1.56);
+    \draw[vellum!48!ash, line width=0.44pt, opacity=0.30]
+      (-1.80,-0.50) -- (-1.80,1.34);
+    \draw[vellum!48!ash, line width=0.40pt, opacity=0.24]
+      (1.82,-0.50) -- (1.82,1.34);
+    \draw[vellum!50!ash, line width=0.36pt, opacity=0.26]
+      (1.62,-0.50) -- (1.62,1.32);
+    \draw[night!86!ink, line width=0.80pt, opacity=0.46] (-1.86,1.372) -- (1.88,1.372);
+    \draw[vellum!52!ash, line width=0.50pt, opacity=0.30] (-1.84,1.548) -- (1.86,1.548);
+    % the shadow the lintel throws down the leaf, and the cold under it
+    \shade[top color=night!92!ink, bottom color=ink!82!gold, opacity=0.40]
+      (-1.62,1.08) rectangle (1.54,1.36);
+    % rime hanging from the lintel's underside, short and going nowhere
+    \foreach \rx/\rh/\ro in {-1.42/0.10/0.34, -0.86/0.06/0.26, -0.20/0.13/0.32,
+      0.36/0.05/0.22, 0.84/0.09/0.28, 1.26/0.06/0.24}{
+      \draw[white!80!ash, line width=0.40pt, opacity=\ro, line cap=round]
+        (\rx,1.352) -- ++(0.006,{-\rh});
+    }
+
+    % ============================================================
+    % —— the word, stood up on its feet on the doorstone ————
+    % ============================================================
+    % the pale air it stands in, close about it, and no source for it
+    \shade[inner color=vellum!32!ash!26!night, outer color=ink!82!gold,
+      opacity=0.26] (0.00,0.02) ellipse [x radius=1.60, y radius=0.84];
+    % nine letters of nothing, each standing on the stone, each a frost needle
+    \foreach \wx/\wh/\ws in {-1.14/0.40/-0.020, -0.90/0.86/0.028, -0.64/0.56/0.012,
+      -0.38/0.94/-0.026, -0.10/0.46/0.018, 0.20/0.78/-0.012, 0.46/0.38/0.026,
+      0.70/0.66/-0.020, 0.94/0.52/0.010}{
+      \draw[white!45!ash, line width=1.70pt, opacity=0.22, line cap=round]
+        (\wx,-0.545) .. controls ({\wx+\ws},{-0.545+0.46*\wh})
+        and ({\wx-\ws},{-0.545+0.80*\wh}) .. ({\wx+0.010},{-0.545+\wh});
+      \draw[white!86!ash, line width=0.60pt, opacity=0.50, line cap=round]
+        (\wx,-0.545) .. controls ({\wx+\ws},{-0.545+0.46*\wh})
+        and ({\wx-\ws},{-0.545+0.80*\wh}) .. ({\wx+0.010},{-0.545+\wh});
+      % the little pool of frost at each foot, and the pale it stands in
+      \fill[white!58!ash, opacity=0.20]
+        (\wx,-0.538) ellipse [x radius=0.082, y radius=0.017];
+    }
+    % two of them throwing their barbs, as frost does, and no more than that
+    \foreach \wx/\wh/\wd in {-0.38/0.94/1, 0.20/0.78/-1}{
+      \pgfmathsetmacro{\byy}{-0.545+0.58*\wh}
+      \draw[white!86!ash, line width=0.34pt, opacity=0.22, line cap=round]
+        (\wx,\byy) -- ++({\wd*0.058},0.070);
+    }
+    % one thin crack out of the stone where the tallest of them took hold
+    \draw[faded!40!ink, line width=0.26pt, opacity=0.18, line cap=round]
+      (-0.38,-0.556) .. controls (-0.44,-0.606) and (-0.50,-0.640) .. (-0.58,-0.660);
+
+    % ============================================================
+    % —— far left: the paper in its box, and the lid put down on it ————
+    % ============================================================
+    \fill[night!80!ink, opacity=0.34]
+      (-4.78,-0.566) ellipse [x radius=0.64, y radius=0.052];
+    \fill[ink!34!night] (-4.72,-0.560) rectangle (-3.58,-0.176);
+    \fill[ink!26!night] (-4.76,-0.176) rectangle (-3.54,-0.070);
+    \draw[ash!46!night, line width=0.38pt, opacity=0.30]
+      (-4.72,-0.164) -- (-3.58,-0.164);
+    \draw[vellum!46!ash, line width=0.40pt, opacity=0.22]
+      (-4.76,-0.146) -- (-3.54,-0.146);
+    % the paper's edge, bright, caught in the seam, and no more of it showing
+    \draw[vellum!94!white, line width=0.80pt, opacity=0.52, line cap=round]
+      (-4.54,-0.174) -- (-3.96,-0.174);
+    \draw[vellum!94!white, line width=0.28pt, opacity=0.22, line cap=round]
+      (-4.50,-0.188) -- (-4.06,-0.184);
+    % the seam of the lid, and the corner where the wood has gone grey
+    \draw[night!90!ink, line width=0.50pt, opacity=0.34] (-3.58,-0.560) -- (-3.58,-0.176);
+    \shade[inner color=ash!38!night, outer color=ink!34!night, opacity=0.22]
+      (-4.60,-0.30) ellipse [x radius=0.26, y radius=0.14];
+
+    % ============================================================
+    % —— far right: the salt crock, upright, its lid on, the heap untaken ————
+    % ============================================================
+    \fill[night!82!ink, opacity=0.34]
+      (4.30,-0.566) ellipse [x radius=0.42, y radius=0.048];
+    % the body, belly-bellied, chip to the wall and left as it is
+    \fill[ink!38!night]
+      (4.02,-0.556) .. controls (3.93,-0.44) and (3.96,-0.24) .. (4.12,-0.150)
+      -- (4.48,-0.150) .. controls (4.64,-0.24) and (4.67,-0.44) .. (4.58,-0.556)
+      -- cycle;
+    \draw[night!82!ink, line width=0.46pt, opacity=0.50]
+      (4.02,-0.556) .. controls (3.93,-0.44) and (3.96,-0.24) .. (4.12,-0.150)
+      -- (4.48,-0.150) .. controls (4.64,-0.24) and (4.67,-0.44) .. (4.58,-0.556)
+      -- cycle;
+    % the light down its near side, and the shine the palm leaves in the clay
+    \draw[vellum!56!ash, line width=0.70pt, opacity=0.30, line cap=round]
+      (4.04,-0.52) .. controls (3.97,-0.41) and (4.00,-0.26) .. (4.13,-0.18);
+    \draw[gold!50!vellum, line width=0.40pt, opacity=0.14, line cap=round]
+      (4.58,-0.52) .. controls (4.65,-0.42) and (4.63,-0.28) .. (4.49,-0.19);
+    \fill[vellum!50!ash, opacity=0.20]
+      (4.52,-0.30) ellipse [x radius=0.05, y radius=0.10];
+    % the lid on it, the chip at the rim, and the grey heap under the lid
+    \fill[ink!32!night] (4.30,-0.104) ellipse [x radius=0.245, y radius=0.052];
+    \draw[ash!48!night, line width=0.34pt, opacity=0.40]
+      (4.30,-0.104) ellipse [x radius=0.245, y radius=0.052];
+    \fill[vellum!56!ash, opacity=0.18]
+      (4.30,-0.112) ellipse [x radius=0.185, y radius=0.032];
+    \fill[ink!38!night] (4.24,-0.058) ellipse [x radius=0.046, y radius=0.026];
+    \draw[ash!48!night, line width=0.30pt, opacity=0.30]
+      (4.24,-0.058) ellipse [x radius=0.046, y radius=0.026];
+    % the chip taken out of the rim, to the wall side
+    \fill[night!90!ink] (4.11,-0.118) circle (0.030);
+    \draw[ash!40!night, line width=0.26pt, opacity=0.20, line cap=round]
+      (4.09,-0.134) .. controls (4.06,-0.110) and (4.10,-0.090) .. (4.14,-0.082);
+
+    % ============================================================
+    % —— and the whole of it under the cold, which promises nothing ————
+    % ============================================================
+    \shade[inner color=vellum, outer color=night!40!ink, opacity=0.11]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=vellum, outer color=night!30!ink, opacity=0.08]
+      (0.00,-1.80) ellipse [x radius=6.40, y radius=0.70];
+
+    % —— and what the standing is, said flatly ————
+    \node[font=\FellFont\itshape\small, text=vellum!56!faded, opacity=0.90,
+      anchor=east] at (5.12,-1.34) {unwritten, so it stands};
+  \end{scope}
+\end{tikzpicture}
