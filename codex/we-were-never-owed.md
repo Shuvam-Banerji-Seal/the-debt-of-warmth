@@ -9,9 +9,9 @@ I took salt fish up the Rim Road in Frost because the road pays both ways: eel i
 
 My son went under the ice below the north bridge in Stone of the thin year. He was nine. They drew him at the Fishstairs before we had washed him, and the collector read a figure over him at the block's foot, and the district paid the thirty marks, and I have been paying the labour of it since, a day at a time, which is how a house like mine pays anything.
 
-The figure was nineteen. I heard it once at the block's foot and again in the street from a clerk who had never been inside my door, and the two sayings were the same number in two voices, which is as much as a poor man can check.
+The figure was twenty-three. I heard it once at the block's foot and again in the street from a clerk who had never been inside my door, and the two sayings were the same number in two voices, which is as much as a poor man can check.
 
-A figure is not a name. I wanted to know whether nineteen was my son's number or the district's.
+A figure is not a name. I wanted to know whether twenty-three was my son's number or the district's.
 
 # The road up, and what a barrel is worth at the top of it
 
@@ -46,9 +46,9 @@ There are customs on that field and no ordinance. A man who breaks one is not fi
 
 I said my question with my heart going, and then said it again exactly, which took two tries and a breath. The one of the fourth stone let the wind come round before he spoke, the length of a pail filling, and said: **“The numbers are correct.”**
 
-I asked what numbers. He said the numbers. I asked whether nineteen was my son's number or the district's. He looked at me the way a mason looks at a stone with a fault in it, and said it again, and it was not the same sentence the second time though it was the same words.
+I asked what numbers. He said the numbers. I asked whether twenty-three was my son's number or the district's. He looked at me the way a mason looks at a stone with a fault in it, and said it again, and it was not the same sentence the second time though it was the same words.
 
-The bit went on the flat stone when I left. I did not watch. I watched, and the stone was bare, and a bare stone and a stone with a bit on it are the same stone.
+The bit went on the flat stone when I left. I watched, and the stone was bare when I looked, and a bare stone and a stone with a bit on it are the same stone.
 
 There is a flat place behind the house of slabs, and I sat there one night with my back to a stone, which is not permitted and was not refused. I said my son's name to the stone. I am not putting it on this leaf; a name written down is a name a clerk can carry, and one figure has been carried off my boy already.
 
@@ -56,7 +56,7 @@ Nothing happened. The wind came over the rim and in at my collar, and below us t
 
 # The Long Sitting, and the seated dead
 
-He had been against his stone since before the snow. He was forty, which is when they sit, and he would be there until the seam turned, which is a season and not a date. They brought him water twice a day and set it where his hand could find it. There was snow on his shoulders and none on his head, and I have stopped trying to work out why, because a man who explains a dry head has started a sermon he will have to finish.
+A young one had been against his stone since before the snow. He was forty, which is when they sit, and he would be there until the seam turned, which is a season and not a date. They brought him water twice a day and set it where his hand could find it. There was snow on his shoulders and none on his head, and I have stopped trying to work out why, because a man who explains a dry head has started a sermon he will have to finish.
 
 At the edge of the field one sat facing south-east toward the Keel, knees drawn up and hands on them. Nothing had been put over him, and snow was in his lap. He was set where the road could see him, the way a man sets a tool down where he will want it again.
 
@@ -93,7 +93,7 @@ The weigh-clerk borrowed the leaves at the gate while I waited to be let out. He
 
 The factor's clerk wrote above everything in the narrow upright hand of the College.
 
-- Against *the figure was nineteen* he set **one figure read at Sill, Stone 812; read once; no second entry; account carried forward.** He has it right, and in a way that makes it sound like a door shutting quietly.
+- Against *the figure was twenty-three* he set **one figure read at Sill, Stone 812; read once; no second entry; account carried forward.** He has it right, and in a way that makes it sound like a door shutting quietly.
 - Against *whether it was his or the district's* he wrote **motive not entered.**
 - Against *we were never owed* he put **no consideration; no account arises.**
 
@@ -109,4 +109,4 @@ At the edge of the third leaf, in charcoal, in a broad slow hand, with no ink ov
 > The stone was bare. The numbers are correct.
 > Nothing was owed, and nothing was forgiven.
 
-I asked the one of the fourth stone, a Keldish weigh-clerk, and a factor's clerk come down from Greybank, and had three answers and no hand. The leaves go back into the sacking and the sacking into the barrel that is now empty and smells of eel. Tomorrow I sell the axe-head at the smithy by the Cross, and when the smith asks what I carried up the road I shall say salt fish, which is true, and shall not say nineteen, because a number said in a smithy is a number the district can hold a house to.
+I asked the one of the fourth stone, a Keldish weigh-clerk, and a factor's clerk come down from Greybank, and had three answers and no hand. The leaves go back into the sacking and the sacking into the barrel that is now empty and smells of eel. Tomorrow I sell the axe-head at the smithy by the Cross, and when the smith asks what I carried up the road I shall say salt fish, which is true, and shall not say twenty-three, because a number said in a smithy is a number the district can hold a house to.
