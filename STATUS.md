@@ -2,7 +2,7 @@
 
 - Chapters complete: **218**
 - Words of story: **4,299,662**
-- Current chapter: 218 (step: publish, scene 7)
+- Current chapter: 219 (step: plan, scene 1)
 - Last chapter: A Voice in the Blank (Days 704–706 · Ash 10–12, Y.H. 814)
 - Author calls so far: 2402 (tokens in 449,066,176, out 64,437,819)
 - Updated: 2026-12-11 14:49
