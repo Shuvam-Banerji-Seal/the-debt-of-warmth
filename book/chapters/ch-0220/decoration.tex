@@ -1,0 +1,262 @@
+\begin{tikzpicture}
+  % The chapter's heart: an ash pin standing in a hole it was not cut for, in
+  % the split thole of a borrowed cart at the yard's mouth. The beam lies the
+  % long way across the frame, its cut end a thin bevel at the right; the eye is
+  % a clean dark mouth near that end, and the grain has gone along the wood and
+  % opened it, so the eye runs out into a wedge that widens to the cut face.
+  % The pin is a made thing, square-cut and pale, turned a little out of true,
+  % and it stands a long way off the sides of the hole it is in: the frosted
+  % light gets round it on every side and it holds nothing. Rime in the split,
+  % the flags under all of it, and the shadow of the beam run out to the right.
+  % A hole is not obliged.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— cold air over the flags, the light still thin and off the west
+    % ============================================================
+    \fill[vellum!78!ash] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=vellum!92!gold, outer color=vellum!78!ash, opacity=0.72]
+      (-3.30,1.10) ellipse [x radius=7.70, y radius=3.20];
+    \fill[ash!44!night, opacity=0.15, path fading=west]
+      (2.10,-1.80) rectangle (5.25,1.80);
+    \fill[ash!42!night, opacity=0.16, path fading=south]
+      (-5.25,0.92) rectangle (5.25,1.80);
+    % the dry east wind going over, high, with no snow in it
+    \draw[ash!52!night, line width=0.90pt, opacity=0.14, line cap=round]
+      (2.40,1.62) .. controls (3.30,1.68) and (4.20,1.56) .. (5.16,1.60);
+    \draw[ash!54!night, line width=0.62pt, opacity=0.10, line cap=round]
+      (3.30,1.34) .. controls (4.00,1.40) and (4.60,1.30) .. (5.14,1.34);
+    \draw[ash!54!night, line width=0.48pt, opacity=0.08, line cap=round]
+      (-5.18,1.54) .. controls (-4.40,1.60) and (-3.70,1.50) .. (-3.06,1.54);
+
+    % ============================================================
+    % —— the flags, and the ice lying in them, and the broom-road
+    % ============================================================
+    \fill[ash!56!vellum] (-5.25,-1.80) rectangle (5.25,-1.02);
+    \foreach \jx/\jo in {-4.10/0.30, -2.70/0.36, 0.60/0.26, 2.62/0.30,
+      4.02/0.24}{
+      \draw[ash!34!night, line width=0.80pt, opacity=\jo] (\jx,-1.80) -- (\jx,-1.06);
+      \draw[vellum!80!white, line width=0.34pt, opacity={\jo*0.7}]
+        ({\jx+0.015},-1.78) -- ({\jx+0.015},-1.08);
+    }
+    \draw[vellum!86!white, line width=0.70pt, opacity=0.34, line cap=round]
+      (-1.60,-1.030) .. controls (0.40,-1.014) and (2.40,-1.042) .. (3.40,-1.024)
+      .. controls (4.40,-1.018) and (4.90,-1.032) .. (5.25,-1.026);
+    % the broom-road gone black across the ice, low and to the right
+    \shade[inner color=ash!40!night, outer color=ash!56!vellum, opacity=0.36]
+      (3.20,-1.48) ellipse [x radius=2.40, y radius=0.24];
+    % the ice holding a little of the west, and giving none of it back
+    \shade[inner color=vellum!92!white, outer color=ash!56!vellum, opacity=0.46]
+      (3.50,-1.28) ellipse [x radius=1.60, y radius=0.13];
+    \shade[inner color=vellum!88!white, outer color=ash!56!vellum, opacity=0.32]
+      (-2.30,-1.56) ellipse [x radius=2.10, y radius=0.13];
+
+    % ============================================================
+    % —— the shadow the beam lays, run out along the flags to the right
+    % ============================================================
+    \fill[ash!36!night, opacity=0.20]
+      (2.40,-0.78) -- (5.24,-1.24) -- (5.24,-1.50) -- (2.40,-1.02) -- cycle;
+    \shade[inner color=ash!34!night, outer color=vellum!78!ash, opacity=0.26]
+      (3.70,-1.16) ellipse [x radius=1.80, y radius=0.24];
+    \shade[inner color=ash!40!night, outer color=ash!46!vellum, opacity=0.24]
+      (0.20,-1.06) ellipse [x radius=3.40, y radius=0.18];
+
+    % ============================================================
+    % —— the thole: a beam of pale wood, paler where the weather works
+    % ============================================================
+    % the top face, seen the long way, narrowing to the cut
+    \fill[gold!34!faded!26!vellum]
+      (-5.30,0.46) -- (2.56,0.10) -- (2.38,-0.44) -- (-5.30,-0.20) -- cycle;
+    \begin{scope}
+      \clip (-5.30,0.46) -- (2.56,0.10) -- (2.38,-0.44) -- (-5.30,-0.20) -- cycle;
+      \shade[top color=vellum!74!gold!22!faded, bottom color=faded!36!gold!36!vellum,
+        opacity=0.58] (-5.30,0.48) rectangle (2.58,-0.46);
+      % the grain lying along it, gone over and pale
+      \foreach \ay/\by/\co in {0.36/0.00/0.20, 0.26/-0.10/0.16,
+        0.16/-0.20/0.20, 0.06/-0.30/0.14, -0.04/-0.40/0.18}{
+        \draw[faded!34!ink, line width=0.50pt, opacity=\co, line cap=round]
+          (-5.28,\ay) .. controls (-3.20,{\ay-0.03}) and (-0.60,{\ay-0.05})
+          .. (2.42,{\by}); }
+      % two knots, one under the light and one gone soft
+      \draw[faded!32!ink, line width=0.50pt, opacity=0.19]
+        (-3.30,-0.02) ellipse [x radius=0.30, y radius=0.062];
+      \draw[faded!30!ink, line width=0.42pt, opacity=0.14]
+        (-3.30,-0.02) ellipse [x radius=0.14, y radius=0.028];
+      \draw[faded!32!ink, line width=0.46pt, opacity=0.17]
+        (-0.70,-0.24) ellipse [x radius=0.22, y radius=0.046];
+      % the pale of the weather lying down the middle of it
+      \shade[inner color=vellum!92!white, outer color=gold!34!faded!26!vellum,
+        opacity=0.24] (-1.40,0.06) ellipse [x radius=2.60, y radius=0.20];
+      % one long shaving taken off by a plane, and gone soft again
+      \draw[faded!30!ink, line width=0.38pt, opacity=0.14, line cap=round]
+        (-4.20,0.300) .. controls (-2.20,0.270) and (0.20,0.220) .. (2.10,0.140);
+      % flecks of the grain, here and there, and no pattern to them
+      \foreach \fx/\fy/\fr/\fo in {-4.62/0.180/0.012/0.18, -2.84/-0.070/0.010/0.15,
+        -1.56/0.120/0.011/0.14, -0.28/-0.180/0.009/0.13, 0.54/0.020/0.010/0.12}{
+        \fill[faded!32!ink, opacity=\fo] (\fx,\fy) ellipse [x radius={\fr*1.7}, y radius=\fr];
+      }
+    \end{scope}
+    \draw[faded!40!ink, line width=0.50pt, opacity=0.34, line cap=round]
+      (-5.30,0.46) -- (2.56,0.10);
+    \draw[vellum!82!white, line width=0.70pt, opacity=0.40, line cap=round]
+      (-5.28,0.470) .. controls (-3.00,0.390) and (-0.40,0.290) .. (2.54,0.115);
+    \draw[faded!38!ink, line width=0.44pt, opacity=0.26, line cap=round]
+      (-5.30,-0.20) -- (2.38,-0.44);
+
+    % the near side of it, in its own shade, running out of the frame
+    \fill[faded!58!ink!28!vellum]
+      (-5.30,-0.20) -- (2.38,-0.44) -- (2.38,-1.14) -- (-5.30,-0.86) -- cycle;
+    \draw[faded!40!ink, line width=0.60pt, opacity=0.34, line cap=round]
+      (-5.30,-0.86) -- (2.38,-1.14);
+    \draw[vellum!84!white, line width=0.36pt, opacity=0.20, line cap=round]
+      (-5.28,-0.872) .. controls (-2.60,-0.930) and (0.40,-1.030) .. (2.36,-1.132);
+    % one hairline in the shade of the near side, going down out of sight
+    \draw[faded!34!ink, line width=0.34pt, opacity=0.18, line cap=round]
+      (-2.10,-0.36) .. controls (-2.24,-0.54) and (-2.16,-0.70) .. (-2.30,-0.84);
+    \foreach \ay/\co in {-0.38/0.16, -0.54/0.13, -0.70/0.10}{
+      \draw[faded!30!ink, line width=0.44pt, opacity=\co, line cap=round]
+        (-5.28,\ay) .. controls (-3.00,{\ay-0.03}) and (-0.60,{\ay-0.06})
+        .. (2.32,{\ay-0.12}); }
+
+    % the cut face at the end of it, a thin bevel turned to the light
+    \fill[faded!54!ink!26!vellum]
+      (2.56,0.10) -- (2.38,-0.44) -- (2.38,-1.14) -- (2.56,-0.66) -- cycle;
+    \draw[faded!36!ink, line width=0.50pt, opacity=0.40, line cap=round]
+      (2.56,0.10) -- (2.56,-0.66);
+    \draw[vellum!80!white, line width=0.34pt, opacity=0.22, line cap=round]
+      (2.555,0.06) -- (2.555,-0.640);
+
+    % ============================================================
+    % —— the eye: a clean dark mouth, and the grain gone and opened it
+    % ============================================================
+    % the mouth itself: a bored hole, its far wall taking the west light and
+    % its near wall in the dark of the wood
+    \begin{scope}
+      \clip (0.80,-0.12) ellipse [x radius=0.285, y radius=0.143];
+      \fill[night!84!ink, opacity=0.95] (0.49,-0.28) rectangle (1.11,0.04);
+      \shade[inner color=night!98!ink, outer color=night!76!ink, opacity=0.60]
+        (0.80,-0.12) ellipse [x radius=0.240, y radius=0.120];
+      % a sliver of the far wall, far down in it, catching what light there is
+      \draw[vellum!76!ash, line width=1.10pt, opacity=0.26, line cap=round]
+        (0.80,-0.12) ++(22:0.250) arc (22:64:0.250 and 0.122);
+    \end{scope}
+    % the bevel of the rim, pale all the way round, so the mouth is a mouth
+    \draw[faded!30!ink, line width=0.46pt, opacity=0.30]
+      (0.80,-0.12) ellipse [x radius=0.300, y radius=0.157];
+    \draw[vellum!90!white, line width=0.52pt, opacity=0.40, line cap=round]
+      (0.80,-0.12) ellipse [x radius=0.300, y radius=0.157];
+    \draw[vellum!88!white, line width=0.46pt, opacity=0.34, line cap=round]
+      (0.54,-0.192) arc (204:316:0.268 and 0.136);
+    % the split: out of the eye, along the grain, widening to the cut
+    \fill[night!72!ink, opacity=0.86]
+      (1.08,-0.158) -- (2.38,-0.280) -- (2.56,-0.230)
+      -- (2.56,-0.560) -- (2.38,-0.520) -- (1.08,-0.236) -- cycle;
+    % the far wall of the split, catching the west where it turns
+    \draw[night!90!ink, line width=0.40pt, opacity=0.30, line cap=round]
+      (1.08,-0.158) -- (2.38,-0.280) -- (2.56,-0.230);
+    \draw[faded!46!ink, line width=0.60pt, opacity=0.26, line cap=round]
+      (1.14,-0.372) .. controls (1.70,-0.420) and (2.30,-0.470) .. (2.54,-0.492);
+    \draw[vellum!86!white, line width=0.42pt, opacity=0.30, line cap=round]
+      (1.20,-0.348) .. controls (1.70,-0.392) and (2.24,-0.438) .. (2.46,-0.462);
+    % a hairline running on ahead of the eye, and one going back
+    \draw[faded!34!ink, line width=0.38pt, opacity=0.30, line cap=round]
+      (1.02,-0.164) .. controls (0.70,-0.136) and (0.40,-0.146) .. (0.06,-0.138);
+    \draw[faded!36!ink, line width=0.28pt, opacity=0.22, line cap=round]
+      (0.56,-0.230) .. controls (0.40,-0.206) and (0.26,-0.212) .. (0.10,-0.204);
+    % the far lip of the split, and the pale shivered edge of it
+    \draw[vellum!90!white, line width=0.50pt, opacity=0.44, line cap=round]
+      (1.12,-0.238) .. controls (1.70,-0.360) and (2.20,-0.470) .. (2.42,-0.520);
+    \draw[vellum!86!white, line width=0.36pt, opacity=0.26, line cap=round]
+      (1.40,-0.232) .. controls (1.90,-0.338) and (2.30,-0.430) .. (2.50,-0.480);
+    % splinters standing up where the grain gave, and no more than that
+    \foreach \sx/\sy/\sz/\so in {1.34/-0.200/0.100/0.34, 1.66/-0.270/0.070/0.28,
+      1.98/-0.350/0.120/0.30, 2.24/-0.430/0.070/0.24}{
+      \draw[faded!34!ink, line width=0.38pt, opacity=\so, line cap=round]
+        (\sx,\sy) -- ++(0.024,\sz);
+      \draw[vellum!88!white, line width=0.24pt, opacity={\so*0.8}, line cap=round]
+        ({\sx+0.005},{\sy+0.008}) -- ++(0.016,{\sz*0.7}); }
+    % rime standing in the mouth of it, needles on their own feet
+    \foreach \cx/\cy/\cr/\co in {1.18/-0.250/0.070/0.34, 1.48/-0.320/0.095/0.30,
+      1.80/-0.390/0.078/0.28, 2.10/-0.450/0.110/0.26}{
+      \foreach \a in {0,60,120}{
+        \draw[vellum!92!white, line width=0.27pt, opacity=\co, line cap=round]
+          (\cx,\cy) ++(\a:\cr) -- ++(\a+180:{1.6*\cr});
+      }
+    }
+
+    % ============================================================
+    % —— the pin: square-cut, pale, turned a little out of true
+    % ============================================================
+    % the pin's own shadow, laid across the top face and over the split
+    \fill[ash!34!night, opacity=0.20]
+      (0.86,-0.132) -- (2.40,-0.330) -- (2.40,-0.430) -- (0.84,-0.232) -- cycle;
+    % the hollow round the foot of it, where it stands away from the wood
+    \fill[night!82!ink, opacity=0.40]
+      (0.76,-0.10) ellipse [x radius=0.062, y radius=0.034];
+    \begin{scope}[shift={(0.76,-0.10)}, rotate=-13]
+      % the body of it, cut square, a hair wider at the head
+      \fill[gold!42!faded!40!vellum]
+        (-0.062,0.00) -- (0.062,0.00) -- (0.068,1.44) -- (-0.068,1.44) -- cycle;
+      % the dark edge of it against the pale air, and the light within
+      \draw[faded!36!ink, line width=0.70pt, opacity=0.52, line cap=round]
+        (-0.062,0.02) -- (-0.068,1.44);
+      \draw[faded!36!ink, line width=0.70pt, opacity=0.52, line cap=round]
+        (0.062,0.02) -- (0.068,1.44);
+      % light down the near edge, and the shade of the far one
+      \draw[vellum!94!white, line width=1.10pt, opacity=0.50, line cap=round]
+        (-0.048,0.04) -- (-0.053,1.40);
+      \draw[faded!38!ink, line width=0.90pt, opacity=0.40, line cap=round]
+        (0.052,0.03) -- (0.058,1.41);
+      \draw[vellum!86!white, line width=0.40pt, opacity=0.26, line cap=round]
+        (0.014,0.06) -- (0.016,1.36);
+      % the grain of ash, straight and short, and one small knot
+      \draw[faded!34!ink, line width=0.38pt, opacity=0.22, line cap=round]
+        (-0.026,0.08) -- (-0.028,1.30);
+      \draw[faded!34!ink, line width=0.32pt, opacity=0.18, line cap=round]
+        (0.034,0.12) -- (0.036,1.18);
+      \draw[faded!32!ink, line width=0.30pt, opacity=0.18]
+        (-0.016,0.94) ellipse [x radius=0.024, y radius=0.056];
+      % the head of it: a chamfer and the end grain showing pale
+      \fill[gold!52!faded!38!vellum] (-0.068,1.44) -- (0.068,1.44)
+        -- (0.058,1.486) -- (-0.058,1.486) -- cycle;
+      \draw[faded!40!ink, line width=0.46pt, opacity=0.38, line cap=round]
+        (-0.068,1.44) -- (0.068,1.44);
+      \draw[vellum!94!white, line width=0.44pt, opacity=0.42, line cap=round]
+        (-0.060,1.486) -- (0.056,1.486);
+      % the rime that took on the head of it in the night
+      \foreach \ny/\nh/\no in {-0.040/0.060/0.30, -0.010/0.100/0.34,
+        0.022/0.056/0.26, 0.048/0.078/0.22}{
+        \draw[vellum!96!white, line width=0.32pt, opacity=\no, line cap=round]
+          (\ny,1.482) -- ++(0.008,\nh); }
+      % one clean line of light lying up the near face to the head
+      \draw[vellum!70!gold!40!faded, line width=0.70pt, opacity=0.30,
+        line cap=round] (-0.046,0.24) -- (-0.050,1.24);
+    \end{scope}
+    % the pale getting round the pin on every side: the gap is the whole point
+    \draw[vellum!90!white, line width=0.56pt, opacity=0.46, line cap=round]
+      (0.56,-0.216) arc (240:296:0.290 and 0.150);
+    \draw[night!86!ink, line width=0.44pt, opacity=0.34, line cap=round]
+      (0.98,-0.196) .. controls (1.06,-0.224) and (1.12,-0.220) .. (1.14,-0.212);
+
+    % ============================================================
+    % —— and the cold standing on the flags, and the whole of it under
+    % ============================================================
+    \foreach \cx/\cy/\cr/\co in {-1.10/-1.44/0.048/0.22, 0.80/-1.62/0.038/0.18,
+      4.30/-1.52/0.042/0.20, -3.60/-1.66/0.036/0.16}{
+      \foreach \a in {0,60,120}{
+        \draw[vellum!94!white, line width=0.27pt, opacity=\co, line cap=round]
+          (\cx,\cy) ++(\a:\cr) -- ++(\a+180:{1.6*\cr});
+      }
+    }
+    \shade[inner color=vellum, outer color=ash!46!night, opacity=0.10]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=vellum!92!gold, outer color=vellum!78!ash, opacity=0.10]
+      (0.00,1.78) ellipse [x radius=6.40, y radius=0.55];
+
+    % —— and what the hole is, said flatly ——
+    \node[font=\FellFont\itshape\small, text=ink!64!faded, opacity=0.92,
+      anchor=east] at (5.02,1.48) {a hole is not obliged};
+  \end{scope}
+\end{tikzpicture}
