@@ -1,0 +1,236 @@
+\begin{tikzpicture}
+  % The chapter's heart: one rule of chalk across the foot of a slate, a
+  % district's houses written over it, and in the middle of the writing a blank
+  % the width of a thumb where no name was ever put down. The blank is a mouth
+  % --- a hole worn clean through the chalk, rimed with the dust of the name
+  % that is not there --- and out of it the voice goes off low and to the right,
+  % thin and dust-pale, ring after ring of it, and nothing is written anywhere.
+  % The foot of the board below the writing is left as it is: the chalk coming
+  % away off it, the wet wind in the stone, and no name for any of it.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— the slate, damp, with the day lying thin and low across it
+    % ============================================================
+    \fill[ash!54!night] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=vellum!24!ash!42!night, outer color=night!66!ink,
+      opacity=0.70] (-2.90,0.90) ellipse [x radius=9.80, y radius=5.20];
+    % a light off the west, thin, and with no weight in it
+    \fill[gold!34!vellum, opacity=0.14, path fading=east]
+      (-5.25,-1.80) rectangle (-0.10,1.80);
+    % the day going off to the east, and the damp standing in the low corners
+    \fill[night!72!ink, opacity=0.34, path fading=west]
+      (1.90,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=night!78!ink, outer color=ash!54!night, opacity=0.30]
+      (-3.40,-1.62) ellipse [x radius=2.90, y radius=0.60];
+    \shade[inner color=night!78!ink, outer color=ash!54!night, opacity=0.24]
+      (3.90,-1.66) ellipse [x radius=2.60, y radius=0.52];
+    % the passes of a cloth, and of a straight edge, half wiped out again
+    \draw[vellum!50!ash, line width=2.00pt, opacity=0.09, line cap=round]
+      (-5.20,0.96) .. controls (-2.20,1.06) and (1.40,0.88) .. (5.20,0.78);
+    \draw[vellum!50!ash, line width=1.40pt, opacity=0.08, line cap=round]
+      (-5.20,-0.52) .. controls (-2.40,-0.44) and (1.60,-0.62) .. (5.20,-0.72);
+    \draw[vellum!54!ash, line width=1.10pt, opacity=0.07, line cap=round]
+      (-5.20,-1.02) .. controls (-3.00,-0.94) and (-0.60,-1.10) .. (1.60,-1.04);
+    \draw[night!72!ink, line width=1.10pt, opacity=0.10, line cap=round]
+      (-5.20,-1.42) .. controls (-1.80,-1.36) and (2.20,-1.50) .. (5.20,-1.46);
+
+    % ============================================================
+    % —— the rule, chalked by a hand that went the long way, and broken
+    % ============================================================
+    \draw[night!82!ink, line width=1.30pt, opacity=0.18, line cap=round]
+      (-5.06,0.126) .. controls (-3.20,0.150) and (-1.60,0.128) .. (-0.62,0.146);
+    \draw[night!82!ink, line width=1.30pt, opacity=0.16, line cap=round]
+      (0.82,0.140) .. controls (2.40,0.156) and (3.80,0.120) .. (5.06,0.130);
+    \draw[vellum!56!ash, line width=2.20pt, opacity=0.10, line cap=round]
+      (-5.04,0.158) .. controls (-3.20,0.182) and (-1.60,0.160) .. (-0.62,0.178);
+    \draw[vellum!56!ash, line width=2.20pt, opacity=0.09, line cap=round]
+      (0.82,0.172) .. controls (2.40,0.188) and (3.80,0.152) .. (5.04,0.162);
+    \draw[vellum!88!white, line width=0.70pt, opacity=0.26, line cap=round]
+      (-5.04,0.158) .. controls (-3.20,0.182) and (-1.60,0.160) .. (-0.62,0.178);
+    \draw[vellum!88!white, line width=0.68pt, opacity=0.22, line cap=round]
+      (0.82,0.172) .. controls (2.40,0.188) and (3.80,0.152) .. (5.04,0.162);
+    % crumbs of chalk along the rule, where it was written on
+    \foreach \cxx/\cyy/\crr/\coo in {-4.62/0.150/0.011/0.30, -3.12/0.156/0.009/0.26,
+      -2.06/0.152/0.012/0.24, -1.32/0.158/0.009/0.22, 1.42/0.166/0.010/0.20,
+      2.20/0.170/0.009/0.16, 3.44/0.158/0.011/0.14, 4.40/0.156/0.009/0.12}{
+      \fill[vellum!88!white, opacity=\coo] (\cxx,\cyy) circle (\crr);
+    }
+    % a lower ruling, older than this day's writing, nearly gone
+    \draw[vellum!80!white, line width=0.50pt, opacity=0.10, line cap=round]
+      (-5.04,-0.560) .. controls (-3.60,-0.542) and (-2.40,-0.570) .. (-1.44,-0.556);
+
+    % ============================================================
+    % —— the writing: houses, on the left thick, on the right going off
+    % ============================================================
+    \foreach \cc/\nstr/\nh/\strd/\op/\jj in {
+      -4.92/3/0.24/0.092/0.72/0, -4.46/4/0.27/0.088/0.76/1,
+      -3.96/3/0.22/0.090/0.66/2, -3.36/4/0.28/0.094/0.72/1,
+      -2.84/3/0.24/0.088/0.62/0, -2.30/4/0.26/0.092/0.66/2,
+      -1.76/3/0.22/0.090/0.58/0, -1.20/4/0.28/0.094/0.60/1,
+      -0.66/3/0.24/0.088/0.50/2, 0.98/3/0.26/0.092/0.46/0,
+      1.52/4/0.22/0.088/0.48/1, 2.04/3/0.28/0.090/0.42/2,
+      3.10/4/0.24/0.094/0.38/0, 3.64/3/0.26/0.088/0.36/1,
+      4.18/4/0.22/0.092/0.30/2, 4.74/3/0.26/0.090/0.28/0}{
+      \foreach \idx in {1,...,\nstr}{
+        \pgfmathsetmacro{\ppx}{\cc+\strd*(\idx-1)}
+        \pgfmathsetmacro{\hgt}{\nh*(0.64+0.14*mod(\idx+\jj,3))}
+        \pgfmathsetmacro{\skw}{0.022*mod(\idx*5+\jj*3,4)-0.033}
+        \pgfmathsetmacro{\bw}{0.012*mod(\idx*2+\jj,3)-0.012}
+        \pgfmathsetmacro{\lwi}{0.72+0.26*mod(\idx+\jj,3)}
+        \draw[vellum!92!white, line width=\lwi pt, opacity=\op, line cap=round]
+          (\ppx,{0.158+\bw}) .. controls ({\ppx+\skw},{0.158+\bw+0.50*\hgt})
+          and ({\ppx+1.4*\skw},{0.158+\bw+0.84*\hgt})
+          .. ({\ppx+2.0*\skw},{0.158+\bw+\hgt});
+        \pgfmathtruncatemacro{\has}{mod(\idx+\jj,3)}
+        \pgfmathsetmacro{\lwj}{\lwi*0.78}
+        \ifnum\has=0
+          \draw[vellum!92!white, line width=\lwj pt, opacity={\op*0.80},
+            line cap=round]
+            ({\ppx+1.9*\skw},{0.158+\bw+0.58*\hgt})
+            -- ({\ppx+\strd},{0.158+\bw+0.52*\hgt});
+        \fi
+        \fill[vellum!84!white, opacity={\op*0.24}]
+          (\ppx,{0.158+\bw}) circle (0.010);
+      }
+    }
+    % where a leaf was passed over nine times, in one breath, and let lie
+    \shade[inner color=night!72!ink, outer color=ash!54!night, opacity=0.30]
+      (2.62,0.34) ellipse [x radius=0.40, y radius=0.20];
+    \draw[vellum!90!white, line width=0.36pt, opacity=0.14, line cap=round]
+      (2.44,0.158) .. controls (2.46,0.30) and (2.50,0.38) .. (2.52,0.40);
+    \draw[vellum!90!white, line width=0.32pt, opacity=0.10, line cap=round]
+      (2.76,0.158) .. controls (2.78,0.30) and (2.82,0.36) .. (2.84,0.38);
+
+    % an older line, smudged out, still faintly there under the rule
+    \shade[inner color=night!80!ink, outer color=ash!54!night, opacity=0.14]
+      (-4.30,-0.34) ellipse [x radius=0.68, y radius=0.13];
+    \draw[vellum!90!white, line width=0.44pt, opacity=0.10, line cap=round]
+      (-4.74,-0.36) .. controls (-4.72,-0.22) and (-4.68,-0.16) .. (-4.66,-0.14);
+    \draw[vellum!90!white, line width=0.40pt, opacity=0.08, line cap=round]
+      (-4.44,-0.36) .. controls (-4.42,-0.24) and (-4.38,-0.18) .. (-4.36,-0.16);
+
+    % ============================================================
+    % —— the blank: a hole worn clean through the chalk, and it is a mouth
+    % ============================================================
+    % the light lying in the mouth of the board, where the word comes out
+    \shade[inner color=vellum!52!ash, outer color=ash!54!night, opacity=0.20]
+      (0.24,-0.02) ellipse [x radius=1.70, y radius=0.86];
+    \shade[inner color=vellum!56!ash, outer color=ash!54!night, opacity=0.16]
+      (0.26,-0.02) ellipse [x radius=1.10, y radius=0.56];
+    % the dust of the name that is not there, banked and drifting a little
+    \shade[inner color=vellum!58!ash, outer color=ash!54!night, opacity=0.20]
+      (0.06,-0.02) ellipse [x radius=0.86, y radius=0.36];
+    % the blank itself: a hole worn through the chalk, and the corners of it
+    \fill[night!97!ink, opacity=0.96]
+      (-0.60,0.128) .. controls (-0.36,0.236) and (-0.10,0.222) .. (0.10,0.214)
+      .. controls (0.40,0.204) and (0.64,0.162) .. (0.72,0.116)
+      .. controls (0.60,-0.028) and (0.36,-0.190) .. (0.06,-0.206)
+      .. controls (-0.24,-0.222) and (-0.52,-0.040) .. (-0.60,0.128) -- cycle;
+    % the bevel of the scrape, catching the west light along the upper lip
+    \draw[vellum!92!white, line width=0.80pt, opacity=0.46, line cap=round]
+      (-0.34,0.200) .. controls (-0.10,0.214) and (0.14,0.216) .. (0.32,0.222);
+    \draw[vellum!92!white, line width=0.52pt, opacity=0.16, line cap=round]
+      (0.40,0.212) .. controls (0.56,0.196) and (0.64,0.164) .. (0.67,0.132);
+    \draw[vellum!92!white, line width=0.66pt, opacity=0.30, line cap=round]
+      (-0.48,0.080) .. controls (-0.49,0.116) and (-0.50,0.128) .. (-0.49,0.140);
+    % the lower lip of it, in chalk dust, and broken in the middle
+    \draw[vellum!88!white, line width=0.56pt, opacity=0.22, line cap=round]
+      (0.58,0.010) .. controls (0.50,-0.086) and (0.32,-0.164) .. (0.12,-0.180);
+    \draw[vellum!92!white, line width=0.62pt, opacity=0.24, line cap=round]
+      (-0.08,-0.192) .. controls (-0.26,-0.190) and (-0.40,-0.110) .. (-0.47,-0.010);
+    % the far lip of the blank, seen small and pale down inside it
+    \draw[vellum!54!ash, line width=0.46pt, opacity=0.10, line cap=round]
+      (-0.26,-0.150) .. controls (0.00,-0.180) and (0.24,-0.166) .. (0.42,-0.126);
+    % and the thumb's long smear going off to the right of it, in the dust
+    \shade[inner color=vellum!50!ash, outer color=ash!54!night, opacity=0.16]
+      (0.98,0.09) ellipse [x radius=0.46, y radius=0.16];
+    % crumbs of it, thrown out where the chalk was scraped back
+    \foreach \dx/\dy/\dr/\do in {-0.46/0.216/0.015/0.44, -0.52/0.150/0.010/0.34,
+      0.62/0.170/0.014/0.40, 0.66/0.096/0.009/0.30, -0.30/0.268/0.011/0.30,
+      0.34/-0.236/0.013/0.32, 0.02/-0.252/0.009/0.24, 0.58/-0.086/0.010/0.26}{
+      \fill[vellum!92!white, opacity=\do] (\dx,\dy) circle (\dr);
+    }
+
+    % ============================================================
+    % —— the voice: out of the blank, low, to the right, and thinning
+    % ============================================================
+    % the breath still standing where the word came out
+    \shade[inner color=vellum!54!ash, outer color=ash!54!night, opacity=0.26]
+      (0.62,-0.16) ellipse [x radius=0.46, y radius=0.30];
+    % the innermost arc, close and loud
+    \draw[vellum!70!ash, line width=2.60pt, opacity=0.10, line cap=round]
+      (0.72,0.11) ++(-70:0.56) arc (-70:50:0.56);
+    \draw[vellum!94!white, line width=0.62pt, opacity=0.56, line cap=round,
+      dash pattern=on 11pt off 1.6pt]
+      (0.72,0.11) ++(-70:0.56) arc (-70:50:0.56);
+    % the second
+    \draw[vellum!70!ash, line width=2.20pt, opacity=0.08, line cap=round]
+      (0.72,0.11) ++(-62:1.06) arc (-62:40:1.06);
+    \draw[vellum!94!white, line width=0.52pt, opacity=0.42, line cap=round,
+      dash pattern=on 10pt off 3.0pt]
+      (0.72,0.11) ++(-62:1.06) arc (-62:40:1.06);
+    % the third, begun to break up
+    \draw[vellum!70!ash, line width=1.90pt, opacity=0.06, line cap=round]
+      (0.72,0.11) ++(-54:1.60) arc (-54:30:1.60);
+    \draw[vellum!94!white, line width=0.46pt, opacity=0.30, line cap=round,
+      dash pattern=on 8pt off 5.5pt]
+      (0.72,0.11) ++(-54:1.60) arc (-54:30:1.60);
+    % the outermost, only where the dust caught and held
+    \draw[vellum!70!ash, line width=1.60pt, opacity=0.05, line cap=round]
+      (0.72,0.11) ++(-46:2.20) arc (-46:22:2.20);
+    \draw[vellum!94!white, line width=0.40pt, opacity=0.20, line cap=round,
+      dash pattern=on 4.0pt off 6.5pt]
+      (0.72,0.11) ++(-46:2.20) arc (-46:22:2.20);
+    % —— and the dust gone off it, half of it settling, half of it not ————
+    \foreach \sx/\sy/\sr/\so in {1.14/0.42/0.012/0.30, 1.16/-0.46/0.013/0.34,
+      1.44/0.58/0.011/0.24, 1.52/-0.66/0.012/0.30, 1.70/0.10/0.010/0.22,
+      1.86/0.02/0.010/0.20, 1.98/-0.92/0.012/0.24, 2.22/-0.30/0.009/0.18,
+      2.32/0.30/0.010/0.15, 2.44/-1.14/0.012/0.17, 2.60/0.06/0.009/0.13,
+      2.72/-0.62/0.010/0.14, 2.96/-1.34/0.011/0.12, 3.10/-0.28/0.010/0.11,
+      3.34/0.14/0.009/0.10, 3.52/-0.84/0.010/0.09, 3.86/-0.34/0.009/0.08,
+      4.14/-1.02/0.010/0.07}{
+      \fill[vellum!90!white, opacity=\so] (\sx,\sy) circle (\sr);
+      \draw[vellum!90!white, line width=0.26pt, opacity={\so*0.7}, line cap=round]
+        (\sx,\sy) -- ++(0.034,0.004);
+    }
+
+    % ============================================================
+    % —— and the foot of the board below the writing: chalk, and weather
+    % ============================================================
+    % —— and the chalk coming away off the board, and lying where it fell ——
+    \foreach \sx/\sy/\sr/\so in {-4.96/-0.74/0.012/0.16, -4.62/-0.98/0.010/0.14,
+      -4.30/-0.62/0.009/0.12, -3.94/-1.16/0.011/0.12, -3.62/-0.82/0.009/0.10,
+      -3.06/-0.58/0.010/0.10, -2.52/-1.00/0.011/0.09, -2.10/-0.66/0.009/0.08,
+      -1.48/-0.94/0.010/0.08, -0.92/-0.52/0.009/0.07, -0.30/-1.10/0.011/0.07,
+      0.46/-0.56/0.009/0.06, -4.80/-1.42/0.010/0.07, -3.30/-1.44/0.011/0.06}{
+      \fill[vellum!86!white, opacity=\so] (\sx,\sy) circle (\sr);
+      \draw[vellum!86!white, line width=0.24pt, opacity={\so*0.6}, line cap=round]
+        (\sx,\sy) -- ++(0.028,0.003);
+    }
+    % a long smear where a sleeve went over it, near the foot of the board
+    \draw[vellum!50!ash, line width=2.60pt, opacity=0.04, line cap=round]
+      (-5.20,-1.20) .. controls (-4.40,-1.14) and (-3.60,-1.28) .. (-2.90,-1.22);
+    % and the wet wind lying in it: skeins that have not gone off yet
+    \draw[vellum!54!ash, line width=1.30pt, opacity=0.08, line cap=round]
+      (-5.18,-0.90) .. controls (-4.30,-0.84) and (-3.32,-0.96) .. (-2.42,-0.88);
+    \draw[vellum!54!ash, line width=0.80pt, opacity=0.04, line cap=round]
+      (-5.10,-1.62) .. controls (-4.20,-1.56) and (-3.14,-1.66) .. (-2.24,-1.60);
+    \draw[night!76!ink, line width=0.70pt, opacity=0.07, line cap=round]
+      (-5.16,-0.98) .. controls (-4.24,-0.92) and (-3.28,-1.04) .. (-2.36,-0.96);
+
+    % ============================================================
+    % —— the dust lying along the foot of it, and the whole gone under
+    % ============================================================
+    \shade[inner color=vellum!46!ash, outer color=night!62!ink, opacity=0.10]
+      (0.20,-1.78) ellipse [x radius=6.60, y radius=0.52];
+    \shade[inner color=vellum, outer color=night!30!ink, opacity=0.09]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— and what was said, flatly, over the blank ————
+    \node[font=\FellFont\itshape\small, text=vellum!64!faded, opacity=0.92,
+      anchor=west] at (-4.94,1.24) {here, and nobody sent};
+  \end{scope}
+\end{tikzpicture}
