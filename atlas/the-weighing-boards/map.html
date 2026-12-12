@@ -446,11 +446,12 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
     }
     /* the rail: two bars on six posts, and a shadow under them */
     E('path',{d:'M1348 860 q212 -10 428 -6 l0 6 q-216 -4 -428 6 z',fill:'#8a7346',opacity:0.25},g);
-    E('path',{d:'M1348 854 q212 -10 428 -6',fill:'none',stroke:INK,'stroke-width':3.8},g);
-    E('path',{d:'M1348 876 q212 -10 428 -6',fill:'none',stroke:INK,'stroke-width':2.2,opacity:0.85},g);
+    E('path',{d:'M1348 852 q212 -10 428 -6',fill:'none',stroke:INK,'stroke-width':4.6},g);
+    E('path',{d:'M1348 876 q212 -10 428 -6',fill:'none',stroke:INK,'stroke-width':2.8,opacity:0.9},g);
     for(i=0;i<6;i++){
       var px2=1352+i*83;
-      E('path',{d:'M'+px2+' '+rr(850,858).toFixed(1)+' l-2 36',fill:'none',stroke:INK,'stroke-width':2.8},g);
+      E('path',{d:'M'+px2+' '+rr(850,858).toFixed(1)+' l-2 36',fill:'none',stroke:INK,'stroke-width':3.2},g);
+      E('path',{d:'M'+(px2+4)+' '+rr(850,858).toFixed(1)+' l-2 36',fill:'none',stroke:'#8a7346','stroke-width':1.2,opacity:0.5},g);
       E('path',{d:'M'+(px2-6)+' '+(rr(884,890)).toFixed(1)+' q6 4 12 0',fill:'none',stroke:FADE,'stroke-width':1},g);
     }
     /* a rope-end looped on the rail */
@@ -483,10 +484,10 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
     }
     /* the watch-post on the wall, with its soft notice and the slate beneath */
     E('path',{d:'M1044 990 l0 66',fill:'none',stroke:INK,'stroke-width':4.4},g);
-    E('path',{d:'M1012 998 l66 0 l-4 26 q-30 6 -58 0 z',fill:'#e3d5b2',stroke:INK,'stroke-width':1.2,
-      transform:'rotate(-2 1044 1010)'},g);
-    E('path',{d:'M1030 1006 q26 -4 44 0 M1028 1014 q22 -3 34 0 M1033 1022 q16 -2 24 0',
-      fill:'none',stroke:FADE,'stroke-width':0.8,opacity:0.6},g);
+    E('path',{d:'M1024 1000 l44 0 l-3 18 q-20 4 -38 0 z',fill:'#e3d5b2',stroke:INK,'stroke-width':1,
+      transform:'rotate(-2 1046 1008)'},g);
+    E('path',{d:'M1030 1006 q16 -3 30 0 M1029 1012 q13 -2 22 0',
+      fill:'none',stroke:FADE,'stroke-width':0.7,opacity:0.6},g);
     E('path',{d:'M1024 1052 l40 -2 l2 14 l-40 2 z',fill:'#4a4a44',stroke:INK,'stroke-width':1},g);
     /* the watch's ground behind the wall: fire, counter, keeper, entered faint */
     var gw=E('g',{opacity:0.72},g);
@@ -999,6 +1000,33 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
     figure(196,1040,0.95,{hood:true,op:0.85});
   })();
 
+  /* barrels, crates and a cart along the row, and a knot of talkers by the pot row */
+  (function(){
+    var g=E('g',{},gStruct);
+    function barrel(x,y,r,h){
+      E('ellipse',{cx:x,cy:y+h,rx:r,ry:r*0.34,fill:'#7c6238',opacity:0.2},g);
+      E('path',{d:'M'+(x-r)+' '+y+' l0 '+h+' q'+r+' 5 '+(2*r)+' 0 l0 -'+h+' z',fill:'#c9ad7f',stroke:INK,'stroke-width':1.2},g);
+      E('ellipse',{cx:x,cy:y,rx:r,ry:r*0.34,fill:'#dcc9a2',stroke:INK,'stroke-width':1.1},g);
+      E('path',{d:'M'+(x-r)+' '+(y+h*0.35)+' q'+r+' 5 '+(2*r)+' 0 M'+(x-r)+' '+(y+h*0.72)+' q'+r+' 5 '+(2*r)+' 0',
+        fill:'none',stroke:FADE,'stroke-width':0.9,opacity:0.7},g);
+    }
+    barrel(660,470,11,26); barrel(690,474,10,22);
+    barrel(900,470,10,24);
+    E('path',{d:'M548 528 l40 -3 l0 22 l-40 3 z',fill:'#cdb083',stroke:INK,'stroke-width':1.2},g);
+    E('path',{d:'M552 536 l30 -2 M552 544 l30 -2',fill:'none',stroke:FADE,'stroke-width':0.8,opacity:0.6},g);
+    /* a two-wheeled cart, shafts down */
+    E('path',{d:'M820 552 l58 -4 l0 12 l-58 4 z',fill:WOOD,stroke:INK,'stroke-width':1.3},g);
+    E('circle',{cx:876,cy:572,r:12,fill:'none',stroke:INK,'stroke-width':1.8},g);
+    for(i=0;i<8;i++){
+      E('line',{x1:876,y1:572,x2:876+Math.cos(i/8*6.28)*12,y2:572+Math.sin(i/8*6.28)*12,stroke:FADE,'stroke-width':0.7},g);
+    }
+    E('path',{d:'M820 556 l-20 -10',fill:'none',stroke:INK,'stroke-width':1.6},g);
+    /* talkers */
+    figure(252,772,0.92,{hood:true,op:0.9});
+    figure(278,762,0.95,{hat:true,op:0.9});
+    figure(302,774,0.88,{hood:true,op:0.9});
+  })();
+
   /* ==== straw, chaff and rope-ends in the corners of the square ==== */
   for(i=0;i<90;i++){
     var stx=rr(300,1900), sty=rr(460,1000);
@@ -1064,8 +1092,8 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   (function(){
     var rg=E('radialGradient',{id:'vig',cx:'48%',cy:'52%',r:'78%'},defs);
     E('stop',{offset:'0%','stop-color':'#f6ecd2','stop-opacity':0},rg);
-    E('stop',{offset:'62%','stop-color':'#7a5a30','stop-opacity':0.06},rg);
-    E('stop',{offset:'100%','stop-color':'#4a3018','stop-opacity':0.22},rg);
+    E('stop',{offset:'70%','stop-color':'#7a5a30','stop-opacity':0.04},rg);
+    E('stop',{offset:'100%','stop-color':'#4a3018','stop-opacity':0.13},rg);
     E('rect',{x:36,y:36,width:2328,height:1528,fill:'url(#vig)'},gFrame);
   })();
 
