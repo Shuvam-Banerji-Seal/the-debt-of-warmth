@@ -1,23 +1,25 @@
 ---
 title: "The Word Against, Being a Page from the Answer-Book Kept at the Assessor's House in Slate Row, Sill, through Tallow, Ember and Ash of Y.H. 811, with the Figures Set, the Words Given, the Findings, and the Places Where the Book Has No Column"
-kind: "A page from the assessor's answer-book, kept on the counter by the under-clerk who hears the word against; figures in Ledgerhand, the words in the householder's own tongue as they were given, the findings in the assessor's hand, a College clerk's strike through the allowance and through the wall-entry, both drawn back underneath, a carter's boy's fingermark in tallow, a peat ring at the foot, and a line nobody will own"
-provenance: "Written at Sill in the assessor's house in Slate Row, begun at the Opening of the Slates, Ilmen 1, Y.H. 806, and kept through the Thin Year; this leaf covers Tallow through Ash of Y.H. 811, the year of the Long Cold, when the figure in the district was raised and the notice was not. It survives as two leaves of foolscap sewn with wire and kept under the answer-slate in the board cover: an iron-gall thumb at the head, a barley husk shut in the fold, a carter's boy's fingermark in tallow at the third entry, a green bead of lead glaze in the lower corner, a black peat ring at the foot where a block stood overnight, a damp tide-line along the outer fold from the queue at the door, a small square of bare paper where a word was scraped away, two corrections in borrowed hands, and one line at the foot that has never been claimed"
-relates_to: [Sill, Slate Row, the assessor's house, the answer-book, the answer-slate, the counter, the Court's room, Low Kiln, High Kiln, Nine Pots, Cold Acre, Mud End, Stonemouth, the Fishstairs, the Clay Road, the Cross, the Long Cold, the Thin Year, the levy, one in twelve, the deduction, the measure, embers, the worth, the collector, cold iron, the full note, flat note, Ledgerhand, the College of Assessors, the notice, Account-day, the Opening of the Slates, the wall, the beast, the foundling, the hearth-maid, the clay-bound, the returned thin, the grey hand, the Hearth, the Ash, the Last Day, Grathic, bit, mark, barley, tallow, grey wool, lead glaze, Y.H. 811]
+kind: "A page from the assessor's answer-book, kept on the counter by the under-clerk who hears the word against; figures in Ledgerhand, the words in the householder's own tongue as they were given, the findings in the assessor's hand, a College clerk's strike through the allowance, a second hand's strike through the wall-entry, both drawn back underneath, a carter's boy's fingermark in tallow, a peat ring at the foot, and a line nobody will own"
+provenance: "Written at Sill in the assessor's house in Slate Row, begun at the Opening of the Slates, Ilmen 1, Y.H. 806, and kept through the Thin Year; this leaf covers Tallow through Ash of Y.H. 811, the year of the Long Cold, when the levy in the district was raised and the notice was not. It survives as two leaves of foolscap sewn with wire and kept under the answer-slate in the board cover: an iron-gall thumb at the head, a barley husk shut in the fold, a carter's boy's fingermark in tallow at the third entry, a green bead of lead glaze in the lower corner, a black peat ring at the foot where a block stood overnight, a damp tide-line along the outer fold from the queue at the door, a small square of bare paper where a word was scraped away, two corrections in borrowed hands, and one line at the foot that has never been claimed"
+relates_to: [Sill, Slate Row, the assessor's house, the answer-book, the answer-slate, the counter, the Court's room, Low Kiln, High Kiln, Nine Pots, Mud End, the Fishstairs, the Clay Road, the Cross, the Long Cold, the Thin Year, the levy, one in twelve, the deduction, the measure, embers, the worth, the collector, cold iron, Ledgerhand, the College of Assessors, the notice, Account-day, the Opening of the Slates, the wall, the beast, the foundling, the hearth-maid, the clay-bound, the returned thin, grey fingers, the Hearth, the Ash, Grathic, mark, barley, tallow, lead glaze, Y.H. 811]
 ---
 
 I keep the answer-book. It lies under the answer-slate on the counter of the assessor's house in Slate Row, and it is the only book in this house that a householder is allowed to see open. The slate is turned face down when the door opens. The figure is read first, because a figure read after the word is a figure the word has already leaned on. Then the word is heard, standing, and the assessor finds, and I write the finding in the same hand as the figure so that no man can tell, by looking at the writing, which of the two came first.
 
-The book is not a court. A court has a day and a room and a bell; the answer-book has a counter, a queue, and the hours the counter is open. A person who comes to the counter has already had the figure read to them, at the Cross or at the door, and has already stood where the custom stands them. What is left to them is a word. The book is where the word is entered.
+The book is not a court. A court has a day and a room and a bell; the answer-book has a counter, a queue, and the hours the counter is open. A person who comes to the counter has already had the figure read to them, at the Cross or at the door, and has already stood where the custom puts them. What is left to them is a word. The book is where the word is entered.
 
 A word against is a figure the house says instead of the figure read, or a thing the house says because it has no figure. The ground is why. I write both, and the ground is usually longer than the word.
 
 The district argues in what it has: marks, loaves, days, peat, a coat, a child, a hand. The book answers in embers. I write both. The two are not a sum, and the space between them is where this book lives.
 
+The figure set against a house is the house's keeping, not the sum of the people in it. A person struck out of a house is a vessel struck, and the figure moves by what the house kept of them, which is usually less than a mouth expects. The district has never accepted this, and the book has never explained it twice.
+
 # The form of the word against
 
-1. The word is made standing. A person who sits has come to stay; a person standing has come to say a thing and go. The stool is behind the counter and not in front of it.
+1. The word is given standing. A person who sits has come to stay; a person standing has come to say a thing and go. The stool is behind the counter and not in front of it.
 
-2. The figure is read first and read twice. The second reading is the one entered. A figure heard once is a figure the word has already leaned on.
+2. The figure is read first and read twice. The second reading is the one entered.
 
 3. The word is entered in the tongue it was given. A word translated before it is written is a word the clerk has already decided.
 
@@ -33,19 +35,19 @@ The district argues in what it has: marks, loaves, days, peat, a coat, a child, 
 
 *Figures in Ledgerhand, from the slate. The words are as they were given, in the tongue they were given in. The findings are the assessor's. The remarks are mine and are not part of the finding.*
 
-| Day | Vessel, as the slate has it | Figure set | The word against | The ground, as given | Finding | Remark |
+| Day | Vessel, as the slate has it | Figure set | The word against (figure or none) | The ground, as given | Finding | Remark |
 |---|---|---|---|---|---|---|
-| Tallow 13 | A peat-wife of Mud End, the third house from the landing. *Reed* | 26 | 21 | "The stack is not a room. The figure is for the stack." | Figure stands. Fuel is not a vessel. | She cut the peat herself and stacked it through the ice. The stack had been counted as a room. She said a stack is a thing that burns. The assessor said that is what a room is. |
+| Tallow 13 | A peat-wife of Mud End, the third house from the landing. *Reed* | 26 | 21 | "The stack is not a room. The figure is for the stack." | Figure stands. Fuel is not a vessel. | The stack had been counted as a room. She said a stack is a thing that burns. The assessor said that is what a room is. |
 | Tallow 19 | A potter of Nine Pots, the third kiln. *Saggar* | 46 | 52 | "The firing took nine days and the kiln took two of them." | Figure stands. The kiln is not entered here. | He counted the nine on his fingers and put the fingers on the counter. The counter is not a slate. |
 | Tallow 26 | A carter hired at the Cross, the Clay Road. *Barrow* | 38 | 41 | "The ox is mine. I fed it through the ice." | Refused. A beast's measure is the beast's. The hay is the man's. | He asked where the hay was entered. The book has a column for hay, and it is not this one. |
 | Ember 2 | A foundling at the Fishstairs, no house-name. | 12 | The name | "I wrote it. The child is my house's." | Entered as a birth, not a worsening. No house stands. | The maid stood where a house would have stood. The book has no column for a maid. |
 | Ember 9 | A glaze-room girl of High Kiln. *Glaze* | 33 | 35 | "The pale line was at her gum before the draw." | Allowed 34. The line entered as a cost, not a fault. | Her mother asked whether the line would go. The assessor said the figure stands. Both were true. |
-| Ember 12 | A clay-bound hand of the south bank. *Staple* | 44 | seven years | "The term is seven years. My measure is my master's until it is out." | The measure stands to the household. The term is not entered here. | He laid his wrist on the counter where the clip goes. The clerk moved the ink. |
+| Ember 12 | A clay-bound hand of the south bank. *Staple* | 44 | seven years | "The household says my measure is its holding until the term is out." | The measure stands to the hand. The term is not entered here. | He laid his wrist on the counter where the clip goes. The clerk moved the ink. |
 | Ember 20 | The peat-wife of Mud End, the third house. *Reed* | 26 | 24 | "The son is at the eel boards. There are three in the house, not four." | Allowed 24. One vessel struck. The son's day entered as absence. | She said his name once and would not say it again. The finding was written in the same hand as the figure. |
 | Ember 21 | A woman of Mud End returned thin. *Second* | 18 | 31 | "I am the same woman. My name is on the roll." | The name stands. The figure stands. The book does not join them. | She said her old name twice. The second time she said it to the slate. |
 | Ember 28 | A household of Low Kiln, two rooms and a kiln. *Clay* | 33 | The levy | "You read one in twelve and took three." | The notice is printed. The figure is written. | She counted three from twelve on her fingers and would not put them down. The difference is not a column. |
 | Ash 4 | A collector of the Sill table. *Grey* | 51 | 49 | "The grey in my fingers is the trade's cost. Enter it against the Court." | Refused. The trade is not a column. | He held out his fingers. The grey was on the leaf before the finding was written, and nobody will own it. |
-| Ash 8 | The peat-wife of Mud End, the third house. *Reed* | 24 | A question | "What is the figure for?" | The book has no column for a question. | The assessor said, "For the Hearth." She said, "Which hearth?" She set a peat block on the counter. The assessor would not have it. She left it there. |
+| Ash 8 | The peat-wife of Mud End, the third house. *Reed* | 24 | A question | "What is the figure for?" | The book has no column for a question. | The assessor said, "For the Hearth." She said, "Which hearth?" She set a peat block on the counter and left it there. |
 | Ash 9 | A man of the north road, no house. | 15 | No word | "Read it twice. He would not put a word." | The figure stands. The man is not entered. | He went out before the finding was written. The clerk wrote it in the same hand as the figure. |
 
 # The grounds that are not grounds
@@ -83,7 +85,7 @@ There is a bare square at the foot of the second leaf where I began to write the
 
 *The name stands. The figure stands. The book does not join them.*
 
-Six findings. I have written all of them this tend. The first is the one that keeps the house; the last is the one that keeps the book.
+Six findings. The rest are the same six with a different noun in them. The first keeps the house; the last keeps the book.
 
 # The answer-counter song
 
