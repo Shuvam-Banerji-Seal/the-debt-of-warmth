@@ -48,6 +48,8 @@ Ash is the eleventh month and the only one whose first day is not marked. On Ash
 
 Because it is the longest and the leanest month, the district gives it two names in the same breath and neither is official: **the month a house counts its dead**, and **the month it counts its wood**. A poor house that has neither says the second count is the first. Neither phrase is written in any notice, and no Court clerk would enter it.
 
+Ash keeps one weather that is famous and untrustworthy: **the false thaw**. A west wind comes round in the night, the frost goes out of the top of the ground, water stands in the ruts and runs in the drains, and the snow comes off the wall-tops in small falls; within a day or two the yard has declared a season and repriced everything by it. **The ice is still in the ground underneath.** The wind goes round north and the water takes a skin and then a lid inside six hours, and the thaw's bill — the mud, the wet wood, the shored wall, the pots broken at the ramp — is presented and settled and nobody is billed by name. A saying of the slip pits at Low Kiln puts it: **a thaw in Ash is the air promising a thing the ground has not agreed to.** The district knows this and falls for it every year, because for two days a thaw is warmer than a frost and a mouth will believe a season before it believes a rut.
+
 ### Weeks
 
 A week is a **tend**, ten days long. Every month contains three whole tends: days 1–10, 11–20 and 21–30. The tenth day of each tend is Account-day. The tend-days are Firstday, Secondday, Thirdday, Fourthday, Fifthday, Sixthday, Seventhday, Eighthday, Ninthday and Tenthday.
