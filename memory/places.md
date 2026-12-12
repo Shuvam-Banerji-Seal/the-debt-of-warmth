@@ -2080,8 +2080,13 @@ Packed clay over corduroy, five days by cart in Grain and six in Silt; surfaced 
 ### The ford road
 **Kind:** local road, river way. **Region:** the Clay Yard and the low ground of Low Kiln, Sill.
 A rutted winter road that leaves the bottom of the Clay Yard where the flags give up and runs down through the wet ground toward the river crossing below Low Kiln. It is not a Court road and carries no box: it is the way a carrier takes when the clay road is longer than the errand, and the way a woman with a pail goes when she wants the water and not the market. In a dry cold the ruts hold frost and give a boot back with the sound of a thing being walked on.
-**Relations:** Begins at the foot of \place{the Clay Yard}, off \place{the clay road}, and runs south-west toward the Ilm below the district; the \place[the river]{Ilm} lies along its lower end and \place{Greybank} is a direction the long way round.
+**Relations:** Begins at the foot of \place{the Clay Yard}, off \place{the clay road}, and runs south-west toward the Ilm below the district; the \place[the river]{Ilm} lies along its lower end and \place{Greybank} is a direction the long way round. The crossing at its end is \place{the low ford}, drawn on `atlas/low-kiln`.
 On Grain 15, Y.H. 814 (Day 589) Hessa Rale went out at the bottom of the yard and turned toward the ford road with a narrow slate still under her arm, unread; no destination beyond the road was named or entered, and the turning was a direction and not a sighting.
+
+### the low ford
+**Kind:** ford, crossing. **Region:** the Ilm below Low Kiln, Sill.
+The river crossing at the foot of the ford road, below the barley fields and the Slip Brook's mouth, where the water shallows over a bar of stones and a cart or a woman with a pail goes over and does not pay. It is not the winter ford at Greybank and carries no name in the Court's books; the stones are set a stride apart and the water between them goes over a boot to the ankle in Seed and to the knee in Silt. Nobody has counted the stones, and the road on the far side goes south toward the Old Kiln.
+**Relations:** At the lower end of \place[the ford road]{the ford road}, on \place{the Ilm} below \place[Low Kiln]{Low Kiln}; the south bridge lies downriver and to the east, the Old Kiln one league south beyond the water. Drawn on `atlas/low-kiln` with the stone bar and the crossing ruts.
 
 ### The second rise
 **Kind:** road-place, local. **Region:** the clay road above the Vail house, Low Kiln, Sill.
