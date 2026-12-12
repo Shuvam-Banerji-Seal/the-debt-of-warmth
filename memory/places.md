@@ -437,6 +437,21 @@ On Tallow 22, Y.H. 813 a kiln-master come up from this terrace on the wrong wind
 The steep paved street and its terraces climbing north from the Cross and the Clay Yard up to High Kiln and the glaze houses, with the better-kept houses of the yard-owning families set along it. It is the ground the district's work is carried up to and sold on: a bowl bought at the Cross for three bits for five can be sold here for a bit and a half, and the man who carried it up is a fair man who must live.
 **Relations:** Runs north and uphill from \place{the Cross} past \place{the Clay Yard} to \place{High Kiln}; roughly 200 paces from the Cross to the top of the terrace; already drawn on `atlas/the-clay-yard`, `atlas/high-kiln` and `atlas/home-settlement`. The close ground of its upper reach — the washing-house, the upper and middle yards, the terrace houses, the broken lip and the two flights of nineteen — is drawn on `atlas/the-washing-house`, the flight down to the Vail yard at walking scale on `atlas/the-nineteen-steps`, and the whole climb from the river to High Kiln, in section, on `atlas/the-climb`.
 
+*The street at walking scale drawn on `atlas/the-terrace`: the paved way running west and east along its upper reach, with the court of the washing-house and the broken lip at the west end, the walled yards and tiled roofs of the terrace houses along the north side with not one house named, the shut door and the black window above it at the head of the flight, the slate-rack and the hire-slate in it, the head of the nineteen steps and the barrow ramp going down through the retaining wall into the yards below, the steep street climbing north to the kilns, and the clay road with the second rise away east; the ground below the wall entered faint, for neighbourhood only, with a red line drawn where the chart leaves off. Surveyed and inked in Y.H. 814, the month of Ash, the dark month. Direction is from the Cross; the street is drawn a little wide and the houses a little shallow, that the doors and the seams of them may be read. No door of the row is named on the sheet, and the surveyor's notes say why.*
+
+### the glaze houses
+
+**Kind:** houses, works. **Region:** High Kiln, Sill.
+The houses of the master potters along the High Kiln terrace above Low Kiln, where the glaze is mixed and the lead smell hangs, and where the ware of the better yards is finished — the kilns behind them, the paved courts before them. A bowl bought at the Cross for three bits the five can be sold along this terrace for a bit and a half, and the man who carried it up is a fair man who must live.
+**Relations:** On the High Kiln terrace above the terrace street, along the steep street from the Cross; House Clay and the Glaze Room stand among them. Drawn at walking scale on `atlas/the-terrace`, and about the Glaze Room on `atlas/the-glaze-room`.
+
+### the master potters' kilns
+
+**Kind:** kilns, works. **Region:** High Kiln, Sill.
+The kilns of the master potters' houses on the High Kiln terrace, breathing in fours behind their daub, with their smoke going up with weight over the yards and their mouths to the court; the glaze the Vail kiln-house buys comes down from this terrace, and the lead edge of it rides the wind as far as the Clay Yard on a wrong day.
+**Relations:** On the High Kiln terrace, about the glaze houses and House Clay; above the retaining wall of the terrace street, reached by the steep street. Drawn on `atlas/the-terrace` and in part on `atlas/high-kiln`.
+
+### High Kiln
 ### The Glaze Room
 **Kind:** workshop. **Region:** High Kiln, Sill.
 The room where the glaze is mixed and tasted by the glaze-mixers of House Clay; the lead in the mix causes the sweet-sickness, whose first sign is a pale line at the gum. Fenna Clay works here.
@@ -828,6 +843,12 @@ The head of the wash drain a few paces out from the keeper's door, where the wat
 ### the slate-rack
 **Kind:** rack, standing-place. **Region:** the head of the nineteen steps, the terrace road, Low Kiln, Sill.
 The rack at the head of the flight where the nineteen steps come up onto the terrace road — a frame of two rails and a lean-to board under the eaves of the watch's wall, where hire-slates are stood by the households that want hands and left in the weather for men to read them. On the afternoon of Bone 9, Y.H. 814 (Day 673) Jorra Vail came down from the washing-house drain with his cuffs wet and freezing, stopped at the rack, looked at the hire-slate **with three names cut at the top and a space at the foot**, and did not touch it; the keeper's girl, coming down behind him with the cup, reported it to the whole yard by dusk. **A slate in the rack is a place where other people put a man's name**, and the watch's counter and leaf-wire lie further along at the Cross; this is where a man coming down from the wash-house door would pass, and it is the first time the Vail's son has seen the space that was left for him. It is the same rack in the same place, only the relation of the rack to the watch made plain. **Relations:** At the head of the nineteen steps where the flight meets the terrace road, a few paces from the washing-house court and above the Vail yard; the watch's counter and leaf-wire stand at the Cross. Drawn on `atlas/the-washing-house` and at walking scale on `atlas/the-nineteen-steps`.
+
+### the hire-slate
+
+**Kind:** slate, standing-place. **Region:** the slate-rack at the head of the nineteen steps, the terrace, Low Kiln, Sill.
+The slate that stands in the slate-rack with **three names cut at the top and a space at the foot** — the place where a household that wants a hand puts its offer out in the weather for men to read. On Ash 16–18, Y.H. 814 a child came down the flight with a hire-slate on his forearm and the chalked sentence on it; on the afternoon of Bone 9 (Day 673) Jorra Vail stopped at the rack, looked at the slate with its three names and the space, and did not touch it. **A slate in the rack is a place where other people put a man's name**, and the space at its foot is the whole of what the chapter's winter is about. Its face is drawn at the scale of a hand in the margin of `atlas/the-terrace`; the names are not cut into the chart, because no name on that slate has been spoken in the story.
+**Relations:** In the slate-rack at the head of the flight, a few paces from the washing-house court, above the Vail yard; the watch's counter and leaf-wire stand at the Cross. Drawn as part of the rack on `atlas/the-washing-house` and `atlas/the-nineteen-steps`, and its face engraved in the margin of `atlas/the-terrace`.
 
 ### the wash-room
 **Kind:** room, works. **Region:** the washing-house, the terrace, Sill.
