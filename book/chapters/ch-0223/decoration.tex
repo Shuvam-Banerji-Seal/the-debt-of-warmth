@@ -1,0 +1,359 @@
+\begin{tikzpicture}
+  % The chapter's heart: a palm laid open, and the thumb that will not come
+  % across it. The forearm comes in out of the left edge of the frame, pale and
+  % warm on its fire side, and the hand lies palm up with the four fingers gone
+  % out to the right, splayed the smallest way, the little finger drooping. The
+  % thumb stands up and away from the palm at forty-four degrees and does not
+  % come near it: the web between thumb and index is a wedge of open light, and
+  % nothing has been done to close it. One copper bit lies in the hollow of the
+  % palm, worn pale at its middle and nicked once at the rim, its mark struck so
+  % soft it can barely be read --- the hand lies under it and does not close on
+  % it. The palm's own creases are drawn faintly, an old quiet map. Along the
+  % bottom, in front, lies the edge of a clean board with the count cut in pairs
+  % into its face: sixteen pairs, and then a long bare stretch to the right end
+  % of the board, wide enough for one pair more and holding none of it. One pale
+  % smear of chalk dust lies on that bare stretch, put there by nothing. The
+  % board is exactly as long as it was; so is the hand.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— the low room at the turn of the night, the fire gone down ————
+    % ============================================================
+    \fill[vellum!70!ash] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=vellum!95!white, outer color=vellum!70!ash, opacity=0.80]
+      (-2.60,0.46) ellipse [x radius=7.30, y radius=3.20];
+    % the fire, low and left, and none of it reaching the fingers
+    \shade[inner color=gold!64!vellum, outer color=vellum!70!ash, opacity=0.22]
+      (-5.70,-0.02) ellipse [x radius=2.70, y radius=2.30];
+    \shade[inner color=gold!54!vellum, outer color=vellum!76!gold, opacity=0.16]
+      (-4.90,-0.60) ellipse [x radius=1.60, y radius=1.10];
+    \fill[ash!54!night, opacity=0.23, path fading=west]
+      (2.40,-1.80) rectangle (5.25,1.80);
+    \fill[ash!50!night, opacity=0.21, path fading=south]
+      (-5.25,0.96) rectangle (5.25,1.80);
+    % the air over it all, cold and still, going nowhere
+    \draw[ash!52!night, line width=0.80pt, opacity=0.10, line cap=round]
+      (-0.40,1.66) .. controls (0.90,1.72) and (2.20,1.60) .. (3.40,1.64);
+    \draw[ash!54!night, line width=0.54pt, opacity=0.08, line cap=round]
+      (1.60,1.36) .. controls (2.60,1.42) and (3.40,1.32) .. (4.10,1.36);
+
+    % ============================================================
+    % —— the wool he is laid in, and the shade the hand puts on it ————
+    % ============================================================
+    \fill[vellum!78!ash, opacity=0.42] (-5.25,-1.80) rectangle (5.25,-1.00);
+    \shade[inner color=ash!38!night, outer color=vellum!72!ash, opacity=0.24]
+      (-0.90,-1.12) ellipse [x radius=3.90, y radius=0.34];
+    \shade[inner color=ash!36!night, outer color=vellum!72!ash, opacity=0.20]
+      (-4.30,-0.98) ellipse [x radius=1.60, y radius=0.24];
+    \foreach \wy/\wo in {-1.08/0.15, -1.22/0.13, -1.40/0.11, -1.60/0.09}{
+      \draw[faded!40!ink, line width=0.46pt, opacity=\wo, line cap=round]
+        (-5.20,\wy) .. controls (-2.40,{\wy+0.03}) and (1.60,{\wy-0.03})
+        .. (5.20,{\wy+0.01});
+    }
+    % the nap of it standing up in small hooks, here and there
+    \foreach \cx/\cy/\cr/\co in {-3.90/-1.14/0.075/0.20, -2.60/-1.34/0.062/0.17,
+      -1.30/-1.16/0.070/0.19, 0.10/-1.36/0.058/0.16, 1.50/-1.12/0.064/0.15,
+      2.90/-1.30/0.055/0.13, 4.30/-1.18/0.060/0.12, -0.70/-1.22/0.050/0.15}{
+      \draw[vellum!99!white, line width=0.30pt, opacity=\co, line cap=round]
+        (\cx,\cy) .. controls ({\cx+\cr},{\cy+0.030}) and ({\cx+1.5*\cr},{\cy+0.010})
+        .. ({\cx+1.6*\cr},{\cy-0.022});
+      \draw[faded!38!ink, line width=0.24pt, opacity={\co*0.6}, line cap=round]
+        ({\cx+0.010},{\cy-0.010}) .. controls ({\cx+\cr},{\cy+0.020})
+        and ({\cx+1.5*\cr},{\cy+0.002}) .. ({\cx+1.6*\cr},{\cy-0.030});
+    }
+
+    % ============================================================
+    % —— the hand: forearm out of the frame, palm up, thenar and all ————
+    % ============================================================
+    \fill[gold!30!vellum]
+      (-5.30,0.34) .. controls (-4.90,0.32) and (-4.60,0.26) .. (-4.35,0.20)
+      .. controls (-3.60,0.30) and (-2.85,0.40) .. (-2.38,0.36)
+      .. controls (-2.20,0.34) and (-2.06,0.28) .. (-1.98,0.20)
+      .. controls (-1.90,0.13) and (-1.70,0.16) .. (-1.28,0.16)
+      .. controls (-1.20,-0.10) and (-1.20,-0.55) .. (-1.26,-0.80)
+      .. controls (-1.30,-1.00) and (-1.26,-1.10) .. (-1.30,-1.14)
+      .. controls (-1.80,-1.24) and (-2.30,-1.30) .. (-2.70,-1.26)
+      .. controls (-3.20,-1.20) and (-3.80,-1.00) .. (-4.35,-0.72)
+      .. controls (-4.60,-0.78) and (-4.90,-0.84) .. (-5.30,-0.86) -- cycle;
+
+    \begin{scope}
+      \clip
+        (-5.30,0.34) .. controls (-4.90,0.32) and (-4.60,0.26) .. (-4.35,0.20)
+        .. controls (-3.60,0.30) and (-2.85,0.40) .. (-2.38,0.36)
+        .. controls (-2.20,0.34) and (-2.06,0.28) .. (-1.98,0.20)
+        .. controls (-1.90,0.13) and (-1.70,0.16) .. (-1.28,0.16)
+        .. controls (-1.20,-0.10) and (-1.20,-0.55) .. (-1.26,-0.80)
+        .. controls (-1.30,-1.00) and (-1.26,-1.10) .. (-1.30,-1.14)
+        .. controls (-1.80,-1.24) and (-2.30,-1.30) .. (-2.70,-1.26)
+        .. controls (-3.20,-1.20) and (-3.80,-1.00) .. (-4.35,-0.72)
+        .. controls (-4.60,-0.78) and (-4.90,-0.84) .. (-5.30,-0.86) -- cycle;
+      % the fire on the wrist side, and none of it out at the fingertips
+      \fill[gold!46!vellum, opacity=0.30, path fading=east]
+        (-5.30,-0.88) rectangle (-3.10,0.42);
+      % the hollow of the palm, and the mound under the thumb
+      \shade[inner color=faded!46!vellum, outer color=gold!30!vellum,
+        opacity=0.44] (-2.72,-0.52) ellipse [x radius=1.00, y radius=0.46];
+      \shade[inner color=vellum!98!white, outer color=gold!30!vellum,
+        opacity=0.38] (-2.44,0.12) ellipse [x radius=0.70, y radius=0.20];
+      \shade[inner color=faded!40!vellum, outer color=gold!30!vellum,
+        opacity=0.26] (-1.92,-0.96) ellipse [x radius=0.56, y radius=0.16];
+      % the flat of the forearm, two tendons standing a little
+      \draw[vellum!99!white, line width=0.86pt, opacity=0.32, line cap=round]
+        (-5.24,0.02) .. controls (-4.80,0.00) and (-4.50,-0.02) .. (-4.10,-0.06);
+      \draw[faded!36!ink, line width=0.44pt, opacity=0.12, line cap=round]
+        (-5.24,-0.14) .. controls (-4.80,-0.16) and (-4.50,-0.20) .. (-4.12,-0.26);
+    \end{scope}
+    % the edge of it against the cold: pale above, dark below
+    \draw[faded!46!ink, line width=0.62pt, opacity=0.40, line cap=round]
+      (-5.30,0.34) .. controls (-4.90,0.32) and (-4.60,0.26) .. (-4.35,0.20)
+      .. controls (-3.60,0.30) and (-2.85,0.40) .. (-2.38,0.36)
+      .. controls (-2.20,0.34) and (-2.06,0.28) .. (-1.98,0.20)
+      .. controls (-1.90,0.12) and (-1.66,0.11) .. (-1.30,0.095);
+    \draw[faded!46!ink, line width=0.62pt, opacity=0.36, line cap=round]
+      (-1.34,-1.14) .. controls (-1.84,-1.24) and (-2.32,-1.30) .. (-2.72,-1.26)
+      .. controls (-3.22,-1.20) and (-3.82,-1.00) .. (-4.35,-0.72)
+      .. controls (-4.60,-0.78) and (-4.90,-0.84) .. (-5.30,-0.86);
+    \draw[vellum!99!white, line width=0.70pt, opacity=0.34, line cap=round]
+      (-5.28,0.322) .. controls (-4.88,0.302) and (-4.58,0.242) .. (-4.34,0.182)
+      .. controls (-3.60,0.282) and (-2.84,0.382) .. (-2.38,0.342)
+      .. controls (-2.20,0.322) and (-2.06,0.262) .. (-1.98,0.182);
+
+    % ============================================================
+    % —— the four fingers, gone out to the right, splayed the least way ————
+    % ============================================================
+    \foreach \fx/\fy/\fr/\fl/\fw/\fa in {
+      -1.28/-0.06/2/2.70/1.02/0.97,
+      -1.30/-0.36/-2/2.90/1.06/1.00,
+      -1.30/-0.66/-7/2.62/1.00/0.97,
+      -1.34/-0.95/-6/1.95/0.88/0.94}{
+      \begin{scope}[shift={(\fx,\fy)}, rotate=\fr, xscale=\fl, yscale=\fw]
+        % the digit itself: laid flat, tapering to a blunt tip
+        \fill[gold!30!vellum]
+          (-0.135,0.150) .. controls (0.300,0.156) and (0.620,0.148)
+          .. (0.820,0.126)
+          .. controls (0.930,0.112) and (0.995,0.060) .. (0.995,0.000)
+          .. controls (0.995,-0.060) and (0.930,-0.112) .. (0.820,-0.126)
+          .. controls (0.620,-0.148) and (0.300,-0.156) .. (-0.135,-0.150)
+          -- cycle;
+        % its outline, and the shade of its under-edge
+        \draw[faded!44!ink, line width=0.54pt, opacity={0.30*\fa}, line cap=round]
+          (-0.135,0.150) .. controls (0.300,0.156) and (0.620,0.148)
+          .. (0.820,0.126)
+          .. controls (0.930,0.112) and (0.995,0.060) .. (0.995,0.000)
+          .. controls (0.995,-0.060) and (0.930,-0.112) .. (0.820,-0.126);
+        \draw[faded!44!ink, line width=0.54pt, opacity={0.28*\fa}, line cap=round]
+          (-0.135,-0.150) .. controls (0.300,-0.156) and (0.620,-0.148)
+          .. (0.820,-0.126);
+        \draw[faded!38!ink, line width=1.10pt, opacity={0.18*\fa}, line cap=round]
+          (0.200,-0.124) .. controls (0.430,-0.128) and (0.640,-0.118)
+          .. (0.790,-0.104);
+        % the light running the long way of it, taking the fire at its root
+        \draw[vellum!99!white, line width=0.66pt, opacity={0.34*\fa},
+          line cap=round]
+          (0.100,0.106) .. controls (0.360,0.112) and (0.620,0.104)
+          .. (0.790,0.088);
+        % the creases of it: two, and no more brought to bear
+        \draw[faded!40!ink, line width=0.34pt, opacity={0.22*\fa}, line cap=round]
+          (0.372,0.148) .. controls (0.404,0.040) and (0.404,-0.040)
+          .. (0.372,-0.148);
+        \draw[faded!40!ink, line width=0.30pt, opacity={0.18*\fa}, line cap=round]
+          (0.706,0.130) .. controls (0.730,0.036) and (0.730,-0.036)
+          .. (0.706,-0.130);
+        \draw[vellum!99!white, line width=0.26pt, opacity={0.24*\fa},
+          line cap=round]
+          (0.380,0.146) .. controls (0.412,0.040) and (0.412,-0.040)
+          .. (0.380,-0.146);
+      \end{scope}
+    }
+    % the finger roots and the webs between them, shallow and pale
+    \foreach \wx/\wy in {-1.26/-0.210, -1.26/-0.510, -1.26/-0.805}{
+      \draw[faded!40!ink, line width=0.40pt, opacity=0.16, line cap=round]
+        (\wx,\wy) .. controls ({\wx+0.18},{\wy+0.014}) and ({\wx+0.26},{\wy-0.014})
+        .. ({\wx+0.40},\wy);
+      \draw[vellum!99!white, line width=0.40pt, opacity=0.32, line cap=round]
+        ({\wx-0.02},{\wy+0.020}) .. controls ({\wx+0.18},{\wy+0.034})
+        and ({\wx+0.26},{\wy+0.006}) .. ({\wx+0.40},{\wy+0.020});
+    }
+
+    % ============================================================
+    % —— the thumb: stood up and away, and not come across the palm ————
+    % ============================================================
+    % the fold of the web, opening from the thenar up into the light
+    \fill[gold!30!vellum]
+      (-2.24,0.34) .. controls (-2.14,0.50) and (-2.02,0.62) .. (-1.86,0.70)
+      .. controls (-1.70,0.56) and (-1.60,0.34) .. (-1.52,0.18)
+      .. controls (-1.72,0.22) and (-2.00,0.28) .. (-2.24,0.34) -- cycle;
+    \begin{scope}[shift={(-2.00,0.24)}, rotate=44, xscale=1.48, yscale=1.34]
+      \fill[gold!30!vellum]
+        (0.000,0.150) .. controls (0.300,0.156) and (0.620,0.148)
+        .. (0.820,0.126)
+        .. controls (0.930,0.112) and (0.995,0.060) .. (0.995,0.000)
+        .. controls (0.995,-0.060) and (0.930,-0.112) .. (0.820,-0.126)
+        .. controls (0.620,-0.148) and (0.300,-0.156) .. (0.000,-0.150)
+        -- cycle;
+      \draw[faded!44!ink, line width=0.56pt, opacity=0.32, line cap=round]
+        (0.000,0.150) .. controls (0.300,0.156) and (0.620,0.148)
+        .. (0.820,0.126)
+        .. controls (0.930,0.112) and (0.995,0.060) .. (0.995,0.000)
+        .. controls (0.995,-0.060) and (0.930,-0.112) .. (0.820,-0.126);
+      \draw[faded!44!ink, line width=0.56pt, opacity=0.30, line cap=round]
+        (0.000,-0.150) .. controls (0.300,-0.156) and (0.620,-0.148)
+        .. (0.820,-0.126);
+      \draw[vellum!99!white, line width=0.72pt, opacity=0.36, line cap=round]
+        (0.080,0.106) .. controls (0.380,0.114) and (0.660,0.106)
+        .. (0.840,0.086);
+      \draw[faded!38!ink, line width=0.86pt, opacity=0.14, line cap=round]
+        (0.120,-0.118) .. controls (0.400,-0.126) and (0.660,-0.116)
+        .. (0.876,-0.096);
+      % the joint of it, and the pad above the joint
+      \draw[faded!40!ink, line width=0.36pt, opacity=0.24, line cap=round]
+        (0.352,0.152) .. controls (0.384,0.042) and (0.384,-0.042)
+        .. (0.352,-0.152);
+      \draw[vellum!99!white, line width=0.26pt, opacity=0.26, line cap=round]
+        (0.360,0.150) .. controls (0.392,0.042) and (0.392,-0.042)
+        .. (0.360,-0.150);
+      \shade[inner color=vellum!99!white, outer color=vellum!86!gold,
+        opacity=0.28] (0.700,-0.020) ellipse [x radius=0.140, y radius=0.070];
+    \end{scope}
+    % the wedge of open light between them, and nothing done to close it
+    \draw[vellum!99!white, line width=0.60pt, opacity=0.44, line cap=round]
+      (-1.46,0.46) .. controls (-1.32,0.32) and (-1.22,0.22) .. (-1.16,0.16);
+    \draw[night!50!ink, line width=0.38pt, opacity=0.10, line cap=round]
+      (-1.45,0.44) .. controls (-1.31,0.30) and (-1.21,0.20) .. (-1.15,0.14);
+    \draw[vellum!99!white, line width=0.44pt, opacity=0.28, line cap=round]
+      (-1.40,0.26) .. controls (-1.32,0.20) and (-1.26,0.16) .. (-1.22,0.13);
+
+    % ============================================================
+    % —— the map the palm keeps, drawn faintly, and no rule made of it ————
+    % ============================================================
+    \draw[faded!42!ink, line width=0.50pt, opacity=0.20, line cap=round]
+      (-1.56,0.06) .. controls (-2.00,-0.18) and (-2.30,-0.50)
+      .. (-2.48,-0.94);
+    \draw[faded!42!ink, line width=0.46pt, opacity=0.18, line cap=round]
+      (-1.44,-0.80) .. controls (-2.02,-0.62) and (-2.60,-0.52)
+      .. (-3.06,-0.24);
+    \draw[faded!42!ink, line width=0.40pt, opacity=0.15, line cap=round]
+      (-1.46,-0.50) .. controls (-2.06,-0.44) and (-2.56,-0.46)
+      .. (-2.94,-0.42);
+    \draw[vellum!99!white, line width=0.26pt, opacity=0.24, line cap=round]
+      (-1.54,0.08) .. controls (-1.98,-0.16) and (-2.28,-0.48)
+      .. (-2.46,-0.92);
+    % the creases of the wrist, and none of any band
+    \foreach \wx/\wo in {-4.30/0.16, -4.56/0.11}{
+      \draw[faded!40!ink, line width=0.40pt, opacity=\wo, line cap=round]
+        (\wx,-0.66) .. controls (\wx+0.08,-0.30) and (\wx+0.05,0.00)
+        .. (\wx,-0.12);
+      \draw[vellum!99!white, line width=0.30pt, opacity={\wo*1.3},
+        line cap=round]
+        (\wx-0.03,-0.66) .. controls (\wx+0.05,-0.30) and (\wx+0.02,0.00)
+        .. (\wx-0.03,-0.12);
+    }
+
+    % ============================================================
+    % —— the cloth folded doubled over the palm, and not round it ————
+    % ============================================================
+    \begin{scope}[shift={(-2.78,-0.54)}, rotate=-14]
+      % its shade in the hollow of the palm, and the hollow it lies over
+      \shade[inner color=night!40!ink, outer color=gold!30!vellum, opacity=0.22]
+        (0.09,-0.09) ellipse [x radius=0.36, y radius=0.24];
+      % the thickness of it, a hair of dark under the near edge
+      \fill[faded!54!ink] (0.00,-0.022) ellipse [x radius=0.308, y radius=0.230];
+      \fill[faded!46!gold!70!faded] (0.00,0.000) ellipse [x radius=0.305, y radius=0.228];
+      % the face of it, worn pale in the middle, dark at the rim
+      \fill[gold!54!faded!58!vellum] (0.00,0.006) ellipse [x radius=0.286, y radius=0.212];
+      \shade[inner color=gold!40!faded, outer color=gold!58!faded,
+        opacity=0.46] (0.02,0.010) ellipse [x radius=0.232, y radius=0.168];
+      \shade[inner color=vellum!90!gold, outer color=gold!58!faded,
+        opacity=0.26] (-0.10,-0.020) ellipse [x radius=0.110, y radius=0.070];
+      % the rim standing up, catching the fire on its upper side
+      \draw[faded!46!ink, line width=0.50pt, opacity=0.40]
+        (0.00,0.006) ellipse [x radius=0.286, y radius=0.212];
+      \draw[vellum!99!white, line width=0.86pt, opacity=0.48, line cap=round]
+        (0.00,0.006) ++(118:0.285 and 0.211) arc (118:192:0.285 and 0.211);
+      \draw[gold!44!faded, line width=0.62pt, opacity=0.34, line cap=round]
+        (0.00,0.006) ++(192:0.285 and 0.211) arc (192:306:0.285 and 0.211);
+      % the mark struck on it: one bar, and the die worn past reading
+      \draw[faded!46!ink, line width=0.46pt, opacity=0.28, line cap=round]
+        (-0.104,0.030) -- (0.098,-0.014);
+      \draw[faded!46!ink, line width=0.40pt, opacity=0.18, line cap=round]
+        (-0.030,-0.062) .. controls (0.012,-0.030) and (0.020,-0.008)
+        .. (0.048,0.028);
+      % the nick taken out of the rim, old, and no fresh one
+      \fill[gold!30!vellum]
+        (0.238,0.100) .. controls (0.268,0.088) and (0.276,0.070)
+        .. (0.262,0.056)
+        .. controls (0.248,0.070) and (0.240,0.086) .. (0.238,0.100) -- cycle;
+      \draw[faded!52!ink, line width=0.40pt, opacity=0.28, line cap=round]
+        (0.236,0.102) .. controls (0.266,0.090) and (0.274,0.072)
+        .. (0.260,0.058);
+      % one clean line of light lying across the face of it
+      \draw[vellum!99!white, line width=1.20pt, opacity=0.24, line cap=round]
+        (-0.150,0.088) .. controls (-0.040,0.118) and (0.070,0.108)
+        .. (0.152,0.068);
+    \end{scope}
+
+    % ============================================================
+    % —— the clean board lying in front, the count cut in pairs ————
+    % ============================================================
+    \shade[inner color=ash!42!night, outer color=vellum!72!ash, opacity=0.20]
+      (0.20,-1.62) ellipse [x radius=5.20, y radius=0.24];
+    % its face, pale and clean, and its front edge in the shade
+    \fill[vellum!88!ash]
+      (-5.30,-1.28) -- (5.30,-1.42) -- (5.30,-1.52) -- (-5.30,-1.38) -- cycle;
+    \fill[faded!44!vellum!62!ash]
+      (-5.30,-1.38) -- (5.30,-1.52) -- (5.30,-1.64) -- (-5.30,-1.50) -- cycle;
+    \draw[vellum!99!white, line width=0.74pt, opacity=0.40, line cap=round]
+      (-5.30,-1.278) -- (5.30,-1.418);
+    \draw[faded!40!ink, line width=0.40pt, opacity=0.22, line cap=round]
+      (-5.30,-1.382) -- (5.30,-1.522);
+    \draw[faded!38!ink, line width=0.34pt, opacity=0.15, line cap=round]
+      (-5.30,-1.498) -- (5.30,-1.638);
+    % sixteen pairs, and then a bare stretch to the right end of it
+    \foreach \i in {0,...,15}{
+      \pgfmathsetmacro{\px}{-4.86+0.550*\i}
+      \pgfmathsetmacro{\py}{-1.278-0.0132*(\px+5.30)}
+      \foreach \d in {-0.052,0.052}{
+        \pgfmathsetmacro{\qx}{\px+\d}
+        \pgfmathsetmacro{\qy}{\py-0.0132*\d}
+        \draw[faded!34!ink, line width=0.80pt, opacity=0.50, line cap=round]
+          ({\qx},{\qy-0.016}) -- ({\qx},{\qy-0.082});
+        \draw[vellum!99!white, line width=0.40pt, opacity=0.42, line cap=round]
+          ({\qx+0.017},{\qy-0.014}) -- ({\qx+0.017},{\qy-0.080});
+      }
+    }
+    % the chalk's pale smear on the bare of it, put there by nothing
+    \shade[inner color=vellum!99!white, outer color=vellum!88!ash,
+      opacity=0.38] (2.60,-1.430) ellipse [x radius=0.66, y radius=0.042];
+    \shade[inner color=vellum!99!white, outer color=vellum!88!ash,
+      opacity=0.24] (3.60,-1.445) ellipse [x radius=0.44, y radius=0.032];
+    \foreach \sx/\sy/\sr/\so in {1.90/-1.423/0.018/0.34, 2.14/-1.426/0.013/0.26,
+      3.06/-1.439/0.011/0.22, 4.20/-1.454/0.010/0.18, 4.64/-1.460/0.012/0.16}{
+      \fill[vellum!99!white, opacity=\so] (\sx,\sy) circle (\sr);
+    }
+    % the little finger's tip held just clear of it, and its shade
+    \shade[inner color=ash!40!night, outer color=vellum!88!ash, opacity=0.18]
+      (0.58,-1.290) ellipse [x radius=0.26, y radius=0.028];
+
+    % ============================================================
+    % —— the cold standing on all of it, and asking nothing ————
+    % ============================================================
+    \shade[inner color=vellum, outer color=ash!48!night, opacity=0.13]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    \fill[ash!44!night, opacity=0.09, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.30);
+    \foreach \cx/\cy/\cr/\co in {1.90/1.24/0.048/0.20, 3.10/0.82/0.040/0.16,
+      4.40/1.42/0.036/0.14, 0.60/1.50/0.034/0.14, 2.70/1.58/0.030/0.12,
+      -0.30/1.34/0.038/0.13, 4.86/0.42/0.034/0.13, 3.92/0.10/0.030/0.11}{
+      \foreach \a in {0,60,120}{
+        \draw[vellum!99!white, line width=0.27pt, opacity=\co, line cap=round]
+          (\cx,\cy) ++(\a:\cr) -- ++(\a+180:{1.5*\cr});
+      }
+    }
+
+    % —— and what came out the same size, said flatly ————
+    \node[font=\FellFont\itshape\small, text=ink!64!faded, opacity=0.92,
+      anchor=east] at (5.04,1.40) {the same size it was};
+  \end{scope}
+\end{tikzpicture}
