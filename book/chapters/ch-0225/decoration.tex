@@ -1,0 +1,175 @@
+\begin{tikzpicture}
+  % The chapter's heart: nineteen steps and a load at the top of them. The
+  % flight comes up out of the lower left corner, its treads catching the flat
+  % winter light and its risers standing in shadow, so that it reads as a cold
+  % ladder of stone going up to the right and out of the frame. Every tread
+  % below the top carries a pair of prints in the frost --- heel and ball,
+  % pressing up the flight --- and the top step, wider than the rest, carries
+  % none at all: its face is clean, dry and lit, and nothing has crossed it. On
+  % that step, to the right, stands the load: a rick of cordwood with the cut
+  % ends out, three courses, staggered, rings showing, pale and dry and warm
+  % against the cold stone. No hand is on it, and none is coming up the flight.
+  % The frame is ruled twice, like the page of a ledger, and the empty quarter
+  % of the sky above the low steps is where the saying of that yard is set down.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— the air at the turn of the night: a pale lid of cloud, and below ————
+    % ============================================================
+    \shade[top color=night!38!ash, bottom color=night!56!ash]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=vellum!55!ash, outer color=night!46!ash, opacity=0.30]
+      (-2.60,1.30) ellipse [x radius=4.40, y radius=1.10];
+    \fill[night!88!ink, opacity=0.16, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-0.92);
+    % the wind off the north, drying, going the long way over the flight
+    \draw[vellum!70!ash, line width=0.60pt, opacity=0.34, line cap=round]
+      (-5.04,1.36) .. controls (-3.40,1.42) and (-1.80,1.28) .. (0.40,1.34);
+    \draw[vellum!70!ash, line width=0.46pt, opacity=0.24, line cap=round]
+      (-4.90,0.60) .. controls (-3.30,0.66) and (-1.90,0.54) .. (-0.30,0.59);
+    \draw[vellum!70!ash, line width=0.40pt, opacity=0.16, line cap=round]
+      (-3.10,1.56) .. controls (-1.90,1.60) and (-0.70,1.52) .. (0.80,1.56);
+
+    % ============================================================
+    % —— the frame ruled twice, as a ledger's page is ruled ————
+    % ============================================================
+    \draw[ornament!75!ink, line width=0.82pt, opacity=0.94]
+      (-5.15,-1.71) rectangle (5.15,1.71);
+    \draw[ornament!50!ink, line width=0.26pt, opacity=0.72]
+      (-5.06,-1.62) rectangle (5.06,1.62);
+
+    % ============================================================
+    % —— the mass of the flight, standing in its own darkness ————
+    % ============================================================
+    \shade[top color=night!76!ash, bottom color=night!88!ash]
+      (-4.62,-1.66) -- (-4.62,-1.34) -- (-4.35,-1.34)
+      \foreach \i in {0,...,16}{
+        -- ({-4.35+0.335*(\i+1)},{-1.34+0.116*\i})
+        -- ({-4.35+0.335*(\i+1)},{-1.34+0.116*(\i+1)})
+      }
+      -- (1.68,0.632) -- (1.68,0.748) -- (5.10,0.748)
+      -- (5.10,-1.66) -- cycle;
+    % ============================================================
+    % —— the treads: nineteen of them, eighteen under the load ————
+    % ============================================================
+    \foreach \i in {0,...,17}{
+      \pgfmathsetmacro{\ax}{-4.35+0.335*\i}
+      \pgfmathsetmacro{\ay}{-1.34+0.116*\i}
+      \pgfmathsetmacro{\atone}{0.70+0.12*sin(57*\i)}
+      \pgfmathsetmacro{\aworn}{0.012*sin(83*\i+20)}
+      % the face of the tread, lit, and the shadow of the riser under it
+      \fill[vellum!58!ash, opacity=\atone]
+        ({\ax-0.012},{\ay-0.084}) rectangle ({\ax+0.335},{\ay});
+      \draw[vellum!99!white, line width=0.62pt, opacity=0.60, line cap=round]
+        ({\ax+0.010+0.030*\aworn},{\ay}) -- ({\ax+0.322-0.030*\aworn},{\ay});
+      \draw[night!92!ink, line width=0.34pt, opacity=0.60, line cap=round]
+        ({\ax+0.010},{\ay-0.086}) -- ({\ax+0.322},{\ay-0.086});
+      % the print of a foot in the frost, going up
+      \pgfmathsetmacro{\po}{0.46+0.14*cos(71*\i)}
+      \pgfmathsetmacro{\dx}{0.014*sin(97*\i+40)}
+      \fill[night!96!ink, opacity=\po]
+        ({\ax+0.116+\dx},{\ay-0.034}) ellipse [x radius=0.048, y radius=0.018];
+      \fill[night!96!ink, opacity={\po*0.92}]
+        ({\ax+0.232+\dx},{\ay-0.030}) ellipse [x radius=0.036, y radius=0.016];
+      \draw[vellum!99!white, line width=0.26pt, opacity=0.26, line cap=round]
+        ({\ax+0.080},{\ay-0.012}) -- ({\ax+0.106},{\ay-0.054});
+    }
+
+    % ============================================================
+    % —— the top step, wide and clean, with no print on it ————
+    % ============================================================
+    \fill[vellum!64!ash, opacity=0.96] (1.665,0.664) rectangle (5.10,0.748);
+    \draw[vellum!99!white, line width=0.80pt, opacity=0.66, line cap=round]
+      (1.690,0.748) -- (5.10,0.748);
+    \draw[night!92!ink, line width=0.36pt, opacity=0.62, line cap=round]
+      (1.690,0.662) -- (5.10,0.662);
+    % the light lying along the whole of its face, and nothing stepping on it
+    \shade[inner color=vellum!99!white, outer color=vellum!58!ash, opacity=0.24]
+      (3.20,0.708) ellipse [x radius=1.70, y radius=0.038];
+    \draw[vellum!99!white, line width=0.46pt, opacity=0.36, line cap=round]
+      (1.78,0.732) .. controls (2.80,0.738) and (4.00,0.730) .. (5.04,0.734);
+
+    % ============================================================
+    % —— the rime lying at the foot of the flight, and on its low steps ——
+    % ============================================================
+    \foreach \rx/\ry/\ro in {-4.44/-1.02/0.50, -4.16/-1.10/0.42, -3.92/-1.00/0.38,
+      -3.60/-1.06/0.38, -3.30/-0.94/0.33, -2.94/-1.00/0.31, -2.52/-0.88/0.29,
+      -2.10/-0.96/0.26, -1.62/-0.82/0.24, -1.06/-0.88/0.22}{
+      \fill[vellum!99!white, opacity=\ro] (\rx,\ry) circle (0.014);
+      \fill[vellum!99!white, opacity={\ro*0.6}] ({\rx+0.032},{\ry+0.020})
+        circle (0.009);
+    }
+    % and a crust of it along the lowest nosing, where the drain's lip is
+    \fill[vellum!86!ash, opacity=0.55]
+      (-4.62,-1.352) rectangle (-4.30,-1.322);
+
+    % ============================================================
+    % —— the dry wood: a rick, three courses, the cut ends out ————
+    % ============================================================
+    % the dry warmth of it standing in the cold air, unasked
+    \shade[inner color=gold!56!vellum, outer color=night!60!ash, opacity=0.07]
+      (2.74,1.06) ellipse [x radius=1.90, y radius=0.96];
+    % its shadow on the clean step
+    \shade[inner color=night!96!ink, outer color=vellum!64!ash, opacity=0.44]
+      (2.76,0.756) ellipse [x radius=0.94, y radius=0.044];
+
+    \foreach \bx/\by/\bt/\ba/\jr in {
+      2.06/0.862/36/36/1.00, 2.35/0.864/28/52/0.95, 2.64/0.860/42/24/1.05,
+      2.93/0.864/26/58/0.97, 3.22/0.861/34/40/1.02,
+      2.205/1.104/30/46/1.04, 2.495/1.108/40/30/0.96, 2.785/1.104/24/60/1.01,
+      3.075/1.107/34/38/0.98,
+      2.470/1.352/30/50/0.99, 2.745/1.360/40/28/1.03, 3.010/1.346/26/44/0.94}{
+      \pgfmathsetmacro{\brx}{0.160*\jr}
+      \pgfmathsetmacro{\bry}{0.130*\jr}
+      % the billet's cut end: dry straw, paling at the rim
+      \fill[gold!52!faded] (\bx,\by) ellipse [x radius=\brx, y radius=\bry];
+      \shade[inner color=gold!40!vellum, outer color=faded!58!ink,
+        opacity=0.42] (\bx,\by) ellipse [x radius=\brx, y radius=\bry];
+      \draw[faded!40!ink, line width=0.58pt, opacity=0.72]
+        (\bx,\by) ellipse [x radius=\brx, y radius=\bry];
+      % the year-rings of it, and the check of the split coming in from the rim
+      \draw[faded!54!ink, line width=0.32pt, opacity=0.50]
+        (\bx,\by) ellipse [x radius={0.66*\brx}, y radius={0.66*\bry}];
+      \draw[faded!54!ink, line width=0.26pt, opacity=0.34]
+        (\bx,\by) ellipse [x radius={0.34*\brx}, y radius={0.34*\bry}];
+      \draw[faded!56!ink, line width=0.34pt, opacity=0.46, line cap=round]
+        ({\bx+0.18*\brx*cos(\ba)},{\by+0.18*\bry*sin(\ba)})
+        -- ({\bx+0.97*\brx*cos(\ba)},{\by+0.97*\bry*sin(\ba)});
+      % the bark of it, running thick round the under rim
+      \draw[faded!36!ink, line width=1.70pt, opacity=0.60]
+        (\bx,\by) ++(190:{0.98*\brx} and {0.98*\bry}) arc (190:306:{0.98*\brx} and {0.98*\bry});
+      % the light lying on the upper rind of it
+      \draw[vellum!78!gold, line width=0.50pt, opacity=0.46, line cap=round]
+        (\bx,\by) ++(102:{0.94*\brx} and {0.94*\bry}) arc (102:166:{0.94*\brx} and {0.94*\bry});
+    }
+    % the crest of the rick, dry, with no rime on it anywhere
+    \draw[vellum!94!white, line width=0.62pt, opacity=0.34, line cap=round]
+      (2.38,1.46) .. controls (2.66,1.49) and (2.94,1.48) .. (3.16,1.45);
+    % a chip split off the load, lying where it fell, and no hand picked it up
+    \fill[gold!52!faded, opacity=0.95]
+      (3.46,0.704) -- (3.540,0.716) -- (3.566,0.696) -- (3.492,0.692) -- cycle;
+    \draw[faded!44!ink, line width=0.32pt, opacity=0.62]
+      (3.46,0.704) -- (3.540,0.716) -- (3.566,0.696) -- (3.492,0.692) -- cycle;
+    % and the frost on the step beside it, which the load does not carry
+    \foreach \fx/\fy/\fo in {3.66/0.714/0.36, 3.82/0.702/0.40,
+      4.02/0.712/0.30, 4.18/0.704/0.32, 4.34/0.710/0.24, 4.52/0.700/0.20}{
+      \fill[vellum!99!white, opacity=\fo] (\fx,\fy) circle (0.012);
+    }
+
+    % ============================================================
+    % —— and the cold standing over all of it, counting nothing ————
+    % ============================================================
+    \fill[night!88!ink, opacity=0.10]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    \fill[night!96!ink, opacity=0.14, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.10);
+
+    % —— and the saying of that yard, set down in the empty quarter ————
+    \node[font=\CinzelFont\scriptsize, text=rubric!92!ink, opacity=0.95,
+      anchor=west] at (-4.62,1.16) {a load's a load};
+    \draw[ornament!45!ink, line width=0.42pt, opacity=0.72]
+      (-4.60,1.03) -- (-2.63,1.03);
+  \end{scope}
+\end{tikzpicture}
