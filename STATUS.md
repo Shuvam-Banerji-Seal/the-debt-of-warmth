@@ -2,7 +2,7 @@
 
 - Chapters complete: **224**
 - Words of story: **4,416,612**
-- Current chapter: 224 (step: publish, scene 7)
+- Current chapter: 225 (step: plan, scene 1)
 - Last chapter: The Figure Under the Standing (Days 722–724 · Ash 28–30, Y.H. 814)
 - Author calls so far: 2464 (tokens in 462,257,351, out 67,119,218)
 - Updated: 2026-12-12 22:20
