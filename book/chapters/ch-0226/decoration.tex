@@ -1,0 +1,205 @@
+\begin{tikzpicture}
+  % The chapter's heart: the word's place in the yard, and nobody in it. Two
+  % boot-holes in the trodden frost of the flags, one a little ahead of the
+  % other --- the stance of a man who stood there two mornings running and
+  % asked the same three questions twice in the same words. Water stood in
+  % the holes after he went up the road and took a skin of ice; the frost at
+  % their rims has swelled and gone white, and the near rim of the right-hand
+  % hole is broken where somebody else's heel came down on it. The holes keep
+  % his exact shape and keep nothing else. Round about, the flags lie under
+  % their thin rime, unbroken, and the low wall holds the far edge of the
+  % frame beneath a colourless light.
+  %
+  % With a name in no board and no board in this frame, the place itself
+  % does the work: a hollow that will hold whoever stands there next.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— a colourless light, and a cold with no weather left in it ————
+    % ============================================================
+    \fill[vellum!74!ash] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=vellum!97!white, outer color=vellum!74!ash, opacity=0.62]
+      (-2.20,0.54) ellipse [x radius=7.10, y radius=2.90];
+    \fill[gold!44!vellum, opacity=0.10, path fading=east]
+      (-5.25,1.28) rectangle (-1.60,1.80);
+    \fill[ash!54!night, opacity=0.13, path fading=west]
+      (2.80,-1.80) rectangle (5.25,1.80);
+    \fill[ash!48!night, opacity=0.15, path fading=south]
+      (-5.25,-1.80) rectangle (5.25,-1.06);
+
+    % ============================================================
+    % —— the low wall at the yard's far edge, and the air over it ————
+    % ============================================================
+    \fill[vellum!82!ash, opacity=0.44] (-5.25,1.44) rectangle (5.25,1.80);
+    \fill[faded!40!ash, opacity=0.60]
+      (-5.25,1.06) -- (5.25,1.10) -- (5.25,1.44) -- (-5.25,1.40) -- cycle;
+    % its two courses, dry, and the mortar joints gone pale with rime
+    \draw[faded!36!ink, line width=0.40pt, opacity=0.20, line cap=round]
+      (-5.25,1.235) .. controls (-2.00,1.245) and (2.00,1.235) .. (5.25,1.265);
+    \foreach \wx in {-5.10,-3.34,-1.58,0.22,2.02,3.82}{
+      \pgfmathsetmacro{\wb}{1.062+0.004*(\wx+5.25)}
+      \draw[faded!36!ink, line width=0.34pt, opacity=0.15, line cap=round]
+        (\wx,\wb) -- ({\wx+0.04},1.240);
+      \draw[faded!36!ink, line width=0.30pt, opacity=0.13, line cap=round]
+        ({\wx+0.86},1.242) -- ({\wx+0.90},1.432);
+    }
+    % the rime sitting up in small nodules on the coping
+    \fill[vellum!96!white, opacity=0.50]
+      (-5.25,1.40) -- (5.25,1.44) -- (5.25,1.488) -- (-5.25,1.448) -- cycle;
+    \foreach \rx/\ro in {-4.80/0.40, -4.10/0.32, -3.20/0.28, -2.30/0.24,
+      -1.10/0.28, 0.10/0.22, 1.30/0.26, 2.40/0.20, 3.50/0.24, 4.60/0.18}{
+      \fill[vellum!99!white, opacity=\ro] (\rx,1.466) circle (0.028);
+      \fill[vellum!99!white, opacity={\ro*0.55}]
+        ({\rx+0.24},1.470) circle (0.018);
+    }
+    % the shadow the wall lays down, and the cold standing in it
+    \shade[top color=night!52!ash, bottom color=faded!40!ash, opacity=0.15]
+      (-5.25,0.94) rectangle (5.25,1.09);
+    % the wind off the north, drying, going the long way over the yard
+    \draw[vellum!88!white, line width=0.50pt, opacity=0.26, line cap=round]
+      (-5.20,1.66) .. controls (-2.60,1.72) and (1.20,1.58) .. (5.20,1.64);
+    \draw[vellum!88!white, line width=0.38pt, opacity=0.15, line cap=round]
+      (-4.10,1.55) .. controls (-1.40,1.60) and (2.40,1.51) .. (5.10,1.56);
+
+    % ============================================================
+    % —— the flags of the yard, and the joints running through them ————
+    % ============================================================
+    \foreach \px/\py/\pw/\ph/\po in {-3.90/-0.30/2.10/1.30/0.09,
+      -1.40/-1.34/2.60/1.00/0.07, 1.30/-0.80/2.40/1.10/0.08,
+      3.60/0.02/2.40/1.04/0.06, -4.70/-1.24/1.60/0.80/0.06,
+      0.60/0.44/1.80/0.60/0.05, 2.90/-1.46/2.10/0.80/0.05}{
+      \fill[ash!46!vellum, opacity=\po]
+        (\px,\py) rectangle ({\px+\pw},{\py+\ph});
+    }
+    % the joints: the long ones going back, the cross ones going across
+    \foreach \jx in {-5.06,-3.82,-2.58,-1.34,-0.10,1.14,2.38,3.62,4.86}{
+      \pgfmathsetmacro{\jt}{0.16+0.70*(\jx-0.16)}
+      \draw[faded!36!ash, line width=0.50pt, opacity=0.28, line cap=round]
+        (\jx,-1.80) -- (\jt,1.08);
+      \draw[vellum!96!white, line width=0.24pt, opacity=0.15, line cap=round]
+        ({\jx+0.02},-1.80) -- ({\jt+0.02},1.07);
+    }
+    \foreach \jy/\jo in {1.02/0.19, 0.40/0.20, -0.50/0.21, -1.16/0.19,
+      -1.74/0.17}{
+      \draw[faded!36!ash, line width=0.50pt, opacity=\jo, line cap=round]
+        (-5.25,\jy) .. controls (-1.80,{\jy+0.02}) and (1.60,{\jy-0.02})
+        .. (5.25,\jy);
+    }
+    % a chip out of one flag's arris, old, and the frost standing in the gap
+    \fill[vellum!92!ash, opacity=0.50]
+      (1.86,0.40) -- (1.98,0.415) -- (1.94,0.365) -- (1.84,0.355) -- cycle;
+    \draw[faded!34!ink, line width=0.34pt, opacity=0.22, line cap=round]
+      (1.84,0.402) .. controls (1.92,0.418) and (1.97,0.402) .. (1.99,0.386);
+
+    % ============================================================
+    % —— the rime lying thin on the unbroken flags ————
+    % ============================================================
+    \foreach \i in {0,...,33}{
+      \pgfmathsetmacro{\fx}{-5.10+0.30*\i}
+      \pgfmathsetmacro{\fy}{-1.58+1.02*sin(41*\i+13)}
+      \pgfmathsetmacro{\fo}{0.16+0.15*cos(67*\i+5)}
+      \pgfmathsetmacro{\fr}{0.011+0.007*sin(29*\i)}
+      \fill[vellum!99!white, opacity=\fo] (\fx,\fy) circle (\fr);
+    }
+    % three crystals of it, whole, standing up where nothing had walked
+    \foreach \kx/\ky/\kcr in {3.86/0.86/0.13, 2.42/1.20/0.10, 4.52/-1.62/0.09}{
+      \foreach \a in {0,60,120}{
+        \draw[vellum!99!white, line width=0.26pt, opacity=0.30, line cap=round]
+          (\kx,\ky) ++(\a:\kcr) -- ++(\a+180:{\kcr*1.7});
+      }
+    }
+    % the ground trodden a shade darker where the man had been standing
+    \shade[inner color=ash!46!night, outer color=vellum!74!ash, opacity=0.16]
+      (-0.86,-0.26) ellipse [x radius=1.66, y radius=0.42];
+    \shade[inner color=ash!44!night, outer color=vellum!74!ash, opacity=0.11]
+      (-2.20,-0.30) ellipse [x radius=0.72, y radius=0.26];
+
+    % ============================================================
+    % —— the two holes he stood in, iced over, and no man in them ————
+    % ============================================================
+    \foreach \hx/\hy/\hs in {-1.62/-0.16/1.00, 0.08/-0.30/0.94}{
+      \pgfmathsetmacro{\ox}{0.560*\hs}
+      \pgfmathsetmacro{\oy}{0.184*\hs}
+      % the frost heaved up and gone white round the pit
+      \fill[vellum!99!white, opacity=0.58]
+        (\hx,\hy) ellipse [x radius={\ox*1.10}, y radius={\oy*1.16}];
+      % the pit itself: cold above the ice, stone below it
+      \shade[top color=night!48!ink, bottom color=ash!34!night, opacity=0.60]
+        (\hx,\hy) ellipse [x radius={\ox*1.02}, y radius={\oy*1.08}];
+      % the water that stood in it after he went up the road
+      \pgfmathsetmacro{\iy}{\hy-0.030*\hs}
+      \fill[ash!38!night]
+        (\hx,\iy) ellipse [x radius={\ox*0.94}, y radius={\oy*0.96}];
+      \shade[top color=ash!26!vellum, bottom color=night!46!ash, opacity=0.52]
+        (\hx,\iy) ellipse [x radius={\ox*0.94}, y radius={\oy*0.96}];
+      % the skin of it taking the pale sky, low on the far side
+      \shade[inner color=vellum!92!white, outer color=ash!38!night, opacity=0.30]
+        ({\hx-0.18*\ox},{\iy+0.22*\oy})
+        ellipse [x radius={0.44*\ox}, y radius={0.40*\oy}];
+      % one hair crack, and no more of a flaw than that
+      \pgfmathsetmacro{\kx}{\hx-0.42*\ox}
+      \pgfmathsetmacro{\ky}{\iy+0.24*\oy}
+      \draw[night!58!ink, line width=0.24pt, opacity=0.34, line cap=round]
+        (\kx,\ky) .. controls ({\kx+0.42*\ox},{\ky-0.26*\oy})
+        and ({\kx+0.70*\ox},{\ky-0.06*\oy})
+        .. ({\kx+1.26*\ox},{\ky-0.34*\oy});
+      % the ice standing above the water line, a lip on the near side
+      \draw[vellum!99!white, line width=1.30pt, opacity=0.34]
+        (\hx,\iy) ++(196:{\ox*0.94} and {\oy*0.96})
+        arc (196:300:{\ox*0.94} and {\oy*0.96});
+      % the rim's outline, and the rime catching the light on its far lip
+      \draw[faded!42!ink, line width=0.38pt, opacity=0.34]
+        (\hx,\hy) ellipse [x radius={\ox*1.10}, y radius={\oy*1.16}];
+      \draw[vellum!99!white, line width=0.60pt, opacity=0.44, line cap=round]
+        (\hx,\hy) ++(112:{\ox*1.10} and {\oy*1.16})
+        arc (112:198:{\ox*1.10} and {\oy*1.16});
+      \draw[night!60!ink, line width=0.30pt, opacity=0.16, line cap=round]
+        (\hx,\hy) ++(292:{\ox*1.10} and {\oy*1.16})
+        arc (292:356:{\ox*1.10} and {\oy*1.16});
+    }
+
+    % ============================================================
+    % —— the right-hand rim, broken by somebody else's heel ————
+    % ============================================================
+    % the two places the crust gave, and the shards lying where they fell
+    \draw[faded!40!ink, line width=0.42pt, opacity=0.40, line cap=round]
+      (-0.44,-0.42) -- (-0.52,-0.50);
+    \draw[faded!40!ink, line width=0.42pt, opacity=0.36, line cap=round]
+      (-0.30,-0.50) -- (-0.34,-0.60);
+    \foreach \sx/\sy/\sa/\sl in {-0.60/-0.40/208/0.11, -0.50/-0.56/196/0.085,
+      -0.72/-0.50/218/0.07}{
+      \fill[vellum!99!white, opacity=0.62]
+        (\sx,\sy) -- ++(\sa+20:\sl) -- ++(\sa-96:{\sl*0.52}) -- cycle;
+      \draw[faded!44!ink, line width=0.26pt, opacity=0.30]
+        (\sx,\sy) -- ++(\sa+20:\sl) -- ++(\sa-96:{\sl*0.52}) -- cycle;
+    }
+    % and the heel's half-print, where he turned and did not come back again
+    \shade[inner color=ash!44!night, outer color=vellum!99!white, opacity=0.40]
+      (-2.66,-0.46) ellipse [x radius=0.16, y radius=0.10];
+    \draw[vellum!99!white, line width=0.40pt, opacity=0.26, line cap=round]
+      (-2.78,-0.38) .. controls (-2.62,-0.34) and (-2.48,-0.40) .. (-2.44,-0.50);
+
+    % ============================================================
+    % —— dry snow going over all of it, and settling nowhere ————
+    % ============================================================
+    \draw[vellum!99!white, line width=0.34pt, opacity=0.16, line cap=round]
+      (-5.20,-1.02) .. controls (-2.60,-0.96) and (0.40,-1.06) .. (3.40,-0.98)
+      .. controls (4.20,-0.96) and (4.80,-0.99) .. (5.20,-1.02);
+    \draw[vellum!99!white, line width=0.30pt, opacity=0.12, line cap=round]
+      (-5.20,-1.30) .. controls (-1.80,-1.24) and (2.20,-1.34) .. (5.20,-1.26);
+    \shade[inner color=vellum, outer color=ash!48!night, opacity=0.11]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    \fill[ash!44!night, opacity=0.09, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.30);
+
+    % ============================================================
+    % —— and the saying of that yard, put down in the empty quarter ————
+    % ============================================================
+    \draw[ornament!52!ink, line width=0.36pt, opacity=0.60]
+      (2.86,0.60) -- (4.66,0.60);
+    \node[font=\FellFont\itshape\small, text=ink!62!faded, opacity=0.94,
+      anchor=center] at (3.76,0.34) {a place stood in is a place};
+  \end{scope}
+\end{tikzpicture}
