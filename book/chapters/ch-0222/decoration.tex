@@ -1,0 +1,259 @@
+\begin{tikzpicture}
+  % The chapter's heart: the hollow in a step of the flight, gone to water and
+  % then to iron. A shallow dish is worn into the tread, tipped a little out
+  % of true. The water stands in the low of it, a dark margin going round the
+  % ice; the ice itself lies as a lens --- thin at the rim, clouded white
+  % where it is thickest, cracked along its grain, with the air let out of it
+  % in small hollows, and with the grey day lying along its upper face. It
+  % keeps the shape of the water exactly: no heel, no welt, no sole, nothing
+  % of any foot. Left of it the stone is pale and dry where the water went
+  % back; on its right one patch is still open, and has no lid yet. Under the
+  % lip below, the teeth the thaw's water left have frozen where they hung.
+  % Above, the shadow of the step above. Under all of it, the face of the step
+  % going down out of the picture. The wind went round north that afternoon
+  % and the ground shut, and the bill was settled in six hours.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— grey afternoon, even as a bothy's ceiling, and going cold ————
+    % ============================================================
+    \fill[vellum!70!ash] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=vellum!93!white, outer color=vellum!70!ash, opacity=0.76]
+      (-2.40,0.66) ellipse [x radius=7.60, y radius=3.00];
+    \fill[ash!54!night, opacity=0.14, path fading=west]
+      (2.90,-1.80) rectangle (5.25,1.80);
+    \fill[ash!50!night, opacity=0.17, path fading=south]
+      (-5.25,1.06) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— the step above, and the shadow it puts down on the tread ————
+    % ============================================================
+    \fill[night!60!ink, opacity=0.26]
+      (-5.25,1.80) -- (5.25,1.80) -- (5.25,1.42)
+      .. controls (2.60,1.46) and (0.20,1.33) .. (-2.20,1.40)
+      .. controls (-3.60,1.44) and (-4.70,1.38) .. (-5.25,1.41) -- cycle;
+    \shade[top color=night!72!ink, bottom color=night!58!ink, opacity=0.24]
+      (-5.25,1.39) rectangle (5.25,1.81);
+    \draw[vellum!86!white, line width=0.80pt, opacity=0.34, line cap=round]
+      (5.25,1.422) .. controls (2.60,1.462) and (0.20,1.332) .. (-2.20,1.402)
+      .. controls (-3.60,1.442) and (-4.70,1.382) .. (-5.25,1.412);
+
+    % ============================================================
+    % —— the tread: one worn stone, grain lying the long way in it ————
+    % ============================================================
+    \fill[vellum!82!ash, opacity=0.52] (-5.25,-0.96) rectangle (5.25,1.42);
+    \foreach \gy/\go in {1.20/0.09, 0.94/0.08, 0.62/0.07, -0.34/0.08,
+      -0.58/0.07, -0.80/0.06}{
+      \draw[faded!40!ink, line width=0.44pt, opacity=\go, line cap=round]
+        (-5.25,\gy) .. controls (-2.60,{\gy+0.03}) and (2.20,{\gy-0.03})
+        .. (5.25,{\gy+0.01});
+    }
+    \foreach \sx/\sy/\srx/\sry/\so in {-4.16/1.00/0.44/0.10/0.09,
+      3.98/0.72/0.52/0.12/0.08, -3.02/0.52/0.36/0.09/0.06}{
+      \shade[inner color=ash!52!night, outer color=vellum!80!ash, opacity=\so]
+        (\sx,\sy) ellipse [x radius=\srx, y radius=\sry];
+    }
+    % one hairline out of the dish's far lip, going up and away
+    \draw[faded!38!ink, line width=0.34pt, opacity=0.19, line cap=round]
+      (2.64,0.54) .. controls (2.94,0.88) and (2.80,1.18) .. (3.10,1.40);
+    \draw[vellum!92!white, line width=0.26pt, opacity=0.24, line cap=round]
+      (2.68,0.56) .. controls (2.98,0.90) and (2.84,1.20) .. (3.14,1.42);
+    \draw[faded!38!ink, line width=0.28pt, opacity=0.13, line cap=round]
+      (2.92,0.90) .. controls (3.14,0.96) and (3.26,0.92) .. (3.46,0.98);
+    % and a scouring sweep of the broom, long gone soft
+    \draw[ash!40!night, line width=0.60pt, opacity=0.10, line cap=round]
+      (-5.10,1.14) .. controls (-3.40,1.20) and (-1.60,1.08) .. (-0.30,1.14);
+
+    % ============================================================
+    % —— the dish worn into the step, tipped a little out of true ————
+    % ============================================================
+    \begin{scope}[rotate=-4]
+      % the hollow: stone, a shade along the near wall, a paler lip beyond it
+      \fill[ink!58!night, opacity=0.22]
+        (0.28,0.00) ellipse [x radius=3.04, y radius=0.60];
+      \begin{scope}
+        \clip (0.28,0.00) ellipse [x radius=3.04, y radius=0.60];
+        \fill[ink!54!night, opacity=0.24] (-2.90,-0.70) rectangle (3.50,0.70);
+        \fill[night!70!ink, opacity=0.30]
+          (0.28,-1.16) ellipse [x radius=3.30, y radius=0.74];
+        \fill[vellum!94!white, opacity=0.30]
+          (0.28,1.08) ellipse [x radius=3.40, y radius=0.78];
+        % where the water stood highest and went back, a pale mineral ring
+        \draw[faded!42!vellum, line width=1.60pt, opacity=0.32]
+          (0.28,0.00) ++(138:2.92 and 0.560) arc (138:238:2.92 and 0.560);
+        \draw[vellum!94!white, line width=0.60pt, opacity=0.36]
+          (0.28,0.00) ++(150:2.84 and 0.540) arc (150:230:2.84 and 0.540);
+        % grit settled in the low left of the dish, dry now
+        \foreach \px/\py/\pr/\po in {-2.02/0.02/0.028/0.20, -1.82/-0.10/0.018/0.17,
+          -2.22/-0.14/0.015/0.15, -1.66/0.10/0.013/0.13}{
+          \fill[faded!42!vellum, opacity=\po] (\px,\py)
+            ellipse [x radius={\pr*1.8}, y radius=\pr];
+        }
+
+        % ------------------------------------------------------------
+        % —— the water the ice stands in, and the water not yet lidded ————
+        % ------------------------------------------------------------
+        \fill[night!82!ink, opacity=0.32]
+          (0.84,0.01) ellipse [x radius=2.24, y radius=0.402];
+        % water still open in the low of the dish, under the near wall
+        \fill[night!82!ink, opacity=0.26]
+          (1.32,-0.39) .. controls (1.72,-0.46) and (2.30,-0.44) .. (2.62,-0.35)
+          .. controls (2.30,-0.29) and (1.70,-0.29) .. (1.32,-0.39) -- cycle;
+        \draw[vellum!96!white, line width=0.40pt, opacity=0.28]
+          (1.34,-0.395) .. controls (1.74,-0.465) and (2.28,-0.445) .. (2.60,-0.355);
+
+        % ------------------------------------------------------------
+        % —— the lens: the water's shape, and nothing else in it ————
+        % ------------------------------------------------------------
+        \begin{scope}
+          \clip (0.88,0.02) ellipse [x radius=2.14, y radius=0.372];
+          % the whole of it is ice, not a hole
+          \fill[vellum!74!ash, opacity=0.90] (-1.40,-0.46) rectangle (3.10,0.48);
+          % the cloud of it: one long gradient from a white heart to grey ice
+          \shade[inner color=vellum!99!white, outer color=vellum!76!ash,
+            opacity=0.88] (0.62,0.05) ellipse [x radius=2.42, y radius=0.420];
+          % the cloud lobed and slow, and thickest just above the middle
+          \shade[inner color=vellum!99!white, outer color=vellum!82!ash,
+            opacity=0.94] (0.52,0.07) ellipse [x radius=1.20, y radius=0.245];
+          \shade[inner color=vellum!99!white, outer color=vellum!88!ash,
+            opacity=0.50] (0.90,0.13) ellipse [x radius=0.78, y radius=0.150];
+          \shade[inner color=vellum!84!ash, outer color=vellum!99!white,
+            opacity=0.28] (1.62,-0.08) ellipse [x radius=0.54, y radius=0.095];
+          \shade[inner color=vellum!90!ash, outer color=vellum!99!white,
+            opacity=0.22] (-0.52,0.10) ellipse [x radius=0.50, y radius=0.100];
+          % the grain of the ice, going its own long way, and its cracks
+          \draw[vellum!99!white, line width=0.46pt, opacity=0.34, line cap=round]
+            (-0.20,-0.16) .. controls (0.60,-0.24) and (1.50,-0.12) .. (2.16,0.00);
+          \draw[ash!52!night, line width=0.26pt, opacity=0.16, line cap=round]
+            (-0.20,-0.185) .. controls (0.60,-0.265) and (1.50,-0.145) .. (2.18,-0.02);
+          \draw[vellum!99!white, line width=0.36pt, opacity=0.38, line cap=round]
+            (2.26,0.04) .. controls (2.06,0.14) and (1.90,0.18) .. (1.74,0.21);
+          \draw[ash!48!night, line width=0.24pt, opacity=0.18, line cap=round]
+            (2.29,0.02) .. controls (2.09,0.12) and (1.93,0.16) .. (1.77,0.19);
+          % one crack that opened all the way, and the branches off it
+          \draw[night!50!ink, line width=0.34pt, opacity=0.24, line cap=round]
+            (-1.06,0.07) .. controls (-0.60,-0.02) and (-0.20,-0.08) .. (0.22,-0.06)
+            .. controls (0.36,-0.05) and (0.46,-0.06) .. (0.58,-0.09);
+          \draw[vellum!99!white, line width=0.34pt, opacity=0.34, line cap=round]
+            (-1.04,0.10) .. controls (-0.58,0.01) and (-0.18,-0.05) .. (0.24,-0.03)
+            .. controls (0.38,-0.02) and (0.48,-0.03) .. (0.60,-0.06);
+          \draw[vellum!99!white, line width=0.28pt, opacity=0.30, line cap=round]
+            (-0.36,-0.03) .. controls (-0.30,0.05) and (-0.22,0.10) .. (-0.14,0.13);
+          \draw[vellum!99!white, line width=0.26pt, opacity=0.26, line cap=round]
+            (0.04,-0.08) .. controls (0.12,-0.14) and (0.20,-0.17) .. (0.30,-0.19);
+          % the cool shadow the thickness throws down its near edge
+          \draw[night!54!ink, line width=2.60pt, opacity=0.10]
+            (0.88,0.02) ++(206:2.09 and 0.362) arc (206:334:2.09 and 0.362);
+          % the air let out of it while it took its lid, in small hollows
+          \foreach \bx/\by/\br/\bo in {-0.62/-0.04/0.026/0.28, -0.50/0.00/0.021/0.26,
+            -0.38/0.03/0.017/0.22, -0.26/0.05/0.014/0.19, -0.14/0.06/0.011/0.16,
+            1.86/0.04/0.020/0.22, 2.00/-0.06/0.015/0.18, 2.06/0.07/0.011/0.15}{
+            \draw[vellum!99!white, line width=0.30pt, opacity=\bo] (\bx,\by) circle (\br);
+            \fill[night!56!ink, opacity={\bo*0.65}] (\bx,\by) circle ({\br*0.58});
+          }
+          % frost ferns standing in it, grown out of one point in the night
+          \draw[vellum!99!white, line width=0.40pt, opacity=0.42, line cap=round]
+            (-0.12,0.04) .. controls (0.10,0.10) and (0.30,0.15) .. (0.46,0.19);
+          \draw[vellum!99!white, line width=0.28pt, opacity=0.34, line cap=round]
+            (-0.02,0.07) -- (-0.06,0.13);
+          \draw[vellum!99!white, line width=0.28pt, opacity=0.34, line cap=round]
+            (0.04,0.08) -- (0.10,0.14);
+          \draw[vellum!99!white, line width=0.26pt, opacity=0.30, line cap=round]
+            (0.12,0.11) -- (0.16,0.17);
+          \draw[vellum!99!white, line width=0.26pt, opacity=0.28, line cap=round]
+            (0.20,0.13) -- (0.26,0.18);
+          \draw[vellum!99!white, line width=0.24pt, opacity=0.24, line cap=round]
+            (0.28,0.15) -- (0.32,0.20);
+          \draw[vellum!99!white, line width=0.30pt, opacity=0.24, line cap=round]
+            (1.70,0.10) .. controls (1.80,0.14) and (1.90,0.16) .. (1.98,0.18);
+          \draw[vellum!99!white, line width=0.22pt, opacity=0.20, line cap=round]
+            (1.78,0.12) -- (1.82,0.17);
+          % the grey day lying along the upper face of it
+          \draw[vellum!99!white, line width=1.80pt, opacity=0.15, line cap=round]
+            (-0.40,0.14) .. controls (0.40,0.28) and (1.40,0.26) .. (2.04,0.14);
+        \end{scope}
+        % its rim: the dark water line, the bright under-edge, the top glint
+        \draw[night!56!ink, line width=0.38pt, opacity=0.28]
+          (0.88,0.02) ellipse [x radius=2.14, y radius=0.372];
+        \draw[vellum!99!white, line width=0.80pt, opacity=0.34]
+          (0.88,0.02) ++(200:2.15 and 0.372) arc (200:262:2.15 and 0.372);
+        \draw[vellum!99!white, line width=1.00pt, opacity=0.40]
+          (0.88,0.02) ++(274:2.15 and 0.372) arc (274:342:2.15 and 0.372);
+        \draw[vellum!99!white, line width=0.54pt, opacity=0.54]
+          (0.88,0.02) ++(136:2.14 and 0.372) arc (136:166:2.14 and 0.372);
+        % where the young ice ran out over the stone, one lobe of it
+        \fill[vellum!96!white, opacity=0.28]
+          (2.52,-0.28) .. controls (2.68,-0.33) and (2.86,-0.29) .. (2.84,-0.22)
+          .. controls (2.76,-0.24) and (2.64,-0.24) .. (2.52,-0.28) -- cycle;
+        % where the water stood a little deeper, a pale meniscus outside the ice
+        \draw[vellum!96!white, line width=0.50pt, opacity=0.34]
+          (0.88,0.02) ++(214:2.22 and 0.386) arc (214:262:2.22 and 0.386);
+        \draw[night!62!ink, line width=0.40pt, opacity=0.22]
+          (0.88,0.02) ++(288:2.24 and 0.390) arc (288:330:2.24 and 0.390);
+        % one thin skin lying apart, low left, where the dish is shallow
+        \draw[vellum!94!white, line width=0.80pt, opacity=0.34, line cap=round]
+          (-1.96,-0.22) .. controls (-1.60,-0.32) and (-1.20,-0.34) .. (-0.90,-0.29);
+        \draw[night!74!ink, line width=0.40pt, opacity=0.20, line cap=round]
+          (-1.96,-0.26) .. controls (-1.60,-0.36) and (-1.20,-0.38) .. (-0.90,-0.33);
+      \end{scope}
+      % the dish's own lip, dark where it turns, pale under it
+      \draw[night!64!ink, line width=0.70pt, opacity=0.22]
+        (0.28,0.00) ellipse [x radius=3.04, y radius=0.60];
+      \draw[vellum!88!white, line width=0.50pt, opacity=0.26]
+        (0.28,0.00) ++(204:3.02 and 0.595) arc (204:336:3.02 and 0.595);
+    \end{scope}
+
+    % ============================================================
+    % —— the lip of the step, and the face of it going down ————
+    % ============================================================
+    \draw[vellum!90!white, line width=1.10pt, opacity=0.40, line cap=round]
+      (-5.25,-0.960) .. controls (-2.60,-0.948) and (1.40,-0.974) .. (5.25,-0.942);
+    \draw[faded!36!ink, line width=0.50pt, opacity=0.28, line cap=round]
+      (-5.25,-0.990) .. controls (-2.60,-0.978) and (1.40,-1.004) .. (5.25,-0.972);
+    \begin{scope}
+      \clip (-5.25,-1.80) rectangle (5.25,-0.968);
+      \shade[top color=night!82!ink, bottom color=night!98!ink, opacity=0.52]
+        (-5.25,-1.80) rectangle (5.25,-0.94);
+      \foreach \cy/\co in {-1.14/0.15, -1.40/0.13, -1.66/0.10}{
+        \draw[ash!44!night, line width=0.50pt, opacity=\co]
+          (-5.25,\cy) .. controls (-2.20,{\cy-0.02}) and (1.80,{\cy+0.02}) .. (5.25,\cy);
+      }
+      \foreach \jx/\jo in {-4.30/0.14, -2.42/0.13, 0.48/0.11, 5.14/0.10}{
+        \draw[ash!42!night, line width=0.46pt, opacity=\jo] (\jx,-0.968) -- (\jx,-1.80);
+      }
+      % the teeth the last of the thaw left under the lip, and the water they
+      % came out of: it went over the edge, and the north made it stand
+      \draw[vellum!94!white, line width=0.60pt, opacity=0.20, line cap=round]
+        (-2.62,-0.984) .. controls (-2.20,-0.990) and (-1.70,-0.984) .. (-1.30,-0.988);
+      \draw[vellum!94!white, line width=0.50pt, opacity=0.16, line cap=round]
+        (0.78,-0.988) .. controls (1.06,-0.992) and (1.38,-0.984) .. (1.78,-0.990);
+      \foreach \ix/\il/\iw in {-2.34/0.15/0.030, -2.12/0.27/0.038,
+        -1.92/0.11/0.026, -1.62/0.23/0.034, -1.44/0.09/0.024,
+        0.92/0.13/0.028, 1.06/0.08/0.022, 1.72/0.11/0.026}{
+        \fill[vellum!80!ash, opacity=0.62]
+          ({\ix-\iw},-0.972) -- ({\ix+\iw},-0.972)
+          -- ({\ix+0.006},{-0.972-\il}) -- cycle;
+        \draw[vellum!99!white, line width=0.34pt, opacity=0.56, line cap=round]
+          ({\ix-\iw},-0.972) -- ({\ix+0.004},{-0.972-\il});
+        \draw[night!88!ink, line width=0.30pt, opacity=0.30, line cap=round]
+          ({\ix+\iw},-0.972) -- ({\ix+0.008},{-0.972-\il});
+        \draw[faded!46!ink, line width=0.24pt, opacity=0.18, line cap=round]
+          (\ix,{-0.972-0.5*\il}) -- (\ix,{-0.972-\il});
+      }
+    \end{scope}
+
+    % ============================================================
+    % —— and the cold standing over the whole of it, promising nothing ————
+    % ============================================================
+    \shade[inner color=vellum, outer color=ash!48!night, opacity=0.10]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    \fill[ash!44!night, opacity=0.09, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.44);
+
+    % —— and what the ice was keeping, said flatly ————
+    \node[font=\FellFont\itshape\small, text=vellum!70!faded, opacity=0.92,
+      anchor=east] at (5.06,-1.50) {the shape of water, and no foot};
+  \end{scope}
+\end{tikzpicture}
