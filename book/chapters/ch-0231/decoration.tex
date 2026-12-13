@@ -1,0 +1,256 @@
+\begin{tikzpicture}
+  % The chapter's heart: the near hook above the hearth, standing bare, and on
+  % the smoked wall behind it the pale place the coat kept clear through years
+  % of hanging --- the width of a man's shoulders and no head. The wall is drawn
+  % front on: the shelf-head crossing it, the throat above gone black, the smoke
+  % heaped up away from the light and thinning down into the ash. The light
+  % comes in off the left and dies at the right-hand frame, where the only
+  % writing in the chapter is the motto. Under it all the fire's bed: four coals
+  % gone grey, and the hollow in the ash where a fifth would lie, empty.
+  %
+  % The iron is the one thing standing off the wall, and it holds nothing at
+  % all. What the house kept was the name; the man is up the flight and then a
+  % road, with a place at the end of it and nobody in the place.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— the wall of the chimney breast, smoked, and a light off the left ————
+    % ============================================================
+    \fill[ash!62!ink] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=vellum!72!ash, outer color=ash!62!ink, opacity=0.55]
+      (-4.30,0.90) ellipse [x radius=4.20, y radius=2.50];
+    \fill[night!30!ink, opacity=0.14, path fading=west]
+      (1.20,-1.80) rectangle (5.25,1.80);
+    \fill[night!26!ink, opacity=0.18, path fading=south]
+      (-5.25,0.52) rectangle (5.25,1.02);
+
+    % ============================================================
+    % —— the shelf-head crossing it, and the throat above gone black ————
+    % ============================================================
+    \shade[top color=ink!94!black, bottom color=ink!34!faded]
+      (-5.25,1.02) rectangle (5.25,1.80);
+    \fill[gold!40!vellum, opacity=0.07, path fading=south]
+      (-5.25,1.02) rectangle (-2.20,1.22);
+    % the board's front edge, stood into the light where the wall goes dark
+    \shade[top color=vellum!92!white, bottom color=gold!32!faded]
+      (-5.25,1.02) rectangle (5.25,1.11);
+    \draw[vellum!99!white, line width=0.62pt, opacity=0.52, line cap=round]
+      (-5.25,1.108) -- (5.25,1.108);
+    \draw[faded!26!ink, line width=0.46pt, opacity=0.46, line cap=round]
+      (-5.25,1.014) -- (5.25,1.014);
+    % and the shadow the shelf lays under itself, going down and thinning
+    \fill[night!44!ink, opacity=0.24, path fading=south]
+      (-5.25,0.86) rectangle (5.25,1.012);
+
+    % ============================================================
+    % —— the smoke: mottled, heaped up away off the light ————
+    % ============================================================
+    \foreach \sx/\sy/\srx/\sry/\so in {
+      -3.30/0.44/1.30/0.62/0.05, -1.20/0.66/1.05/0.44/0.05,
+      1.55/0.16/1.50/0.84/0.09, 3.55/0.46/1.55/0.90/0.12,
+      4.60/-0.26/1.15/0.92/0.12, 2.25/-0.62/1.15/0.54/0.07,
+      -2.75/-0.66/1.00/0.42/0.04}{
+      \shade[inner color=night!46!ink, outer color=ash!62!ink, opacity=\so]
+        (\sx,\sy) ellipse [x radius=\srx, y radius=\sry];
+    }
+    % the smoke's own memory of itself, running down off the shelf line
+    \foreach \dx/\dl/\do in {-1.86/0.60/0.24, -0.94/0.42/0.16,
+      0.56/0.70/0.20, 1.96/0.52/0.22, 3.16/0.80/0.24, 4.36/0.50/0.20}{
+      \draw[night!54!ink, line width=0.90pt, opacity=\do, line cap=round]
+        (\dx,0.98) .. controls ({\dx+0.06},{0.98-0.22*\dl})
+        and ({\dx-0.05},{0.98-0.62*\dl}) .. ({\dx+0.02},{0.98-\dl});
+      \draw[night!40!ink, line width=0.42pt, opacity={\do*0.55},
+        line cap=round]
+        ({\dx-0.13},0.98) .. controls ({\dx-0.07},{0.98-0.20*\dl})
+        and ({\dx-0.17},{0.98-0.54*\dl}) .. ({\dx-0.11},{0.98-0.80*\dl});
+    }
+    % and the smoke standing up the bare wall in three slow columns
+    \foreach \px/\pw/\po in {2.76/0.34/0.07, 3.64/0.44/0.09, 4.52/0.36/0.07}{
+      \draw[night!54!ink, line width=\pw, opacity=\po, line cap=round]
+        (\px,0.02) .. controls ({\px+0.16},{0.34}) and ({\px-0.12},{0.62})
+        .. ({\px+0.06},{1.00});
+      \draw[night!44!ink, line width=0.26pt, opacity=0.07, line cap=round]
+        ({\px+0.18},0.06) .. controls ({\px+0.30},{0.36})
+        and ({\px+0.06},{0.64}) .. ({\px+0.20},0.96);
+    }
+
+    % ============================================================
+    % —— the pale place: what a coat kept out of the smoke ————
+    % ============================================================
+    % its edge is not a line but a soak: the smoke thinned outward for years,
+    % so the shape is laid down in rings and never drawn with an outline
+    \foreach \sc/\op in {1.30/0.045, 1.27/0.045, 1.24/0.045, 1.21/0.045,
+      1.18/0.045, 1.15/0.045, 1.12/0.045, 1.09/0.045, 1.06/0.045,
+      1.03/0.045, 1.00/0.045}{
+      \begin{scope}[shift={(-0.51,0.00)}, scale=\sc]
+        \fill[vellum!94!white, opacity=\op]
+          (-1.69,-1.06)
+          .. controls (-1.72,-0.70) and (-1.74,-0.30) .. (-1.75,0.06)
+          .. controls (-1.755,0.22) and (-1.73,0.34) .. (-1.68,0.42)
+          .. controls (-1.60,0.50) and (-1.40,0.53) .. (-1.20,0.54)
+          .. controls (-1.00,0.55) and (-0.78,0.55) .. (-0.66,0.55)
+          .. controls (-0.52,0.55) and (-0.40,0.44) .. (-0.32,0.36)
+          .. controls (-0.25,0.30) and (-0.10,0.30) .. (-0.03,0.36)
+          .. controls (0.06,0.44) and (0.16,0.53) .. (0.29,0.55)
+          .. controls (0.62,0.58) and (0.98,0.55) .. (1.22,0.49)
+          .. controls (1.42,0.44) and (1.58,0.36) .. (1.62,0.24)
+          .. controls (1.66,0.06) and (1.66,-0.30) .. (1.65,-0.66)
+          .. controls (1.645,-0.82) and (1.64,-0.94) .. (1.64,-1.06)
+          -- cycle;
+      \end{scope}
+    }
+    \begin{scope}[shift={(-0.51,0.00)}]
+      \fill[vellum!95!white, opacity=0.22]
+        (-1.69,-1.06)
+          .. controls (-1.72,-0.70) and (-1.74,-0.30) .. (-1.75,0.06)
+          .. controls (-1.755,0.22) and (-1.73,0.34) .. (-1.68,0.42)
+          .. controls (-1.60,0.50) and (-1.40,0.53) .. (-1.20,0.54)
+          .. controls (-1.00,0.55) and (-0.78,0.55) .. (-0.66,0.55)
+          .. controls (-0.52,0.55) and (-0.40,0.44) .. (-0.32,0.36)
+          .. controls (-0.25,0.30) and (-0.10,0.30) .. (-0.03,0.36)
+          .. controls (0.06,0.44) and (0.16,0.53) .. (0.29,0.55)
+          .. controls (0.62,0.58) and (0.98,0.55) .. (1.22,0.49)
+          .. controls (1.42,0.44) and (1.58,0.36) .. (1.62,0.24)
+          .. controls (1.66,0.06) and (1.66,-0.30) .. (1.65,-0.66)
+          .. controls (1.645,-0.82) and (1.64,-0.94) .. (1.64,-1.06)
+          -- cycle;
+    \end{scope}
+    % what the coat left in it: two seams at the shoulders, a damp stain
+    \draw[gold!34!faded, line width=0.60pt, opacity=0.22, line cap=round]
+      (-1.86,0.50) .. controls (-1.40,0.60) and (-1.02,0.58) .. (-0.82,0.48);
+    \draw[gold!34!faded, line width=0.48pt, opacity=0.18, line cap=round]
+      (-0.32,0.46) .. controls (0.10,0.56) and (0.52,0.52) .. (0.80,0.42);
+    \shade[inner color=gold!30!faded, outer color=vellum!94!white, opacity=0.10]
+      (-0.20,-0.36) ellipse [x radius=1.10, y radius=0.50];
+    % a few specks of smoke lying on it, so that it is plaster and not paper
+    \foreach \mx/\my/\mr/\mo in {-1.88/0.16/0.024/0.12, -1.16/-0.34/0.018/0.10,
+      0.36/0.08/0.022/0.10, 0.94/-0.44/0.018/0.09, -0.48/-0.64/0.020/0.09}{
+      \fill[night!44!ink, opacity=\mo] (\mx,\my) circle (\mr);
+    }
+    % and the wall's hair crack, running on through everything it crosses
+    \draw[faded!36!ink, line width=0.30pt, opacity=0.22, line cap=round]
+      (2.06,1.02) .. controls (1.92,0.62) and (2.02,0.22) .. (1.90,-0.16)
+      .. controls (1.82,-0.48) and (1.94,-0.78) .. (1.86,-1.06);
+
+    % ============================================================
+    % —— the near hook: iron, driven in, and holding nothing ————
+    % ============================================================
+    % the rust bloom round the bore, and the bore
+    \shade[inner color=rubric!34!faded, outer color=vellum!94!white,
+      opacity=0.20] (-0.52,-0.39) ellipse [x radius=0.13, y radius=0.12];
+    \fill[faded!22!ink, opacity=0.74]
+      (-0.56,-0.40) ellipse [x radius=0.036, y radius=0.042];
+    % the shadow it lays on the wall, the light being off the left
+    \draw[night!46!ink, line width=4.40pt, opacity=0.14, line cap=round]
+      (-0.46,-0.48) .. controls (-0.26,-0.38) and (-0.08,-0.22) .. (0.08,-0.02)
+      .. controls (0.20,0.14) and (0.18,0.26) .. (0.06,0.28);
+    % the iron itself
+    \draw[faded!20!ink, line width=3.70pt, opacity=0.97, line cap=round]
+      (-0.58,-0.40) .. controls (-0.38,-0.30) and (-0.20,-0.16) .. (-0.06,0.02)
+      .. controls (0.04,0.16) and (0.06,0.28) .. (-0.04,0.32)
+      .. controls (-0.12,0.35) and (-0.20,0.30) .. (-0.22,0.22);
+    % the light lying along its upper edge, and the weather in the bend
+    \draw[faded!04!vellum, line width=1.20pt, opacity=0.44, line cap=round]
+      (-0.56,-0.36) .. controls (-0.37,-0.26) and (-0.20,-0.12) .. (-0.07,0.05)
+      .. controls (0.02,0.18) and (0.03,0.27) .. (-0.05,0.30);
+    \draw[rubric!44!faded, line width=1.10pt, opacity=0.26, line cap=round]
+      (-0.02,0.28) .. controls (-0.08,0.33) and (-0.16,0.32) .. (-0.20,0.25);
+    % the point of it, turned up and turned back, and the cold on the tip
+    \fill[faded!18!ink, opacity=0.90] (-0.22,0.22) circle (0.034);
+    \fill[vellum!96!white, opacity=0.34] (-0.226,0.236) circle (0.013);
+    % a fleck or two of the house's own dust caught under it
+    \foreach \ux/\uy in {-0.34/-0.28, -0.18/-0.10, 0.00/0.14}{
+      \fill[vellum!92!white, opacity=0.26] (\ux,\uy) circle (0.010);
+    }
+
+    % ============================================================
+    % —— the hearth: its bed of ash, drifted up against the wall ————
+    % ============================================================
+    \begin{scope}
+      \clip
+        (-5.25,-0.88) .. controls (-3.80,-0.84) and (-2.60,-1.02) .. (-1.30,-0.88)
+        .. controls (0.10,-0.76) and (1.60,-1.00) .. (3.00,-0.86)
+        .. controls (4.10,-0.78) and (4.80,-0.96) .. (5.25,-0.88)
+        -- (5.25,-1.80) -- (-5.25,-1.80) -- cycle;
+      \shade[top color=ash!44!vellum, bottom color=ash!16!vellum]
+        (-5.25,-0.80) rectangle (5.25,-1.80);
+      % the bed's grain: soft hollows, and the pale where the draught went
+      \shade[inner color=ash!40!vellum, outer color=ash!18!vellum, opacity=0.50]
+        (-1.90,-1.40) ellipse [x radius=3.60, y radius=0.62];
+      \shade[inner color=vellum!99!white, outer color=ash!24!vellum,
+        opacity=0.34] (0.10,-1.22) ellipse [x radius=1.70, y radius=0.42];
+      \foreach \ax/\ay/\arx/\ary in {-3.40/-1.56/0.70/0.14, 2.10/-1.62/0.80/0.13,
+        4.20/-1.30/0.60/0.16, -2.20/-1.14/0.44/0.09}{
+        \shade[inner color=ash!46!ink, outer color=ash!26!vellum, opacity=0.07]
+          (\ax,\ay) ellipse [x radius=\arx, y radius=\ary];
+      }
+    \end{scope}
+    \draw[vellum!98!white, line width=0.56pt, opacity=0.44, line cap=round]
+      (-5.25,-0.996) .. controls (-3.80,-0.856) and (-2.60,-1.036)
+      .. (-1.30,-0.896) .. controls (0.10,-0.776) and (1.60,-1.016)
+      .. (3.00,-0.876) .. controls (4.10,-0.796) and (4.80,-0.976) .. (5.25,-0.896);
+    \draw[ash!50!ink, line width=0.36pt, opacity=0.20, line cap=round]
+      (-5.25,-0.906) .. controls (-3.80,-0.766) and (-2.60,-0.946)
+      .. (-1.30,-0.806) .. controls (0.10,-0.686) and (1.60,-0.926)
+      .. (3.00,-0.786) .. controls (4.10,-0.706) and (4.80,-0.886) .. (5.25,-0.806);
+
+    % ============================================================
+    % —— four coals gone grey, and the hollow where a fifth would lie ————
+    % ============================================================
+    \foreach \cx/\cy/\cw/\ch/\cr in {
+      -1.36/-1.28/0.25/0.155/-14, -0.86/-1.37/0.23/0.145/8,
+      -0.56/-1.20/0.26/0.165/-30, -0.16/-1.33/0.24/0.145/18}{
+      \begin{scope}[shift={(\cx,\cy)}, rotate=\cr]
+        \fill[night!44!ink, opacity=0.14]
+          (0.04,-0.06) ellipse [x radius={\cw*1.10}, y radius={\ch*0.80}];
+        \fill[ink!46!ash] (0,0) ellipse [x radius=\cw, y radius=\ch];
+        \shade[top color=ash!52!vellum, bottom color=night!46!ink,
+          opacity=0.46] (0,0) ellipse [x radius={\cw*0.90}, y radius={\ch*0.88}];
+        \draw[vellum!96!white, line width=0.55pt, opacity=0.40, line cap=round]
+          (0,0) ++(148:{\cw*0.72} and {\ch*0.72})
+          arc (148:258:{\cw*0.72} and {\ch*0.72});
+        \draw[ink!30!black, line width=0.40pt, opacity=0.34, line cap=round]
+          (0,0) ++(286:{\cw*0.70} and {\ch*0.70})
+          arc (286:392:{\cw*0.70} and {\ch*0.70});
+      \end{scope}
+    }
+    % the fifth's place: a hollow pressed in the ash, and nothing in it
+    \shade[inner color=ash!52!ink, outer color=ash!24!vellum, opacity=0.16]
+      (0.60,-1.28) ellipse [x radius=0.17, y radius=0.085];
+    \draw[vellum!98!white, line width=0.40pt, opacity=0.22]
+      (0.60,-1.28) ++(196:0.174 and 0.088) arc (196:344:0.174 and 0.088);
+    \draw[ash!58!ink, line width=0.30pt, opacity=0.14]
+      (0.60,-1.28) ++(14:0.166 and 0.083) arc (14:162:0.166 and 0.083);
+    % grits and crumbs fallen out of the fire, gone as grey as what they lie in
+    \foreach \gx/\gy/\gr/\go in {-1.98/-1.12/0.018/0.30, -0.66/-1.00/0.012/0.24,
+      0.92/-1.14/0.014/0.22, 1.44/-1.46/0.016/0.20, -2.62/-1.58/0.015/0.18,
+      2.86/-1.12/0.014/0.18}{
+      \fill[ash!50!ink, opacity=\go] (\gx,\gy) circle (\gr);
+      \fill[vellum!99!white, opacity={\go*0.7}]
+        ({\gx+0.012},{\gy+0.010}) circle ({\gr*0.5});
+    }
+
+    % ============================================================
+    % —— the cold standing over all of it, owing nobody anything ————
+    % ============================================================
+    \shade[inner color=vellum, outer color=ash!48!night, opacity=0.12]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    \fill[ash!44!night, opacity=0.08, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.34);
+
+    % ============================================================
+    % —— and what the hook is, said flatly, in the cold quarter ————
+    % ============================================================
+    \draw[ornament!50!ink, line width=0.34pt, opacity=0.52]
+      (2.52,-1.22) -- (5.06,-1.22);
+    \draw[ornament!50!ink, line width=0.34pt, opacity=0.40]
+      (2.52,-1.27) -- (2.52,-1.17);
+    \draw[ornament!50!ink, line width=0.34pt, opacity=0.40]
+      (5.06,-1.27) -- (5.06,-1.17);
+    \node[font=\FellFont\itshape\footnotesize, text=ink!62!faded,
+      opacity=0.94, anchor=center] at (3.79,-1.49)
+      {a name kept is a man gone};
+  \end{scope}
+\end{tikzpicture}
