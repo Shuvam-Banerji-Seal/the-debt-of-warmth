@@ -1,8 +1,8 @@
 ---
 title: The Sermon at the Rag Tree, Being What Ebba of the Ferr Mouth Said at the Sweet Spring Above Stonemouth on the Morning of the Frost Cutting, with the Manner of the Tying as the Bank Has It, the Tyings in a Tally, the Sweet-Water Song with the Fourth Line Left Wet, a Lead-Buyer's Correction in Ledgerhand, and a Line at the Foot in a Hand Nobody Will Own
-kind: A spring-sermon of the common Grathic telling, preached at the shrine of the rag tree and the sweet spring at the head of the Lead Run, six leagues west off the Ferr above Stonemouth; the sayings in Grathic, the manner of the tying taken from watching and not from any ordinance, the sweet-water song with the fourth line left wet as it is sung, the tyings in a tally, one correction in the narrow upright Ledgerhand of a factor's clerk come up from Greybank to weigh the winter lead, and one line at the foot in a hand nobody will own
-provenance: Preached on Frost 12, Y.H. 813, the year after the Thin Year, by Ebba of the Ferr Mouth, who had carried the sweet water in jars from that spring down to the Ferr mouth for sixty-one years and had buried a mother and a daughter of it; written that evening by Tace, who carries the jars and keeps the jar-tally, in charcoal thinned with spring water on the back of a lead-warrant spoiled by a wet thumb; folded into a grey rag and tied to the tree, cut down at the second cutting, carried down to Stonemouth in a wool bale, found in the fleece at the weigh-beam, and copied at Greybank in Ilmen of Y.H. 814 onto the back of a voided weigh-slip. It survives with the spring's blue-grey tideline along the gutter that has eaten one word clean off the second leaf, a birch catkin shut in the fold, a thread of the grey wool it was tied with, a white bloom of lead at the head, a nick of the shears through the third leaf, a wet ring where the old woman's cup stood and was not lifted, a grey thumb-print off the warrant at the fold, one correction in the narrow upright hand of a factor's clerk, and a line struck through and written again very small underneath in a hand that has never come forward
-relates_to: [the Sweet, the rag tree, the sweet spring, the shrine of the rag tree, the Lead Run, the Ferr, the Ferr mouth, Stonemouth, the old working, the bank, the birch, the tyings, the tying, the cutting, the shears, Ebba of the Ferr Mouth, Brin of the Shears, Tace, the jar-tally, the sweet water, the pale line at the gum, the sweet sickness, lead, lead-white, the grey, grey wool, the fleece, the weigh-beam, Sill, Low Kiln, High Kiln, the Cross, Slate Row, Greybank, the factor at Greybank, the Warm Court, the Keeping, Ledgerhand, Grathic, one in twelve, the deduction, the measure, embers, the Ash, the Return, the Hearth, the Waste, the full note, the flat note, Frost, the Five, the Last Day, the road, the cup, wool, birch bark, charcoal]
+kind: A spring-sermon of the common Grathic telling, preached at the shrine of the rag tree and the sweet spring at the head of the Lead Run, six leagues west off the Ferr above Stonemouth; the sayings in Grathic, the manner of the tying taken from watching and not from any ordinance, the sweet-water song with the fourth line left wet as it is sung, the tyings in a tally, one correction in the narrow upright Ledgerhand of the lead-buyer come up from Greybank to weigh the winter lead, and one line at the foot in a hand nobody will own
+provenance: Preached on Frost 12, Y.H. 813, the year after the Thin Year, by Ebba of the Ferr Mouth, who had carried the sweet water in jars from that spring down to the Ferr mouth for sixty-one years and had buried a mother and a daughter of it; written that evening by Tace, who carries the jars and keeps the jar-tally, in charcoal thinned with spring water on the back of a lead-warrant spoiled by a wet thumb; folded into a grey rag and tied to the tree, cut down at the second cutting, carried down to Stonemouth in a wool bale, found in the fleece at the weigh-beam, and copied at Greybank in Ilmen of Y.H. 814 onto the back of a voided weigh-slip. It survives with the spring's blue-grey tideline along the gutter that has eaten one word clean off the second leaf, a birch catkin shut in the fold, a thread of the grey wool it was tied with, a white bloom of lead at the head, a nick of the shears through the third leaf, a wet ring where the old woman's cup stood and was not lifted, a grey thumb-print off the warrant at the fold, one correction in the narrow upright hand of the lead-buyer, and a line struck through and written again very small underneath in a hand that has never come forward
+relates_to: [the Sweet, the rag tree, the sweet spring, the shrine of the rag tree, the Lead Run, the Ferr, the Ferr mouth, Stonemouth, the old working, the bank, the birch, the tyings, the tying, the cutting, the shears, Ebba of the Ferr Mouth, Brin of the Shears, Tace, the jar-tally, the sweet water, the pale line at the gum, the sweet sickness, lead, lead-white, the grey, grey wool, the fleece, the weigh-beam, Sill, Low Kiln, High Kiln, the Cross, Slate Row, Greybank, the lead-buyer, the Warm Court, the Keeping, Ledgerhand, Grathic, one in twelve, the deduction, the measure, embers, the Ash, the Return, the Hearth, the Waste, the full note, the flat note, Frost, the Five, the Last Day, the road, the cup, wool, birch bark, charcoal]
 ---
 
 I carry the sweet water down from the spring to the Ferr mouth in a stone jar, and I keep the count of the jars. Nobody asked me for this. I write because the old woman spoke to a tree and the tree gave back nothing, and that should be said in a hand that can be read. The leaf itself was a tying: it went up in a rag, came down in a sack, and was found in a fleece at the beam, which is the only part of this the Court would call a keeping.
@@ -15,9 +15,9 @@ The Sweet is a birch and a spring at the head of the Lead Run, six leagues west 
 
 - Come up the Ferr side and not through the working. The gate is the lead-buyer's and is watched, and a man with a rag in his hand has been turned back at it twice in my time.
 - Cut the tying from a hem that has been worn against the skin. A new cloth takes nothing. A cloth that has never been worn is a question with no person in it.
-- Say what you want taken to the tree and not to the water. The tree keeps what is tied to it. The water gives back what it is given, and gives it back sweet.
+- Say what you want taken to the tree and not to the water. The tree holds what is tied to it. The water gives back the taste and keeps the rest.
 - Do not untie another's tying. A knot you did not tie is a promise you cannot keep, and this is not a place where promises are kept.
-- Bring no coin. A coin at the spring is a price, and the spring has never named one. It will be taken by the first child up the bank, and the district will say the spring took it.
+- Bring no coin. A coin at the spring is a price, and the spring has never named one; the first child up the bank will take it, and the district will say the spring did.
 
 # The sermon, as she said it
 
@@ -29,7 +29,7 @@ She put her palm flat on the birch, where the bark had peeled and gone white und
 
 “It has been asked more questions than any slate in Slate Row and it has answered none of them, and the district comes up the bank with its rags because it answers none. That is what a shrine is. If it answered, we should have to enter the answer, and then we should owe for it.”
 
-“The Court keeps a roll of the dead with every name in it,” she said. “The tree keeps the rags. I have stood at both, and I know which one a woman goes to at first grey.”
+She nodded at the tree. “The Court keeps a roll of the dead with every name in it,” she said. “The tree holds the rags. I have stood at both, and I know which one a woman goes to at first grey.”
 
 > *The people answered, and said it twice, once for the tree and once for the water:*
 >
@@ -105,7 +105,7 @@ Brin stood at the edge of the bank with the shears open and said nothing, and Eb
 > tie up your sorrow and leave it to hang,
 > and the tree will not give it up.
 
-# The tyings, as the tree keeps them
+# The tyings, as the tree holds them
 
 *A tally of what hung at the Frost cutting, in the order the shears went. No names are set down; the tree has no column.*
 
@@ -122,12 +122,12 @@ There were tyings before these and my mother could put a winter to each, and I h
 
 # What the clerk did
 
-He came up from Greybank with a slate on his arm and black lead in the creases of his thumb, and gave the leaf back with the verbs taken out.
+He came up from Greybank with a slate on his arm and grey lead in the creases of his thumb, and gave the leaf back with the verbs taken out.
 
 - Where she said *the sweetness is the lead telling the tongue what the body will pay*, he wrote *the spring is mineral; no deduction arises* above and left hers below.
 - Where she said *a rag off the tree is wool*, he wrote *the cloth is picked and sold; enter as a trespass on the working*.
 - At the one the shears will not touch he wrote *one cloth retained; owner not given*, and asked whose it was, and was told nobody's, and wrote *owner unknown; retain*, which is the nearest the Court has come to a shrine.
-- At the spring he wrote *a seep; no measure arises; no observance appointed*, and at the fourth line of the song he put a round nought and wrote it *vacant*.
+- At the spring he wrote *a seep; no measure arises; no observance appointed*, and set *vacant* against the fourth line of the song.
 
 I have put her verbs back underneath his. He takes them out because a thing always true has no need of them. I put them back because a woman with a shaking hand wants to know who is doing the keeping.
 
