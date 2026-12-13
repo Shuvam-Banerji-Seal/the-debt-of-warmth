@@ -1,0 +1,316 @@
+\begin{tikzpicture}
+  % The chapter's heart: a knotted cord tied round the stack at the top of the
+  % nineteen steps, and nothing in the frame that could be read off it. The
+  % stack is drawn front on, as a stacker sees it --- the cut ends of the
+  % cordwood in courses, pale as whittled sticks, the top course gone dark with
+  % weather, the whole face lit from the left and cooling toward its end.
+  %
+  % One hemp cord comes down the face out of the cold above: a thumb-knot where
+  % one bit's length fell, a second knot at twice it, and between them the bight
+  % standing clear of the wood, because it was tied by eye and no hand has drawn
+  % it tight again since the frost took it. Below the second knot the tail hangs
+  % and frays out soft over the pale ends.
+  %
+  % Beyond the end of the stack the air falls away over the flight --- dark, one
+  % step's edge in it and no more, and no figure cut anywhere. What the cord
+  % measured is not written in this frame and cannot be.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— a colourless light off the left, and the cold standing in it ————
+    % ============================================================
+    \fill[vellum!72!ash] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=vellum!99!white, outer color=vellum!72!ash, opacity=0.70]
+      (-3.90,1.10) ellipse [x radius=5.60, y radius=3.00];
+    \fill[gold!32!vellum, opacity=0.10, path fading=east]
+      (-5.25,-1.20) rectangle (-3.60,0.60);
+
+    % ============================================================
+    % —— the face of the stack: courses of cut ends, packed one on one ————
+    % ============================================================
+    \begin{scope}
+      \clip (-5.25,-1.80) rectangle (3.30,1.52);
+
+      \shade[top color=gold!36!vellum, bottom color=faded!52!vellum]
+        (-5.25,-1.80) rectangle (3.30,1.52);
+      % the light lying on the near half of the wood, going off to the right
+      \shade[inner color=vellum!99!white, outer color=gold!22!vellum,
+        opacity=0.34] (-3.30,0.86) ellipse [x radius=5.30, y radius=2.70];
+      \fill[faded!34!ink, opacity=0.13, path fading=west]
+        (1.30,-1.80) rectangle (3.30,1.52);
+      \fill[faded!40!ink, opacity=0.11, path fading=north]
+        (-5.25,-1.80) rectangle (3.30,-1.04);
+      % the weather standing in blotches on the wood
+      \foreach \wx/\wy/\wrx/\wry in {-4.30/0.10/1.10/0.36,
+        -1.60/-0.90/0.90/0.30, 0.90/0.60/0.80/0.26, 2.60/-0.30/0.70/0.34}{
+        \shade[inner color=faded!44!ink, outer color=gold!24!vellum,
+          opacity=0.09] (\wx,\wy) ellipse [x radius=\wrx, y radius=\wry];
+      }
+
+      % —— the courses: six of them, and the ends in each ————
+      \foreach \row/\yy in {0/-1.66, 1/-1.09, 2/-0.52,
+        3/0.05, 4/0.62, 5/1.19}{
+        \pgfmathsetmacro{\off}{0.32*mod(\row,2)}
+        % the shadow the course above keeps along the foot of its logs
+        \draw[faded!30!ink, line width=0.82pt, opacity=0.40, line cap=round]
+          (-5.25,{\yy-0.322}) .. controls (-2.30,{\yy-0.310})
+          and (0.90,{\yy-0.336}) .. (3.30,{\yy-0.318});
+        \foreach \k in {0,...,13}{
+          \pgfmathsetmacro{\xx}{-5.36+0.64*\k+\off}
+          \pgfmathsetmacro{\rr}{0.300+0.024*sin(53*\k+31*\row)}
+          % the cut end, its rim dark against the next one
+          \draw[faded!24!ink, line width=0.50pt, opacity=0.62]
+            (\xx,\yy) ellipse [x radius=\rr, y radius={\rr*0.95}];
+          % the pale sapwood ring, and the light off its upper left
+          \draw[vellum!99!white, line width=0.36pt, opacity=0.40, line cap=round]
+            (\xx,\yy) ++(100:{\rr*0.58} and {\rr*0.95*0.58})
+            arc (100:216:{\rr*0.58} and {\rr*0.95*0.58});
+          % the round of it turning away from the light, lower right
+          \draw[faded!28!ink, line width=0.44pt, opacity=0.30, line cap=round]
+            (\xx,\yy) ++(-68:{\rr*0.80} and {\rr*0.95*0.80})
+            arc (-68:54:{\rr*0.80} and {\rr*0.95*0.80});
+        }
+      }
+
+      % the shade of the top course lying along the head of the stack
+      \fill[night!42!ink, opacity=0.17, path fading=south]
+        (-5.25,1.22) rectangle (3.30,1.52);
+      \fill[faded!32!ink, opacity=0.10, path fading=south]
+        (-5.25,1.38) rectangle (3.30,1.52);
+      % a raking light lying across the face, out of the upper left
+      \begin{scope}[rotate=-16]
+        \shade[inner color=vellum!99!white, outer color=gold!24!vellum,
+          opacity=0.22] (-1.40,0.30) ellipse [x radius=4.80, y radius=1.05];
+      \end{scope}
+
+      % a few piths dark in the ends, and two gone hollow
+      \foreach \px/\py in {-4.66/-0.62, -3.28/0.26, -2.02/-1.22,
+        -0.88/0.78, 0.46/-0.16, 1.62/-0.66, 2.58/0.40}{
+        \fill[faded!40!ink, opacity=0.30] (\px,\py) circle (0.021);
+        \draw[faded!34!ink, line width=0.26pt, opacity=0.20]
+          (\px,\py) circle (0.055);
+      }
+      \fill[ink!58!black, opacity=0.34] (1.02,-1.10) circle (0.034);
+      \fill[ink!58!black, opacity=0.28] (-1.52,0.32) circle (0.029);
+    \end{scope}
+
+    % ============================================================
+    % —— the last two ends of the stack, breaking its silhouette ————
+    % ============================================================
+    \foreach \ex/\ey/\err in {3.335/-0.100/0.286, 3.320/0.980/0.264}{
+      \fill[gold!30!vellum] (\ex,\ey) ellipse [x radius=\err, y radius={\err*0.95}];
+      \fill[night!40!ink, opacity=0.10]
+        (\ex,\ey) ellipse [x radius=\err, y radius={\err*0.95}];
+      \draw[faded!24!ink, line width=0.48pt, opacity=0.54]
+        (\ex,\ey) ellipse [x radius=\err, y radius={\err*0.95}];
+      \draw[vellum!99!white, line width=0.34pt, opacity=0.26]
+        (\ex,\ey) ++(104:{\err*0.58} and {\err*0.95*0.58})
+        arc (104:214:{\err*0.58} and {\err*0.95*0.58});
+    }
+
+    % ============================================================
+    % —— the cold above the stack, and the drop beyond its end ————
+    % ============================================================
+    \shade[top color=ink!90!black, bottom color=night!46!ink, opacity=0.58]
+      (-5.25,1.52) rectangle (3.30,1.80);
+    \shade[left color=night!52!ink, right color=ink!92!black]
+      (3.30,-1.80) rectangle (5.25,1.80);
+    \fill[vellum!96!white, opacity=0.12, path fading=east]
+      (3.30,-1.80) rectangle (4.30,1.80);
+    % one step's edge in the dark, and no more than one
+    \draw[faded!30!ash, line width=0.60pt, opacity=0.26, line cap=round]
+      (3.40,-0.94) .. controls (4.10,-0.88) and (4.72,-0.98)
+      .. (5.25,-0.90);
+
+    % ============================================================
+    % —— the arris of the stack: level on top, plumb at the end ————
+    % ============================================================
+    \draw[vellum!99!white, line width=0.70pt, opacity=0.32, line cap=round]
+      (-5.25,1.526) .. controls (-4.20,1.534) and (-3.40,1.516)
+      .. (-2.40,1.524) .. controls (-1.40,1.532) and (-0.40,1.512)
+      .. (0.60,1.522) .. controls (1.70,1.532) and (2.50,1.514) .. (3.30,1.520);
+    % the cold lying just under the top course's edge, and thinning down
+    \fill[night!40!ink, opacity=0.11, path fading=south]
+      (-5.25,1.452) rectangle (3.30,1.524);
+    \draw[faded!40!ash, line width=0.40pt, opacity=0.18, line cap=round]
+      (-5.25,1.560) -- (3.30,1.560);
+    \draw[vellum!99!white, line width=0.90pt, opacity=0.44, line cap=round]
+      (3.302,1.46) -- (3.302,-1.80);
+    \draw[faded!46!ash, line width=0.38pt, opacity=0.18, line cap=round]
+      (3.350,1.46) -- (3.350,-1.80);
+
+    % ============================================================
+    % —— the cord laid down the face, and the shadow it keeps ————
+    % ============================================================
+    \begin{scope}[shift={(0.050,-0.028)}]
+      \draw[ash!50!night, line width=3.60pt, opacity=0.09, line cap=round]
+        (0.598,1.80)
+        .. controls (0.574,1.42) and (0.608,1.08) .. (0.578,0.78)
+        .. controls (0.576,0.72) and (0.574,0.66) .. (0.572,0.58)
+        .. controls (0.570,0.50) and (0.572,0.46) .. (0.576,0.40)
+        .. controls (0.598,0.28) and (0.688,0.30) .. (0.704,0.18)
+        .. controls (0.718,0.08) and (0.658,-0.02) .. (0.594,-0.04)
+        .. controls (0.538,-0.06) and (0.514,-0.10) .. (0.510,-0.20)
+        .. controls (0.507,-0.24) and (0.506,-0.24) .. (0.506,-0.26)
+        .. controls (0.504,-0.46) and (0.478,-0.74) .. (0.460,-1.00);
+    \end{scope}
+    \draw[faded!42!ink, line width=4.20pt, opacity=0.96, line cap=round]
+      (0.598,1.80)
+      .. controls (0.574,1.42) and (0.608,1.08) .. (0.578,0.78)
+      .. controls (0.576,0.72) and (0.574,0.66) .. (0.572,0.58)
+      .. controls (0.570,0.50) and (0.572,0.46) .. (0.576,0.40)
+      .. controls (0.598,0.28) and (0.688,0.30) .. (0.704,0.18)
+      .. controls (0.718,0.08) and (0.658,-0.02) .. (0.594,-0.04)
+      .. controls (0.538,-0.06) and (0.514,-0.10) .. (0.510,-0.20)
+      .. controls (0.507,-0.24) and (0.506,-0.24) .. (0.506,-0.26)
+      .. controls (0.504,-0.46) and (0.478,-0.74) .. (0.460,-1.00);
+    % the core of it, hemp in the light, and the shadow it keeps on the far side
+    \begin{scope}
+      \clip (-5.25,-1.80) rectangle (3.30,1.50);
+      \begin{scope}[shift={(-0.020,0)}]
+        \draw[faded!12!vellum, line width=1.70pt, opacity=0.46, line cap=round]
+          (0.598,1.80)
+          .. controls (0.574,1.42) and (0.608,1.08) .. (0.578,0.78)
+          .. controls (0.576,0.72) and (0.574,0.66) .. (0.572,0.58)
+          .. controls (0.570,0.50) and (0.572,0.46) .. (0.576,0.40)
+          .. controls (0.598,0.28) and (0.688,0.30) .. (0.704,0.18)
+          .. controls (0.718,0.08) and (0.658,-0.02) .. (0.594,-0.04)
+          .. controls (0.538,-0.06) and (0.514,-0.10) .. (0.510,-0.20)
+          .. controls (0.507,-0.24) and (0.506,-0.24) .. (0.506,-0.26)
+          .. controls (0.504,-0.46) and (0.478,-0.74) .. (0.460,-1.00);
+      \end{scope}
+    \end{scope}
+    % the cold lying on the cord where it comes out of the dark above
+    \begin{scope}
+      \clip (-5.25,1.50) rectangle (3.30,1.80);
+      \begin{scope}[shift={(-0.028,0)}]
+        \draw[faded!12!vellum, line width=1.10pt, opacity=0.34, line cap=round]
+          (0.598,1.80) .. controls (0.574,1.42) and (0.608,1.08) .. (0.578,0.78);
+      \end{scope}
+    \end{scope}
+    % the lay of the twist, thrown diagonally across the hemp
+    \foreach \i in {0,...,6}{
+      \pgfmathsetmacro{\ty}{1.60-0.148*\i}
+      \pgfmathsetmacro{\tx}{0.580+0.008*sin(37*\i)}
+      \draw[faded!30!ink, line width=0.60pt, opacity=0.34, line cap=round]
+        ({\tx-0.062},{\ty+0.030}) -- ({\tx+0.058},{\ty-0.034});
+      \draw[faded!08!vellum, line width=0.36pt, opacity=0.30, line cap=round]
+        ({\tx-0.060},{\ty+0.043}) -- ({\tx+0.056},{\ty-0.021});
+    }
+    \foreach \i in {0,...,5}{
+      \pgfmathsetmacro{\ty}{-0.44-0.100*\i}
+      \pgfmathsetmacro{\tx}{0.505-0.006*\i}
+      \draw[faded!30!ink, line width=0.60pt, opacity=0.34, line cap=round]
+        ({\tx-0.062},{\ty+0.030}) -- ({\tx+0.058},{\ty-0.034});
+      \draw[faded!08!vellum, line width=0.36pt, opacity=0.30, line cap=round]
+        ({\tx-0.060},{\ty+0.043}) -- ({\tx+0.056},{\ty-0.021});
+    }
+
+    % ============================================================
+    % —— the two knots: one at one bit, one at twice it, both by eye ————
+    % ============================================================
+    \foreach \kx/\ky/\kr in {0.572/0.580/14, 0.506/-0.260/-9}{
+      \begin{scope}[shift={(\kx,\ky)}, rotate=\kr]
+        % what the knot puts down on the wood
+        \fill[night!46!ink, opacity=0.14]
+          (0.060,-0.050) ellipse [x radius=0.180, y radius=0.150];
+        % the eye of it: the cord turned back on itself, and the wood showing through
+        \fill[gold!22!vellum] (0,0) ellipse [x radius=0.062, y radius=0.100];
+        \shade[inner color=night!44!ash, outer color=gold!22!vellum,
+          opacity=0.30] (0,0) ellipse [x radius=0.062, y radius=0.100];
+        % the loop of it, standing off the face
+        \draw[faded!46!ink, line width=3.40pt, opacity=0.96]
+          (0,0) ellipse [x radius=0.108, y radius=0.148];
+        % the light round the outside of the loop
+        \draw[faded!10!vellum, line width=1.20pt, opacity=0.44]
+          (0,0) ++(58:0.108 and 0.148) arc (58:196:0.108 and 0.148);
+        \draw[faded!14!vellum, line width=0.90pt, opacity=0.26]
+          (0,0) ++(240:0.108 and 0.148) arc (240:330:0.108 and 0.148);
+        % and the standing part crossing over it, down the face of the loop
+        \draw[faded!42!ink, line width=4.40pt, opacity=0.98, line cap=round]
+          (0.004,0.196) .. controls (0.046,0.076) and (0.058,-0.048)
+          .. (0.026,-0.196);
+        \draw[faded!14!vellum, line width=1.50pt, opacity=0.32, line cap=round]
+          (-0.018,0.186) .. controls (0.024,0.070) and (0.036,-0.048)
+          .. (0.008,-0.184);
+        % the crease where it bears on the loop, and the shadow under it
+        \draw[faded!22!ink, line width=0.66pt, opacity=0.46, line cap=round]
+          (0.070,0.086) .. controls (0.078,0.020) and (0.072,-0.040)
+          .. (0.052,-0.090);
+        \draw[night!40!ink, line width=1.30pt, opacity=0.18, line cap=round]
+          (0.086,0.120) .. controls (0.096,0.040) and (0.090,-0.060)
+          .. (0.062,-0.150);
+        % frost caught in the turn of it, which is what draws it small
+        \foreach \fx/\fy/\fa in {-0.086/0.128/26, -0.036/0.156/-4,
+          0.034/0.172/44}{
+          \draw[vellum!96!white, line width=0.44pt, opacity=0.40,
+            line cap=round] (\fx,\fy) -- ++(\fa:0.072);
+        }
+      \end{scope}
+    }
+
+    % ============================================================
+    % —— the tail, hanging and frayed out soft over the pale ends ————
+    % ============================================================
+    % the shadow the tail lays, and the soft end of the hemp
+    \begin{scope}[shift={(0.040,-0.026)}]
+      \draw[ash!50!night, line width=2.20pt, opacity=0.09, line cap=round]
+        (0.462,-0.966) .. controls (0.454,-1.060) and (0.466,-1.130)
+        .. (0.456,-1.196);
+    \end{scope}
+    \draw[faded!46!ink, line width=2.60pt, opacity=0.90, line cap=round]
+      (0.462,-0.960) .. controls (0.454,-1.058) and (0.468,-1.128)
+      .. (0.458,-1.194);
+    \draw[faded!16!vellum, line width=1.00pt, opacity=0.40, line cap=round]
+      (0.446,-0.972) .. controls (0.438,-1.058) and (0.452,-1.126)
+      .. (0.442,-1.184);
+    % the end of it come undone: four threads out of the lay, and two loose
+    \foreach \fa/\fl in {-128/0.130, -112/0.152, -96/0.138, -80/0.118}{
+      \draw[faded!42!ink, line width=0.60pt, opacity=0.66, line cap=round]
+        (0.466,-1.146) .. controls (0.476,-1.186) and (0.466,-1.200)
+        .. ++(\fa:\fl);
+      \draw[faded!12!vellum, line width=0.32pt, opacity=0.42, line cap=round]
+        (0.450,-1.146) .. controls (0.458,-1.180) and (0.450,-1.192)
+        .. ++(\fa:{\fl*0.84});
+    }
+    \draw[faded!40!ink, line width=0.46pt, opacity=0.50, line cap=round]
+      (0.452,-1.172) .. controls (0.400,-1.226) and (0.372,-1.276)
+      .. (0.356,-1.318);
+    \draw[faded!40!ink, line width=0.40pt, opacity=0.40, line cap=round]
+      (0.470,-1.176) .. controls (0.522,-1.222) and (0.556,-1.256)
+      .. (0.588,-1.276);
+
+    % ============================================================
+    % —— the frost standing in the cold, well clear of the wood ————
+    % ============================================================
+    \foreach \cx/\cy/\cr in {-3.86/1.66/0.10, -1.42/1.71/0.08,
+      1.94/1.63/0.09, 3.72/1.12/0.08}{
+      \foreach \a in {0,60,120}{
+        \draw[vellum!96!white, line width=0.28pt, opacity=0.26, line cap=round]
+          (\cx,\cy) ++(\a:\cr) -- ++(\a+180:{\cr*1.5});
+      }
+    }
+    % and the rime held in the top arris, in bits
+    \foreach \rx in {-4.90, -4.22, -3.40, -2.84, -1.80, -1.06,
+      0.82, 1.76, 2.40, 3.02}{
+      \fill[vellum!99!white, opacity=0.34] (\rx,1.522) circle (0.015);
+    }
+
+    % ============================================================
+    % —— the cold standing over all of it, owing nobody anything ————
+    % ============================================================
+    \shade[inner color=vellum, outer color=ash!48!night, opacity=0.10]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    \fill[ash!44!night, opacity=0.08, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.34);
+
+    % ============================================================
+    % —— and what the knot is, said flatly, in the dark at the edge ————
+    % ============================================================
+    \node[font=\FellFont\itshape\scriptsize, text=gold!70!vellum,
+      opacity=0.92, rotate=90, anchor=center] at (4.60,0.02)
+      {the keeping's the price};
+  \end{scope}
+\end{tikzpicture}
