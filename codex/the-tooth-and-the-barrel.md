@@ -1,8 +1,8 @@
 ---
 title: "The Tooth and the Barrel, Being the Prices at the Weigh-Bench of Stonemouth for Stone, Lime, Querns and Hearthstones, with the Dues of the Bank Road, the Landing, the River Road, the Ferr Ford and the Warrant to Greybank; the Flaw Told and the Flaw Found, the Figure Said Once, the Three Hands That Are Not Mine, and a Line at the Foot Nobody Will Own"
-kind: A weigh-clerk's price-book kept on the bench at the landing, written in iron-gall and lime on the back of a lime-warrant spoiled by a wetting and a barrel-head; the figures in the clerk's own hand, the pit and face prices set beside the Sill prices, the warrant and ford dues entered under both; one row struck in a College clerk's narrow upright Ledgerhand, one line in a carter's charcoal at the ford, one in the bank-man's chalk, a boy's thumbprint where the barrel count goes, and a verse said under the beam
+kind: A weigh-clerk's price-book kept on the bench at the landing, written in iron-gall and lime on the back of a lime-warrant spoiled by a wetting and a barrel-head; the figures in the clerk's own hand, the pit and face prices set beside the Sill prices, the warrant and ford dues entered under both; two rows struck in a College clerk's narrow upright Ledgerhand, one line in a carter's charcoal at the ford, one in the bank-man's chalk, a boy's thumbprint where the barrel count goes, and a verse said under the beam
 provenance: "Written at Stonemouth, where the Ferr comes down into the Ilm five leagues upriver of Sill, in the last tend of Ash, Y.H. 814, as the kilns were drawn down for the winter and the third-year lining came out of the first kiln white and dead; set down by the man who keeps the bench at the landing and the beam beside it, on the back of a warrant that went into the river at the loading and came out with the charge gone off it; written up again at the two Account-days before the frost, and copied at Greybank in Stone of the same year onto the back of a voided weigh-slip, where a clerk of the factor's house set his upright hand above three rows and numbered the ways as three. It survives with lime worked white into the grain at the head off the clerk's own cuff, a circle where a barrel-head was set down and taken up again, a chip of dressed sandstone shut in the second fold with its sharp side inward, a thumbprint in the lower corner too small for a man's, a wet crescent where a pail stood through a morning, a smear of bench-lamp tallow at the fore-edge, a grey Ash print along the outer fold which the writer did not make and has not swept, the factor's clerk's three corrections, a carter's charcoal at the ford, the bank-man's chalk against the boys' page, and a line at the foot that has never been claimed"
-relates_to: [Stonemouth, the landing, the weigh-bench, the beam, the tooth, the lime bank, the lime kilns, the dressing yard, the quarry face, the bank road, the Ferr, the Ilm, the Ferr ford, the Lead Run, the well by the Ferr, the bitter well, the ale-room beside the lime kiln, the slaking-shed, the flagstones behind the kiln, Sill, the Cross, the Weir, the plank walk, the river road, Greybank, the Clay Road, the weigh at Greybank, the factor at Greybank, Nine Pots, Cold Acre, the meal mill, the hand-stone, the millstone, the bed and the runner, the eye, the furrows, the skirt, the rynd, the hearthstone, the door-sill, the oven-stone, quicklime, slaked lime, mortar, the third-year lining, reed-wolf tooth, clamp-handle, bit, mark, crown, ember, one in twelve, the deduction, the lime-warrant, the levy, the Ash, the Long Cold, the Thin Year, Ledgerhand, Grathic]
+relates_to: [Stonemouth, the landing, the weigh-bench, the beam, the tooth, the lime bank, the lime kilns, the dressing yard, the quarry face, the bank road, the Ferr, the Ilm, the Ferr ford, the Lead Run, the well by the Ferr, the bitter well, the ale-room beside the lime kiln, the slaking-shed, the flagstones behind the kiln, Sill, the Cross, the Weir, the plank walk, the river road, Greybank, the Clay Road, the weigh at Greybank, the factor at Greybank, Nine Pots, Cold Acre, the meal mill, the hand-stone, the millstone, the bed and the runner, the eye, the furrows, the skirt, the rynd, the hearthstone, the oven-stone, quicklime, slaked lime, mortar, the third-year lining, reed-wolf tooth, clamp-handle, bit, mark, crown, ember, one in twelve, the deduction, the lime-warrant, the levy, the Ash, the Long Cold, the Thin Year, Ledgerhand, Grathic]
 ---
 
 I keep the bench at the landing at Stonemouth, where the Ferr comes down into the Ilm with the lead still in it, and the beam stands beside the bench under a roof of split larch that the bank put up in my father's time and never finished. A man comes up the bank road with a cart of stone or a barrel on his shoulder and asks what it will fetch. I read the stone before I read the man. That is not a virtue in me. It is the order of the bench, and a figure set to a tooth cannot be argued with half so easily as a figure set to a face.
@@ -60,7 +60,7 @@ A reed-wolf's tooth comes across this bench and goes to a clamp-handle, two mark
 
 # The ways that carry stone out of this bank
 
-*Four ways go out of Stonemouth and one of them is water. A stone pays at the bench by its weight and on the road by its kind, and no two gates in this country weigh the same thing. What is taken at each is set below; what it costs the man who takes it is not a figure.*
+*Four ways go out of Stonemouth and one of them is water. A stone pays at the bench by its weight and on the road by its kind, and no two gates in this country weigh the same thing. The bench is where all four are counted; the air is counted nowhere. What is taken at each is set below, and what it costs the man who takes it is not a figure.*
 
 ## The bank road, from the face to the landing
 
@@ -76,7 +76,6 @@ A reed-wolf's tooth comes across this bench and goes to a clamp-handle, two mark
 | | Due |
 |---|---|
 | A load weighed | nothing; the reading is the bench's |
-| A lime-warrant | 2 bits, and the load is not opened again between this bench and the weigh at Greybank |
 | A barrel set down overnight | 1 bit, and the air takes more than the bit |
 
 ## The river road, down to Sill and the Weir
@@ -116,7 +115,7 @@ There is no gate on the air. A barrel drawn on the first and opened on the twent
 
 > Tooth for the block and block for the load,
 > load for the barrow and barrow for the road;
-> a tenth to the Court and a tenth to the wet,
+> a twelfth to the Court and a tenth to the wet,
 > and the stone that is left is the stone that is bought.
 >
 > The best of the bank goes into a hearth,
@@ -131,11 +130,11 @@ There is no gate on the air. A barrel drawn on the first and opened on the twent
 
 # The hands that are not mine
 
-The clerk of the factor's house came up in Stone with the warrant and set his upright hand above three rows. He struck *and told* from the flaw line and wrote **defect declared, abatement allowed**, which is the same thing said by a man who has never carried a hearthstone up nineteen steps. He struck the day from the barrel row and wrote **description**, and I have put the day back, because a barrel without a day is a barrel without a price and a buyer would be buying the weather. He put **no charge arising** over the grave-stones and the slake, which is true of the bench and not of the boy or the water. And he numbered the ways as three, leaving out the ford and the air, which is the readiest way I know of counting a country without counting who walks in it.
+The clerk of the factor's house came up in Stone with the warrant and set his upright hand above three entries. He struck *and told* from the flaw line and wrote **defect declared, abatement allowed**, which is the same thing said by a man who has never carried a hearthstone up nineteen steps. He struck the day from the barrel row and wrote **description**, and I have put the day back, because a barrel without a day is a barrel without a price and a buyer would be buying the weather. He put **no charge arising** over the grave-stones and the slake, which is true of the bench and not of the boy or the water. And he numbered the ways as three, leaving out the ford and the air, which is the readiest way I know of counting a country without counting who walks in it.
 
 The carter wrote at the ford in charcoal: **Paid at the landing, paid at the ford, and the stone weighs the same at both.** Both stand. A stone is the one thing on this road that does not get lighter on the way; a load of bread would have been eaten twice by the time it reached Greybank.
 
-In the bank-man's chalk, against the boys' page at the back where I keep the count of them: **A boy is not a barrel. He does not go off in a tend.** I have left it. He has kept the roll of them for nineteen years and I have kept this bench for eleven, and neither of us has been asked what either is worth.
+In the bank-man's chalk, against the boys' page at the back where I keep the count of them: **A boy is not a barrel. He does not go off in a tend.** I have left it. He has kept the roll of them since before I came to this bench, and neither of us has been asked what either is worth.
 
 # What is on this leaf besides the figures
 
