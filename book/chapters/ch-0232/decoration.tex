@@ -1,0 +1,338 @@
+\begin{tikzpicture}
+  % The chapter's heart: a drawstring purse, drawn shut, standing at the end of
+  % the loaf shelf with its two cord ends worn down flat on the board --- one
+  % running off the left of the frame, one stopping short of the right with its
+  % hemp come undone into three threads. The bag is dark leather, lit cold along
+  % its left flank; the copper it holds is only a warmth low in the belly and a
+  % single arc of rim felt through the skin. Above the bind the leather gathers
+  % into a puckered mouth, spread wide, and pressed shut: the top edge dips to a
+  % pinch and a dark seam runs under it. That seam is the only darkness in the
+  % frame that is not shadow.
+  %
+  % Beside the near foot, the crumb in its one loose fold of cloth, lying where
+  % nobody has swept it. To the right, on the same board, a bare smoothed place
+  % the width of a coin, gone colourless, with the grain walked round it on both
+  % sides and the walking carrying on past nothing at all. No hand in the frame.
+  % No coin in the frame. The purse's mouth is the whole argument of the chapter
+  % and it is closed.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— the room at the turn of the night, and a cold light off the left ————
+    % ============================================================
+    \fill[night!62!ink] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=ash!44!vellum, outer color=night!62!ink, opacity=0.60]
+      (-3.80,0.80) ellipse [x radius=4.30, y radius=2.90];
+    \fill[vellum!70!ash, opacity=0.07, path fading=south]
+      (-5.25,1.80) rectangle (-0.20,0.86);
+    \fill[night!38!ink, opacity=0.20, path fading=west]
+      (1.20,-0.30) rectangle (5.25,1.80);
+    % a grain or two standing in the air, and the smoke gone up out of mind
+    \foreach \gx/\gy/\gr/\go in {-4.42/1.24/0.014/0.16, -2.86/0.92/0.011/0.12,
+      0.62/1.34/0.013/0.12, 2.44/0.66/0.012/0.10, 4.06/1.16/0.010/0.09}{
+      \fill[vellum!92!white, opacity=\go] (\gx,\gy) circle (\gr);
+    }
+    % the bulged shadow a bag puts on a wall when the light comes from the left
+    \shade[inner color=night!50!ink, outer color=night!60!ink, opacity=0.26]
+      (0.30,0.06) ellipse [x radius=0.80, y radius=0.74];
+
+    % ============================================================
+    % —— the shelf's end: its top face, and its front gone down into the dark ————
+    % ============================================================
+    \shade[top color=faded!34!vellum, bottom color=faded!54!ink]
+      (-5.25,-1.28) rectangle (5.25,-0.30);
+    \shade[inner color=vellum!94!white, outer color=faded!32!vellum, opacity=0.26]
+      (-4.20,-0.72) ellipse [x radius=4.10, y radius=0.60];
+    \fill[night!40!ink, opacity=0.13, path fading=west]
+      (1.60,-1.28) rectangle (5.25,-0.30);
+    % the wall's shadow lying along the back of the board
+    \fill[night!44!ink, opacity=0.18, path fading=south]
+      (-5.25,-0.44) rectangle (5.25,-0.30);
+
+    % —— the grain of the top face, running the way it was sawn ————
+    \draw[faded!30!ink, line width=0.50pt, opacity=0.20, line cap=round]
+      (-5.25,-1.03) .. controls (-2.90,-0.97) and (-0.60,-1.07) .. (1.80,-1.01)
+      .. controls (3.40,-0.97) and (4.40,-1.05) .. (5.25,-1.01);
+    \draw[faded!30!ink, line width=0.40pt, opacity=0.16, line cap=round]
+      (-5.25,-0.62) .. controls (-3.10,-0.56) and (-1.40,-0.64) .. (0.40,-0.58)
+      .. controls (2.20,-0.52) and (4.10,-0.60) .. (5.25,-0.56);
+    \draw[faded!30!ink, line width=0.36pt, opacity=0.13, line cap=round]
+      (-5.25,-1.19) .. controls (-3.60,-1.14) and (-1.80,-1.22) .. (0.60,-1.17)
+      .. controls (2.80,-1.12) and (4.60,-1.18) .. (5.25,-1.15);
+    % one knot in the wood, hard by the left edge, and its rings round it
+    \shade[inner color=faded!44!ink, outer color=faded!34!vellum, opacity=0.16]
+      (-3.92,-0.98) ellipse [x radius=0.13, y radius=0.035];
+    \draw[faded!36!ink, line width=0.30pt, opacity=0.16]
+      (-3.92,-0.98) ellipse [x radius=0.22, y radius=0.060];
+    % a few pits and a chip out of the surface, and nothing made of them
+    \foreach \px/\py/\pr/\po in {-4.66/-0.52/0.016/0.18, -2.24/-1.14/0.013/0.14,
+      1.02/-0.42/0.014/0.13, 4.32/-0.52/0.012/0.12}{
+      \fill[faded!40!ink, opacity=\po] (\px,\py) circle (\pr);
+    }
+
+    % —— the back arris, and the front one holding the light ————
+    \draw[vellum!96!white, line width=0.58pt, opacity=0.30, line cap=round]
+      (-5.25,-0.286) .. controls (-2.40,-0.272) and (1.20,-0.300)
+      .. (5.25,-0.288);
+    \shade[top color=faded!54!ink, bottom color=night!54!ink]
+      (-5.25,-1.80) rectangle (5.25,-1.28);
+    \draw[vellum!98!white, line width=0.72pt, opacity=0.38, line cap=round]
+      (-5.25,-1.284) .. controls (-3.20,-1.292) and (-1.00,-1.276)
+      .. (1.20,-1.288) .. controls (3.10,-1.298) and (4.40,-1.280) .. (5.25,-1.290);
+    \draw[faded!34!ash, line width=0.34pt, opacity=0.20, line cap=round]
+      (-5.25,-1.40) .. controls (-2.80,-1.36) and (0.60,-1.44) .. (5.25,-1.38);
+    \draw[faded!34!ash, line width=0.30pt, opacity=0.14, line cap=round]
+      (-5.25,-1.62) .. controls (-2.40,-1.58) and (1.40,-1.66) .. (5.25,-1.60);
+
+    % ============================================================
+    % —— the purse: what it puts down, and the foot of it ————
+    % ============================================================
+    \shade[inner color=night!44!ink, outer color=faded!36!vellum, opacity=0.26]
+      (-0.28,-0.90) ellipse [x radius=0.82, y radius=0.21];
+
+    \fill[faded!52!ink]
+      (-0.87,-0.80)
+      .. controls (-0.97,-0.56) and (-1.03,-0.36) .. (-1.02,-0.22)
+      .. controls (-1.00,-0.06) and (-0.92,0.08) .. (-0.76,0.17)
+      .. controls (-0.68,0.205) and (-0.60,0.222) .. (-0.53,0.224)
+      .. controls (-0.55,0.28) and (-0.60,0.38) .. (-0.66,0.48)
+      .. controls (-0.52,0.415) and (-0.18,0.415) .. (-0.04,0.48)
+      .. controls (-0.10,0.38) and (-0.145,0.28) .. (-0.17,0.224)
+      .. controls (-0.11,0.222) and (-0.03,0.205) .. (0.05,0.17)
+      .. controls (0.21,0.08) and (0.31,-0.06) .. (0.33,-0.22)
+      .. controls (0.35,-0.36) and (0.29,-0.56) .. (0.18,-0.80)
+      .. controls (0.09,-0.92) and (-0.78,-0.92) .. (-0.87,-0.80) -- cycle;
+
+    \begin{scope}
+      \clip
+        (-0.87,-0.80)
+        .. controls (-0.97,-0.56) and (-1.03,-0.36) .. (-1.02,-0.22)
+        .. controls (-1.00,-0.06) and (-0.92,0.08) .. (-0.76,0.17)
+        .. controls (-0.68,0.205) and (-0.60,0.222) .. (-0.53,0.224)
+        .. controls (-0.55,0.28) and (-0.60,0.38) .. (-0.66,0.48)
+        .. controls (-0.52,0.415) and (-0.18,0.415) .. (-0.04,0.48)
+        .. controls (-0.10,0.38) and (-0.145,0.28) .. (-0.17,0.224)
+        .. controls (-0.11,0.222) and (-0.03,0.205) .. (0.05,0.17)
+        .. controls (0.21,0.08) and (0.31,-0.06) .. (0.33,-0.22)
+        .. controls (0.35,-0.36) and (0.29,-0.56) .. (0.18,-0.80)
+        .. controls (0.09,-0.92) and (-0.78,-0.92) .. (-0.87,-0.80) -- cycle;
+
+      % the light off the upper left, lying down the near flank
+      \shade[inner color=vellum!76!white, outer color=faded!52!ink, opacity=0.18]
+        (-0.86,-0.20) ellipse [x radius=0.40, y radius=0.66];
+      % and the dark the body keeps on its far right, where the room goes out
+      \fill[night!46!ink, opacity=0.30]
+        (0.34,-0.94) -- (0.34,0.26) -- (-0.08,0.26) -- (-0.08,-0.94) -- cycle;
+      % the shadow it sits down into, along the foot of the bag
+      \shade[inner color=night!48!ink, outer color=faded!52!ink, opacity=0.32]
+        (-0.36,-0.82) ellipse [x radius=0.70, y radius=0.16];
+      % the copper it holds: warmth low in the belly, and one arc of rim
+      \shade[inner color=gold!46!faded, outer color=faded!52!ink, opacity=0.16]
+        (-0.35,-0.58) ellipse [x radius=0.32, y radius=0.21];
+      \draw[gold!54!faded, line width=0.54pt, opacity=0.18]
+        (-0.35,-0.58) ++(188:0.27 and 0.175) arc (188:334:0.27 and 0.175);
+      % the leather's creases: one down the belly, one under the shoulder
+      \draw[faded!30!ink, line width=0.44pt, opacity=0.30, line cap=round]
+        (-0.44,-0.02) .. controls (-0.50,-0.28) and (-0.46,-0.58) .. (-0.50,-0.80);
+      \draw[faded!30!ink, line width=0.36pt, opacity=0.22, line cap=round]
+        (0.02,0.06) .. controls (0.10,-0.14) and (0.12,-0.40) .. (0.08,-0.62);
+      \draw[faded!26!ink, line width=0.34pt, opacity=0.20, line cap=round]
+        (-0.86,0.02) .. controls (-0.72,0.12) and (-0.52,0.16) .. (-0.30,0.16);
+      % the seam the bag was sewn on, and the pale where the hand went in
+      \draw[faded!24!ink, line width=0.32pt, opacity=0.22, line cap=round]
+        (0.30,-0.34) .. controls (0.20,-0.10) and (0.10,0.06) .. (0.02,0.16);
+      \shade[inner color=vellum!60!white, outer color=faded!52!ink, opacity=0.08]
+        (-0.62,-0.18) ellipse [x radius=0.18, y radius=0.30];
+      % grits of the yard's dust worked into the leather
+      \foreach \sx/\sy/\sr/\so in {-0.90/-0.62/0.010/0.20, -0.66/-0.34/0.008/0.16,
+        -0.24/-0.76/0.010/0.18, 0.16/-0.44/0.008/0.14, -0.52/-0.56/0.007/0.14}{
+        \fill[night!44!ink, opacity=\so] (\sx,\sy) circle (\sr);
+      }
+    \end{scope}
+
+    % the silhouette struck again, and the cold standing on its left edge
+    \draw[faded!20!ink, line width=0.92pt, opacity=0.82, line cap=round]
+      (-0.87,-0.80)
+      .. controls (-0.97,-0.56) and (-1.03,-0.36) .. (-1.02,-0.22)
+      .. controls (-1.00,-0.06) and (-0.92,0.08) .. (-0.76,0.17)
+      .. controls (-0.68,0.205) and (-0.60,0.222) .. (-0.53,0.224)
+      .. controls (-0.55,0.28) and (-0.60,0.38) .. (-0.66,0.48)
+      .. controls (-0.52,0.415) and (-0.18,0.415) .. (-0.04,0.48)
+      .. controls (-0.10,0.38) and (-0.145,0.28) .. (-0.17,0.224)
+      .. controls (-0.11,0.222) and (-0.03,0.205) .. (0.05,0.17)
+      .. controls (0.21,0.08) and (0.31,-0.06) .. (0.33,-0.22)
+      .. controls (0.35,-0.36) and (0.29,-0.56) .. (0.18,-0.80)
+      .. controls (0.09,-0.92) and (-0.78,-0.92) .. (-0.87,-0.80);
+    \draw[vellum!98!white, line width=1.10pt, opacity=0.28, line cap=round]
+      (-0.87,-0.78)
+      .. controls (-0.97,-0.54) and (-1.03,-0.34) .. (-1.02,-0.20)
+      .. controls (-1.00,-0.06) and (-0.93,0.06) .. (-0.79,0.15);
+    \draw[vellum!99!white, line width=0.40pt, opacity=0.34, line cap=round]
+      (-1.00,-0.30) .. controls (-0.96,-0.46) and (-0.90,-0.60) .. (-0.84,-0.72);
+
+    % ============================================================
+    % —— the mouth: gathered, pinched, and pressed shut ————
+    % ============================================================
+    % the seam the two lips meet on, and the dark standing under it
+    \shade[inner color=ink!80!black, outer color=faded!50!ink, opacity=0.30]
+      (-0.35,0.398) ellipse [x radius=0.22, y radius=0.048];
+    \draw[ink!64!black, line width=1.70pt, opacity=0.44, line cap=round]
+      (-0.58,0.462) .. controls (-0.46,0.414) and (-0.24,0.414) .. (-0.12,0.462);
+    \draw[faded!12!vellum, line width=0.46pt, opacity=0.20, line cap=round]
+      (-0.56,0.486) .. controls (-0.44,0.440) and (-0.26,0.440) .. (-0.14,0.486);
+    % the pinch, and the little fold the pressing made either side of it
+    \draw[ink!60!black, line width=0.60pt, opacity=0.34, line cap=round]
+      (-0.35,0.418) -- (-0.345,0.392);
+    \draw[faded!26!ink, line width=0.32pt, opacity=0.22, line cap=round]
+      (-0.44,0.442) .. controls (-0.40,0.428) and (-0.39,0.420) .. (-0.39,0.406);
+    \draw[faded!26!ink, line width=0.32pt, opacity=0.22, line cap=round]
+      (-0.26,0.442) .. controls (-0.30,0.428) and (-0.31,0.420) .. (-0.31,0.406);
+
+    % the gathers, fanning up out of the bind into the spread mouth
+    \foreach \i in {0,...,6}{
+      \pgfmathsetmacro{\bx}{-0.520+0.052*\i}
+      \pgfmathsetmacro{\tx}{-0.610+0.081*\i}
+      \draw[faded!32!ink, line width=0.50pt, opacity=0.34, line cap=round]
+        (\bx,0.245) .. controls ({\bx+0.012},0.32) and ({\tx-0.010},0.38)
+        .. (\tx,0.452);
+      \draw[faded!06!vellum, line width=0.34pt, opacity=0.26, line cap=round]
+        ({\bx+0.020},0.250) .. controls ({\bx+0.032},0.322)
+        and ({\tx+0.010},0.378) .. ({\tx+0.022},0.448);
+    }
+    % and the light standing along the spread lip, thin and cold
+    \draw[vellum!99!white, line width=0.62pt, opacity=0.30, line cap=round]
+      (-0.655,0.476) .. controls (-0.545,0.428) and (-0.330,0.424) .. (-0.180,0.452);
+    \draw[faded!20!ink, line width=0.44pt, opacity=0.44, line cap=round]
+      (-0.170,0.452) .. controls (-0.110,0.458) and (-0.070,0.470) .. (-0.045,0.478);
+
+    % ============================================================
+    % —— the bind: two turns of cord round the neck, and the knot ————
+    % ============================================================
+    \draw[faded!48!ink, line width=2.80pt, opacity=0.96, line cap=round]
+      (-0.565,0.236) .. controls (-0.450,0.292) and (-0.260,0.292) .. (-0.135,0.226);
+    \draw[faded!14!vellum, line width=0.90pt, opacity=0.34, line cap=round]
+      (-0.560,0.258) .. controls (-0.450,0.312) and (-0.265,0.312) .. (-0.142,0.248);
+    \draw[faded!48!ink, line width=2.30pt, opacity=0.92, line cap=round]
+      (-0.563,0.292) .. controls (-0.455,0.344) and (-0.265,0.344) .. (-0.140,0.284);
+    \draw[faded!14!vellum, line width=0.70pt, opacity=0.26, line cap=round]
+      (-0.558,0.312) .. controls (-0.455,0.362) and (-0.268,0.362) .. (-0.148,0.304);
+    % the knot, sitting in front of the neck, and the crease its bearing makes
+    \fill[faded!40!ink] (-0.335,0.160) ellipse [x radius=0.072, y radius=0.046];
+    \draw[faded!10!vellum, line width=0.30pt, opacity=0.40]
+      (-0.335,0.160) ellipse [x radius=0.072, y radius=0.046];
+    \draw[faded!46!ink, line width=2.10pt, opacity=0.94, line cap=round]
+      (-0.392,0.196) .. controls (-0.356,0.128) and (-0.300,0.196) .. (-0.278,0.138);
+    \draw[faded!16!vellum, line width=0.50pt, opacity=0.30, line cap=round]
+      (-0.386,0.206) .. controls (-0.352,0.152) and (-0.306,0.204) .. (-0.288,0.156);
+
+    % ============================================================
+    % —— the two ends of it: one off the frame, one stopping short ————
+    % ============================================================
+    % the left end, down over the flank and away along the board
+    \draw[faded!48!ink, line width=2.60pt, opacity=0.94, line cap=round]
+      (-0.402,0.140) .. controls (-0.560,0.040) and (-0.720,-0.100) .. (-0.860,-0.220)
+      .. controls (-1.000,-0.360) and (-1.100,-0.460) .. (-1.220,-0.560)
+      .. controls (-1.640,-0.660) and (-2.400,-0.700) .. (-3.300,-0.750)
+      .. controls (-4.300,-0.800) and (-4.800,-0.780) .. (-5.250,-0.840);
+    \draw[faded!12!vellum, line width=1.00pt, opacity=0.34, line cap=round]
+      (-0.400,0.128) .. controls (-0.556,0.028) and (-0.716,-0.112) .. (-0.854,-0.232)
+      .. controls (-0.994,-0.372) and (-1.096,-0.472) .. (-1.216,-0.572)
+      .. controls (-1.636,-0.672) and (-2.398,-0.712) .. (-3.298,-0.762)
+      .. controls (-4.298,-0.812) and (-4.798,-0.792) .. (-5.248,-0.852);
+    % the lay of the twist, thrown across the hemp where it lies on the board
+    \foreach \i in {0,...,7}{
+      \pgfmathsetmacro{\ty}{-0.640-0.026*\i}
+      \pgfmathsetmacro{\tx}{-1.760-0.320*\i}
+      \draw[faded!32!ink, line width=0.46pt, opacity=0.30, line cap=round]
+        ({\tx-0.052},{\ty+0.014}) -- ({\tx+0.050},{\ty-0.016});
+    }
+    % the right end, shorter, and its hemp come undone into three threads
+    \draw[faded!48!ink, line width=2.60pt, opacity=0.94, line cap=round]
+      (-0.268,0.140) .. controls (-0.110,0.040) and (0.020,-0.100) .. (0.100,-0.260)
+      .. controls (0.180,-0.420) and (0.200,-0.580) .. (0.280,-0.720)
+      .. controls (0.560,-0.860) and (0.950,-0.910) .. (1.240,-0.930);
+    \draw[faded!12!vellum, line width=1.00pt, opacity=0.34, line cap=round]
+      (-0.270,0.128) .. controls (-0.114,0.028) and (0.016,-0.112) .. (0.096,-0.272)
+      .. controls (0.176,-0.432) and (0.196,-0.590) .. (0.276,-0.730)
+      .. controls (0.556,-0.870) and (0.948,-0.920) .. (1.238,-0.940);
+    \foreach \i in {0,...,2}{
+      \pgfmathsetmacro{\ty}{-0.300-0.150*\i}
+      \pgfmathsetmacro{\tx}{0.104+0.026*\i}
+      \draw[faded!32!ink, line width=0.46pt, opacity=0.28, line cap=round]
+        ({\tx-0.030},{\ty+0.020}) -- ({\tx+0.030},{\ty-0.020});
+    }
+    \foreach \ex/\ey in {1.386/-0.884, 1.418/-0.930, 1.408/-0.972}{
+      \draw[faded!42!ink, line width=0.56pt, opacity=0.56, line cap=round]
+        (1.240,-0.930) .. controls (1.320,-0.926) and (1.360,-0.910) .. (\ex,\ey);
+      \draw[faded!10!vellum, line width=0.30pt, opacity=0.34, line cap=round]
+        (1.240,-0.938) .. controls (1.312,-0.938) and (1.350,-0.924)
+        .. ({\ex-0.014},{\ey+0.004});
+    }
+
+    % ============================================================
+    % —— the crumb, in its one loose fold, and nobody has swept it ————
+    % ============================================================
+    \fill[night!40!ink, opacity=0.16]
+      (0.74,-0.752) ellipse [x radius=0.15, y radius=0.042];
+    \fill[faded!16!vellum, opacity=0.90]
+      (0.600,-0.740) .. controls (0.630,-0.640) and (0.780,-0.620)
+      .. (0.840,-0.700) .. controls (0.800,-0.756) and (0.690,-0.766)
+      .. (0.600,-0.740) -- cycle;
+    \draw[faded!36!ink, line width=0.34pt, opacity=0.42, line cap=round]
+      (0.604,-0.738) .. controls (0.660,-0.664) and (0.764,-0.656) .. (0.836,-0.702);
+    \fill[faded!40!ink, opacity=0.86]
+      (0.742,-0.694) .. controls (0.762,-0.676) and (0.748,-0.664)
+      .. (0.726,-0.668) .. controls (0.702,-0.674) and (0.712,-0.696)
+      .. (0.742,-0.694) -- cycle;
+    \fill[faded!12!vellum, opacity=0.34] (0.734,-0.682) circle (0.008);
+
+    % ============================================================
+    % —— the bare place on the board, and the walking gone round it ————
+    % ============================================================
+    \shade[inner color=ash!34!vellum, outer color=faded!34!vellum, opacity=0.34]
+      (3.150,-0.860) ellipse [x radius=0.46, y radius=0.115];
+    \fill[vellum!92!white, opacity=0.14]
+      (3.150,-0.860) ellipse [x radius=0.38, y radius=0.092];
+    \draw[faded!40!ink, line width=0.44pt, opacity=0.20]
+      (3.150,-0.860) ellipse [x radius=0.452, y radius=0.112];
+    % the two tracks, worn pale, carrying on past nothing at all
+    \draw[night!38!ink, line width=0.50pt, opacity=0.13, line cap=round]
+      (1.620,-0.616) .. controls (2.220,-0.520) and (2.720,-0.486)
+      .. (3.150,-0.502) .. controls (3.700,-0.528) and (4.300,-0.660) .. (5.250,-0.860);
+    \draw[vellum!96!white, line width=2.60pt, opacity=0.12, line cap=round]
+      (1.620,-0.634) .. controls (2.220,-0.538) and (2.720,-0.504)
+      .. (3.150,-0.520) .. controls (3.700,-0.546) and (4.300,-0.678) .. (5.250,-0.878);
+    \draw[night!38!ink, line width=0.50pt, opacity=0.12, line cap=round]
+      (1.620,-1.048) .. controls (2.220,-1.000) and (2.740,-0.980)
+      .. (3.150,-0.996) .. controls (3.700,-1.018) and (4.320,-1.078) .. (5.250,-1.156);
+    \draw[vellum!96!white, line width=2.20pt, opacity=0.10, line cap=round]
+      (1.620,-1.064) .. controls (2.220,-1.016) and (2.740,-0.996)
+      .. (3.150,-1.012) .. controls (3.700,-1.034) and (4.320,-1.094) .. (5.250,-1.172);
+    % the wear thrown up in fine dust at the edge of each track
+    \foreach \wx in {1.960, 2.320, 2.660, 3.420, 3.860, 4.420}{
+      \fill[vellum!99!white, opacity=0.14] (\wx,-0.472) circle (0.012);
+      \fill[vellum!99!white, opacity=0.10] ({\wx+0.10},-1.036) circle (0.010);
+    }
+
+    % ============================================================
+    % —— the cold standing over all of it, owing nobody anything ————
+    % ============================================================
+    \shade[inner color=vellum, outer color=night!52!ink, opacity=0.10]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    \fill[night!44!ink, opacity=0.10, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.30);
+
+    % ============================================================
+    % —— and what the mouth is, said flatly, on the board's dark face ————
+    % ============================================================
+    \draw[ornament!60!vellum, line width=0.34pt, opacity=0.38]
+      (-5.02,-1.400) -- (-2.100,-1.400);
+    \draw[ornament!60!vellum, line width=0.34pt, opacity=0.28]
+      (-5.02,-1.442) -- (-2.100,-1.442);
+    \node[font=\FellFont\itshape\footnotesize, text=vellum!82!ash,
+      opacity=0.92, anchor=west] at (-5.02,-1.620)
+      {only one of them shuts};
+  \end{scope}
+\end{tikzpicture}
