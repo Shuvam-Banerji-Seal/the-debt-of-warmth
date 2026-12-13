@@ -1,8 +1,8 @@
 ---
 title: The Sermon at the Knocking Stone, Being What Ilsa the Knocker Said Over the Last Board of the Year at the Cross in Sill on Stone 30 of Y.H. 807, with the Manner of the Knocking, the Pots in a Tally, the Song Left with the Note Unsaid, a Clerk's Correction, and a Line at the Foot in a Hand Nobody Will Own
 kind: A pot-board sermon of the common Grathic telling, preached at the knocking stone at the north end of the pot board in the Cross at Sill, over the last board of the year; the manner of the knocking, the pots in a tally, the song with the note left unsung, a factor's clerk's correction in Ledgerhand
-provenance: Preached on Stone 30, Y.H. 807, the year's last Account-day and market, the morning before the Five, by Ilsa the Knocker, who had knocked pots at that stone for forty years and had no slate-name; written that evening by Renn, who keeps the pot-board tally in chalk and has no ear for a note, in charcoal on the back of a spoiled tally, kept in the box under the board. It survives with a thumb of slip at the head, a green bead of High Kiln glaze, a ring of small ale, a scorch from a pipkin, a hairline in the fold, a chip of the stone in the seam, a copper bit shut in the fold that was not there when the leaf was put away, the clerk's iron-gall gone brown, a buyer's chalk in the margin, and the line at the foot in a hand nobody will own
-relates_to: [Sill, the Cross, the pot board, the knocking stone, Low Kiln, High Kiln, the kiln, the full note, the flat note, the mended pot, the staple, the crack, the bell at the Cross, four and four and a gap, Account-day, one in twelve, the Five, Kindling, the carried fire, Greybank, the factor at Greybank, Ledgerhand, the Court, pot, bit, Grathic]
+provenance: Preached on Stone 30, Y.H. 807, the year's last Account-day and market, the morning before the Five, by Ilsa the Knocker, who had knocked pots at that stone for forty years and had no slate-name; written that evening by Renn, who keeps the pot-board tally in chalk and has no ear for a note, in charcoal on the back of a spoiled tally, kept in the box under the board. It survives with a thumb of slip at the head, a green bead of High Kiln glaze, a ring of ale, a pipkin's scorch, a hairline in the fold, a chip of the stone in the seam, a copper bit shut in the fold that was not there when the leaf was put away, the clerk's iron-gall gone brown, a buyer's chalk in the margin, and the line at the foot in a hand nobody will own
+relates_to: [Sill, Ilsa, Renn, the Cross, the pot board, the knocking stone, Low Kiln, High Kiln, the kiln, the full note, the flat note, the mended pot, the staple, the crack, the bell at the Cross, four and four and a gap, Account-day, one in twelve, the Five, Kindling, the carried fire, Greybank, the factor at Greybank, Ledgerhand, the Court, pot, bit, Grathic]
 ---
 
 I keep the pot-board tally, which is a board and a stub of chalk. A pot comes to the board, the seller names a price, the buyer looks at the foot, and Ilsa knocks it. I write the pot and the note and the word said over it, and at dusk I wipe the board with my sleeve, because a tally that outlives its day is a slate, and a slate wants a clerk.
@@ -21,7 +21,7 @@ On the last market of the year the board is longest. The bell went four, four an
 - Take the thumb off before the second knock. A thumb over a flaw is a lie, and the stone answers a lie with a flat note that belongs to the thumb.
 - Warm a cold pot in your hands. A cold pot and a cracked pot are two sounds, and a buyer who does not know the difference will pay for the wrong one.
 - Take no fee from the seller. The board pays the hand, and the buyer pays the board. An ear paid by the seller hears what it is paid to hear.
-- When the bell goes four, four and a gap, stop. The gap is not a pot's to fill.
+- When the bell goes four, four and a gap, stop. A pot has no business in a gap.
 
 # The sermon, as she said it
 
@@ -83,7 +83,7 @@ He asked whether *sound* should be entered as *retained*, and she said he might 
 
 # The knocking-song
 
-*Sung at the board with the pot in both hands and the stone under it. At the fifth line the singer sets the pot down and knocks it, and the note is the line. Nobody sings it.*
+*Sung at the board with the pot in both hands and the stone under it. At the eighth line the singer sets the pot down and knocks it, and the note is the line. Nobody sings it.*
 
 > Knock the foot and knock the lip,
 > and set the pot between;
@@ -102,7 +102,7 @@ He asked whether *sound* should be entered as *retained*, and she said he might 
 > the buyer takes the pot home,
 > and the stone keeps what it heard.
 
-At the fifth line Ilsa set the jug down and knocked it, and the note went out over the board and died before it reached the pigs. Nobody filled the place. The song went on.
+At the eighth line Ilsa set the jug down and knocked it, and the note went out over the board and died before it reached the pigs. Nobody filled the place. The song went on.
 
 # The last board of the year, as the stone gave it
 
@@ -118,13 +118,15 @@ At the fifth line Ilsa set the jug down and knocked it, and the note went out ov
 | A pipkin, fire-cracked at the foot | an old man with a barrow | flat at the foot, full at the belly | would not go to a fire again; sold for a bit |
 | A widow's pitcher, wired twice | a widow of the low row | nearly full | mended twice, and the wire the truest thing on it; not sold |
 
-The clerk counted the board twice and had two hundred and fifty-nine in his slate and two hundred and sixty in the box, because the salt pot had been entered as nil. He did not ask which was which.
+The clerk counted his figures twice and had two hundred and fifty-nine both times. He did not ask which was which.
+
+> *In a buyer's chalk, in the margin beside the green dish:* Will it hold broth?
 
 # What the stone keeps
 
 The slip at the head is off a boy who set a pot down wet. The green bead is High Kiln glaze, pressed in by a girl with the sweetness at one corner of her mouth. The ring is small ale, set down through the fourth part and taken up unseen. The scorch is a pipkin set down hot while the old man argued his bit. The hairline in the fold is the leaf's own; it was creased over the stone to hold it flat, and the stone has put a crack in the record of the cracks.
 
-The copper bit was not in the fold when I put the leaf away. Somebody left it on the stone in the morning and somebody put it in the fold after, and I have not spent it, because a bit left on a knocking stone is not a fee. It is a question, and the question is whether the note can be bought. The answer is no.
+The copper bit was not in the fold when I put the leaf away. Somebody left it on the stone in the morning, and it was in the fold when I took the leaf out at dusk, and I have not spent it, because a bit left on a knocking stone is not a fee. It is a question, and the question is whether the note can be bought. The answer is no.
 
 # At the foot, in a hand nobody will own
 
@@ -134,4 +136,4 @@ The copper bit was not in the fold when I put the leaf away. Somebody left it on
 
 I asked Ilsa, and the clerk, and the carter, and the pot. I had three answers and a note I cannot hear. I have left the line where it was written.
 
-I keep the tally in chalk and wipe it at dusk. I can swear to the pots. I cannot swear to the notes. That is the whole of what I am, and it is the reason she let me write it down.
+I keep the tally in chalk and wipe it at dusk. I can swear to the pots. I cannot swear to the notes. That is the whole of my trade, and it is the reason she let me write it down.
