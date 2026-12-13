@@ -828,9 +828,62 @@ The yard counts two flights of nineteen and enters neither on a slate. The first
 **Kind:** landing, passing-place. **Region:** the nineteen steps, the Clay Yard, Low Kiln, Sill.
 The landing on the flight down from the terrace to the Vail yard where the steps give back a step's width of flat before the wall's shoulder takes the top of the flight out of sight. It is wide enough for one man to stand aside into and no more, and it is the last place on the flight where two people can pass without one going back. On Ash 18, Y.H. 814 (Day 712), before the light, **two men crossed on it** — Jorra Vail going down to look for a day and the terrace's hired man coming up to one, a bag on his shoulder and the Vail's name in his mouth — and the son stepped aside into that width and put his back to the wall with his hands out of his pockets, and neither spoke. The boy, held at the door's width below, saw boots and a coat hem and nothing above the collar, because the shoulder of the wall held the men's heads. **It is the one piece of the flight that cannot be seen whole from the yard**, and the place where a man's name can be worn past the man who owns it. **Relations:** On the second flight of the nineteen steps, above the Vail yard and below the terrace road and the slate-rack; the Vail doorstone and flags lie below, the washing-house court above. Drawn as part of `atlas/the-washing-house`, and at walking scale, with the two prints crossing on it, on `atlas/the-nineteen-steps`.
 
+### the wall's shoulder
+
+**Kind:** wall corner, sight-line. **Region:** the second flight of the nineteen steps, Low Kiln, Sill.
+The corner of the retaining wall beside the upper flight where the wall gives back a step's width and takes the top of the steps out of sight of the yard; the lip and the feet of whoever comes over it can be seen from below, and nothing above the collar. It is the shoulder the boy's eye was stopped by on Ash 18, Y.H. 814 (Day 712) when two men crossed on the landing above him, and the shoulder that makes the head of the flight a place the yard enters only by report. **Relations:** On the east side of the upper flight of the nineteen steps, above the second landing and below the terrace road; the barrow ramp runs outside it to the east. Drawn on `atlas/the-nineteen-steps`.
+
 ### the head of the flight
 **Kind:** threshold, terrace road. **Region:** the top of the nineteen steps, the terrace, Low Kiln, Sill.
-The place where the second flight of the nineteen steps comes up onto the terrace road, a stone lip between the top tread and the paved way, with the slate-rack a few paces east and the washing-house court a few paces west. It is the ground on which a man standing in the yard below can see nothing above the shoulder of the wall but the lip and the feet of whoever comes over it. On Ash 16–18, Y.H. 814 a child came down here with a hire-slate on his forearm, a stranger's boot-print was left in the first and fourth hollows below it, and the terrace's hired man went up here twice before the light and came down once at dusk; the load of dry wood measured at another man's kiln stood above it, out of sight of the yard. **Relations:** At the top of the second flight of the nineteen steps, where it meets the terrace road; the slate-rack and the shut door of the terrace row stand beside it, the washing-house court to the west and High Kiln above by the steep street. Drawn at walking scale on `atlas/the-nineteen-steps`.
+The place where the second flight of the nineteen steps comes up onto the terrace road, a stone lip between the top tread and the paved way, with the slate-rack a few paces east and the washing-house court a few paces west. It is the ground on which a man standing in the yard below can see nothing above the shoulder of the wall but the lip and the feet of whoever comes over it. On Ash 16–18, Y.H. 814 a child came down here with a hire-slate on his forearm, a stranger's boot-print was left in the first and fourth hollows below it, and the terrace's hired man went up here twice before the light and came down once at dusk; the load of dry wood measured at another man's kiln stood above it, out of sight of the yard. On Stone 16, Y.H. 814 (Day 740) a man came down from the terrace with a rule and a knotted cord, measured that stack by eye and wrote nothing; the cord stayed tied round it, and by the close of Stone 18 the top step carried a wide soft track and the load had not moved. **Relations:** At the top of the second flight of the nineteen steps, where it meets the terrace road; the slate-rack and the shut door of the terrace row stand beside it, the washing-house court to the west and High Kiln above by the steep street. Drawn at walking scale on `atlas/the-nineteen-steps`; the load and the cord have entries of their own.
+
+### the load of dry wood
+
+**Kind:** stack, measure-ground. **Region:** the head of the flight, the terrace, Low Kiln, Sill.
+
+The stack of dry wood standing at the head of the flight above the wall's shoulder, out of sight of the yard: snowless and dry through Stone, the cut ends pale as whittled sticks, the top course dark with weather, neither leaning nor sagging. A man who came down from the terrace with a rule and a knotted cord measured it by eye on Stone 16, Y.H. 814 (Day 740) and wrote nothing. It has not been cut, weighed, lifted, carried, burned, sold or priced since, and no slate carries its figure. Drawn in section on `atlas/the-nineteen-steps`.
+
+**Relations:** At the head of the nineteen steps above the Vail yard, behind the wall's shoulder and below the terrace road; the cord is tied round it and the slate-rack stands a few paces east.
+
+### the cord on the load
+
+**Kind:** cord, figure. **Region:** the load at the head of the flight, Low Kiln, Sill.
+
+A knotted hemp cord tied round the dry load, grey with weather, its tail hanging over the face of the wood where anyone at the door's width can see it and furred out at its end until it will not hold a knot. Two knots were tied by eye at the length of a man's arm on Stone 16, Y.H. 814 (Day 740), the lower one a half-course below the top of the stack; the knot drew smaller in the wet and the frost while the stack stayed the same size, and no hand has been to it to put it right. It is an object and not a sign, is not to be drawn as a measure-line, a staff or anything that writes, and no slate anywhere carries either its figure or the house's share. Drawn on `atlas/the-nineteen-steps`, an engraved knot in the margin.
+
+**Relations:** Round the load of dry wood at the head of the flight, above the Vail yard; the second knot hangs on the tail over the face of the stack.
+
+### the track on the top step
+
+**Kind:** track, print. **Region:** the nineteenth tread of the flight, Low Kiln, Sill.
+
+The wide soft track packed into the top tread of the nineteen steps by a month of climbing: first standing as a single boot's print on the eleventh of Stone, Y.H. 814 and a little wider every morning after, packed grey at the bottom and powdered at the rim, the heel set down hard, the toe a little out, the frost broken round it and whole beside it. It is a track and not a sign, it widens and is not swept, and no slate holds it. Drawn at walking scale on `atlas/the-nineteen-steps` and opened at three times the scale in an inset.
+
+**Relations:** On the nineteenth and highest tread of the flight down from the terrace to the Vail yard, below the head of the flight and above the eighteenth tread.
+
+### the coin on the doorstone
+
+**Kind:** coin, object. **Region:** the Vail doorstone, Low Kiln, Sill.
+
+One copper bit, newer than the house's own bit was, set down by a child on the afternoon of Stone 5, Y.H. 814 (Day 735) and not picked up since. The frost is furred in the milling and gone into the face; the stone under it keeps a dry disc of itself, and the yard's walk has worn round it on both sides and does not touch it. It has not been bitten, rung, weighed, turned, swept, covered or brought inside: it is furniture now, in the sum and not counted. It is drawn as an object and never as a sign, and never inside a purse, a hand or a box. Drawn on `atlas/the-nineteen-steps` at the flags' side of the doorstone.
+
+**Relations:** On the Vail doorstone, a hand's width back from the flags' edge; the collector's slate leans at the wall's foot a pace off and the drain runs below.
+
+### the ring of ice at the flags' edge
+
+**Kind:** ice, print of a vessel. **Region:** the flags of the Vail yard, Low Kiln, Sill.
+
+The ring left on the stone where the middle-yard woman's bowl stood at the edge of the Vail flags: white and hard, broken in one place where the bowl came off it, the stone showing dark inside the ring and the print of the bowl's foot in the middle of the dark, with the pieces of the first ring lying about where they fell. At the close of Stone 18, Y.H. 814 (Day 742) the flags' edge was empty and the ring was all that stood there. It is a mark and not a payment, and no word was said over it in either yard. Drawn on `atlas/the-nineteen-steps`.
+
+**Relations:** At the outer edge of the Vail flags toward the middle yard, below the retaining wall and above the doorstone; the drain and the yard's mouth lie east.
+
+### the maul in the well's eye
+
+**Kind:** tool, frozen. **Region:** the yard well, Low Kiln, Sill.
+
+The yard's maul standing in the eye of the well in a collar of ice, the iron buried to the wood and the wood buried to the haft, handle up: the eye is plainly smaller than the maul that made it and does not give the iron back before the thaw. Through Stone 16–18, Y.H. 814 the bucket came up half, eighteen turns and no nineteenth, and nobody tried the handle. It is weather that will be used and not a prophecy, and is joined to no share, coin, bread, knot or bowl. Drawn on `atlas/the-nineteen-steps` under the well's little roof.
+
+**Relations:** In the eye of the yard well in Low Kiln, under its little roof; the trough lies beside it and the flat stone beyond.
 
 ### the shut door
 **Kind:** door, terrace row. **Region:** the head of the flight, the terrace, Low Kiln, Sill.
@@ -838,7 +891,7 @@ The door in the wall of the terrace row at the head of the nineteen steps, close
 
 ### the window above the flight
 **Kind:** window, state of a house. **Region:** the terrace row, above the Vail yard, Low Kiln, Sill.
-The window in the terrace row above the head of the nineteen steps, inked as a black square: it stood lit for a single night in Bone and was black for the twelve nights of Ash that followed, and nobody under the Vail roof named it or went up. It is a state of a window and not a place, and no house of the row is named; it is entered on the chart because the yard looked up at it every evening and because the boy kept the black square out of the things he kept. **Relations:** Above the shut door in the terrace row at the head of the flight, above the Vail yard; the slate-rack and the washing-house court lie a few paces off. Drawn on `atlas/the-nineteen-steps`.
+The window in the terrace row above the head of the nineteen steps, inked as a black square: it stood lit for a single night in Bone and was black for the twelve nights of Ash that followed, and nobody under the Vail roof named it or went up. Through Stone it stayed black, forty-two nights at the close of Stone 18, Y.H. 814 (Day 742). It is a state of a window and not a place, and no house of the row is named; it is entered on the chart because the yard looked up at it every evening and because the boy kept the black square out of the things he kept. **Relations:** Above the shut door in the terrace row at the head of the flight, above the Vail yard; the slate-rack and the washing-house court lie a few paces off. Drawn on `atlas/the-nineteen-steps`.
 
 ### the washing-house
 **Kind:** washing house, works. **Region:** the terrace, Sill, above Low Kiln.
@@ -908,6 +961,11 @@ The grass behind the wash-room where the washing is pegged on two lines and the 
 **Kind:** channel, works. **Region:** the washing-house, the terrace, Sill.
 The stone channel that takes the wash water out of the wash-room and down the terrace to the broken lip, where it goes over in a thin fall and is lost in the clay below. It runs all year and is the reason the flags before the door are never dry. Drawn on `atlas/the-washing-house`.
 **Relations:** From the court of the washing-house across the terrace to the broken lip, above the Clay Yard.
+
+### the broken lip of the terrace
+
+**Kind:** broken kerb, outfall. **Region:** the west end of the terrace road, above Low Kiln, Sill.
+The place where the retaining wall of the terrace has broken away at its west end and the wash water of the washing-house goes over in a thin fall into the clay below. The lip is drawn as a broken edge of stone, not a made spout: water, not a road, goes over it, and the ground under it is clay, never flags. **Relations:** At the west end of the terrace road below the washing-house court, above the Clay Yard and the roofs of Low Kiln; the wash drain reaches it from the court. Drawn on `atlas/the-washing-house` and at walking scale on `atlas/the-nineteen-steps`.
 
 ### the upper yard
 **Kind:** work yard, a neighbour's ground. **Region:** the Clay Yard and terrace, Low Kiln, Sill.
@@ -1163,8 +1221,13 @@ The cup whose hairline opened in the drying on Grain 28, Y.H. 814: a clean line 
 
 ### the doorstone
 **Kind:** stone, threshold. **Region:** the Vail kiln-house, Low Kiln, Sill.
-The flat stone before the Vail door where the wicker is set down and the day is taken at its close. On Grain 29, Y.H. 814 a child's jug stood on it and was gone by morning; on Grain 30 the middle-yard woman's cloth stood there in the frost and left a ring the frost stood off in a round, and the round of the jug went with the thaw. Drawn on `atlas/the-vail-wheel-shed` and, at yard scale, on `atlas/the-clay-yard`.
-**Relations:** At the foot of the Vail door in the Clay Yard, Low Kiln; the flagstones run south from it to the trough and the well.
+The flat stone before the Vail door where the wicker is set down and the day is taken at its close. On Grain 29, Y.H. 814 a child's jug stood on it and was gone by morning; on Grain 30 the middle-yard woman's cloth stood there in the frost and left a ring the frost stood off in a round, and the round of the jug went with the thaw. Drawn on `atlas/the-vail-wheel-shed` and, at yard scale, on `atlas/the-clay-yard`, and at walking scale on `atlas/the-nineteen-steps`.
+**Relations:** At the foot of the Vail door in the Clay Yard, Low Kiln; the flagstones run south from it to the trough and the well; the collector's slate leans at the wall's foot beside it.
+
+### the collector's slate
+
+**Kind:** slate, unread record. **Region:** the wall's foot beside the Vail doorstone, Low Kiln, Sill.
+The collector's slate that has leaned **quarter turned** at the wall's foot beside the Vail door since the afternoon of Stone 10, Y.H. 814 (Day 738), its face to the wall and its raw back to the yard: grey, unlettered, the grain in it and one pale knot near the middle no bigger than a thumbnail. It was set face-up and square on the doorstone on Frost 5 and read from the low end up by the collector; since Stone 10 it has not been lifted, read, swept, hidden, taken in or turned back, and the dry oblong it kept through a month of frost has gone. **Relations:** Leaning at the foot of the Vail house wall beside the doorstone, in the Clay Yard, Low Kiln; the coin in its dry disc lies a pace off at the flags' side and the drain runs below. Drawn on `atlas/the-nineteen-steps`.
 
 ### The drying racks
 **Kind:** racks, work-place. **Region:** the Clay Yard, Low Kiln, Sill.
