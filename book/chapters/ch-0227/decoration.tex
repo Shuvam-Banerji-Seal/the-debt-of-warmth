@@ -1,0 +1,312 @@
+\begin{tikzpicture}
+  % The chapter's heart: a work coat on a nail, and no man in it --- a coat,
+  % not a hand. It hangs buttoned to the throat against the cold plaster,
+  % shoulders squared, the body drawn in at the waist and let out a little at
+  % the hem, worn thin at the elbows; and its two sleeves hang clear of the
+  % body with a hand's width of wall showing between, empty, the cloth at the
+  % mouth of either cuff dark and keeping its own dark. Low on the right
+  % breast the pocket stands a little full and the boss of a single copper bit
+  % shows through the stuff.
+  %
+  % The light comes in from the left, so the wall is pale on that side and the
+  % coat carries a bright arris down one shoulder and one sleeve, while its
+  % shadow falls away to the right. There, four strokes stand in the plaster,
+  % chalk gone grey in the grain, the fourth set lower and apart from the
+  % other three: a tally put down in a space kept for it by a hand that was
+  % not this house's, and which this house has never seen.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— a cold colourless light out of the left, and plaster ————
+    % ============================================================
+    \fill[vellum!70!ash] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=vellum!97!white, outer color=vellum!70!ash, opacity=0.72]
+      (-3.30,0.90) ellipse [x radius=5.00, y radius=3.10];
+    \fill[ash!56!night, opacity=0.15, path fading=west]
+      (2.60,-1.80) rectangle (5.25,1.80);
+    \shade[top color=vellum!70!ash, bottom color=ash!46!night, opacity=0.15]
+      (-5.25,-1.80) rectangle (5.25,-0.70);
+    \fill[gold!40!vellum, opacity=0.08, path fading=east]
+      (-5.25,-0.44) rectangle (-3.10,0.56);
+
+    % ============================================================
+    % —— the strokes of a trowel gone over the wall, and one crack ————
+    % ============================================================
+    \draw[faded!32!ash, line width=0.60pt, opacity=0.15, line cap=round]
+      (-5.20,1.30) .. controls (-2.60,1.36) and (0.60,1.22) .. (4.90,1.30);
+    \draw[faded!32!ash, line width=0.50pt, opacity=0.12, line cap=round]
+      (-5.20,0.38) .. controls (-2.20,0.44) and (1.40,0.32) .. (4.90,0.40);
+    \draw[faded!32!ash, line width=0.44pt, opacity=0.10, line cap=round]
+      (-5.10,-0.92) .. controls (-3.90,-0.70) and (-2.60,-0.96) .. (-1.60,-0.74);
+    \draw[faded!32!ash, line width=0.40pt, opacity=0.09, line cap=round]
+      (2.30,-0.72) .. controls (3.30,-0.92) and (4.10,-0.66) .. (4.90,-0.84);
+    \draw[vellum!96!white, line width=0.40pt, opacity=0.22, line cap=round]
+      (-4.90,1.26) .. controls (-2.30,1.32) and (0.90,1.18) .. (4.60,1.26);
+    % the hair crack coming down from the top, going nowhere in particular
+    \draw[faded!34!ink, line width=0.30pt, opacity=0.20, line cap=round]
+      (-4.18,1.80) .. controls (-4.26,1.44) and (-4.08,1.16) .. (-4.16,0.86)
+      .. controls (-4.22,0.64) and (-4.10,0.50) .. (-4.14,0.32);
+
+    % ============================================================
+    % —— the shade the coat lays on the wall, thrown to the right ————
+    % ============================================================
+    \shade[inner color=ash!58!night, outer color=vellum!70!ash, opacity=0.24]
+      (-0.24,0.00) ellipse [x radius=1.26, y radius=1.52];
+
+    % ============================================================
+    % —— the coat, hung from the nail and buttoned to the throat ————
+    % ============================================================
+    \begin{scope}[scale=1.12, shift={(0,-0.10)}]
+    \begin{scope}
+      \clip (-0.55,1.58)
+        .. controls (-0.80,1.52) and (-1.10,1.48) .. (-1.30,1.32)
+        .. controls (-1.36,1.00) and (-1.30,0.60) .. (-1.22,0.22)
+        .. controls (-1.18,-0.16) and (-1.22,-0.70) .. (-1.24,-1.14)
+        .. controls (-0.90,-1.24) and (-0.20,-1.26) .. (0.14,-1.14)
+        .. controls (0.16,-0.70) and (0.12,-0.16) .. (0.08,0.22)
+        .. controls (0.16,0.60) and (0.22,1.00) .. (0.20,1.32)
+        .. controls (-0.02,1.48) and (-0.30,1.54) .. (-0.55,1.58) -- cycle;
+
+      \shade[top color=faded!40!ink, bottom color=faded!76!ink]
+        (-5.25,-1.80) rectangle (5.25,1.80);
+      % the light off the left shoulder, the dark the body keeps on its right
+      \shade[inner color=vellum!44!white, outer color=faded!40!ink,
+        opacity=0.24] (-1.24,0.30) ellipse [x radius=0.26, y radius=1.20];
+      \shade[inner color=night!42!ink, outer color=faded!48!ink,
+        opacity=0.30] (0.14,-0.10) ellipse [x radius=0.28, y radius=1.32];
+      % the cloth gathering where it hangs from one point and has to fall
+      \fill[night!46!ink, opacity=0.16, path fading=south]
+        (-1.40,1.64) rectangle (0.28,1.06);
+      \fill[night!56!ink, opacity=0.22, path fading=north]
+        (-1.40,-1.28) rectangle (0.28,-0.86);
+      % the folds of it, hanging with nothing in them
+      \draw[night!42!ink, line width=0.60pt, opacity=0.16, line cap=round]
+        (-1.28,0.20) .. controls (-0.90,0.10) and (-0.26,0.06) .. (0.14,0.16);
+      \draw[night!42!ink, line width=0.48pt, opacity=0.13, line cap=round]
+        (-1.24,-0.30) .. controls (-0.84,-0.40) and (-0.24,-0.42) .. (0.12,-0.30);
+      \draw[vellum!66!white, line width=0.46pt, opacity=0.12, line cap=round]
+        (-1.24,0.72) .. controls (-0.88,0.62) and (-0.28,0.58) .. (0.16,0.70);
+    \end{scope}
+    \draw[faded!24!ink, line width=0.80pt, opacity=0.62]
+      (-0.55,1.58)
+      .. controls (-0.80,1.52) and (-1.10,1.48) .. (-1.30,1.32)
+      .. controls (-1.36,1.00) and (-1.30,0.60) .. (-1.22,0.22)
+      .. controls (-1.18,-0.16) and (-1.22,-0.70) .. (-1.24,-1.14)
+      .. controls (-0.90,-1.24) and (-0.20,-1.26) .. (0.14,-1.14)
+      .. controls (0.16,-0.70) and (0.12,-0.16) .. (0.08,0.22)
+      .. controls (0.16,0.60) and (0.22,1.00) .. (0.20,1.32)
+      .. controls (-0.02,1.48) and (-0.30,1.54) .. (-0.55,1.58) -- cycle;
+
+    % ============================================================
+    % —— the two sleeves, hanging clear, and nothing in either ————
+    % ============================================================
+    % the left of them, long, catching the cold off the wall
+    \fill[faded!50!ink]
+      (-1.30,1.32)
+      .. controls (-1.48,1.22) and (-1.60,1.10) .. (-1.62,0.90)
+      .. controls (-1.64,0.44) and (-1.62,-0.06) .. (-1.62,-0.42)
+      -- (-1.34,-0.46)
+      .. controls (-1.35,-0.02) and (-1.34,0.42) .. (-1.33,0.78)
+      .. controls (-1.32,1.02) and (-1.31,1.18) .. (-1.30,1.26) -- cycle;
+    \draw[faded!22!ink, line width=0.66pt, opacity=0.60]
+      (-1.30,1.32)
+      .. controls (-1.48,1.22) and (-1.60,1.10) .. (-1.62,0.90)
+      .. controls (-1.64,0.44) and (-1.62,-0.06) .. (-1.62,-0.42)
+      -- (-1.34,-0.46)
+      .. controls (-1.35,-0.02) and (-1.34,0.42) .. (-1.33,0.78)
+      .. controls (-1.32,1.02) and (-1.31,1.18) .. (-1.30,1.26) -- cycle;
+    % the light down the outside of it
+    \draw[vellum!74!white, line width=0.72pt, opacity=0.34, line cap=round]
+      (-1.46,1.10) .. controls (-1.60,0.78) and (-1.62,0.20) .. (-1.60,-0.38);
+    \draw[night!42!ink, line width=0.40pt, opacity=0.16, line cap=round]
+      (-1.40,0.84) .. controls (-1.46,0.42) and (-1.44,-0.02) .. (-1.45,-0.34);
+    % the cuff turned back, standing a little from the sleeve
+    \draw[faded!28!ink, line width=0.56pt, opacity=0.46, line cap=round]
+      (-1.618,-0.340) -- (-1.342,-0.372);
+    \draw[vellum!64!white, line width=0.34pt, opacity=0.16, line cap=round]
+      (-1.614,-0.360) -- (-1.346,-0.392);
+    % and the right of them, longer, hanging further down
+    \fill[faded!68!ink]
+      (0.20,1.32)
+      .. controls (0.38,1.22) and (0.50,1.10) .. (0.52,0.90)
+      .. controls (0.54,0.44) and (0.52,-0.08) .. (0.52,-0.48)
+      -- (0.24,-0.52)
+      .. controls (0.25,-0.06) and (0.24,0.40) .. (0.23,0.76)
+      .. controls (0.22,1.00) and (0.21,1.18) .. (0.20,1.26) -- cycle;
+    \draw[faded!24!ink, line width=0.66pt, opacity=0.60]
+      (0.20,1.32)
+      .. controls (0.38,1.22) and (0.50,1.10) .. (0.52,0.90)
+      .. controls (0.54,0.44) and (0.52,-0.08) .. (0.52,-0.48)
+      -- (0.24,-0.52)
+      .. controls (0.25,-0.06) and (0.24,0.40) .. (0.23,0.76)
+      .. controls (0.22,1.00) and (0.21,1.18) .. (0.20,1.26) -- cycle;
+    \draw[night!48!ink, line width=0.44pt, opacity=0.20, line cap=round]
+      (0.46,0.64) .. controls (0.50,0.22) and (0.48,-0.24) .. (0.49,-0.42);
+    \draw[faded!28!ink, line width=0.56pt, opacity=0.42, line cap=round]
+      (0.522,-0.404) -- (0.246,-0.436);
+    % the seams where the sleeves leave the body
+    \draw[night!40!ink, line width=0.46pt, opacity=0.24, line cap=round]
+      (-1.312,1.300) .. controls (-1.290,1.020) and (-1.286,0.640) .. (-1.300,0.320);
+    \draw[night!40!ink, line width=0.46pt, opacity=0.24, line cap=round]
+      (0.212,1.300) .. controls (0.190,1.020) and (0.186,0.640) .. (0.200,0.320);
+
+    % ============================================================
+    % —— the mouths of the cuffs: dark, and nothing coming out ————
+    % ============================================================
+    \begin{scope}[shift={(-1.480,-0.404)}, rotate=4]
+      \fill[faded!28!ink] (0,0) ellipse [x radius=0.142, y radius=0.048];
+      \fill[faded!14!ink, opacity=0.80] (0,-0.002) ellipse [x radius=0.128, y radius=0.041];
+      \fill[ink!88!black, opacity=0.88] (0,-0.008) ellipse [x radius=0.088, y radius=0.023];
+      \draw[vellum!56!white, line width=0.40pt, opacity=0.26, line cap=round]
+        (-0.118,0.018) .. controls (-0.038,0.036) and (0.038,0.034) .. (0.120,0.014);
+      \draw[faded!38!ink, line width=0.34pt, opacity=0.36, line cap=round]
+        (0.104,0.014) -- (0.136,0.030);
+      \draw[faded!38!ink, line width=0.30pt, opacity=0.32, line cap=round]
+        (0.064,0.030) -- (0.084,0.050);
+      \draw[faded!38!ink, line width=0.28pt, opacity=0.28, line cap=round]
+        (0.026,0.034) -- (0.038,0.056);
+    \end{scope}
+    \begin{scope}[shift={(0.382,-0.470)}, rotate=-4]
+      \fill[faded!30!ink] (0,0) ellipse [x radius=0.140, y radius=0.050];
+      \fill[faded!16!ink, opacity=0.82] (0,-0.004) ellipse [x radius=0.126, y radius=0.043];
+      \fill[ink!90!black, opacity=0.90] (0,-0.010) ellipse [x radius=0.086, y radius=0.024];
+      \draw[vellum!52!white, line width=0.38pt, opacity=0.20, line cap=round]
+        (-0.112,0.020) .. controls (-0.036,0.038) and (0.036,0.036) .. (0.114,0.012);
+      \draw[faded!40!ink, line width=0.34pt, opacity=0.34, line cap=round]
+        (-0.104,0.016) -- (-0.136,0.032);
+      \draw[faded!40!ink, line width=0.30pt, opacity=0.28, line cap=round]
+        (-0.062,0.032) -- (-0.082,0.052);
+    \end{scope}
+
+    % ============================================================
+    % —— the collar, the front of it, and the buttons down the front ————
+    % ============================================================
+    % the nail it hangs on, and its head standing a little proud
+    \fill[night!52!ink, opacity=0.30]
+      (-0.55,1.66) ellipse [x radius=0.066, y radius=0.052];
+    \fill[night!42!ink] (-0.55,1.666) circle (0.045);
+    \fill[vellum!70!white, opacity=0.44] (-0.563,1.681) circle (0.014);
+    % the collar closed across the throat, its edge catching the light
+    \fill[faded!38!ink]
+      (-0.92,1.40)
+      .. controls (-0.88,1.548) and (-0.74,1.605) .. (-0.55,1.605)
+      .. controls (-0.36,1.605) and (-0.22,1.548) .. (-0.18,1.40)
+      -- (-0.30,1.34)
+      .. controls (-0.44,1.400) and (-0.66,1.400) .. (-0.80,1.34) -- cycle;
+    \draw[faded!24!ink, line width=0.52pt, opacity=0.52]
+      (-0.92,1.40)
+      .. controls (-0.88,1.548) and (-0.74,1.605) .. (-0.55,1.605)
+      .. controls (-0.36,1.605) and (-0.22,1.548) .. (-0.18,1.40)
+      -- (-0.30,1.34)
+      .. controls (-0.44,1.400) and (-0.66,1.400) .. (-0.80,1.34) -- cycle;
+    \draw[vellum!80!white, line width=0.46pt, opacity=0.30, line cap=round]
+      (-0.87,1.41) .. controls (-0.83,1.530) and (-0.72,1.575) .. (-0.56,1.575);
+    % the shoulder seam, running out to either armhole
+    \draw[night!42!ink, line width=0.42pt, opacity=0.16, line cap=round]
+      (-1.28,1.36) .. controls (-0.92,1.44) and (-0.18,1.44) .. (0.19,1.34);
+    % the two fronts meeting, and the overlap standing a shade lighter
+    \draw[faded!22!ink, line width=0.54pt, opacity=0.48, line cap=round]
+      (-0.54,1.36) .. controls (-0.53,0.40) and (-0.57,-0.44) .. (-0.58,-1.14);
+    \draw[vellum!60!white, line width=0.40pt, opacity=0.15, line cap=round]
+      (-0.46,1.34) .. controls (-0.45,0.40) and (-0.49,-0.44) .. (-0.50,-1.12);
+    % five buttons, the topmost at the throat
+    \foreach \bx/\by in {-0.538/1.150, -0.544/0.700, -0.550/0.250,
+      -0.556/-0.200, -0.564/-0.680}{
+      \fill[faded!22!ink] (\bx,\by) circle (0.038);
+      \fill[faded!46!ink] (\bx,\by) circle (0.027);
+      \fill[vellum!78!white, opacity=0.34]
+        ({\bx-0.009},{\by+0.011}) circle (0.010);
+      \draw[night!32!ink, line width=0.28pt, opacity=0.34, line cap=round]
+        (\bx,\by) circle (0.038);
+    }
+
+    % ============================================================
+    % —— the breast pocket, and the one thing in it ————
+    % ============================================================
+    \draw[faded!24!ink, line width=0.48pt, opacity=0.46, line cap=round]
+      (-0.34,0.890) .. controls (-0.18,0.850) and (-0.02,0.838) .. (0.12,0.856);
+    \draw[vellum!66!white, line width=0.34pt, opacity=0.20, line cap=round]
+      (-0.32,0.908) .. controls (-0.16,0.868) and (-0.02,0.856) .. (0.10,0.874);
+    \draw[faded!20!ink, line width=0.38pt, opacity=0.38, line cap=round]
+      (-0.334,0.876) .. controls (-0.18,0.836) and (-0.02,0.824) .. (0.106,0.842);
+    % the stuff standing out where the bit lies, and the boss of it beneath
+    \shade[inner color=faded!34!ink, outer color=faded!54!ink, opacity=0.34]
+      (-0.110,0.792) ellipse [x radius=0.092, y radius=0.056];
+    \fill[gold!52!faded, opacity=0.95]
+      (-0.104,0.754) ellipse [x radius=0.047, y radius=0.038];
+    \draw[faded!32!ink, line width=0.27pt, opacity=0.50]
+      (-0.104,0.754) ellipse [x radius=0.047, y radius=0.038];
+    \fill[vellum!84!gold, opacity=0.34]
+      (-0.114,0.763) ellipse [x radius=0.018, y radius=0.012];
+    % and the worn patches, one at either elbow, thin enough to see the weave
+    \foreach \px/\py/\prx/\pry in {-1.540/0.420/0.044/0.230,
+      0.440/0.060/0.042/0.220}{
+      \shade[inner color=faded!36!ink, outer color=faded!56!ink, opacity=0.22]
+        (\px,\py) ellipse [x radius=\prx, y radius=\pry];
+      \fill[vellum!60!white, opacity=0.08]
+        (\px,\py) ellipse [x radius={\prx*0.52}, y radius={\pry*0.58}];
+    }
+    % one darn in the skirt, four stitches, somebody else's patient work
+    \foreach \dx/\dy/\da in {-1.060/-0.700/-30, -1.020/-0.722/-12,
+      -0.980/-0.740/10, -0.940/-0.760/30}{
+      \draw[vellum!60!white, line width=0.34pt, opacity=0.24, line cap=round]
+        (\dx,\dy) -- ++(\da:0.076);
+    }
+    % a thread come loose at the hem, and no hand to pull it off
+    \draw[faded!32!ink, line width=0.26pt, opacity=0.38, line cap=round]
+      (-1.240,-1.176) .. controls (-1.280,-1.248) and (-1.220,-1.290)
+      .. (-1.268,-1.334);
+    \end{scope}
+
+    % ============================================================
+    % —— the foot of the wall, and the cold standing in the boards ————
+    % ============================================================
+    \draw[faded!32!ash, line width=0.50pt, opacity=0.14, line cap=round]
+      (-5.22,-1.760) .. controls (-2.40,-1.744) and (0.80,-1.772) .. (5.22,-1.752);
+    \foreach \fx/\fy/\fo in {-4.86/-1.624/0.32, -4.40/-1.636/0.24,
+      -3.52/-1.618/0.28, -2.86/-1.634/0.20, -1.96/-1.626/0.26,
+      -0.72/-1.636/0.18, 0.34/-1.622/0.24, 1.52/-1.634/0.20,
+      2.44/-1.626/0.16, 3.36/-1.638/0.20, 4.34/-1.624/0.14}{
+      \fill[vellum!99!white, opacity=\fo] (\fx,\fy) circle (0.013);
+    }
+
+    % ============================================================
+    % —— the tally on the right wall: four strokes, the fourth apart ————
+    % ============================================================
+    \shade[inner color=vellum!95!white, outer color=vellum!70!ash, opacity=0.26]
+      (3.20,0.24) ellipse [x radius=1.14, y radius=1.04];
+    \draw[vellum!98!white, line width=0.70pt, opacity=0.26, line cap=round]
+      (2.44,0.960) -- (4.06,0.936);
+    \foreach \cxs/\cxd/\cxe in {2.640/2.652/2.628,
+      2.904/2.918/2.892, 3.168/3.156/3.196}{
+      \draw[ash!74!ink, line width=1.60pt, opacity=0.62, line cap=round]
+        (\cxs,0.780) .. controls (\cxd,0.520) and (\cxe,0.260) .. (\cxe,0.020);
+      \draw[vellum!99!white, line width=0.52pt, opacity=0.20, line cap=round]
+        (\cxs,0.786) .. controls (\cxd,0.526) and (\cxe,0.266) .. (\cxe,0.028);
+    }
+    % the fourth, set lower, apart, and the longest of them
+    \draw[ash!74!ink, line width=1.66pt, opacity=0.66, line cap=round]
+      (3.600,0.360) .. controls (3.582,0.040) and (3.622,-0.260) .. (3.596,-0.560);
+    \draw[vellum!99!white, line width=0.54pt, opacity=0.22, line cap=round]
+      (3.600,0.366) .. controls (3.582,0.046) and (3.622,-0.254) .. (3.596,-0.552);
+    % and the dust of it, fallen off the strokes and lying on the plaster
+    \foreach \dx/\dy/\dr/\do in {2.58/0.18/0.013/0.30,
+      2.86/0.08/0.010/0.24, 3.22/0.14/0.012/0.26, 3.44/0.00/0.010/0.22,
+      3.70/-0.22/0.013/0.28, 3.50/-0.52/0.011/0.22, 3.00/0.30/0.009/0.20,
+      3.86/0.08/0.009/0.18}{
+      \fill[ash!60!ink, opacity=\do] (\dx,\dy) circle (\dr);
+    }
+
+    % ============================================================
+    % —— the cold standing over all of it, owing nobody anything ————
+    % ============================================================
+    \shade[inner color=vellum, outer color=ash!48!night, opacity=0.09]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % —— and what the coat is, said flatly, under the empty sleeves ————
+    \node[font=\FellFont\itshape\small, text=ink!58!faded, opacity=0.94,
+      anchor=center] at (2.94,-1.28) {a coat's not a hand};
+  \end{scope}
+\end{tikzpicture}
