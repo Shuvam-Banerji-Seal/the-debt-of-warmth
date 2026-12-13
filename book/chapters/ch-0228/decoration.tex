@@ -1,0 +1,266 @@
+\begin{tikzpicture}
+  % The chapter's heart: one new copper bit lying where a child set it down,
+  % on the doorstone at the flags' side, and no hand come out to take it. The
+  % view is from above, as the boy saw it last from his mother's hip: the slab
+  % seen flat, the lintel's darkness lying along the top of the frame, and the
+  % coin holding its own dry disc of stone while the frost stands round the
+  % disc in a ring --- a finger's width at the thinnest, a thumb's at the
+  % thickest. The face is clear at the centre; the rime has got into the
+  % milling at the lower rim.
+  %
+  % The yard's boots pass on both sides of it: a track coming in from the left,
+  % stooping round the front of the stone, climbing away to the right, and no
+  % print laid on the dry disc at all.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— the stone, seen flat, under a rinsed winter light ————
+    % ============================================================
+    \fill[vellum!70!ash] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=vellum!97!white, outer color=vellum!70!ash, opacity=0.74]
+      (-3.10,0.94) ellipse [x radius=5.90, y radius=3.10];
+    \fill[gold!30!vellum, opacity=0.13, path fading=east]
+      (-5.25,0.58) rectangle (-2.60,1.48);
+    \fill[ash!54!night, opacity=0.12, path fading=west]
+      (3.20,-1.80) rectangle (5.25,1.80);
+    \fill[ash!46!night, opacity=0.10, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.16);
+
+    % ============================================================
+    % —— the doorstone: one big block, its tone a shade warmer ————
+    % ============================================================
+    \fill[gold!20!vellum, opacity=0.26] (-3.90,-1.00) rectangle (2.50,1.50);
+    \shade[inner color=gold!26!vellum, outer color=vellum!70!ash, opacity=0.14]
+      (-0.70,0.24) ellipse [x radius=2.76, y radius=1.20];
+    % the joints of it, cut fine, and the flags beyond on either hand
+    \draw[faded!44!ash, line width=0.62pt, opacity=0.38, line cap=round]
+      (-3.90,1.50) -- (-3.92,-1.86);
+    \draw[vellum!96!white, line width=0.34pt, opacity=0.22, line cap=round]
+      (-3.86,1.50) -- (-3.88,-1.86);
+    \draw[faded!44!ash, line width=0.62pt, opacity=0.36, line cap=round]
+      (2.50,1.50) -- (2.53,-1.86);
+    \draw[vellum!96!white, line width=0.34pt, opacity=0.20, line cap=round]
+      (2.54,1.50) -- (2.57,-1.86);
+    % the flags' joints on either side of the block
+    \draw[faded!42!ash, line width=0.54pt, opacity=0.20, line cap=round]
+      (-5.25,-0.44) -- (-3.92,-0.42);
+    \draw[faded!42!ash, line width=0.52pt, opacity=0.17, line cap=round]
+      (2.53,-0.16) -- (5.25,-0.20);
+    \draw[faded!42!ash, line width=0.54pt, opacity=0.18, line cap=round]
+      (3.92,1.50) -- (3.94,-1.86);
+    \draw[faded!42!ash, line width=0.58pt, opacity=0.26, line cap=round]
+      (-5.25,-1.06) .. controls (-1.60,-1.02) and (2.20,-1.08) .. (5.25,-1.04);
+    \draw[vellum!96!white, line width=0.34pt, opacity=0.18, line cap=round]
+      (-5.25,-1.09) .. controls (-1.60,-1.05) and (2.20,-1.11) .. (5.25,-1.07);
+
+    % ============================================================
+    % —— the grain of it: blotches, pits, and two hair cracks ————
+    % ============================================================
+    \foreach \gx/\gy/\grx/\gry/\go in {
+      -4.70/1.00/0.60/0.14/0.10, -3.30/-0.52/0.50/0.11/0.08,
+      1.94/-0.74/0.62/0.13/0.09, 4.34/0.40/0.56/0.12/0.08,
+      -4.16/-1.44/0.70/0.12/0.09, 0.96/1.26/0.48/0.10/0.07,
+      3.30/-1.36/0.54/0.11/0.07, -2.42/0.90/0.42/0.09/0.06}{
+      \shade[inner color=ash!40!night, outer color=vellum!70!ash, opacity=\go]
+        (\gx,\gy) ellipse [x radius=\grx, y radius=\gry];
+    }
+    \foreach \px/\py/\po in {-3.24/0.24/0.16, -2.52/-0.92/0.13,
+      1.06/1.30/0.14, 2.06/0.38/0.12, -1.26/-1.04/0.11, 4.06/-0.72/0.12}{
+      \fill[faded!44!ink, opacity=\po] (\px,\py) circle (0.014);
+      \fill[vellum!98!white, opacity={\po*0.8}] ({\px+0.016},{\py+0.014})
+        circle (0.008);
+    }
+    \draw[faded!36!ink, line width=0.32pt, opacity=0.26, line cap=round]
+      (1.98,1.48) .. controls (1.88,1.06) and (2.02,0.66) .. (1.92,0.24)
+      .. controls (1.86,-0.10) and (1.98,-0.44) .. (1.88,-1.04);
+    \draw[faded!36!ink, line width=0.28pt, opacity=0.18, line cap=round]
+      (-2.86,1.48) .. controls (-2.94,1.10) and (-2.80,0.84) .. (-2.88,0.60);
+
+    % ============================================================
+    % —— the lintel's darkness along the top, and the stone's arris ————
+    % ============================================================
+    \shade[top color=ink!94!black, bottom color=ink!60!ash]
+      (-5.25,1.50) rectangle (5.25,1.80);
+    \fill[ash!62!ink, opacity=0.26, path fading=south]
+      (-5.25,1.50) rectangle (5.25,1.60);
+    \draw[ink!80!ash, line width=0.70pt, opacity=0.46, line cap=round]
+      (-5.25,1.512) -- (5.25,1.512);
+    \draw[vellum!98!white, line width=0.90pt, opacity=0.62, line cap=round]
+      (-5.25,1.484) -- (5.25,1.484);
+    \draw[vellum!90!white, line width=0.36pt, opacity=0.28, line cap=round]
+      (-5.25,1.460) -- (5.25,1.460);
+
+    % ============================================================
+    % —— the dry disc: the stone the coin has kept from the frost ————
+    % ============================================================
+    \shade[inner color=vellum!99!white, outer color=vellum!70!ash, opacity=0.26]
+      (-0.70,0.42) ellipse [x radius=1.26, y radius=1.02];
+    \fill[gold!28!vellum, opacity=0.62]
+      (-0.70,0.42) ellipse [x radius=1.10, y radius=0.86];
+    \shade[inner color=gold!30!vellum, outer color=vellum!80!ash, opacity=0.34]
+      (-0.70,0.46) ellipse [x radius=1.10, y radius=0.86];
+    % its edge, dry on the inner side and touched with rime on the outer
+    \draw[gold!32!faded, line width=0.46pt, opacity=0.44]
+      (-0.70,0.42) ellipse [x radius=1.10, y radius=0.86];
+    \draw[vellum!99!white, line width=0.40pt, opacity=0.26]
+      (-0.70,0.42) ellipse [x radius=1.126, y radius=0.886];
+
+    % ============================================================
+    % —— the coin: one new copper bit, face up ————
+    % ============================================================
+    % what it puts down on the stone, and no more than that
+    \shade[inner color=night!56!ash, outer color=gold!28!vellum, opacity=0.28]
+      (-0.63,0.35) ellipse [x radius=0.84, y radius=0.65];
+    \shade[top color=gold!66!vellum, bottom color=gold!34!rubric]
+      (-0.70,0.42) ellipse [x radius=0.76, y radius=0.57];
+    % the rim standing a little proud of the field
+    \draw[rubric!44!ink, line width=0.80pt, opacity=0.70]
+      (-0.70,0.42) ellipse [x radius=0.76, y radius=0.57];
+    % the milling: fine teeth all the way round, and full
+    \foreach \i in {0,...,39}{
+      \pgfmathsetmacro{\ma}{9*\i}
+      \draw[gold!24!ink, line width=0.30pt, opacity=0.46, line cap=round]
+        ({-0.70+0.670*cos(\ma)},{0.42+0.484*sin(\ma)})
+        -- ({-0.70+0.753*cos(\ma)},{0.42+0.560*sin(\ma)});
+    }
+    % and the frost got into the milling at the lower rim
+    \foreach \i in {0,...,11}{
+      \pgfmathsetmacro{\fa}{252+9.4*\i}
+      \draw[vellum!96!white, line width=0.38pt, opacity=0.44, line cap=round]
+        ({-0.70+0.686*cos(\fa)},{0.42+0.498*sin(\fa)})
+        -- ({-0.70+0.752*cos(\fa)},{0.42+0.556*sin(\fa)});
+    }
+    \fill[vellum!94!white, opacity=0.40]
+      ({-0.70+0.614*cos(284)},{0.42+0.450*sin(284)}) circle (0.019);
+    \fill[vellum!94!white, opacity=0.34]
+      ({-0.70+0.566*cos(256)},{0.42+0.414*sin(256)}) circle (0.014);
+    % the field, struck a shade deeper than the rim
+    \shade[inner color=gold!54!vellum, outer color=gold!40!faded, opacity=0.34]
+      (-0.70,0.42) ellipse [x radius=0.606, y radius=0.448];
+    \draw[gold!28!rubric, line width=0.42pt, opacity=0.40]
+      (-0.70,0.42) ellipse [x radius=0.606, y radius=0.448];
+    \draw[gold!30!rubric, line width=0.28pt, opacity=0.28]
+      (-0.70,0.42) ellipse [x radius=0.452, y radius=0.336];
+    % the light lying along the upper left of it, and the shade under
+    \draw[vellum!92!gold, line width=1.10pt, opacity=0.52, line cap=round]
+      (-0.70,0.42) ++(126:0.664 and 0.498)
+      arc (126:186:0.664 and 0.498);
+    \draw[vellum!80!gold, line width=0.44pt, opacity=0.34, line cap=round]
+      (-0.70,0.42) ++(196:0.664 and 0.498)
+      arc (196:254:0.664 and 0.498);
+    \draw[night!54!ink, line width=0.50pt, opacity=0.34, line cap=round]
+      (-0.70,0.42) ++(286:0.650 and 0.488)
+      arc (286:352:0.650 and 0.488);
+    % the device struck at the centre: a lozenge, and a mark either side
+    \fill[gold!30!rubric, opacity=0.52]
+      (-0.70,0.508) -- (-0.604,0.420) -- (-0.70,0.332)
+      -- (-0.796,0.420) -- cycle;
+    \draw[gold!24!rubric, line width=0.28pt, opacity=0.44]
+      (-0.70,0.508) -- (-0.604,0.420) -- (-0.70,0.332)
+      -- (-0.796,0.420) -- cycle;
+    \draw[gold!28!rubric, line width=0.34pt, opacity=0.36, line cap=round]
+      (-0.888,0.420) -- (-0.958,0.420);
+    \draw[gold!28!rubric, line width=0.34pt, opacity=0.36, line cap=round]
+      (-0.512,0.420) -- (-0.442,0.420);
+
+    % ============================================================
+    % —— the rime standing in a ring round the disc ————
+    % ============================================================
+    % the band of it first: pale, dry snow lying where the air let it in
+    \fill[even odd rule, vellum!99!white, opacity=0.26]
+      (-0.70,0.42) ellipse [x radius=1.19, y radius=0.95]
+      (-0.70,0.42) ellipse [x radius=1.08, y radius=0.845];
+    % and the crystals of it, standing, thick on the far side and thin on the near
+    \foreach \i in {0,...,35}{
+      \pgfmathsetmacro{\ang}{10*\i}
+      \pgfmathsetmacro{\thk}{0.05+0.15*(0.5+0.5*cos(\ang-28))}
+      \pgfmathsetmacro{\scl}{0.55+0.45*sin(47*\i+21)}
+      \pgfmathsetmacro{\len}{\thk*\scl}
+      \pgfmathsetmacro{\inx}{-0.70+1.086*cos(\ang)}
+      \pgfmathsetmacro{\iny}{0.42+0.850*sin(\ang)}
+      \pgfmathsetmacro{\oxx}{-0.70+(1.086+\len)*cos(\ang)}
+      \pgfmathsetmacro{\oyy}{0.42+(0.850+\len)*sin(\ang)}
+      \pgfmathsetmacro{\fo}{0.40+0.42*\scl}
+      \draw[vellum!99!white, line width=0.56pt, opacity=\fo, line cap=round]
+        (\inx,\iny) -- (\oxx,\oyy);
+      \draw[vellum!99!white, line width=0.34pt, opacity={\fo*0.80},
+        line cap=round] (\oxx,\oyy) -- ++(\ang+56:{0.05+0.05*\scl});
+      \draw[vellum!99!white, line width=0.28pt, opacity={\fo*0.55},
+        line cap=round] (\oxx,\oyy) -- ++(\ang-42:{0.04+0.04*\scl});
+      \fill[vellum!99!white, opacity=\fo] (\oxx,\oyy) circle (0.014);
+    }
+    % the far side of the ring, gathered and furred where nothing walked
+    \foreach \i in {0,...,7}{
+      \pgfmathsetmacro{\ang}{6+11*\i}
+      \fill[vellum!99!white, opacity=0.30]
+        ({-0.70+(1.20+0.06*sin(41*\i))*cos(\ang)},
+         {0.42+(0.96+0.05*cos(37*\i))*sin(\ang)}) circle (0.019);
+    }
+    % a few crystals loose on the stone beyond the ring, and thinning out
+    \foreach \kx/\ky/\kcr/\ko in {1.86/0.90/0.13/0.28, -2.50/1.16/0.10/0.26,
+      2.20/-0.62/0.11/0.24, -2.10/-1.30/0.09/0.22, 0.96/1.34/0.10/0.22,
+      -3.54/0.30/0.09/0.18, 4.06/0.90/0.10/0.16}{
+      \draw[vellum!99!white, line width=0.34pt, opacity=\ko, line cap=round]
+        (\kx,\ky) -- ++(72:\kcr);
+      \draw[vellum!99!white, line width=0.28pt, opacity={\ko*0.8},
+        line cap=round] (\kx,\ky) -- ++(-46:{\kcr*0.7});
+      \fill[vellum!99!white, opacity=\ko] (\kx,\ky) circle (0.012);
+    }
+
+    % ============================================================
+    % —— the yard's boots, going round it on both sides ————
+    % ============================================================
+    \foreach \px/\py/\pr/\po in {
+      -4.70/0.66/-100/0.30, -4.18/0.22/-88/0.36,
+      -2.84/0.73/-72/0.58, -2.84/-0.17/-40/0.66,
+      -1.84/-0.85/-18/0.74, -0.70/-1.02/-2/0.78,
+      0.44/-0.85/16/0.76, 1.27/-0.37/38/0.68,
+      1.57/0.39/66/0.58, 3.06/1.02/62/0.38, 3.66/1.18/56/0.28}{
+      \begin{scope}[shift={(\px,\py)}, rotate=\pr]
+        % the rime heaved up round the pit, bright on the far rim
+        \fill[vellum!99!white, opacity={\po*0.42}]
+          (0,0) ellipse [x radius=0.168, y radius=0.084];
+        \draw[vellum!99!white, line width=0.90pt, opacity={\po*0.62},
+          line cap=round] (0,0) ++(38:0.160 and 0.080)
+          arc (38:206:0.160 and 0.080);
+        % the pit: cold above, stone below
+        \fill[ash!40!ink, opacity={\po*0.84}]
+          (0.010,0) ellipse [x radius=0.150, y radius=0.055];
+        % the ball of the foot and the heel, cut hard into the frost
+        \fill[ink!80!ash, opacity={\po*0.92}]
+          (0.040,0) ellipse [x radius=0.062, y radius=0.039];
+        \fill[ink!80!ash, opacity={\po*0.90}]
+          (-0.072,0.004) ellipse [x radius=0.033, y radius=0.035];
+        % a lip of rime catching the light on the far edge of it
+        \draw[vellum!99!white, line width=0.34pt, opacity={\po*0.78},
+          line cap=round]
+          (-0.108,0.050) .. controls (-0.020,0.090) and (0.090,0.086)
+          .. (0.140,0.042);
+        % and the print's own small shadow on the near side
+        \draw[ink!50!ash, line width=0.28pt, opacity={\po*0.30},
+          line cap=round]
+          (-0.100,-0.052) .. controls (0.000,-0.068) and (0.074,-0.062)
+          .. (0.120,-0.042);
+      \end{scope}
+    }
+
+    % ============================================================
+    % —— the cold standing over all of it, owing nobody anything ————
+    % ============================================================
+    \shade[inner color=vellum, outer color=ash!48!night, opacity=0.11]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    \fill[ash!44!night, opacity=0.09, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.34);
+
+    % ============================================================
+    % —— and what the bit is, said flatly, under all of it ————
+    % ============================================================
+    \draw[ornament!50!ink, line width=0.38pt, opacity=0.62]
+      (-3.02,-1.32) -- (1.62,-1.32);
+    \node[font=\FellFont\itshape\footnotesize, text=ink!58!faded, opacity=0.94,
+      anchor=center] at (-0.70,-1.57)
+      {a bit on a stone’s a bit nobody’s};
+  \end{scope}
+\end{tikzpicture}
