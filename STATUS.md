@@ -2,7 +2,7 @@
 
 - Chapters complete: **228**
 - Words of story: **4,491,876**
-- Current chapter: 228 (step: publish, scene 7)
+- Current chapter: 229 (step: plan, scene 1)
 - Last chapter: The Coin on the Doorstone (Days 734–736 · Stone 10–12, Y.H. 814)
 - Author calls so far: 2505 (tokens in 469,954,066, out 68,691,128)
 - Updated: 2026-12-13 10:45
