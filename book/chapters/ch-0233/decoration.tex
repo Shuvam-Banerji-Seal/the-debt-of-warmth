@@ -1,0 +1,257 @@
+\begin{tikzpicture}
+  % The chapter's heart, cut flat, as a plate would cut it: the salt crock
+  % standing on the year's folded paper, on the flags of the dry end.
+  %
+  % The crock is the one dark thing in the frame. It is set in the left third,
+  % foot small, belly wide and nearly straight-sided, a short neck, and a wide
+  % mouth with the lid seated down over it, its lip standing proud and the knob
+  % no hand has lifted. The light is scraped along its near left contour in one
+  % pale stroke, a second time on the cheek, and the flank that turns away is
+  % left in the dark. Its chip is to the wall, so the one damaged face of the one
+  % keeping thing in that house is nowhere in this frame.
+  %
+  % Under the foot the folded paper shows one bright edge and one corner, out by
+  % the width of a nail; the thread and the grey clay seal are under the crock
+  % and are not seen. No figure and no day is written anywhere here. What holds
+  % the paper down is a vessel with something in it, and the something is the
+  % last of the salt.
+  %
+  % The ground is a band and one hard line drawn across the whole width; its
+  % shadow lies long to the right and thins into the paper without stopping. The
+  % light comes off the upper left, the smoke keeps the upper air, and the words
+  % are kept to the right where nothing stands.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— the paper of the page, and the cold lying on its upper air ————
+    % ============================================================
+    \fill[vellum!96!white] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[top color=ash!34!vellum, bottom color=vellum!99!white, opacity=0.55]
+      (-5.25,1.80) rectangle (5.25,-1.00);
+    \shade[inner color=vellum!99!white, outer color=vellum!96!ash, opacity=0.34]
+      (-4.60,-0.30) ellipse [x radius=3.20, y radius=1.30];
+    \fill[ash!34!vellum, opacity=0.55] (-5.25,-1.80) rectangle (5.25,-1.00);
+    \fill[ink!56!faded, opacity=0.13, path fading=south]
+      (-5.25,0.92) rectangle (5.25,1.80);
+    \fill[ink!56!faded, opacity=0.12, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.46);
+
+    % ============================================================
+    % —— the ground: its band, its line, and the grits in it ————
+    % ============================================================
+    \draw[ink!58!faded, line width=0.90pt, opacity=0.70, line cap=round]
+      (-5.25,-1.002) .. controls (-1.60,-0.988) and (2.20,-1.012) .. (5.25,-0.998);
+    \draw[vellum!99!white, line width=0.46pt, opacity=0.42, line cap=round]
+      (-5.25,-1.030) .. controls (-1.60,-1.016) and (2.20,-1.040) .. (5.25,-1.026);
+    % a few grits of the yard lying in the band, and nothing fussy
+    \foreach \gx/\gy/\gr/\go in {-4.60/-1.120/0.014/0.18, -3.90/-1.220/0.012/0.14,
+      -3.10/-1.080/0.011/0.13, -2.40/-1.480/0.013/0.15, -1.20/-1.180/0.011/0.13,
+      -0.10/-1.360/0.012/0.14, 0.90/-1.100/0.011/0.12, 1.90/-1.520/0.013/0.13,
+      2.90/-1.240/0.011/0.12, 3.90/-1.460/0.012/0.12, 4.80/-1.120/0.011/0.11}{
+      \fill[ink!58!faded, opacity=\go] (\gx,\gy) circle (\gr);
+    }
+    % one flag cracking across itself, and nobody has mended it
+    \draw[ink!52!faded, line width=0.40pt, opacity=0.22, line cap=round]
+      (3.96,-1.20) .. controls (4.24,-1.28) and (4.36,-1.24) .. (4.56,-1.36)
+      .. controls (4.70,-1.44) and (4.82,-1.44) .. (5.02,-1.50);
+    \draw[ink!52!faded, line width=0.30pt, opacity=0.14, line cap=round]
+      (4.36,-1.24) .. controls (4.40,-1.34) and (4.36,-1.42) .. (4.42,-1.50);
+
+    \begin{scope}[xshift=0.62]
+    % ============================================================
+    % —— the shadow thrown long to the right, thinning as it goes ————
+    % ============================================================
+    \shade[left color=ink!56!faded, right color=vellum!99!white, opacity=0.13]
+      (-1.94,-1.004) .. controls (-0.20,-1.016) and (1.90,-1.052) .. (4.20,-1.150)
+      -- (4.10,-1.290) .. controls (1.84,-1.182) and (-0.26,-1.148) .. (-2.02,-1.142)
+      -- cycle;
+    % and a second wash under it, so that it thins away and does not stop
+    \shade[left color=ink!56!faded, right color=vellum!99!white, opacity=0.12]
+      (-1.80,-1.030) .. controls (0.40,-1.044) and (2.50,-1.086) .. (4.90,-1.240)
+      -- (4.86,-1.330) .. controls (2.46,-1.192) and (0.36,-1.154) .. (-1.86,-1.140)
+      -- cycle;
+
+    % ============================================================
+    % —— the year's paper, folded in three, the corner out at the front ————
+    % ============================================================
+    % it lies on the flags under the foot: a little of its face shows at the
+    % front, and the corner of the last fold stands up out of it
+    \fill[ink!56!faded, opacity=0.16]
+      (-2.320,-1.050) -- (-1.442,-1.014) -- (-1.478,-1.100) -- (-2.336,-1.114) -- cycle;
+    \fill[vellum!99!white]
+      (-2.300,-1.062)
+      -- (-1.460,-1.028)
+      -- (-1.494,-1.086)
+      -- (-2.318,-1.100)
+      -- cycle;
+    % its near edge, drawn once, and never broken
+    \draw[ink!66!faded, line width=0.50pt, opacity=0.58, line cap=round]
+      (-2.318,-1.100) -- (-1.494,-1.086);
+    \draw[ink!66!faded, line width=0.44pt, opacity=0.48, line cap=round]
+      (-1.460,-1.028) -- (-1.494,-1.086);
+    % the folds, and the crease the year was folded on
+    \draw[ink!60!faded, line width=0.32pt, opacity=0.42, line cap=round]
+      (-1.952,-1.078) -- (-1.966,-1.042);
+    \draw[ink!60!faded, line width=0.32pt, opacity=0.34, line cap=round]
+      (-1.702,-1.060) -- (-1.714,-1.034);
+    % the corner of the fold, standing up at the near right, a nail's width out
+    \fill[vellum!99!white]
+      (-1.460,-1.028) -- (-1.386,-1.058) -- (-1.404,-1.082) -- (-1.494,-1.086) -- cycle;
+    \draw[ink!66!faded, line width=0.44pt, opacity=0.54, line cap=round]
+      (-1.386,-1.058) -- (-1.404,-1.082) -- (-1.494,-1.086);
+    \draw[ink!62!faded, line width=0.34pt, opacity=0.38, line cap=round]
+      (-1.458,-1.030) -- (-1.388,-1.058);
+    \fill[ink!54!faded, opacity=0.20]
+      (-1.494,-1.086) -- (-1.404,-1.082) -- (-1.394,-1.094) -- (-1.484,-1.100) -- cycle;
+
+    % the dark the foot keeps on the paper where it bears down
+    \shade[top color=ink!62!faded, bottom color=vellum!99!white, opacity=0.34]
+      (-2.72,-0.998) rectangle (-1.70,-1.098);
+    \shade[inner color=ink!66!faded, outer color=vellum!99!white, opacity=0.30]
+      (-2.20,-1.010) ellipse [x radius=0.52, y radius=0.048];
+
+    % ============================================================
+    % —— the crock: cut flat, lit on the near edge, dark on the far ————
+    % ============================================================
+    \begin{scope}[shift={(-2.2,-1.00)}]
+      \begin{scope}[scale=1.20, shift={(2.2,0.88)}]
+        \begin{scope}
+          \fill[ink!70!faded]
+            (-2.600,-0.880)
+            .. controls (-2.680,-0.866) and (-2.690,-0.800) .. (-2.710,-0.690)
+            .. controls (-2.770,-0.540) and (-2.836,-0.360) .. (-2.842,-0.240)
+            .. controls (-2.844,-0.100) and (-2.822,0.020) .. (-2.800,0.090)
+            .. controls (-2.784,0.170) and (-2.700,0.250) .. (-2.622,0.288)
+            .. controls (-2.606,0.300) and (-2.600,0.312) .. (-2.600,0.332)
+            -- (-2.595,0.452)
+            -- (-2.700,0.466)
+            -- (-2.700,0.504)
+            .. controls (-2.700,0.542) and (-2.520,0.562) .. (-2.200,0.566)
+            .. controls (-1.880,0.562) and (-1.700,0.542) .. (-1.700,0.504)
+            -- (-1.700,0.466)
+            -- (-1.805,0.452)
+            -- (-1.800,0.332)
+            .. controls (-1.800,0.312) and (-1.794,0.300) .. (-1.778,0.288)
+            .. controls (-1.700,0.250) and (-1.616,0.170) .. (-1.600,0.090)
+            .. controls (-1.578,0.020) and (-1.556,-0.100) .. (-1.558,-0.240)
+            .. controls (-1.564,-0.360) and (-1.630,-0.540) .. (-1.690,-0.690)
+            .. controls (-1.710,-0.800) and (-1.720,-0.866) .. (-1.800,-0.880)
+            -- cycle;
+
+          \begin{scope}
+            \clip
+              (-2.600,-0.880)
+              .. controls (-2.680,-0.866) and (-2.690,-0.800) .. (-2.710,-0.690)
+              .. controls (-2.770,-0.540) and (-2.836,-0.360) .. (-2.842,-0.240)
+              .. controls (-2.844,-0.100) and (-2.822,0.020) .. (-2.800,0.090)
+              .. controls (-2.784,0.170) and (-2.700,0.250) .. (-2.622,0.288)
+              .. controls (-2.606,0.300) and (-2.600,0.312) .. (-2.600,0.332)
+              -- (-2.595,0.452)
+              -- (-2.700,0.466)
+              -- (-2.700,0.504)
+              .. controls (-2.700,0.542) and (-2.520,0.562) .. (-2.200,0.566)
+              .. controls (-1.880,0.562) and (-1.700,0.542) .. (-1.700,0.504)
+              -- (-1.700,0.466)
+              -- (-1.805,0.452)
+              -- (-1.800,0.332)
+              .. controls (-1.800,0.312) and (-1.794,0.300) .. (-1.778,0.288)
+              .. controls (-1.700,0.250) and (-1.616,0.170) .. (-1.600,0.090)
+              .. controls (-1.578,0.020) and (-1.556,-0.100) .. (-1.558,-0.240)
+              .. controls (-1.564,-0.360) and (-1.630,-0.540) .. (-1.690,-0.690)
+              .. controls (-1.710,-0.800) and (-1.720,-0.866) .. (-1.800,-0.880)
+              -- cycle;
+
+            % the weight of it at the foot, and the lid's weight on the shoulder
+            \fill[ink!94!black, opacity=0.18, path fading=north]
+              (-2.90,-0.94) rectangle (-1.50,-0.70);
+            \fill[ink!94!black, opacity=0.14, path fading=south]
+              (-2.90,0.24) rectangle (-1.50,0.46);
+            % the wheel, remembered in one ring and no more
+            \draw[ink!90!black, line width=0.48pt, opacity=0.13, line cap=round]
+              (-2.90,-0.30) .. controls (-2.50,-0.362) and (-1.92,-0.362) .. (-1.50,-0.30);
+            \draw[vellum!96!white, line width=0.34pt, opacity=0.14, line cap=round]
+              (-2.88,-0.346) .. controls (-2.50,-0.404) and (-1.94,-0.404) .. (-1.52,-0.346);
+            % the light scraped in along the near cheek, one stroke, unbroken
+            \draw[vellum!99!white, line width=1.50pt, opacity=0.40, line cap=round]
+              (-2.760,-0.660) .. controls (-2.836,-0.480) and (-2.844,-0.220)
+              .. (-2.828,-0.040) .. controls (-2.816,0.060) and (-2.800,0.110)
+              .. (-2.782,0.176);
+            \draw[vellum!99!white, line width=0.70pt, opacity=0.26, line cap=round]
+              (-2.706,-0.700) .. controls (-2.764,-0.520) and (-2.770,-0.280)
+              .. (-2.758,-0.120);
+          \end{scope}
+
+          % the silhouette struck again, and never broken
+          \draw[ink!90!black, line width=1.00pt, opacity=0.80, line cap=round]
+            (-2.600,-0.880)
+            .. controls (-2.680,-0.866) and (-2.690,-0.800) .. (-2.710,-0.690)
+            .. controls (-2.770,-0.540) and (-2.836,-0.360) .. (-2.842,-0.240)
+            .. controls (-2.844,-0.100) and (-2.822,0.020) .. (-2.800,0.090)
+            .. controls (-2.784,0.170) and (-2.700,0.250) .. (-2.622,0.288)
+            .. controls (-2.606,0.300) and (-2.600,0.312) .. (-2.600,0.332)
+            -- (-2.595,0.452)
+            -- (-2.700,0.466)
+            -- (-2.700,0.504)
+            .. controls (-2.700,0.542) and (-2.520,0.562) .. (-2.200,0.566)
+            .. controls (-1.880,0.562) and (-1.700,0.542) .. (-1.700,0.504)
+            -- (-1.700,0.466)
+            -- (-1.805,0.452)
+            -- (-1.800,0.332)
+            .. controls (-1.800,0.312) and (-1.794,0.300) .. (-1.778,0.288)
+            .. controls (-1.700,0.250) and (-1.616,0.170) .. (-1.600,0.090)
+            .. controls (-1.578,0.020) and (-1.556,-0.100) .. (-1.558,-0.240)
+            .. controls (-1.564,-0.360) and (-1.630,-0.540) .. (-1.690,-0.690)
+            .. controls (-1.710,-0.800) and (-1.720,-0.866) .. (-1.800,-0.880);
+
+          % —— the lid: its face, its edge, the seam under it ————
+          % the knob the lid is lifted by: no one has lifted it
+          \fill[ink!70!faded]
+            (-2.352,0.548) .. controls (-2.352,0.604) and (-2.276,0.634)
+            .. (-2.200,0.634) .. controls (-2.124,0.634) and (-2.048,0.604)
+            .. (-2.048,0.548) -- cycle;
+          \draw[ink!90!black, line width=0.90pt, opacity=0.64, line cap=round]
+            (-2.352,0.550) .. controls (-2.352,0.604) and (-2.276,0.634)
+            .. (-2.200,0.634) .. controls (-2.124,0.634) and (-2.048,0.604)
+            .. (-2.048,0.550);
+          \draw[vellum!99!white, line width=0.50pt, opacity=0.34, line cap=round]
+            (-2.316,0.590) .. controls (-2.294,0.622) and (-2.244,0.630) .. (-2.204,0.628);
+          % the foot ring, and the light coming back off the far flank
+          \draw[ink!90!black, line width=0.60pt, opacity=0.40, line cap=round]
+            (-2.604,-0.842) .. controls (-2.440,-0.826) and (-1.960,-0.826) .. (-1.796,-0.842);
+          \draw[vellum!99!white, line width=0.68pt, opacity=0.22, line cap=round]
+            (-1.586,-0.130) .. controls (-1.556,-0.300) and (-1.612,-0.560) .. (-1.680,-0.740);
+
+          \draw[ink!84!black, line width=1.40pt, opacity=0.62, line cap=round]
+            (-2.700,0.468) -- (-1.700,0.468);
+          \draw[vellum!99!white, line width=0.80pt, opacity=0.44, line cap=round]
+            (-2.660,0.512) .. controls (-2.520,0.550) and (-2.320,0.558) .. (-2.180,0.554);
+          \draw[ink!92!black, line width=0.46pt, opacity=0.42, line cap=round]
+            (-1.760,0.534) .. controls (-1.900,0.552) and (-2.100,0.556) .. (-2.300,0.546);
+          \fill[ink!90!black, opacity=0.16, path fading=south]
+            (-2.62,0.330) rectangle (-1.78,0.470);
+        \end{scope}
+      \end{scope}
+    \end{scope}
+
+    \end{scope}
+
+    % ============================================================
+    % —— the cold standing over all of it, owing nobody anything ————
+    % ============================================================
+    \fill[ash!46!night, opacity=0.06, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.30);
+
+    % ============================================================
+    % —— and what the weight is, said flatly, in the pale quarter ————
+    % ============================================================
+    \draw[ink!56!faded, line width=0.36pt, opacity=0.46, line cap=round]
+      (1.86,1.320) -- (5.04,1.320);
+    \draw[ink!56!faded, line width=0.34pt, opacity=0.28, line cap=round]
+      (1.86,1.264) -- (2.86,1.264);
+    \fill[ink!56!faded, opacity=0.44] (1.86,1.320) -- (1.90,1.300) -- (1.86,1.280) -- (1.82,1.300) -- cycle;
+    \node[font=\FellFont\itshape\small, text=ink!62!faded, opacity=0.94,
+      anchor=west] at (1.86,1.100) {the answer's the weight};
+  \end{scope}
+\end{tikzpicture}
