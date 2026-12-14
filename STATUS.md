@@ -1,11 +1,11 @@
 # The Debt of Warmth: press status
 
-- Chapters complete: **240**
-- Words of story: **4,722,593**
-- Current chapter: 241 (step: plan, scene 1)
-- Last chapter: The House Will Keep It (Days 772–774 · Ilmen 13–15, Y.H. 815)
-- Author calls so far: 2629 (tokens in 495,701,050, out 74,038,173)
-- Updated: 2026-12-15 02:00
+- Chapters complete: **241**
+- Words of story: **4,741,813**
+- Current chapter: 241 (step: publish, scene 7)
+- Last chapter: Whoever Can Stand in the Water (Days 775–777 · Ilmen 16–18, Y.H. 815)
+- Author calls so far: 2639 (tokens in 497,357,055, out 74,515,325)
+- Updated: 2026-12-15 04:56
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also
