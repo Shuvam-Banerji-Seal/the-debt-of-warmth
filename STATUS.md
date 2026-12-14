@@ -2,7 +2,7 @@
 
 - Chapters complete: **234**
 - Words of story: **4,608,160**
-- Current chapter: 234 (step: publish, scene 7)
+- Current chapter: 235 (step: plan, scene 1)
 - Last chapter: Read Unpaid (Days 752–754 · Stone 28–30, Y.H. 814)
 - Author calls so far: 2567 (tokens in 483,483,133, out 71,351,681)
 - Updated: 2026-12-14 06:21
