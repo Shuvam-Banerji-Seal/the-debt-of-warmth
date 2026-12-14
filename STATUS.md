@@ -2,7 +2,7 @@
 
 - Chapters complete: **237**
 - Words of story: **4,665,321**
-- Current chapter: 237 (step: publish, scene 7)
+- Current chapter: 238 (step: plan, scene 1)
 - Last chapter: The Ground Lets Go (Days 763–765 · Ilmen 4–6, Y.H. 815)
 - Author calls so far: 2597 (tokens in 489,396,323, out 72,550,692)
 - Updated: 2026-12-14 14:50
