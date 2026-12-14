@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Debt Loft — the room above the Vail wheel-shed, Low Kiln, Sill</title>
+<style>
+@font-face{font-family:Fell;src:url('../../fonts/IMFeENrm28P.otf');}
+@font-face{font-family:FellIt;src:url('../../fonts/IMFeENit28P.otf');}
+@font-face{font-family:FellSC;src:url('../../fonts/IMFeENsc28P.otf');}
+@font-face{font-family:Cinzel;src:url('../../fonts/Cinzel-Regular.ttf');}
+@font-face{font-family:CinzelDec;src:url('../../fonts/CinzelDecorative-Bold.ttf');}
+@font-face{font-family:Garamond;src:url('../../fonts/EBGaramond-Regular.otf');}
+html,body{margin:0;width:2400px;height:1600px;overflow:hidden;background:#c9b791;}
+#paper{position:absolute;inset:0;background:
+  radial-gradient(ellipse at 46% 44%, rgba(255,249,228,.42), rgba(125,90,50,.11) 60%, rgba(58,36,15,.40) 100%),
+  linear-gradient(104deg, rgba(150,110,62,.10), rgba(255,250,230,.06) 38%, rgba(120,80,40,.11));}
+svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
+</style>
+</head>
+<body>
+<div id="paper"></div>
+<svg id="m" viewBox="0 0 2400 1600" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+(function(){
+  'use strict';
+  var NS='http://www.w3.org/2000/svg';
+  var svg=document.getElementById('m');
+  var INK='#2b1b0e', FADE='#6b5331', RED='#7e1f14', SEA='#4e7268',
+      GOLD='#a9833c', GREEN='#7c8a5e', MG='#5d6b46', PALE='#efe3c6', ASH='#9a9080',
+      EARTH='#d8c8a4', STONE='#cbb68d', STONE2='#bfa77b', WHITE='#f7f0dd',
+      WOOD='#cdb083', WOOD2='#b08f5f', DARK='#38240f', STRAW='#cdb581',
+      CLOTH='#8a7a5c', SLATE='#5d6672';
+
+  function E(tag,a,p){
+    var n=document.createElementNS(NS,tag),k;
+    for(k in a){ if(a[k]!==null && a[k]!==undefined && a[k]!==''){ n.setAttribute(k,a[k]); } }
+    (p||svg).appendChild(n);
+    return n;
+  }
+  function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return ((t^t>>>14)>>>0)/4294967296;};}
+  var rnd=mulberry32(8150607);
+  function rr(a,b){return a+(b-a)*rnd();}
+  function pick(arr){return arr[Math.floor(rnd()*arr.length)];}
+  function jit(pts,amp,seg){
+    seg=seg||10; var out=[],i,s;
+    for(i=0;i<pts.length-1;i++){
+      var x1=pts[i][0],y1=pts[i][1],x2=pts[i+1][0],y2=pts[i+1][1];
+      var dx=x2-x1,dy=y2-y1,len=Math.sqrt(dx*dx+dy*dy)||1;
+      var nx=-dy/len,ny=dx/len,n=Math.max(1,Math.round(len/seg));
+      for(s=0;s<n;s++){ var t=s/n,o=(rnd()-0.5)*2*amp; out.push([x1+dx*t+nx*o,y1+dy*t+ny*o]); }
+    }
+    out.push(pts[pts.length-1]); return out;
+  }
+  function D(pts,close){
+    var s='M'+pts[0][0].toFixed(1)+' '+pts[0][1].toFixed(1);
+    for(var i=1;i<pts.length;i++){ s+=' L'+pts[i][0].toFixed(1)+' '+pts[i][1].toFixed(1); }
+    return close?s+' Z':s;
+  }
+  function P(pts,close,a,p){ var o={d:D(pts,close)}; for(var k in a)o[k]=a[k]; return E('path',o,p); }
+  function LN(x1,y1,x2,y2,a,p){ var o={x1:x1,y1:y1,x2:x2,y2:y2}; for(var k in a)o[k]=a[k]; return E('line',o,p); }
+  function C(cx,cy,r,a,p){ var o={cx:cx,cy:cy,r:r}; for(var k in a)o[k]=a[k]; return E('circle',o,p); }
+  function EL(cx,cy,rx,ry,a,p){ var o={cx:cx,cy:cy,rx:rx,ry:ry}; for(var k in a)o[k]=a[k]; return E('ellipse',o,p); }
+  function R(x,y,w,h,a,p){ var o={x:x,y:y,width:w,height:h}; for(var k in a)o[k]=a[k]; return E('rect',o,p); }
+  var i,j,k,x,y;
+
+  /* ---------- layers, painted in the guide's order ---------- */
+  var defs=E('defs',{});
+  E('image',{x:0,y:0,width:2400,height:1600,href:'../../design/textures/parchment.jpg',
+    preserveAspectRatio:'xMidYMid slice',opacity:0.56});
+  var gWash=E('g',{}), gTerr=E('g',{}), gBld=E('g',{}),
+      gFrame=E('g',{}), gText=E('g',{});
+
+  var strawG=E('linearGradient',{id:'strawG',x1:'0',y1:'0',x2:'0',y2:'1'},defs);
+  E('stop',{offset:'0','stop-color':'#d9c392'},strawG);
+  E('stop',{offset:'1','stop-color':'#bfa474'},strawG);
+  var boardG=E('linearGradient',{id:'boardG',x1:'0',y1:'0',x2:'0',y2:'1'},defs);
+  E('stop',{offset:'0','stop-color':'#d8c49b'},boardG);
+  E('stop',{offset:'1','stop-color':'#c6ae82'},boardG);
+  var darkG=E('linearGradient',{id:'darkG',x1:'0',y1:'0',x2:'0',y2:'1'},defs);
+  E('stop',{offset:'0','stop-color':'#3d2d1c'},darkG);
+  E('stop',{offset:'1','stop-color':'#211509'},darkG);
+
+  /* ---------- foxing, damp and the folds of a chart carried in a coat ---------- */
+  for(i=0;i<62;i++){
+    E('ellipse',{cx:rr(50,2350),cy:rr(40,1560),rx:rr(10,92),ry:rr(7,48),
+      fill:'#8a612f',opacity:rr(0.010,0.044),
+      transform:'rotate('+rr(0,180).toFixed(1)+' '+rr(80,2300).toFixed(1)+' '+rr(80,1500).toFixed(1)+')'},gWash);
+  }
+  for(i=0;i<9;i++){
+    E('ellipse',{cx:rr(90,2310),cy:rr(70,1530),rx:rr(50,160),ry:rr(26,88),
+      fill:'#7c5c31',opacity:rr(0.010,0.028)},gWash);
+  }
+  [578,1152,1726].forEach(function(fx){
+    LN(fx,54,fx+2,1546,{stroke:'#7a5a30','stroke-width':1,opacity:0.05},gWash);
+  });
+  LN(52,812,2348,814,{stroke:'#7a5a30','stroke-width':1,opacity:0.04},gWash);
+  E('ellipse',{cx:800,cy:700,rx:520,ry:300,fill:'#8a612f',opacity:0.022},gWash);
+  E('ellipse',{cx:1980,cy:1180,rx:420,ry:260,fill:'#8a612f',opacity:0.024},gWash);
+
+  /* ---------- the panels' parchment grounds ---------- */
+  R(1564,316,728,392,{fill:PALE,opacity:0.965},gTerr);
+  R(1564,726,728,364,{fill:PALE,opacity:0.962},gTerr);
+  R(1564,1108,728,384,{fill:PALE,opacity:0.958},gTerr);
+
+  /* ---------- the roof, lifted off ---------- */
+  var roofPts=[[302,428],[1226,420],[1240,918],[294,926]];
+  P(jit(roofPts,2.6,54),true,{fill:'none',stroke:FADE,'stroke-width':1.6,
+    'stroke-dasharray':'9 6',opacity:0.62},gTerr);
+  /* the ridge and the rafters, dashed as things seen from above and not from the room */
+  LN(302,673,1236,671,{stroke:FADE,'stroke-width':1.4,'stroke-dasharray':'8 7',opacity:0.6},gTerr);
+  for(i=0;i<11;i++){
+    var rxp=330+i*88;
+    LN(rxp,433+Math.sin(i*0.7)*3,rxp+6,671,{stroke:FADE,'stroke-width':0.7,'stroke-dasharray':'4 7',opacity:0.3},gTerr);
+    LN(rxp+6,671,rxp+12,915+Math.sin(i*0.6)*3,{stroke:FADE,'stroke-width':0.7,'stroke-dasharray':'4 7',opacity:0.3},gTerr);
+  }
+  /* the eaves, drawn as tile ends so the lifting is seen to be a lifting */
+  for(i=0;i<34;i++){
+    var tipx=306+i*27;
+    P([[tipx,424],[tipx+9,423],[tipx+6,435]],true,{fill:'none',stroke:FADE,'stroke-width':0.7,opacity:0.22},gTerr);
+    P([[tipx+1,920],[tipx+10,919],[tipx+7,908]],true,{fill:'none',stroke:FADE,'stroke-width':0.7,opacity:0.22},gTerr);
+  }
+
+  /* ---------- the loft floor ---------- */
+  var floorPts=[[356,488],[1178,482],[1186,864],[348,870]];
+  P(jit(floorPts,1.6,52),true,{fill:'url(#boardG)',stroke:'none',opacity:0.98},gTerr);
+  /* the boards: long runs east and west, with joints and grain */
+  var fy0=494, fy1=860, frows=9;
+  for(i=0;i<=frows;i++){
+    var byy=fy0+i*(fy1-fy0)/frows;
+    P(jit([[358,byy+rr(-1.2,1.2)],[770,byy+rr(-1,1)],[1182,byy+rr(-1.2,1.2)]],1.1,44),false,
+      {fill:'none',stroke:'#6b5331','stroke-width':(i===0||i===frows)?1.8:1.1,opacity:0.55},gTerr);
+  }
+  /* staggered butt joints and nails at the joists */
+  for(i=0;i<frows;i++){
+    var jy=fy0+i*(fy1-fy0)/frows, jh=(fy1-fy0)/frows;
+    for(j=0;j<3;j++){
+      var jx=440+j*260+((i%2)*130)+rr(-12,12);
+      LN(jx,jy+2,jx+rr(-2,2),jy+jh-2,{stroke:'#6b5331','stroke-width':1.2,opacity:0.5},gTerr);
+      C(jx+rr(-7,7),jy+jh*0.5,1.6,{fill:'#4b3a26',opacity:0.55},gTerr);
+    }
+  }
+  for(i=0;i<130;i++){
+    var gx=rr(366,1170), gy=rr(500,856);
+    P([[gx,gy],[gx+rr(8,26),gy+rr(-2.5,2.5)],[gx+rr(30,52),gy+rr(-1,1)]],false,
+      {fill:'none',stroke:'#a98f63','stroke-width':0.75,opacity:rr(0.10,0.26)},gTerr);
+  }
+  /* wear: a pale way from the hatch to the pallets, and a darker way to the door */
+  P([[470,700],[540,640],[700,600],[860,596],[990,640],[1040,760],[1080,840]],false,
+    {fill:'none',stroke:PALE,'stroke-width':11,opacity:0.10},gTerr);
+  for(i=0;i<26;i++){
+    E('ellipse',{cx:rr(470,1090),cy:rr(600,850),rx:rr(10,34),ry:rr(3,9),
+      fill:'#8a6f45',opacity:rr(0.03,0.10)},gTerr);
+  }
+
+  /* ---------- the walls of the loft ---------- */
+  P(jit(floorPts,1.4,48),true,{fill:'none',stroke:INK,'stroke-width':7,opacity:0.95},gBld);
+  P(jit([[364,462],[1170,456],[1178,494],[356,500]],1.0,30),true,
+    {fill:'none',stroke:INK,'stroke-width':1.1,opacity:0.28},gBld);
+
+  /* ---------- the hatch and the stair head ---------- */
+  R(400,616,112,126,{fill:'#3d2d1c',opacity:0.30,stroke:'none'},gBld);
+  R(408,624,96,112,{fill:'url(#darkG)',stroke:INK,'stroke-width':2.2},gBld);
+  R(408,624,96,112,{fill:'none',stroke:WOOD2,'stroke-width':2.6,opacity:0.8},gBld);
+  for(i=0;i<4;i++){
+    LN(414,646+i*25,498,644+i*25,{stroke:WOOD,'stroke-width':4.4,opacity:0.95},gBld);
+    LN(414,651+i*25,498,649+i*25,{stroke:'#5f4a2e','stroke-width':1.1,opacity:0.7},gBld);
+  }
+  /* the lifted board laid back beside it */
+  P([[512,620],[566,616],[570,676],[516,680]],true,
+    {fill:WOOD,stroke:INK,'stroke-width':1.4,opacity:0.9},gBld);
+  for(i=0;i<4;i++){ LN(518,628+i*12,564,626+i*12,{stroke:'#8f754d','stroke-width':0.7,opacity:0.5},gBld); }
+  /* dashed: the stair going down and off the sheet */
+  P([[462,744],[442,800],[404,852],[358,884]],false,
+    {fill:'none',stroke:FADE,'stroke-width':1.5,'stroke-dasharray':'7 6',opacity:0.6},gBld);
+  for(i=0;i<5;i++){
+    var sxp=452-i*22, syp=766+i*26;
+    LN(sxp-11,syp+8,sxp+13,syp-4,{stroke:FADE,'stroke-width':0.9,'stroke-dasharray':'4 4',opacity:0.5},gBld);
+  }
+
+  /* ---------- the loft rail, the coat, and the nail ---------- */
+  LN(400,556,562,552,{stroke:INK,'stroke-width':10,opacity:0.95},gBld);
+  LN(400,552,562,548,{stroke:WOOD,'stroke-width':4,opacity:0.9},gBld);
+  C(400,554,5,{fill:WOOD2,stroke:INK,'stroke-width':1},gBld);
+  C(562,550,5,{fill:WOOD2,stroke:INK,'stroke-width':1},gBld);
+  /* the work coat over it */
+  P([[436,556],[446,550],[460,554],[470,548],[484,552],[498,548],[512,554],[520,566],
+     [516,590],[502,606],[488,612],[474,606],[458,612],[446,600],[436,582],[430,568]],true,
+    {fill:CLOTH,stroke:INK,'stroke-width':1.5,opacity:0.94},gBld);
+  for(i=0;i<4;i++){
+    P([[446+i*18,560],[448+i*18,584],[442+i*18,604]],false,
+      {fill:'none',stroke:'#5f5238','stroke-width':0.9,opacity:0.5},gBld);
+  }
+  /* the collar, and the hem heavy with old mud */
+  P([[458,556],[482,550],[496,558],[476,564]],true,
+    {fill:'#9d8d6e',stroke:INK,'stroke-width':0.9,opacity:0.9},gBld);
+  P([[444,600],[466,610],[490,606],[512,592]],false,
+    {fill:'none',stroke:'#5f5238','stroke-width':2.2,opacity:0.55},gBld);
+  /* the nail, and the scale in its head */
+  C(580,550,4.4,{fill:'#4b4036',stroke:INK,'stroke-width':1},gBld);
+  C(580,549,1.5,{fill:SLATE,opacity:0.95},gBld);
+
+  /* ---------- the two pallets ---------- */
+  function pallet(px,py,pw,ph,hollow){
+    P(jit([[px,py],[px+pw,py-2],[px+pw+rr(-3,3),py+ph],[px-2,py+ph+2]],1.4,26),true,
+      {fill:'#cfb686',stroke:INK,'stroke-width':1.8,opacity:1},gBld);
+    for(i=0;i<54;i++){
+      var sx=rr(px+5,px+pw-7), sy=rr(py+5,py+ph-22);
+      LN(sx,sy,sx+rr(6,18),sy+rr(-4,4),{stroke:pick(['#8f7547','#a98f5f','#bda26c']),
+        'stroke-width':rr(0.8,1.4),opacity:rr(0.4,0.75)},gBld);
+    }
+    /* the rope stitching */
+    for(i=0;i<5;i++){
+      LN(px+8+i*((pw-16)/5),py+4,px+10+i*((pw-16)/5),py+ph-26,
+        {stroke:'#6b5331','stroke-width':0.9,'stroke-dasharray':'5 4',opacity:0.55},gBld);
+    }
+    /* the blanket folded at the foot */
+    P([[px+5,py+ph-30],[px+pw-5,py+ph-32],[px+pw-3,py+ph-1],[px+3,py+ph+1]],true,
+      {fill:'#a8946e',stroke:INK,'stroke-width':1.3,opacity:0.97},gBld);
+    for(i=0;i<3;i++){
+      LN(px+14,py+ph-24+i*8,px+pw-12,py+ph-26+i*8,{stroke:'#6b5331','stroke-width':0.7,opacity:0.5},gBld);
+    }
+    LN(px+5,py+ph-19,px+pw-5,py+ph-21,{stroke:'#5f4a2e','stroke-width':1.3,opacity:0.55},gBld);
+    if(hollow){ EL(px+pw*0.52,py+ph*0.34,30,13,{fill:'#b39a68',opacity:0.6},gBld); }
+  }
+  pallet(622,516,184,84,true);
+  pallet(852,514,184,84,false);
+
+  /* ---------- the sill, the opening, the pot and the stone ---------- */
+  P(jit([[1130,638],[1182,636],[1184,722],[1128,724]],1.2,22),true,
+    {fill:STONE,stroke:INK,'stroke-width':1.6,opacity:0.97},gBld);
+  for(i=0;i<4;i++){ LN(1136,652+i*18,1178,650+i*18,{stroke:'#8f754d','stroke-width':0.7,opacity:0.4},gBld); }
+  /* the shuttered opening, a finger's width apart */
+  R(1182,654,10,54,{fill:'#3d2d1c',stroke:INK,'stroke-width':1},gBld);
+  LN(1186,656,1186,704,{stroke:PALE,'stroke-width':2.2,opacity:0.9},gBld);
+  P([[1152,650],[1178,648],[1180,658],[1154,660]],true,{fill:WOOD,stroke:INK,'stroke-width':0.9},gBld);
+  P([[1152,700],[1178,698],[1180,708],[1154,710]],true,{fill:WOOD,stroke:INK,'stroke-width':0.9},gBld);
+  /* a finger's width of light on the boards */
+  P([[1182,690],[1140,716],[1098,748]],false,{fill:'none',stroke:PALE,'stroke-width':13,opacity:0.16},gBld);
+  /* the unmarked clay pot and the cold stone in it */
+  EL(1156,690,15,5,{fill:'#a58a5b',opacity:0.35},gBld);
+  P([[1144,690],[1144,676],[1148,670],[1166,670],[1170,676],[1170,690]],true,
+    {fill:'#c0a877',stroke:INK,'stroke-width':1.2,opacity:0.97},gBld);
+  EL(1157,670,12,4.6,{fill:'#8a6f45',stroke:INK,'stroke-width':0.9},gBld);
+  EL(1157,670,7,3,{fill:'#a8a396',stroke:INK,'stroke-width':0.7},gBld);
+  EL(1156,669,2.8,2,{fill:'#9a978e',opacity:0.95},gBld);
+
+  /* ---------- the loft door ---------- */
+  /* the gap cut in the south wall, the leaf drawn inward, the stone threshold */
+  R(952,852,92,22,{fill:'#cdb98f',stroke:'none'},gBld);
+  R(958,856,80,14,{fill:'url(#darkG)',opacity:0.92},gBld);
+  P([[1040,846],[1116,842],[1120,866],[1044,870]],true,
+    {fill:WOOD,stroke:INK,'stroke-width':1.6,opacity:0.96},gBld);
+  for(i=0;i<4;i++){ LN(1048+i*18,846,1052+i*18,868,{stroke:'#8f754d','stroke-width':0.8,opacity:0.55},gBld); }
+  C(1108,858,2.4,{fill:'#3d2d1c',opacity:0.9},gBld);
+  LN(1044,852,1114,848,{stroke:'#5f4a2e','stroke-width':1.4,opacity:0.7},gBld);
+  /* the threshold stone outside, and the drop beyond it */
+  P(jit([[952,874],[1038,872],[1040,888],[950,890]],1.0,18),true,
+    {fill:STONE2,stroke:INK,'stroke-width':1.2,opacity:0.95},gBld);
+  P([[950,892],[1040,890],[1040,902],[950,904]],false,
+    {fill:'none',stroke:FADE,'stroke-width':1,'stroke-dasharray':'5 4',opacity:0.5},gBld);
+
+  /* ---------- the cold corner: frost and a drift, no figure ---------- */
+  for(i=0;i<22;i++){
+    var fx0=rr(1072,1170), fy_=rr(778,858);
+    P([[fx0,fy_],[fx0+rr(-10,10),fy_-rr(7,18)],[fx0+rr(-16,16),fy_-rr(14,28)]],false,
+      {fill:'none',stroke:WHITE,'stroke-width':1.3,opacity:rr(0.4,0.8)},gBld);
+    P([[fx0,fy_],[fx0+rr(-18,-5),fy_+rr(-5,5)]],false,
+      {fill:'none',stroke:WHITE,'stroke-width':1.0,opacity:rr(0.3,0.6)},gBld);
+  }
+  P(jit([[1064,848],[1112,840],[1162,846],[1176,860],[1118,868],[1072,864]],1.4,18),true,
+    {fill:WHITE,stroke:'none',opacity:0.36},gBld);
+
+  /* ---------- loose straw at the east end ---------- */
+  P(jit([[1050,596],[1056,548],[1076,522],[1112,514],[1148,524],[1164,552],[1166,600],
+         [1140,616],[1092,618],[1064,610]],2.2,20),true,
+    {fill:'#cdb581',stroke:INK,'stroke-width':1.5,opacity:0.9},gBld);
+  for(i=0;i<70;i++){
+    var stx=rr(1056,1162), sty=rr(520,614);
+    LN(stx,sty,stx+rr(8,20),sty+rr(-7,7),{stroke:pick(['#8f7547','#a98f5f','#d4bc88']),
+      'stroke-width':rr(0.9,1.6),opacity:rr(0.3,0.6)},gBld);
+  }
+  for(i=0;i<12;i++){
+    var oux=rr(1048,1168), ouy=rr(514,610);
+    LN(oux,ouy,oux+rr(-14,14),ouy+rr(-14,14),{stroke:'#8f7547','stroke-width':0.9,opacity:0.45},gBld);
+  }
+
+  /* ---------- the loft in section, across ---------- */
+  (function(){
+    var oy=590;
+    /* the floor, and the room's ceiling below it */
+    R(1616,oy,616,10,{fill:'url(#boardG)',stroke:INK,'stroke-width':1.2,opacity:0.98},gBld);
+    R(1616,oy+10,616,16,{fill:'#3d2d1c',opacity:0.55},gBld);
+    for(i=0;i<13;i++){ LN(1630+i*46,oy+12,1634+i*46,oy+24,{stroke:'#6b5331','stroke-width':0.7,opacity:0.4},gBld); }
+    /* nails, four and four, and the knot */
+    [1700,1744,1788,1832,2052,2096,2140,2184].forEach(function(nx){
+      C(nx,oy+9,3.1,{fill:'#2f2114',opacity:0.92},gBld);
+      C(nx-0.8,oy+8,1.1,{fill:'#8a7350',opacity:0.5},gBld);
+    });
+    EL(1960,oy+9,10,4.4,{fill:'#2f2114',stroke:'#5f4a2e','stroke-width':0.9,opacity:0.9},gBld);
+    EL(1960,oy+8,5,2,{fill:'none',stroke:'#8a7350','stroke-width':0.6,opacity:0.5},gBld);
+    /* the walls and the eaves */
+    R(1650,506,10,84,{fill:STONE2,stroke:INK,'stroke-width':1.1,opacity:0.95},gBld);
+    R(2190,506,10,84,{fill:STONE2,stroke:INK,'stroke-width':1.1,opacity:0.95},gBld);
+    /* the roof */
+    P(jit([[1618,514],[1928,406],[2236,516]],2.2,34),false,
+      {fill:'none',stroke:INK,'stroke-width':3.2,opacity:0.92},gBld);
+    P(jit([[1618,522],[1928,414],[2236,524]],2.0,34),false,
+      {fill:'none',stroke:INK,'stroke-width':1.1,opacity:0.5},gBld);
+    for(i=0;i<15;i++){
+      var txp=1632+i*41, typ=514-Math.abs(txp-1928)*0.36;
+      LN(txp,typ,txp+9,typ+4,{stroke:'#5f4a2e','stroke-width':0.7,opacity:0.35},gBld);
+    }
+    /* the pallets in section */
+    [[1660,1806],[2042,2188]].forEach(function(sp,idx){
+      P([[sp[0],oy-2],[sp[0]+18,oy-26],[sp[0]+ (sp[1]-sp[0])*0.5,oy-34],
+         [sp[1]-18,oy-24],[sp[1],oy-2]],false,
+        {fill:'none',stroke:INK,'stroke-width':1.6,opacity:0.9},gBld);
+      for(i=0;i<10;i++){
+        LN(rr(sp[0]+8,sp[1]-8),oy-rr(4,26),rr(sp[0]+14,sp[1]-2),oy-rr(2,22),
+          {stroke:'#a98f5f','stroke-width':0.8,opacity:0.4},gBld);
+      }
+      if(idx===1){ EL((sp[0]+sp[1])/2,oy-18,26,10,{fill:'#b39a68',opacity:0.4},gBld); }
+    });
+    /* the ridge and a man's standing room */
+    LN(1928,416,1928,588,{stroke:FADE,'stroke-width':1,'stroke-dasharray':'5 6',opacity:0.55},gBld);
+    LN(1888,584,1968,584,{stroke:RED,'stroke-width':1.4,opacity:0.6},gBld);
+    LN(1928,566,1928,584,{stroke:RED,'stroke-width':1.2,opacity:0.6},gBld);
+    P([[1924,570],[1928,562],[1932,570]],false,{fill:'none',stroke:RED,'stroke-width':1.2,opacity:0.7},gBld);
+    P([[1924,580],[1928,588],[1932,580]],false,{fill:'none',stroke:RED,'stroke-width':1.2,opacity:0.7},gBld);
+    /* frost at the far eave */
+    for(i=0;i<8;i++){
+      var kx=rr(1656,1690), ky=rr(548,586);
+      P([[kx,ky],[kx+rr(-8,8),ky-rr(5,13)]],false,{fill:'none',stroke:'#8fa29e','stroke-width':1.1,opacity:0.55},gBld);
+    }
+  })();
+
+  /* ---------- the foot of the loft stair, from the flags ---------- */
+  (function(){
+    /* the flags */
+    R(1600,1016,650,40,{fill:'#d2bf96',stroke:'none',opacity:0.9},gBld);
+    for(i=0;i<7;i++){
+      LN(1602+i*92,1016,1602+i*92,1056,{stroke:'#8f754d','stroke-width':0.9,opacity:0.45},gBld);
+    }
+    LN(1600,1016,2250,1016,{stroke:INK,'stroke-width':1.6,opacity:0.6},gBld);
+    /* the wall the boots are turned to */
+    R(2170,800,22,216,{fill:STONE2,stroke:INK,'stroke-width':1.1,opacity:0.9},gBld);
+    for(i=0;i<12;i++){ LN(2174,812+i*17,2188,818+i*17,{stroke:'#8f754d','stroke-width':0.7,opacity:0.35},gBld); }
+    /* the stair: eight steps rising westwards into the dark */
+    for(i=0;i<8;i++){
+      var sxL=1812-i*29, sxR=sxL+58, syT=986-i*30, syB=syT+30;
+      R(sxL,syT,58,30,{fill:'#cdb98f',stroke:INK,'stroke-width':1.2,opacity:0.55},gBld);
+      LN(sxL,syT,sxR,syT,{stroke:INK,'stroke-width':2.4,opacity:0.9},gBld);
+      LN(sxL,syT,sxR,syT,{stroke:PALE,'stroke-width':2.4,opacity:0.35},gBld);
+      LN(sxL+2,syT+2,sxL+2,syB-2,{stroke:FADE,'stroke-width':0.7,opacity:0.32},gBld);
+    }
+    /* the stringer under the treads */
+    LN(1870,1016,1634,776,{stroke:INK,'stroke-width':5,opacity:0.55},gBld);
+    /* the bottom step, and the pale place where a man sat */
+    R(1812,986,58,30,{fill:WOOD,stroke:INK,'stroke-width':2},gBld);
+    EL(1841,1001,20,7,{fill:PALE,opacity:0.72},gBld);
+    /* the hatch and the dark above */
+    R(1608,742,104,58,{fill:'url(#darkG)',stroke:INK,'stroke-width':2.2},gBld);
+    R(1608,742,104,58,{fill:'none',stroke:WOOD2,'stroke-width':2},gBld);
+    LN(1606,802,1716,801,{stroke:INK,'stroke-width':3.4,opacity:0.9},gBld);
+    LN(1638,752,1702,750,{stroke:PALE,'stroke-width':1.6,opacity:0.55},gBld);
+    /* two boots at the foot, toes to the wall */
+    [[1952,0],[1996,1]].forEach(function(bp){
+      var bx=bp[0], by=1004;
+      P([[bx,by],[bx+14,by-2],[bx+30,by+2],[bx+30,by+24],[bx+12,by+26],[bx-2,by+18]],true,
+        {fill:'#4c3a26',stroke:INK,'stroke-width':1.2,opacity:0.92},gBld);
+      EL(bx+18,by+11,7,3,{fill:'#3a2a19',opacity:0.7},gBld);
+      LN(bx+2,by+22,bx+28,by+24,{stroke:'#6b5331','stroke-width':1,opacity:0.6},gBld);
+    });
+    /* the pale track of the two, worn into the flags */
+    P([[1954,1036],[2010,1032],[2050,1026],[2086,1022]],false,
+      {fill:'none',stroke:PALE,'stroke-width':12,opacity:0.18},gBld);
+  })();
+
+  /* ---------- the compass ---------- */
+  var rx0=188, ry0=196;
+  C(rx0,ry0,58,{fill:PALE,fillOpacity:0.45,stroke:INK,'stroke-width':1.1,opacity:0.7},gFrame);
+  C(rx0,ry0,46,{fill:'none',stroke:INK,'stroke-width':0.7,opacity:0.4},gFrame);
+  for(i=0;i<16;i++){
+    var a=i*Math.PI/8,len=(i%2===0)?52:27;
+    E('path',{d:'M'+rx0+' '+ry0+' L'+(rx0+Math.sin(a)*len).toFixed(1)+' '+(ry0-Math.cos(a)*len).toFixed(1),
+      stroke:INK,'stroke-width':i%2===0?1.3:0.8,opacity:i%2===0?0.85:0.5},gFrame);
+  }
+  E('path',{d:'M'+rx0+' '+(ry0-52)+' L'+(rx0-11)+' '+ry0+' L'+rx0+' '+(ry0+52)+' L'+(rx0+11)+' '+ry0+' Z',
+    fill:PALE,stroke:INK,'stroke-width':1.2},gFrame);
+  E('path',{d:'M'+rx0+' '+(ry0-52)+' L'+rx0+' '+ry0+' L'+(rx0+11)+' '+ry0+' Z',fill:RED,opacity:0.78},gFrame);
+
+  /* ---------- the ruled border ---------- */
+  R(34,34,2332,1532,{fill:'none',stroke:INK,'stroke-width':7},gFrame);
+  R(52,52,2296,1496,{fill:'none',stroke:INK,'stroke-width':1.8},gFrame);
+  for(i=0;i<116;i++){
+    var px2=56+i*19.9;
+    LN(px2,34,px2,52,{stroke:INK,'stroke-width':1,opacity:0.5},gFrame);
+    LN(px2,1548,px2,1566,{stroke:INK,'stroke-width':1,opacity:0.5},gFrame);
+  }
+  for(i=0;i<76;i++){
+    var py3=56+i*19.9;
+    LN(34,py3,52,py3,{stroke:INK,'stroke-width':1,opacity:0.5},gFrame);
+    LN(2348,py3,2366,py3,{stroke:INK,'stroke-width':1,opacity:0.5},gFrame);
+  }
+  [[52,52,1,1],[2348,52,-1,1],[52,1548,1,-1],[2348,1548,-1,-1]].forEach(function(c){
+    E('path',{d:'M'+(c[0]+c[2]*8)+' '+(c[1]+c[3]*44)+' q'+(c[2]*30)+' '+(c[3]*4)+' '+(c[2]*44)+' '+(c[3]*34)
+      +' M'+(c[0]+c[2]*44)+' '+(c[1]+c[3]*8)+' q'+(c[2]*4)+' '+(c[3]*30)+' '+(c[2]*34)+' '+(c[3]*44),
+      fill:'none',stroke:INK,'stroke-width':1.6,opacity:0.8},gFrame);
+  });
+
+  /* ---------- the panel borders ---------- */
+  [[1564,316,728,392],[1564,726,728,364],[1564,1108,728,384]].forEach(function(pn){
+    R(pn[0],pn[1],pn[2],pn[3],{fill:'none',stroke:INK,'stroke-width':2},gFrame);
+    R(pn[0]+12,pn[1]+12,pn[2]-24,pn[3]-24,{fill:'none',stroke:INK,'stroke-width':0.9},gFrame);
+  });
+
+  /* ---------- the cartouche ---------- */
+  R(520,52,1360,198,{fill:PALE,opacity:0.97,stroke:INK,'stroke-width':2.2},gFrame);
+  R(532,64,1336,174,{fill:'none',stroke:INK,'stroke-width':1},gFrame);
+  [[532,64],[1868,64],[532,238],[1868,238]].forEach(function(c){
+    E('path',{d:'M'+c[0]+' '+(c[1]-6)+' L'+(c[0]+6)+' '+c[1]+' L'+c[0]+' '+(c[1]+6)+' L'+(c[0]-6)+' '+c[1]+' Z',
+      fill:INK,opacity:0.7},gFrame);
+  });
+  LN(600,136,1800,136,{stroke:INK,'stroke-width':0.8,opacity:0.35},gFrame);
+  LN(600,196,1800,196,{stroke:INK,'stroke-width':0.8,opacity:0.35},gFrame);
+
+  /* ---------- the scale bar ---------- */
+  var sbx=900, sby=1150, sbw=240;
+  R(sbx,sby,sbw,12,{fill:PALE,stroke:INK,'stroke-width':1.4},gFrame);
+  E('rect',{x:sbx,y:sby,width:sbw/2,height:12,fill:INK,stroke:INK,'stroke-width':1},gFrame);
+  R(sbx+sbw/2,sby,sbw/2,12,{fill:PALE,stroke:INK,'stroke-width':1},gFrame);
+
+  /* ---------- the engraved pot in the margin ---------- */
+  (function(){
+    var px=1010, py=1322;
+    EL(px,py+96,96,20,{fill:'#6f5a3c',opacity:0.14},gFrame);
+    P([[px-56,py+8],[px-66,py+46],[px-52,py+86],[px-20,py+96],[px+22,py+96],[px+54,py+86],
+       [px+66,py+46],[px+56,py+8]],true,
+      {fill:'#c3ab7b',stroke:INK,'stroke-width':2},gFrame);
+    EL(px,py+8,56,16,{fill:'#d3bd92',stroke:INK,'stroke-width':1.6},gFrame);
+    EL(px,py+10,44,11,{fill:'#8a6f45',stroke:'none'},gFrame);
+    /* the cold stone in the pot */
+    EL(px,py+8,17,7,{fill:'#a9a496',stroke:INK,'stroke-width':1.2},gFrame);
+    EL(px-4,py+6,7,3,{fill:'#c2bdae',opacity:0.8},gFrame);
+    /* the pot's plain clay: no mark, no stamp, no writing */
+    for(i=0;i<9;i++){
+      P([[px-48+i*11,py+22],[px-44+i*11,py+58],[px-50+i*11,py+80]],false,
+        {fill:'none',stroke:'#a98f63','stroke-width':0.8,opacity:0.4},gFrame);
+    }
+    LN(px-66,py+44,px+66,py+42,{stroke:'#8f754d','stroke-width':0.7,opacity:0.35},gFrame);
+    LN(px-52,py+84,px+54,py+82,{stroke:'#8f754d','stroke-width':0.7,opacity:0.3},gFrame);
+  })();
+
+  /* ---------- a small north arrow by the plan ---------- */
+  E('path',{d:'M1420 404 l0 -40 m-9 12 l9 -12 l9 12',fill:'none',stroke:INK,
+    'stroke-width':1.2,opacity:0.55},gFrame);
+
+  /* ---------- lettering: every label inked last ---------- */
+  function T(x,y,text,o,p){
+    var t=E('text',{x:x,y:y,'font-family':(o&&o.font)||'Cinzel','font-size':(o&&o.size)||20,
+      fill:(o&&o.fill)||INK,'letter-spacing':(o&&o.ls)||0,
+      'text-anchor':(o&&o.anchor)||'start',opacity:(o&&o.opacity)||1,
+      'font-weight':(o&&o.weight)||null,
+      'stroke':(o&&o.halo)?PALE:null,'stroke-width':(o&&o.halo)?3.8:null,
+      'paint-order':(o&&o.halo)?'stroke':null,
+      transform:(o&&o.rot)?('rotate('+o.rot+' '+x+' '+y+')'):null},p||gText);
+    t.textContent=text; return t;
+  }
+  function note(x,y,lines,o){
+    o=o||{};var lh=o.lh||16;
+    lines.forEach(function(ln,kk){
+      T(x,y+kk*lh,ln,{font:'FellIt',size:o.size||11.5,fill:o.fill||'#574226',opacity:o.opacity||0.92});
+    });
+  }
+  function leader(x1,y1,x2,y2){
+    E('path',{d:'M'+x1+' '+y1+' L'+x2+' '+y2,fill:'none',stroke:FADE,'stroke-width':0.9,opacity:0.55},gText);
+  }
+
+  /* title */
+  T(1200,114,'THE DEBT LOFT',{font:'CinzelDec',size:42,ls:2.6,anchor:'middle',fill:INK});
+  T(1200,150,'the room above the wheel-shed of the Vail kiln-house — Low Kiln, Sill, Grath',
+    {font:'FellIt',size:18,anchor:'middle',fill:FADE});
+  T(1200,178,'surveyed and inked on the fourth, fifth and sixth days of Ilmen, Y.H. 815 — Days 763 to 765',
+    {font:'FellSC',size:12,ls:1.4,anchor:'middle',fill:RED});
+  T(1200,206,'drawn at the stair\'s foot from three notes and the sound the boards let down; no hand of this survey has stood in it',
+    {font:'FellIt',size:11,anchor:'middle',fill:FADE});
+
+  /* the marginal saying, under the compass */
+  note(84,292,[
+    'A corner\'s not a room.',
+    'A room\'s got a fire in it.'
+  ],{size:12,lh:16,fill:'#4f3b24'});
+  T(84,332,'— a saying of the potters of Low Kiln,',{font:'FellIt',size:10,fill:FADE});
+  T(84,346,'kept mouth to mouth',{font:'FellIt',size:10,fill:FADE});
+
+  /* the plan's heading */
+  T(770,306,'THE LOFT IN PLAN',{font:'FellSC',size:17,ls:2.8,anchor:'middle',fill:INK});
+  T(770,326,'the roof lifted off, and the floor cut at the boards',{font:'FellIt',size:10.5,
+    anchor:'middle',fill:FADE});
+
+  /* the plan's own labels */
+  T(770,444,'THE\u00a0\u00a0DEBT\u00a0\u00a0LOFT',{font:'FellSC',size:21,ls:3.2,anchor:'middle',
+    fill:INK,opacity:0.8});
+  T(770,462,'the boards give three notes and the stop',{font:'FellIt',size:9.8,anchor:'middle',
+    fill:FADE,opacity:0.9});
+
+  T(300,538,'the loft rail',{font:'Fell',size:13,anchor:'end',fill:INK,halo:true});
+  T(300,554,'and the work coat over it',{font:'FellIt',size:9.8,anchor:'end',fill:FADE,halo:true});
+  leader(306,548,394,552);
+
+  T(300,644,'the hatch',{font:'Fell',size:13,anchor:'end',fill:INK,halo:true});
+  T(300,660,'the stair head; seven treads',{font:'FellIt',size:9.5,anchor:'end',fill:FADE,halo:true});
+  T(300,674,'down to the room\'s flags',{font:'FellIt',size:9.5,anchor:'end',fill:FADE,halo:true});
+  leader(306,650,402,668);
+
+  T(712,508,'the near pallet',{font:'FellIt',size:10,anchor:'middle',fill:INK,halo:true});
+  T(944,506,'the far pallet',{font:'FellIt',size:10,anchor:'middle',fill:INK,halo:true});
+  T(606,536,'the nail',{font:'FellIt',size:9.5,anchor:'start',fill:FADE,halo:true});
+  leader(604,540,586,548);
+
+  T(1252,566,'loose straw',{font:'Fell',size:11.5,anchor:'start',fill:INK,halo:true});
+  T(1252,582,'for the ticking of the two pallets',{font:'FellIt',size:9.2,anchor:'start',
+    fill:FADE,halo:true});
+  leader(1246,570,1174,566);
+
+  T(1252,660,'the warm stone,',{font:'Fell',size:12.5,anchor:'start',fill:INK,halo:true});
+  T(1252,676,'cold in its pot',{font:'FellIt',size:9.8,anchor:'start',fill:FADE,halo:true});
+  leader(1246,668,1166,676);
+
+  T(1252,716,'the sill, and the shuttered opening',{font:'FellIt',size:9.8,anchor:'start',
+    fill:FADE,halo:true});
+  leader(1246,712,1190,700);
+
+  T(1252,782,'the cold corner',{font:'Fell',size:12.5,anchor:'start',fill:INK,halo:true});
+  T(1252,798,'frost on the boards, and no figure',{font:'FellIt',size:9.5,anchor:'start',
+    fill:RED,opacity:0.85,halo:true});
+  leader(1246,790,1178,812);
+
+  T(700,964,'THE\u00a0\u00a0BOARDS',{font:'FellSC',size:15,ls:3.0,anchor:'middle',fill:INK});
+  T(700,984,'seven paces east and west, springing under a boot',{font:'FellIt',size:10.2,
+    anchor:'middle',fill:FADE});
+  T(700,1000,'the four nails, four and the knot are under them',{font:'FellIt',size:9.6,
+    anchor:'middle',fill:FADE,opacity:0.9});
+
+  T(1180,960,'the loft door',{font:'Fell',size:12.5,anchor:'start',fill:INK});
+  T(1180,976,'a stone threshold, and straw goes up by it;',{font:'FellIt',size:9.5,anchor:'start',fill:FADE});
+  T(1180,990,'no stair comes to it',{font:'FellIt',size:9.5,anchor:'start',fill:RED,opacity:0.85});
+
+  T(1420,420,'N',{font:'FellSC',size:10,anchor:'middle',fill:FADE});
+
+  /* the section's labels */
+  T(1928,348,'THE LOFT IN SECTION',{font:'FellSC',size:14,ls:2.0,anchor:'middle',fill:INK});
+  T(1928,366,'across, at the middle of the boards',{font:'FellIt',size:10,anchor:'middle',fill:FADE});
+
+  T(1928,400,'the ridge',{font:'FellIt',size:9.5,anchor:'middle',fill:INK,halo:true});
+  T(1734,584,'a pallet',{font:'FellIt',size:9.5,anchor:'middle',fill:INK,halo:true});
+  T(2116,584,'a pallet',{font:'FellIt',size:9.5,anchor:'middle',fill:INK,halo:true});
+
+  T(1720,624,'the boards, seen from below',{font:'FellIt',size:10,anchor:'middle',fill:INK});
+  leader(1780,606,1830,596);
+  T(1980,626,'four nails, four, and a knot',{font:'FellIt',size:9.8,anchor:'middle',fill:FADE});
+  leader(1972,618,1962,600);
+  T(1928,674,'a man stands upright only under the ridge',{font:'FellIt',size:9.6,anchor:'middle',fill:FADE});
+  T(1928,690,'below: the wheel-shed, whose floor went wet at the sill this thaw',{font:'FellIt',size:9.2,
+    anchor:'middle',fill:FADE,opacity:0.9});
+
+  /* the stair inset's labels */
+  T(1928,758,'THE FOOT OF THE LOFT STAIR',{font:'FellSC',size:13,ls:1.6,anchor:'middle',fill:INK});
+  T(1928,776,'from the flags of the room below, looking up',{font:'FellIt',size:9.8,
+    anchor:'middle',fill:FADE});
+
+  T(1928,812,'the hatch, and the dark above it',{font:'Fell',size:11,anchor:'start',fill:INK});
+  leader(1924,808,1716,784);
+  T(1928,856,'the stair: seven treads',{font:'Fell',size:11,anchor:'start',fill:INK});
+  T(1928,872,'and no handrail',{font:'FellIt',size:9.3,anchor:'start',fill:FADE});
+  leader(1924,852,1830,836);
+  T(1928,918,'the bottom step,',{font:'Fell',size:11,anchor:'start',fill:INK});
+  T(1928,934,'worn pale where a man sat',{font:'FellIt',size:9.3,anchor:'start',fill:FADE});
+  leader(1924,924,1872,998);
+  T(2140,986,'two boots, side by side, toes to the wall',{font:'Fell',size:10.4,anchor:'end',
+    fill:INK});
+  leader(2050,994,2040,1008);
+  T(1660,994,'the flags of the room',{font:'FellIt',size:9.5,anchor:'start',fill:FADE});
+  leader(1750,1000,1800,1014);
+
+  /* the legend */
+  T(1928,1142,'CONVENTION OF SIGNS',{font:'FellSC',size:15,ls:2.2,anchor:'middle',fill:INK});
+  LN(1592,1154,2264,1154,{stroke:INK,'stroke-width':0.9,opacity:0.55},gText);
+  var lr=[
+    'the boards: seven paces east and west, and springing',
+    'the hatch at the head of the stair, and its lifted board',
+    'the loft rail: one timber, and the coat over it',
+    'the work coat: a yard coat, hung and not entered',
+    'the nail, with the scale in the hollow of its head',
+    'a pallet of straw, with the shoulder\'s hollow',
+    'the pot on the sill, and the stone cold in it',
+    'the shuttered opening: a finger\'s width of light',
+    'the loft door on the yard; straw goes up by it',
+    'a cold corner: frost on the boards, and no figure'
+  ];
+  lr.forEach(function(row,idx){
+    T(1668,1180+idx*30.4,row,{font:'Fell',size:11.2,fill:INK});
+  });
+  (function(){
+    var g=E('g',{},gText), x0=1606, y0=1172, pitch=30.4;
+    /* 1 boards */
+    R(x0,y0,40,14,{fill:'url(#boardG)',stroke:INK,'stroke-width':1},g);
+    for(i=0;i<4;i++){ LN(x0+2,y0+3+i*3.2,x0+38,y0+3+i*3.2,{stroke:'#8f754d','stroke-width':0.6},g); }
+    /* 2 hatch */
+    R(x0+4,y0+pitch,32,15,{fill:'#3d2d1c',stroke:INK,'stroke-width':1},g);
+    for(i=0;i<2;i++){ LN(x0+6,y0+pitch+5+i*5,x0+34,y0+pitch+5+i*5,{stroke:WOOD2,'stroke-width':1.6},g); }
+    /* 3 rail */
+    LN(x0,y0+2*pitch+7,x0+40,y0+2*pitch+5,{stroke:INK,'stroke-width':6},g);
+    LN(x0,y0+2*pitch+5,x0+40,y0+2*pitch+3,{stroke:WOOD,'stroke-width':2.4},g);
+    /* 4 coat */
+    P([[x0+9,y0+3*pitch+1],[x0+23,y0+3*pitch-2],[x0+32,y0+3*pitch+4],[x0+27,y0+3*pitch+15],
+       [x0+16,y0+3*pitch+17],[x0+9,y0+3*pitch+10]],true,
+      {fill:CLOTH,stroke:INK,'stroke-width':1},g);
+    /* 5 nail */
+    C(x0+20,y0+4*pitch+8,3.4,{fill:'#4b4036',stroke:INK,'stroke-width':0.8},g);
+    C(x0+20,y0+4*pitch+7,1.1,{fill:SLATE},g);
+    LN(x0+4,y0+4*pitch+8,x0+14,y0+4*pitch+8,{stroke:FADE,'stroke-width':0.6,'stroke-dasharray':'2 2'},g);
+    /* 6 pallet */
+    P([[x0+2,y0+5*pitch+14],[x0+40,y0+5*pitch+12],[x0+38,y0+5*pitch+2],[x0,y0+5*pitch+4]],true,
+      {fill:'url(#strawG)',stroke:INK,'stroke-width':1},g);
+    for(i=0;i<6;i++){
+      LN(x0+6+i*5,y0+5*pitch+6,x0+8+i*5,y0+5*pitch+12,{stroke:'#8f7547','stroke-width':0.7},g);
+    }
+    /* 7 pot and stone */
+    P([[x0+10,y0+6*pitch+15],[x0+10,y0+6*pitch+5],[x0+30,y0+6*pitch+5],[x0+30,y0+6*pitch+15]],true,
+      {fill:'#c0a877',stroke:INK,'stroke-width':1},g);
+    EL(x0+20,y0+6*pitch+5,10,3.4,{fill:'#8a6f45',stroke:INK,'stroke-width':0.8},g);
+    EL(x0+20,y0+6*pitch+4,5,2.4,{fill:'#a9a496',stroke:INK,'stroke-width':0.7},g);
+    /* 8 shuttered opening and its sill */
+    R(x0+6,y0+7*pitch,28,14,{fill:STONE,stroke:INK,'stroke-width':1},g);
+    LN(x0+20,y0+7*pitch+1,x0+20,y0+7*pitch+13,{stroke:'#3d2d1c','stroke-width':2.4},g);
+    LN(x0+21,y0+7*pitch+2,x0+21,y0+7*pitch+12,{stroke:PALE,'stroke-width':1.6},g);
+    /* 9 loft door and threshold */
+    R(x0+8,y0+8*pitch,24,14,{fill:WOOD,stroke:INK,'stroke-width':1},g);
+    for(i=0;i<3;i++){ LN(x0+12+i*7,y0+8*pitch+1,x0+12+i*7,y0+8*pitch+13,{stroke:'#8f754d','stroke-width':0.6},g); }
+    R(x0+6,y0+8*pitch+14,28,4,{fill:STONE2,stroke:INK,'stroke-width':0.8},g);
+    /* 10 cold corner */
+    for(i=0;i<4;i++){
+      P([[x0+10+i*7,y0+9*pitch+12],[x0+8+i*7,y0+9*pitch+6],[x0+12+i*7,y0+9*pitch+2]],false,
+        {fill:'none',stroke:'#8fa29e','stroke-width':1.5,opacity:0.95},g);
+      P([[x0+10+i*7,y0+9*pitch+8],[x0+16+i*7,y0+9*pitch+5]],false,
+        {fill:'none',stroke:'#8fa29e','stroke-width':1.2,opacity:0.9},g);
+    }
+    P([[x0+4,y0+9*pitch+15],[x0+34,y0+9*pitch+13],[x0+30,y0+9*pitch+9],[x0+6,y0+9*pitch+11]],true,
+      {fill:'#e8eee9',stroke:'#8fa29e','stroke-width':0.8,opacity:0.9},g);
+  })();
+
+  /* the surveyor's notes, bottom left */
+  note(240,1150,[
+    'No hand of this survey has stood in the loft. It is drawn from underneath: three',
+    'notes and a stop when a weight comes up the stair, two sounds when a second pair of',
+    'boots comes down, and one small dry scrape when a pot\'s foot is set on stone. Where',
+    'a thing is inferred from the boards it is drawn dotted; where a wall was measured it',
+    'is drawn whole.'
+  ],{size:11.2,lh:16});
+  note(240,1242,[
+    'The loft is seven paces east and west and three across. The roof comes down to the',
+    'boards at both sides, so a man stands upright only under the ridge, and the two who',
+    'sleep here lie along the middle with their feet to the south eaves and their heads to',
+    'the wall. The far corner by the loft door is cold in every weather; the man who',
+    'sleeps on the near side has never named it, and no figure is entered for it.'
+  ],{size:11.2,lh:16});
+  note(240,1356,[
+    'A foundling was given the straw by the hearth and a debt was given the loft, and the',
+    'house calls the sorting kindness. No figure is entered for either in any roll the',
+    'house shows. The stair\'s bottom step is worn paler in the middle; nothing is written',
+    'under it and nothing is owed for the wearing.'
+  ],{size:11.2,lh:16});
+  note(240,1444,[
+    'The loft door is for straw and for nothing else. No stair comes to it, and a man',
+    'comes up by the hatch at the west end with the coat over his arm.'
+  ],{size:11.2,lh:16,fill:'#4f3b24'});
+
+  /* the warm stone, in the margin under the plan */
+  note(250,1036,[
+    'The warm stone stands cold in its pot on the sill: a common river stone, and not called a',
+    'warm-stone in that house. No hand has reconciled it, spent it, or given it a name.'
+  ],{size:10.8,lh:16,fill:'#4f3b24'});
+
+  /* the scale's labels */
+  [0,1,2].forEach(function(num,idx){
+    T(sbx+idx*(sbw/2),sby+30,''+num,{font:'Fell',size:11.5,anchor:'middle',fill:INK});
+  });
+  T(sbx+sbw/2,sby+54,'TWO PACES',{font:'FellSC',size:12,ls:1.6,anchor:'middle',fill:FADE});
+  T(sbx+sbw/2,sby+72,'the loft is seven paces by three',{font:'FellIt',size:9.8,
+    anchor:'middle',fill:FADE,opacity:0.9});
+
+  /* the engraved pot's caption */
+  T(1010,1452,'the unmarked pot, drawn at the length of a hand',{font:'FellIt',size:11,
+    anchor:'middle',fill:INK});
+  T(1010,1470,'the stone in it is a river stone, two winters cold',{font:'FellIt',size:10,
+    anchor:'middle',fill:RED,opacity:0.85});
+
+  /* the compass letters */
+  T(rx0,ry0-70,'N',{size:18,anchor:'middle',fill:RED});
+  T(rx0+76,ry0+5,'E',{font:'FellSC',size:13,anchor:'middle',fill:FADE});
+  T(rx0,ry0+82,'S',{font:'FellSC',size:13,anchor:'middle',fill:FADE});
+  T(rx0-76,ry0+5,'W',{font:'FellSC',size:13,anchor:'middle',fill:FADE});
+
+  /* the imprint line */
+  T(1200,1524,'the debt loft · the Vail kiln-house · Low Kiln · Sill · Y.H. 815',
+    {font:'FellIt',size:10.5,anchor:'middle',fill:FADE,opacity:0.85});
+})();
+</script>
+</body>
+</html>
