@@ -1,0 +1,310 @@
+\begin{tikzpicture}
+  % The chapter's heart: the boot-print at the yard's mouth --- heel set down
+  % hard, the toe a little out --- standing in the thaw's mud with its ring of
+  % silt dried pale about it, and the day's boots keeping wide of it on both
+  % hands, not one of them going in.
+  %
+  % The place was made in that yard over three mornings, named and dated and
+  % carried up the flags in mouths, and nobody stands in it. The frame shows the
+  % place and shows that it is empty. The ruts are old and hold their water; the
+  % print is new and holds only the last of the light.
+  %
+  % The print lies right of centre, rising a little toward its toe, the heel
+  % pressed deeper than the ball and the water standing in the heel with a skin
+  % on it. About it the silt has dried to a pale rim, and the low light off the
+  % right finds that rim on the toe's side.
+  %
+  % Above and below, the day's own boots keep the same distance on either hand
+  % and bow away --- the yard's courtesy, which it never puts into a sentence.
+  % The upper quarter is dry cold air, and steam is coming off the thaw.
+  %
+  % No rule, no slate, no coin, no hand. Nothing in this frame is entered
+  % anywhere; the ring of silt is the only warm colour in it.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— the thaw's air, cold and dry above the yard's mouth ————
+    % ============================================================
+    \shade[top color=vellum!98!white, bottom color=ash!44!vellum]
+      (-5.25,1.15) rectangle (5.25,1.80);
+    \fill[ash!36!night, opacity=0.10, path fading=south]
+      (-5.25,1.80) rectangle (5.25,1.40);
+    \fill[ash!34!night, opacity=0.07, path fading=east]
+      (-5.25,1.15) rectangle (-4.10,1.80);
+    % the steam off the thawing ground, three wisps, and each giving out
+    \draw[ash!40!vellum, line width=1.10pt, opacity=0.16, line cap=round]
+      (-3.30,1.14) .. controls (-3.02,1.30) and (-3.44,1.36) .. (-3.16,1.50);
+    \draw[ash!38!vellum, line width=0.62pt, opacity=0.14, line cap=round]
+      (-2.16,1.14) .. controls (-1.96,1.26) and (-2.28,1.32) .. (-2.08,1.42);
+    \draw[ash!40!vellum, line width=0.90pt, opacity=0.13, line cap=round]
+      (4.16,1.14) .. controls (4.40,1.28) and (4.06,1.34) .. (4.28,1.46);
+
+    % ============================================================
+    % —— the yard's ground, wet to the flags' edge ————
+    % ============================================================
+    \shade[top color=faded!52!ash, bottom color=faded!36!ink]
+      (-5.25,-1.80) rectangle (5.25,1.15);
+    % the sheen of standing wet along the horizon, and the horizon itself
+    \fill[ash!30!vellum, opacity=0.16, path fading=north]
+      (-5.25,0.94) rectangle (5.25,1.15);
+    \draw[faded!32!ash, line width=0.90pt, opacity=0.36, line cap=round]
+      (-5.25,1.150) .. controls (-1.80,1.142) and (1.60,1.158) .. (5.25,1.148);
+    \draw[vellum!96!white, line width=0.42pt, opacity=0.34, line cap=round]
+      (-5.25,1.118) .. controls (-1.80,1.110) and (1.60,1.126) .. (5.25,1.116);
+    % the ground's own unevenness, laid in and made nothing of
+    \foreach \sx/\sy/\srx/\sry/\so in {
+      -3.80/-0.10/1.60/0.50/0.06, -0.70/-0.90/1.80/0.40/0.06,
+      2.70/0.22/1.40/0.46/0.05, 4.50/-1.02/1.10/0.36/0.05,
+      1.10/-1.44/1.50/0.30/0.05, -4.60/0.70/1.10/0.30/0.05}{
+      \shade[inner color=night!38!ink, outer color=faded!46!ash, opacity=\so]
+        (\sx,\sy) ellipse [x radius=\srx, y radius=\sry];
+    }
+    % the wet the thaw has left, drying from the ends inward
+    \fill[ash!40!vellum, opacity=0.10, path fading=east]
+      (-5.25,-0.40) rectangle (-1.60,0.90);
+    \fill[ash!40!vellum, opacity=0.07, path fading=west]
+      (3.10,-1.40) rectangle (5.25,-0.20);
+
+    % ============================================================
+    % —— the ruts: old, and holding their water ————
+    % ============================================================
+    \draw[night!46!ink, line width=5.20pt, opacity=0.20, line cap=round]
+      (-5.25,-1.60) .. controls (-1.60,-1.52) and (1.80,-1.64) .. (5.25,-1.56);
+    \draw[faded!36!night, line width=1.20pt, opacity=0.26, line cap=round]
+      (-5.25,-1.638) .. controls (-1.60,-1.558) and (1.80,-1.678) .. (5.25,-1.598);
+    \fill[night!56!ink, opacity=0.30]
+      (-3.90,-1.606) ellipse [x radius=0.96, y radius=0.050];
+    \fill[night!56!ink, opacity=0.26]
+      (-0.60,-1.586) ellipse [x radius=0.74, y radius=0.044];
+    \fill[night!56!ink, opacity=0.24]
+      (2.86,-1.618) ellipse [x radius=1.02, y radius=0.048];
+    % the water in them, catching what the sky gives and no more
+    \fill[ash!58!vellum, opacity=0.30]
+      (-3.62,-1.602) ellipse [x radius=0.40, y radius=0.012];
+    \fill[ash!58!vellum, opacity=0.24]
+      (-0.44,-1.582) ellipse [x radius=0.30, y radius=0.010];
+    \fill[ash!58!vellum, opacity=0.22]
+      (2.62,-1.614) ellipse [x radius=0.46, y radius=0.012];
+
+    % ============================================================
+    % —— the day's boots: worn bands, both bowing wide of the print ————
+    % ============================================================
+    \draw[faded!44!ink, line width=5.60pt, opacity=0.14, line cap=round]
+      (-5.25,0.44) .. controls (-2.60,0.72) and (-0.20,0.76) .. (1.60,0.64)
+      .. controls (3.20,0.54) and (4.40,0.42) .. (5.25,0.40);
+    \draw[faded!40!ink, line width=5.00pt, opacity=0.12, line cap=round]
+      (-5.25,-1.02) .. controls (-2.60,-1.24) and (-0.20,-1.26) .. (1.60,-1.18)
+      .. controls (3.20,-1.10) and (4.40,-1.02) .. (5.25,-1.00);
+    % the boots themselves: worn ground, and the pale crowns it leaves
+    \foreach \mx/\ma/\ml in {-4.92/-4/0.00, -4.34/-3/0.05, -3.74/-2/0.00,
+      -3.14/-1/-0.05, -2.54/0/0.00, -1.96/1/0.04, -1.36/2/0.00,
+      -0.76/3/-0.04, -0.14/4/0.00, 0.48/5/0.04, 1.10/6/0.00,
+      1.74/6/-0.04, 2.36/5/0.00, 2.98/4/0.04, 3.60/3/0.00,
+      4.22/2/-0.04, 4.86/1/0.00}{
+      \pgfmathsetmacro{\my}{0.52-0.25*((\mx-1.00)/5.40)^2+\ml}
+      \draw[ash!54!vellum, line width=0.86pt, opacity=0.13, line cap=round,
+        rotate around={\ma:(\mx,\my)}]
+        ({\mx-0.16},{\my}) -- ({\mx+0.18},{\my-0.008});
+      \draw[faded!26!ink, line width=0.60pt, opacity=0.14, line cap=round,
+        rotate around={\ma:(\mx,\my)}]
+        ({\mx-0.14},{\my-0.026}) -- ({\mx+0.15},{\my-0.032});
+    }
+    \foreach \mx/\ma/\ml in {-4.72/3/0.00, -4.14/2/0.04, -3.54/1/0.00,
+      -2.94/0/-0.04, -2.34/-1/0.00, -1.74/-2/0.04, -1.14/-2/0.00,
+      -0.52/-3/-0.04, 0.10/-4/0.00, 0.72/-5/0.04, 1.34/-5/0.00,
+      1.96/-4/-0.04, 2.58/-3/0.00, 3.20/-2/0.04, 3.82/-1/0.00,
+      4.44/0/-0.04, 4.98/1/0.00}{
+      \pgfmathsetmacro{\my}{-1.12+0.24*((\mx-1.00)/5.40)^2+\ml}
+      \draw[ash!54!vellum, line width=0.82pt, opacity=0.15, line cap=round,
+        rotate around={\ma:(\mx,\my)}]
+        ({\mx-0.15},{\my}) -- ({\mx+0.17},{\my-0.008});
+      \draw[faded!24!ink, line width=0.58pt, opacity=0.16, line cap=round,
+        rotate around={\ma:(\mx,\my)}]
+        ({\mx-0.13},{\my-0.024}) -- ({\mx+0.14},{\my-0.030});
+    }
+    % the scuffs of everybody who came and went, and left nothing to read
+    \foreach \sx/\sy/\sa in {-4.30/0.60/14, -2.50/0.50/-9, 0.10/0.52/6,
+      1.90/0.48/-12, 3.30/0.44/9, 4.90/0.34/-7, -3.30/-1.08/11,
+      -1.10/-1.16/-8, 1.10/-1.14/13, 2.50/-1.08/-6, 4.10/-1.02/10}{
+      \draw[ash!44!vellum, line width=0.44pt, opacity=0.16, line cap=round,
+        rotate around={\sa:(\sx,\sy)}]
+        ({\sx-0.14},{\sy}) -- ({\sx+0.16},{\sy-0.012});
+    }
+
+    % ============================================================
+    % —— grit of the yard, straws, and a crack nobody has looked at ————
+    % ============================================================
+    \foreach \px/\py/\pr/\po in {-4.86/0.320/0.014/0.24, -3.34/-0.380/0.013/0.20,
+      -2.06/-0.980/0.013/0.18, -0.94/0.620/0.012/0.20, 3.24/0.560/0.013/0.18,
+      4.16/-0.220/0.012/0.18, 4.86/-1.180/0.013/0.16, 3.90/-0.920/0.012/0.14}{
+      \fill[faded!26!ink, opacity=\po] (\px,\py) circle (\pr);
+    }
+    \foreach \px/\py/\pr/\po in {-4.20/-0.860/0.032/0.26, -1.44/0.360/0.028/0.24,
+      2.62/-0.520/0.030/0.22, 4.52/0.860/0.026/0.18}{
+      \fill[ash!44!ink, opacity=\po] (\px,\py) ellipse [x radius=\pr, y radius={\pr*0.54}];
+    }
+    \draw[faded!44!vellum, line width=0.38pt, opacity=0.34, line cap=round]
+      (-4.42,-0.240) -- (-4.20,-0.216);
+    \draw[faded!44!vellum, line width=0.36pt, opacity=0.30, line cap=round]
+      (3.46,0.720) -- (3.70,0.704);
+    \draw[faded!28!ink, line width=0.32pt, opacity=0.22, line cap=round]
+      (-2.30,-0.560) .. controls (-2.10,-0.440) and (-2.20,-0.340) .. (-2.02,-0.260);
+    \draw[faded!28!ink, line width=0.30pt, opacity=0.18, line cap=round]
+      (2.10,-1.360) .. controls (2.26,-1.300) and (2.22,-1.240) .. (2.34,-1.180);
+    % the pocks of the night's rain, come and gone
+    \foreach \px/\py/\pr in {-3.62/0.120/0.070, -1.02/-0.300/0.056,
+      1.44/-1.640/0.064, 3.98/0.260/0.052}{
+      \draw[faded!28!ink, line width=0.32pt, opacity=0.18]
+        (\px,\py) ellipse [x radius=\pr, y radius={\pr*0.42}];
+    }
+
+    % ============================================================
+    % —— the print: a place, and nobody in it ————
+    % ============================================================
+    \begin{scope}[shift={(0.85,-0.34)}, yscale=0.64]
+    \begin{scope}[rotate=20, scale=1.45]
+
+      % ---- the silt it pushed up, dried pale about the shape ----
+      \begin{scope}[shift={(-0.035,-0.045)}]
+        \draw[ink!70!black, line width=3.20pt, opacity=0.16, line cap=round]
+          (-1.00,0.04) .. controls (-1.04,0.28) and (-0.94,0.38) .. (-0.78,0.38)
+          .. controls (-0.62,0.38) and (-0.48,0.32) .. (-0.32,0.26)
+          .. controls (-0.10,0.34) and (0.06,0.46) .. (0.30,0.48)
+          .. controls (0.58,0.50) and (0.86,0.44) .. (1.00,0.22)
+          .. controls (1.10,0.04) and (1.08,-0.14) .. (0.96,-0.26)
+          .. controls (0.78,-0.42) and (0.48,-0.46) .. (0.28,-0.42)
+          .. controls (0.02,-0.36) and (-0.16,-0.26) .. (-0.32,-0.24)
+          .. controls (-0.48,-0.22) and (-0.62,-0.32) .. (-0.78,-0.32)
+          .. controls (-0.94,-0.32) and (-1.02,-0.22) .. (-1.00,0.04) -- cycle;
+      \end{scope}
+      % the silt lies thick where the boot went in and thinned behind it
+      \draw[ash!66!vellum, line width=4.40pt, opacity=0.30, line cap=round]
+        (-0.32,0.26) .. controls (-0.10,0.34) and (0.06,0.46) .. (0.30,0.48)
+        .. controls (0.58,0.50) and (0.86,0.44) .. (1.00,0.22)
+        .. controls (1.10,0.04) and (1.08,-0.14) .. (0.96,-0.26)
+        .. controls (0.78,-0.42) and (0.48,-0.46) .. (0.28,-0.42);
+      \draw[ash!58!vellum, line width=2.00pt, opacity=0.18, line cap=round]
+        (-1.00,0.04) .. controls (-1.04,0.28) and (-0.94,0.38) .. (-0.78,0.38)
+        .. controls (-0.62,0.38) and (-0.48,0.32) .. (-0.32,0.26);
+      \draw[ash!56!vellum, line width=1.70pt, opacity=0.16, line cap=round]
+        (0.28,-0.42) .. controls (0.02,-0.36) and (-0.16,-0.26) .. (-0.32,-0.24)
+        .. controls (-0.48,-0.22) and (-0.62,-0.32) .. (-0.78,-0.32)
+        .. controls (-0.94,-0.32) and (-1.02,-0.22) .. (-1.00,0.04);
+      % and the grains of it, thrown out where the boot came down
+      \foreach \gx/\gy/\gr/\go in {-1.16/0.20/0.016/0.26, -1.02/0.52/0.013/0.22,
+        0.36/0.60/0.014/0.20, 1.10/0.38/0.015/0.24, 1.16/-0.18/0.013/0.22,
+        0.62/-0.54/0.014/0.18, -0.46/0.52/0.012/0.16, -0.98/-0.44/0.013/0.18}{
+        \fill[ash!58!vellum, opacity=\go] (\gx,\gy) circle (\gr);
+      }
+
+      % ---- the print itself ----
+      \fill[ink!58!faded]
+        (-1.00,0.04) .. controls (-1.04,0.28) and (-0.94,0.38) .. (-0.78,0.38)
+        .. controls (-0.62,0.38) and (-0.48,0.32) .. (-0.32,0.26)
+        .. controls (-0.10,0.34) and (0.06,0.46) .. (0.30,0.48)
+        .. controls (0.58,0.50) and (0.86,0.44) .. (1.00,0.22)
+        .. controls (1.10,0.04) and (1.08,-0.14) .. (0.96,-0.26)
+        .. controls (0.78,-0.42) and (0.48,-0.46) .. (0.28,-0.42)
+        .. controls (0.02,-0.36) and (-0.16,-0.26) .. (-0.32,-0.24)
+        .. controls (-0.48,-0.22) and (-0.62,-0.32) .. (-0.78,-0.32)
+        .. controls (-0.94,-0.32) and (-1.02,-0.22) .. (-1.00,0.04) -- cycle;
+
+      \begin{scope}
+        \clip
+          (-1.00,0.04) .. controls (-1.04,0.28) and (-0.94,0.38) .. (-0.78,0.38)
+          .. controls (-0.62,0.38) and (-0.48,0.32) .. (-0.32,0.26)
+          .. controls (-0.10,0.34) and (0.06,0.46) .. (0.30,0.48)
+          .. controls (0.58,0.50) and (0.86,0.44) .. (1.00,0.22)
+          .. controls (1.10,0.04) and (1.08,-0.14) .. (0.96,-0.26)
+          .. controls (0.78,-0.42) and (0.48,-0.46) .. (0.28,-0.42)
+          .. controls (0.02,-0.36) and (-0.16,-0.26) .. (-0.32,-0.24)
+          .. controls (-0.48,-0.22) and (-0.62,-0.32) .. (-0.78,-0.32)
+          .. controls (-0.94,-0.32) and (-1.02,-0.22) .. (-1.00,0.04) -- cycle;
+
+        % the water standing in it, and the deeper dark of the heel
+        \shade[inner color=night!66!ink, outer color=ink!58!faded, opacity=0.42]
+          (0.24,0.02) ellipse [x radius=0.62, y radius=0.32];
+        \shade[inner color=night!72!ink, outer color=ink!64!faded, opacity=0.46]
+          (-0.76,0.02) ellipse [x radius=0.17, y radius=0.24];
+        % the film lying flat in it, and the light fallen on that film
+        \fill[ash!46!vellum, opacity=0.07]
+          (0.18,0.02) ellipse [x radius=0.70, y radius=0.26];
+        \draw[ash!60!vellum, line width=0.72pt, opacity=0.46, line cap=round]
+          (-0.34,0.22) -- (0.04,0.084);
+        \draw[ash!52!vellum, line width=0.54pt, opacity=0.30, line cap=round]
+          (0.22,-0.01) -- (0.56,-0.132);
+        \draw[ash!46!vellum, line width=0.44pt, opacity=0.20, line cap=round]
+          (-0.02,0.34) -- (0.26,0.238);
+        % the last of the sun, standing in the water in the heel
+        \draw[gold!86!vellum, line width=0.90pt, opacity=0.34, line cap=round]
+          (-0.86,0.12) -- (-0.66,0.048);
+        \draw[gold!70!vellum, line width=0.40pt, opacity=0.26, line cap=round]
+          (-0.80,0.00) -- (-0.62,-0.064);
+        % the tread, crossing the ball in short strokes
+        \foreach \tx in {0.20,0.38,0.56,0.74,0.90}{
+          \draw[ink!88!black, line width=0.44pt, opacity=0.30, line cap=round]
+            ({\tx-0.02},-0.38) .. controls ({\tx+0.04},-0.10) and ({\tx+0.04},0.16)
+            .. ({\tx-0.01},0.44);
+          \draw[ash!30!vellum, line width=0.32pt, opacity=0.12, line cap=round]
+            ({\tx+0.02},-0.38) .. controls ({\tx+0.08},-0.10) and ({\tx+0.08},0.16)
+            .. ({\tx+0.03},0.44);
+        }
+        \foreach \tx in {-0.86,-0.68,-0.50}{
+          \draw[ink!88!black, line width=0.38pt, opacity=0.24, line cap=round]
+            (\tx,-0.26) .. controls ({\tx+0.03},-0.02) and ({\tx+0.03},0.12) .. (\tx,0.28);
+        }
+        % the silt settled in the low side of it, and a few grits
+        \foreach \gx/\gy/\gr/\go in {-0.40/-0.18/0.017/0.22, -0.10/-0.22/0.014/0.18,
+          0.20/-0.24/0.016/0.20, 0.52/-0.26/0.013/0.16, 0.74/-0.22/0.015/0.14}{
+          \fill[faded!36!vellum, opacity=\go] (\gx,\gy) circle (\gr);
+        }
+        \fill[ash!46!vellum, opacity=0.26] (0.20,-0.14) circle (0.019);
+        \fill[ash!46!vellum, opacity=0.20] (0.44,-0.20) circle (0.014);
+      \end{scope}
+
+      % ---- the contour struck once, and never broken ----
+      \draw[ink!86!black, line width=0.92pt, opacity=0.62, line cap=round]
+        (-1.00,0.04) .. controls (-1.04,0.28) and (-0.94,0.38) .. (-0.78,0.38)
+        .. controls (-0.62,0.38) and (-0.48,0.32) .. (-0.32,0.26)
+        .. controls (-0.10,0.34) and (0.06,0.46) .. (0.30,0.48)
+        .. controls (0.58,0.50) and (0.86,0.44) .. (1.00,0.22)
+        .. controls (1.10,0.04) and (1.08,-0.14) .. (0.96,-0.26)
+        .. controls (0.78,-0.42) and (0.48,-0.46) .. (0.28,-0.42)
+        .. controls (0.02,-0.36) and (-0.16,-0.26) .. (-0.32,-0.24)
+        .. controls (-0.48,-0.22) and (-0.62,-0.32) .. (-0.78,-0.32)
+        .. controls (-0.94,-0.32) and (-1.02,-0.22) .. (-1.00,0.04) -- cycle;
+
+      % ---- the last of the light, lying in the rim on the toe's side ----
+      \draw[gold!84!vellum, line width=1.05pt, opacity=0.60, line cap=round]
+        (0.97,-0.24) .. controls (1.10,-0.04) and (1.08,0.20) .. (0.92,0.36);
+      \draw[gold!70!vellum, line width=0.54pt, opacity=0.42, line cap=round]
+        (0.52,-0.48) .. controls (0.74,-0.48) and (0.90,-0.40) .. (0.99,-0.28);
+      \draw[gold!62!vellum, line width=0.46pt, opacity=0.30, line cap=round]
+        (0.22,0.50) .. controls (0.40,0.54) and (0.54,0.54) .. (0.66,0.48);
+      % and the cold edge of it, on the hand turned from the light
+      \draw[vellum!94!white, line width=0.56pt, opacity=0.26, line cap=round]
+        (-1.03,0.12) .. controls (-1.06,0.30) and (-0.95,0.40) .. (-0.78,0.40);
+    \end{scope}
+    \end{scope}
+
+    % ============================================================
+    % —— the low light off the right, and the cold standing over it ————
+    % ============================================================
+    \fill[gold!46!faded, opacity=0.13, path fading=west]
+      (2.60,-1.80) rectangle (5.25,1.15);
+    \fill[night!52!ink, opacity=0.13, path fading=south]
+      (-5.25,1.80) rectangle (5.25,1.44);
+    \fill[night!54!ink, opacity=0.13, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.66);
+    \fill[ash!40!night, opacity=0.06, path fading=east]
+      (-5.25,-1.80) rectangle (-4.10,1.15);
+
+    % ============================================================
+    % —— and what the empty place is, said flatly, up in the cold air ————
+    % ============================================================
+    \node[font=\FellFont\itshape\small, text=ash!50!ink, opacity=0.92,
+      anchor=east] at (4.960,1.560) {a place, and nobody standing in it};
+  \end{scope}
+\end{tikzpicture}
