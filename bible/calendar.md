@@ -35,6 +35,8 @@ The Five follow Stone and belong to no month:
 | 364 | **the Remembering** | Names of the dead are spoken. Whole returns are announced in a clean voice. |
 | 365 | **the Last Day** | Bread is baked. The grey Ash in the corners is **not** swept away. It is burnt the next morning. |
 
+**The carrying of the year's fire.** Before the light of Kindling the year's fire goes through the yards from hearth to hearth in a plain **clay dish** with one coal under its ash: the dish is set down at a door's width, the house takes a coal out with whatever is to hand and puts one of its own in, and the dish goes on. **No coin crosses, no price is asked, no thanks are given and no word is said on either side.** The dish carries the smell of every fuel it has passed — another house's wood, peat from further down a row — and every hearth that gave it a coal can say it kept the flame, and none says where the flame began or what it cost. A house that gives fire can be asked for fire. In Y.H. 814 the rite reached the Vail door for the first time in the book (Day 755, Ch 235), and the fire took the new coal and still gave four pulls and the silence where the fifth should stand.
+
 Other named days:
 
 - **Account-day**, the tenth, twentieth and thirtieth of every month. In Grath these are also market-days; the slate is read at the Cross before the pigs are weighed.
