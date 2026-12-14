@@ -1,26 +1,26 @@
 ---
-title: "The Litany of the Day Come Round, Being the Thanks-Offering Said at the Grating of the Weighing Hall by Those Who Have Been Poured Whole when the Day of Their Going-Out Comes Round; with the Manner of the Hall, the Seven Stations and the Answer Made with the Palm Turned Up, the Keeper's Rule, the Red Hand of a Priest, the Charcoal of a Woman Who Wipes the Rail, and the Marks the Card Has Taken"
-kind: "A whole-returned factor's working copy of the temple's thanks-offering, printed at the Hearthseat and said at the grating once a year; the litany in the hall's clean voice, the rubrics of the hall, the sayer's ink written against five stations, a priest's correction in red ochre, a keeper's pencil, a thin-returned woman's charcoal counter-litany in the margin, and a list of the marks the card has taken"
-provenance: "Printed at the press beside the Weighing Hall in the Hearthseat in Y.H. 793 for whole-returned vessels on the day of their going-out; bought there for four marks by Halder Vane, factor of the Sere trade at Greybank, drawn on the ninth of Frost, Y.H. 796, and poured whole in the twelfth row of cradles, who said it at the rail each Frost from 797 to 814; written round and corrected at Sill in the last tend of Frost, Y.H. 814, and given in Ilmen, Y.H. 815, to the temple at Sill, where it was copied into the Codex of Sarn. It survives pasted into the front of a factor's account book, with grate-soot at the head, a ring of small beer gone brown, a torn corner, the other side showing through the thin paper, a priest's red above the sayer's ink, a keeper's pencil, a woman's charcoal in the margin, and a grey Ash print along the foot that nobody has swept."
-relates_to: [the Return, whole return, thin return, the pouring, the press, the cradle, the twelfth row of cradles, the measure, the figure, embers, one in twelve, the deduction, forty unspent measures, the Hearth, the Hearth-fire, the grating, the rail, the Weighing Hall, the Hearthseat, the Weighing, the Remembering, the clean voice, the keeper of the grating, the hall-book, the Temple of the Return, Greybank, the counting house, Sere, Vhal, Sill, the Hearth Road, the third day, the second chill, the name, the Ash, the Kept, the thin-returned, the day of the going-out, Grathic, Ledgerhand, Y.H. 793, Y.H. 796, Y.H. 814, Y.H. 815]
+title: "The Litany of the Day Come Round, Being the Thanks-Offering Said at the Grating of the Weighing Hall by Those Who Have Been Poured Whole when the Day of Their Going-Out Comes Round; with the Manner of the Hall, the Seven Stations and the Answer Made with the Palm Turned Up, the Red Hand of a Priest, the Charcoal of a Woman Who Wipes the Rail, and the Marks the Card Has Taken"
+kind: "A whole-returned factor's working copy of the temple's thanks-offering, printed at the Hearthseat and said at the grating once a year; the litany in the hall's clean voice, the rubrics of the hall, the sayer's ink against the stations, a priest's correction in red ochre, a keeper's pencil, a thin-returned woman's charcoal counter-litany in the margin, and a list of the marks the card has taken"
+provenance: "Printed at the press beside the Weighing Hall in the Hearthseat in Y.H. 793 for whole-returned vessels on the day of their going-out; bought at the hall door for four marks by Halder Vane, factor of the Sere trade at Greybank, drawn on the ninth of Frost, Y.H. 774, and poured whole in the twelfth row of cradles, who said it at the rail in the eighteen Frosts to 814; written round and corrected at Sill in the last tend of Frost, Y.H. 814, and given in Ilmen, Y.H. 815, to the temple at Sill, where it was copied into the Codex of Sarn. It survives pasted into the front of a factor's account book, with grate-soot at the head, a ring of small beer gone brown, a torn corner, the other side showing through the thin paper, a priest's red above the sayer's ink, a keeper's pencil, a woman's charcoal in the margin, and a grey Ash print along the foot that nobody has swept."
+relates_to: [the Return, whole return, thin return, the pouring, the press, the cradle, the twelfth row of cradles, the measure, the figure, embers, one in twelve, the deduction, forty unspent measures, the Hearth, the Hearth-fire, the grating, the rail, the Weighing Hall, the Hearthseat, the Weighing, the Remembering, the clean voice, the keeper of the grating, the hall-book, the Temple of the Return, Greybank, the counting house, Sere, Vhal, Sill, the Hearth Road, the third day, the second chill, the name, the Ash, the Kept, the thin-returned, the day of the going-out, Grathic, Ledgerhand, Y.H. 793, Y.H. 774, Y.H. 814, Y.H. 815]
 ---
 
-I am Halder Vane, and I have been poured whole. That is the first thing the card asks a man to say and the last thing I have ever found a use for saying. I was a factor of the Sere trade at Greybank for one and thirty years, and I died of the dropsy on the ninth of Frost in the year 796, in the room above the counting house, with the casks chalked and the year's accounts in my hand. I was drawn at that table and pressed in the Hearthseat, and came back with my own name, my own accounts, and a hole in the year where the dying was.
+I am Halder Vane, and I have been poured whole. That is the first thing the card asks a man to say and the last thing I have ever found a use for saying. I was a factor of the Sere trade at Greybank for one and thirty years, and I died of the dropsy on the ninth of Frost in the year 774, in the room above the counting house, with the casks chalked and the year's accounts in my hand. I was drawn at that table and pressed in the Hearthseat, and came back with a name, and a trade I already knew, and a hole in the year where the dying was.
 
-This is the card they give you at the hall door, printed at the press beside the Weighing Hall. It costs four marks, and the saying costs four more, which the keeper enters as a thanks-offering. I have paid it eighteen times, once for each Frost since the pouring — the only figure in my life I have been glad to pay and the only one nobody has ever asked me about.
+This is the card they give you at the hall door, printed at the press beside the Weighing Hall. It costs four marks, and the saying costs four more, which the keeper enters as a thanks-offering. I have paid it eighteen times, once for each Frost since I was three and twenty — the only figure in my life I have been glad to pay and the only one nobody has ever asked me about.
 
 I have written it out because the woman who wipes the rail asked me what I say at it, and the rule is that a thin return may not hear the litany. I have never been told why in a sentence that would stand being written down. A rule that cannot be said in a sentence is a rule with a hand in it. So I have written it, and left it on the bench where she marks the floor, and she has read it.
 
 # The manner of the saying
 
 - Come in by the north door and go out by the south, so that you do not meet the one behind you.
-- The hall is cleared before the third bell. The keeper stands at the rail with the hall-book and does not speak.
+- The hall is cleared before the third bell. The keeper stands at the rail and does not speak.
 - Kneel at the rail. Do not put a hand through the grating, not though you are whole or Kept. The fire is a tongue of the Hearth and it has no ears.
 - Say the seven in the clean voice they teach at the hall, the one in which a man is not present in his own words.
-- The answer is said low, once, at each station but the last. It is not a begging and it is not a creed. It is the hand shown to be empty.
+- The answer is said low, once, at each station but the last. It is not a begging and it is not a bargain. It is the hand shown to be empty.
 - At the seventh the answer is not said at all. The palm is turned up and held until the bell. A man who fills that silence has not understood what he was poured for.
 - The keeper writes your name in the hall-book and takes the four marks. The name is not read aloud. Nothing is read aloud in that hall on that day but the litany.
-- A whole return may say it. A thin return may not. I have never been told why in a sentence that would stand being written down, and the woman who wipes the rail has never been told either, and she has asked.
+- A whole return may say it. A thin return may not. The woman who wipes the rail has asked why, and has never been told either.
 - Do not turn to look at the fire when you go out. It is not looking at you.
 
 # The litany
@@ -72,7 +72,7 @@ I have written it out because the woman who wipes the rail asked me what I say a
 
 ## V. Of the name
 
-> I woke with a name I had not been given at the font,
+> I woke with a name I had not been given at a door,
 > and it was the name I had always had.
 > I do not remember the cradle. I remember the counting house,
 > the smell of the Sere casks, a debt at Vhal
@@ -108,15 +108,15 @@ I have written it out because the woman who wipes the rail asked me what I say a
 
 *In my own ink, in the white at the foot of each station, at Sill in the last tend of Frost. I write small. A card with a wide margin is a card that expects to be answered.*
 
-**At I.** I heard the counting. It was a man saying a number and a woman saying a smaller number, and the woman was right. I have never said that at the rail.
+**At I.** I heard the counting. It was a man saying a number and a woman saying a smaller number, and the woman had no slate. I have never said that at the rail.
 
 **At II.** It hurt. Not the iron; the arm above it, where the warmth went out. I have said the word kindness eighteen times and it has never once been true in my mouth.
 
 **At III.** I heard the figure. I heard it because I was not past hearing. I was past speaking, which is a different thing and the whole of the difference. The figure was nine hundred marks. My house paid twelve hundred for the pouring and forty unspent measures, and no man has ever told me what the forty were for. I asked twice. The second time I was told the question was not entered.
 
-**At IV.** The vessel was a girl's body in a cradle in a room I was not shown. I know this because the bank's letter says *a cradle of the twelfth row*, and I have never been able to put the phrase down.
+**At IV.** The vessel was a child's body in a cradle in a room I was not shown. I know this because the bank's letter says *a cradle of the twelfth row*, and I have never been able to put the phrase down.
 
-**At V.** I did not wake with my own name. I woke with a name shaped like mine and a debt at Vhal that was not mine, and paid it because that was easier than saying so. The dead are not asked to remember. The kept are asked to be grateful, and that is a different account.
+**At V.** I did not wake with my own hands. I woke with a name I had to be told was mine, and a debt at Vhal that was not mine, and paid it because that was easier than saying so. The dead are not asked to remember. The kept are asked to be grateful, and that is a different account.
 
 **At VI.** The fear was not part of it. Nobody told me because nobody in that room had been poured. The hearth-maid warmed a stone and put it under my feet and said nothing, and she is the only one of them I have ever prayed for.
 
