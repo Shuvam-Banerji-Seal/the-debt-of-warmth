@@ -334,6 +334,15 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
     E('path',{d:'M'+ex+' '+top+' l0 '+(bot-top),stroke:INK,'stroke-width':2.4,opacity:0.9},gStruct);
   })();
 
+  /* the quoin where the low door-wall meets the byre */
+  for(i=0;i<6;i++){
+    var qy=500+i*80;
+    P(jit([[326,qy],[358,qy+2],[360,qy+72],[328,qy+76]],0.9,18),true,
+      {fill:(i%2===0)?'#c8b48c':'#bfa87e',stroke:INK,'stroke-width':1.0,opacity:0.92},gStruct);
+    LN(329,qy+74,358,qy+70,{stroke:'#8f754d','stroke-width':0.8,opacity:0.55},gStruct);
+  }
+  LN(338,480,338,1006,{stroke:'#5d4627','stroke-width':1.2,opacity:0.45},gStruct);
+
   /* ---------- the middle yard's door and pail-step ---------- */
   P(jit([[150,1006],[154,780],[168,744],[330,752],[336,1004]],1.6,26),true,
     {fill:'#c8b184',stroke:INK,'stroke-width':2.2,opacity:0.96},gStruct);
@@ -362,13 +371,6 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
     {fill:'#d0bd95',stroke:INK,'stroke-width':1.4,opacity:0.96},gStruct);
   E('ellipse',{cx:262,cy:1000,rx:34,ry:10,fill:'#a58a5b',opacity:0.55},gStruct);
   E('ellipse',{cx:262,cy:1000,rx:22,ry:6,fill:'#8f754d',opacity:0.45},gStruct);
-  /* three rounds where the pail went over */
-  for(i=0;i<3;i++){
-    E('ellipse',{cx:248+i*26,cy:1058+i*24,rx:22,ry:7,fill:'#8a6f45',opacity:0.30},gStruct);
-    E('ellipse',{cx:249+i*26,cy:1057+i*24,rx:15,ry:4,fill:'none',stroke:'#7d6440',
-      'stroke-width':0.8,opacity:0.35},gStruct);
-  }
-
   /* ---------- the flagstones, from the Vail flags to the upper gate ---------- */
   (function(){
     var rows=[[1010,1046,10],[1046,1082,8],[1082,1116,7],[1116,1148,5]];
@@ -419,6 +421,15 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   }
   P(jit([[340,1014],[700,1010],[1100,1014],[1524,1012]],1.2,40),false,
     {fill:'none',stroke:'#6b5331','stroke-width':2.0,opacity:0.30},gRoad);
+
+  /* three rounds where the pail went over, on the flags */
+  for(i=0;i<3;i++){
+    var wx0=236+i*36, wy0=1044+i*27;
+    E('ellipse',{cx:wx0,cy:wy0,rx:16,ry:5,fill:'#7d6440',opacity:0.28},gRoad);
+    E('ellipse',{cx:wx0-2,cy:wy0-2,rx:11,ry:3.2,fill:'#8f7a54',opacity:0.20},gRoad);
+    P(jit([[wx0-14,wy0],[wx0-6,wy0-4],[wx0+7,wy0-3],[wx0+14,wy0+1],[wx0+5,wy0+4],[wx0-8,wy0+4]],0.8,12),false,
+      {fill:'none',stroke:'#6b5331','stroke-width':0.7,opacity:0.28},gRoad);
+  }
 
   /* ---------- the pail at the flags' edge ---------- */
   (function(){
@@ -730,9 +741,9 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   leader(1014,966,1290,1006);
 
   /* the elm pad */
-  T(1440,1046,'the elm pad',{font:'Fell',size:15,anchor:'middle',fill:INK,halo:true});
-  T(1440,1064,'a pad and not a stone',{font:'FellIt',size:10.5,anchor:'middle',fill:FADE,halo:true});
-  leader(1448,1038,1480,1012);
+  T(1340,952,'the elm pad',{font:'Fell',size:15,anchor:'end',fill:INK,halo:true});
+  T(1340,970,'a pad and not a stone',{font:'FellIt',size:10.5,anchor:'end',fill:FADE,halo:true});
+  leader(1344,960,1450,990);
 
   /* the rake */
   T(470,700,'the rake, head down',{font:'FellIt',size:11.5,anchor:'end',fill:INK,halo:true});
