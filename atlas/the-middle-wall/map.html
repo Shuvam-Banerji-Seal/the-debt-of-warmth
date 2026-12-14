@@ -228,6 +228,15 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
     P(jit([[sx1,sy1],[sx1-2,sy1+rr(40,110)],[sx1+3,sy1+rr(120,190)]],1.2,30),false,
       {fill:'none',stroke:'#8f754d','stroke-width':1.0,opacity:rr(0.10,0.22)},gStruct);
   }
+  /* lichen, salt bloom and the straw in the daub */
+  for(i=0;i<34;i++){
+    E('ellipse',{cx:rr(380,1500),cy:rr(540,980),rx:rr(2,9),ry:rr(1.5,5),
+      fill:(i%2===0)?'#7c8a5e':'#b9b39a',opacity:rr(0.06,0.16)},gStruct);
+  }
+  for(i=0;i<46;i++){
+    var stx2=rr(380,1500), sty2=rr(560,960);
+    LN(stx2,sty2,stx2+rr(3,8),sty2+rr(-2,2),{stroke:'#a98c60','stroke-width':0.7,opacity:rr(0.08,0.2)},gStruct);
+  }
 
   /* the stone plinth showing through the wet at the foot */
   for(i=0;i<13;i++){
@@ -465,7 +474,7 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
 
   /* ---------- the cairn past the yard's end ---------- */
   (function(){
-    var cx=2020,cy=1040;
+    var cx=2000,cy=1052;
     P(jit([[cx-84,cy+16],[cx-56,cy-8],[cx-20,cy-16],[cx+22,cy-10],[cx+62,cy+2],
            [cx+88,cy+20],[cx+30,cy+30],[cx-30,cy+30]],1.8,18),true,
       {fill:'#a89572',stroke:INK,'stroke-width':1.4,opacity:0.9},gStruct);
@@ -721,9 +730,9 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   leader(1014,966,1290,1006);
 
   /* the elm pad */
-  T(1494,952,'the elm pad',{font:'Fell',size:15,anchor:'end',fill:INK,halo:true});
-  T(1494,970,'a pad and not a stone',{font:'FellIt',size:10.5,anchor:'end',fill:FADE,halo:true});
-  leader(1488,960,1478,986);
+  T(1440,1046,'the elm pad',{font:'Fell',size:15,anchor:'middle',fill:INK,halo:true});
+  T(1440,1064,'a pad and not a stone',{font:'FellIt',size:10.5,anchor:'middle',fill:FADE,halo:true});
+  leader(1448,1038,1480,1012);
 
   /* the rake */
   T(470,700,'the rake, head down',{font:'FellIt',size:11.5,anchor:'end',fill:INK,halo:true});
@@ -764,13 +773,13 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   leader(1690,1058,1690,984);
 
   /* the cairn */
-  T(2020,1076,'the cairn past the yard\'s end',{font:'Fell',size:13.5,anchor:'middle',fill:INK,halo:true});
-  T(2020,1094,'raised the first of Stone; no marker,',{font:'FellIt',size:9.8,anchor:'middle',fill:FADE,halo:true});
-  T(2020,1110,'no name, no figure',{font:'FellIt',size:9.8,anchor:'middle',fill:RED,opacity:0.8,halo:true});
+  T(2000,1090,'the cairn past the yard\'s end',{font:'Fell',size:13.5,anchor:'middle',fill:INK,halo:true});
+  T(2000,1108,'raised the first of Stone; no marker,',{font:'FellIt',size:9.8,anchor:'middle',fill:FADE,halo:true});
+  T(2000,1124,'no name, no figure',{font:'FellIt',size:9.8,anchor:'middle',fill:RED,opacity:0.8,halo:true});
 
   /* the clay road */
-  T(2270,1010,'the clay road',{font:'FellIt',size:10.5,anchor:'end',fill:FADE,halo:true});
-  T(2270,1024,'east to Greybank',{font:'FellIt',size:9.5,anchor:'end',fill:FADE,halo:true});
+  T(2270,1046,'the clay road',{font:'FellIt',size:10.5,anchor:'end',fill:FADE,halo:true});
+  T(2270,1060,'east to Greybank',{font:'FellIt',size:9.5,anchor:'end',fill:FADE,halo:true});
 
   /* the plan inset's labels */
   T(2050,286,'THE YARD, IN PLAN',{font:'FellSC',size:14,ls:1.8,anchor:'middle',fill:INK});
@@ -882,7 +891,8 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
     'only the ground knows the day.'
   ],{size:11.2,lh:16});
   note(1800,1434,[
-    'The surveyor\'s eye at the flags\' edge; the wall bears north-east.'
+    'The surveyor\'s eye at the flags\' edge; the wall runs north and south,',
+    'and this hand looks east at its face.'
   ],{size:10.5,lh:15,fill:'#6b5331'});
 
   /* the engraved bar's caption */
