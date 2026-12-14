@@ -1385,6 +1385,53 @@ The fragments of birth-slate that lie under the lowest rack, their cut marks hal
 The narrow loft above the wheel-shed where the house's clay-bound hands sleep; Tarn has slept here for six of his seven years and keeps his few things in an unmarked clay pot. On the third day the foundling is given a bed under the Vail roof while Tarn is given this loft --- a poor household sorting its own members and calling the sorting kindness. Tarn came down the ladder with a broom when the boy was laid on the straw, and said *He's a foundling. I'm a debt. Don't put us in the same sentence, Sella.*
 **Relations:** Above the Vail wheel-shed, inside the Vail kiln-house.
 
+*The room drawn whole at the stair's foot on `atlas/the-debt-loft`, in plan with the roof lifted and in section: the boards, the hatch, the rail with the work coat over it, the two pallets, the pot on the sill and the loft door. No hand of that survey has stood in the loft; the sheet is drawn from what the boards let down.*
+
+### the loft stair
+**Kind:** stair, loft way. **Region:** the Vail kiln-house, Clay Yard, Low Kiln.
+The stair up to the Debt Loft, whose foot stands on the flags of the room below and whose head comes up through the hatch at the loft's west end; it is the way two men go up at dusk and come down before the light, and the boy under the roof has never climbed it. **The bottom step has a place worn paler than the rest in the middle of it**, where Jorra Vail sat for the length of a pail filling on the Long Night of Y.H. 814 (Day 757) with his boots on the flags, and it is drawn as worn wood and not as a seat.
+**Relations:** From the flags of the Vail kiln-house up through the hatch into the Debt Loft; the foot of it stands beside the axe's corner. Drawn on `atlas/the-debt-loft` at the foot, and as a dashed inference in the plan.
+
+### the hatch at the head of the stair
+**Kind:** opening, hatch. **Region:** the Debt Loft, the Vail kiln-house.
+The square opening in the loft's floor with its lifted board laid back, through which the loft stair comes up; the only way into the loft that any man of the house uses. It is drawn on the ceiling below as a place where the boards give three notes and a stop when a weight comes up.
+**Relations:** At the west end of the Debt Loft, over the head of the loft stair. Drawn on `atlas/the-debt-loft`.
+
+### the loft rail
+**Kind:** rail, household object. **Region:** the Debt Loft, the Vail kiln-house.
+The timber along the loft's north side by the head of the stair, on which the work coat is hung. **It has held the coat for two winters while the nail lay at the shelf's end driven into nothing**, and on Ilmen 2, Y.H. 815 (Day 761) Tarn drove the nail into it with one blow of the axe's flat and hung the coat over it, saying *It's not the iron holds the coat. It's the rail under it holding the iron.* The rail is not a peg and not a debt, and no hand has priced what a house hangs its coat on.
+**Relations:** In the Debt Loft, above the hatch, along the north side of the boards. Drawn on `atlas/the-debt-loft`.
+
+### the nail in the loft rail
+**Kind:** nail, household object. **Region:** the Debt Loft, the Vail kiln-house.
+The nail driven into the loft rail, come into the house without a coin crossing — laid in a palm at a forge door and the fingers closed over it once. **A blue scale stands in the hollow of its head**, and the work coat hangs over it. On a chart it is a dot and its scale a fleck, and it is never to be drawn as a sum.
+**Relations:** In the loft rail, above the hatch in the Debt Loft. Drawn on `atlas/the-debt-loft`.
+
+### the loft sill
+**Kind:** sill, stone. **Region:** the Debt Loft, the Vail kiln-house.
+The stone sill under the small shuttered opening in the loft's east wall, a finger's width of light coming in across it. The unmarked clay pot stands on the sill, and in the pot lies the common river stone Sella Vail gave Tarn in the winter Garl died — two winters cold, and not called a warm-stone in that house. On Bone 8, Y.H. 813 (Day 305) it was taken out and set in the light and put back, and from below the boy heard only the small dry scrape of a pot's foot on stone.
+**Relations:** In the east wall of the Debt Loft, above the boards; the loft door is in the south wall twenty paces off. Drawn on `atlas/the-debt-loft`.
+
+### the loft door
+**Kind:** door, loading way. **Region:** the Debt Loft, the Vail kiln-house.
+The plank door in the loft's south wall, opening on the yard over the wheel-shed's half-door, with a stone threshold and a hook and staple. **Straw and a truss go up by it and nothing else**; no stair comes to it and no man of the house uses it as a way in. On `atlas/the-climb` it is drawn as the loft door above the half-door a hand's width open.
+**Relations:** In the south wall of the Debt Loft, above the Vail wheel-shed's half-door. Drawn on `atlas/the-debt-loft`.
+
+### the two pallets
+**Kind:** pallets, sleeping. **Region:** the Debt Loft, the Vail kiln-house.
+The two straw pallets on the loft's boards, laid along the middle where a man can sit up, one on the near side and one on the far, with a blanket folded at the foot of each and the shoulder's hollow worn into the ticking. **The house sleeps two under the roof and two above it**, and the loft has never been entered by the child of the house.
+**Relations:** In the Debt Loft, between the hatch at the west end and the straw at the east. Drawn on `atlas/the-debt-loft`.
+
+### the cold corner of the loft
+**Kind:** corner, cold. **Region:** the Debt Loft, the Vail kiln-house.
+The far corner of the loft by the loft door, where the wind comes in at the threshold and the frost stands longest on the boards. On Frost 16, Y.H. 814 (Day 650) Tarn said the loft's corner was cold and he would sleep on the near side, and **nobody under the roof has ever named it**. It is a place of the room and not a place of the yard, and no figure is entered for it.
+**Relations:** In the south-east corner of the Debt Loft, between the sill and the loft door. Drawn on `atlas/the-debt-loft`.
+
+### the straw of the loft
+**Kind:** straw, bedding store. **Region:** the Debt Loft, the Vail kiln-house.
+The loose straw kept at the loft's east end for the ticking of the two pallets and for the bed under the roof below, carried up by the loft door and not by the stair. A house that laid a foundling on the straw by its hearth knows exactly what the straw is worth and has never said.
+**Relations:** At the east end of the Debt Loft, below the sill. Drawn on `atlas/the-debt-loft`.
+
 ### The back room
 **Kind:** work room, kept closed. **Region:** the Vail kiln-house, Clay Yard, Low Kiln.
 A room off the wheel-shed which the house does not enter in any roll it shows. Men come into it whose names are not spoken and speak in low voices; Jorra Vail comes out of it with slate dust worked into the creases of his forearms, grey and fine and not the bone-coloured slip of the wheel, and says *the back room's cold* to nobody in particular. The boy watches the dust and wants to know which slate was broken and whether it was a birth-slate, and cannot ask. Sella shifts the damper instead of answering. The broken slates under the drying rack remain unshown.

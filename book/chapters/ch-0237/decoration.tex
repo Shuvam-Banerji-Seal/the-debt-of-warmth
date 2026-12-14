@@ -1,0 +1,290 @@
+\begin{tikzpicture}
+  % The chapter's heart: the wall's foot, dug out and standing open to the air,
+  % with the yard's ground fallen away beneath it in one black mouth --- and a
+  % mason's line drawn dead level across that mouth, from a stake in the yard to
+  % a stake in the yard.
+  %
+  % Nothing here is mended. The wall is held. What the frame says, without a
+  % figure and without a hand, is that a prop is a thing a man puts under
+  % something he means to take back, and a line is the only truth anybody in
+  % that yard could hold for a morning: a cord, straight, with the black of the
+  % hole behind it and the wet stone above it.
+  %
+  % The wall fills the upper half in three clay-country courses. Its bottom
+  % stones are ragged underneath and pale with damp; the bed joints wander the
+  % way they were laid and not the way we look. Under the foot, from the seam of
+  % the ground, the hole opens: black, the cut face of the mud just caught by
+  % light enough to show its strata, and water standing in the bottom of it
+  % coloured like the road, with three broken glints on the skin.
+  %
+  % The ground below is the near face of the yard, cut away for us to see: wet,
+  % ruts that hold a print, and hairlines running down out of the mouth of the
+  % hole --- the ground letting go, and still going.
+  %
+  % Two things lie on that ground and neither of them is priced. At the left, a
+  % flat pale stone off the yard's own heap, lying where it was set down. At the
+  % right, the elm pad: black, soft, curled, out of the hole, with a boot's
+  % print beside it. No hand lifts either. No coin, no slate, no bread.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— the yard's ground, cut away to show its wet ————
+    % ============================================================
+    \fill[night!58!ink] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[top color=faded!30!ash, bottom color=night!62!ink]
+      (-5.25,-1.80) rectangle (5.25,0.38);
+    % the wet line where the yard runs up against the wall's foot
+    \draw[ash!34!vellum, line width=0.92pt, opacity=0.38, line cap=round]
+      (-5.25,0.372) .. controls (-1.60,0.364) and (2.20,0.382) .. (5.25,0.370);
+    \draw[ink!70!black, line width=0.46pt, opacity=0.26, line cap=round]
+      (-5.25,0.336) .. controls (-1.60,0.330) and (2.20,0.348) .. (5.25,0.334);
+    % the ground's own unevenness, laid in and made nothing of
+    \foreach \sx/\sy/\srx/\sry/\so in {
+      -3.60/-0.70/1.70/0.60/0.08, -0.40/-1.20/2.10/0.50/0.07,
+      2.90/-0.60/1.50/0.70/0.08, 4.40/-1.40/1.30/0.50/0.06}{
+      \shade[inner color=night!44!ink, outer color=faded!30!ash, opacity=\so]
+        (\sx,\sy) ellipse [x radius=\srx, y radius=\sry];
+    }
+    % the ruts the traffic left, and the wet standing in them
+    \draw[night!46!ink, line width=3.20pt, opacity=0.15, line cap=round]
+      (-5.25,-0.92) .. controls (-2.40,-0.86) and (1.20,-0.98) .. (5.25,-0.90);
+    \draw[faded!18!ash, line width=0.70pt, opacity=0.18, line cap=round]
+      (-5.25,-0.968) .. controls (-2.40,-0.908) and (1.20,-1.028) .. (5.25,-0.948);
+    \draw[night!46!ink, line width=2.40pt, opacity=0.12, line cap=round]
+      (-5.25,-1.42) .. controls (-2.20,-1.36) and (1.60,-1.48) .. (5.25,-1.40);
+    \fill[faded!30!night, opacity=0.26]
+      (-4.30,-0.900) ellipse [x radius=0.68, y radius=0.038];
+    \fill[faded!30!night, opacity=0.18]
+      (3.90,-0.918) ellipse [x radius=0.52, y radius=0.030];
+    % and a few grits of the yard, and nothing made of them
+    \foreach \px/\py/\pr/\po in {-4.86/-0.520/0.013/0.16, -3.10/-0.640/0.012/0.13,
+      -1.40/-1.060/0.012/0.12, 0.90/-0.560/0.011/0.12, 2.20/-1.180/0.012/0.13,
+      4.40/-0.700/0.011/0.12, 4.90/-1.240/0.012/0.11}{
+      \fill[faded!36!ink, opacity=\po] (\px,\py) circle (\pr);
+    }
+
+    % ============================================================
+    % —— the hairlines running down out of the mouth of the hole ————
+    % ============================================================
+    \draw[faded!24!ink, line width=0.40pt, opacity=0.26, line cap=round]
+      (0.62,-0.36) .. controls (0.74,-0.64) and (0.66,-0.86) .. (0.78,-1.10);
+    \draw[faded!24!ink, line width=0.34pt, opacity=0.22, line cap=round]
+      (-0.34,-0.36) .. controls (-0.48,-0.56) and (-0.42,-0.74) .. (-0.54,-0.96);
+    \draw[faded!24!ink, line width=0.30pt, opacity=0.20, line cap=round]
+      (-1.62,-0.36) .. controls (-1.82,-0.54) and (-1.78,-0.70) .. (-1.94,-0.86);
+    \draw[faded!24!ink, line width=0.30pt, opacity=0.18, line cap=round]
+      (1.06,-0.36) .. controls (1.22,-0.58) and (1.16,-0.80) .. (1.30,-1.02);
+    \draw[faded!24!ink, line width=0.28pt, opacity=0.16, line cap=round]
+      (-2.52,0.30) .. controls (-2.96,0.24) and (-3.40,0.30) .. (-3.86,0.24);
+    \draw[faded!24!ink, line width=0.28pt, opacity=0.16, line cap=round]
+      (1.44,0.30) .. controls (1.92,0.24) and (2.30,0.30) .. (2.72,0.25);
+
+    % ============================================================
+    % —— the wall: three courses of clay-country stone, wet at the foot ————
+    % ============================================================
+    \fill[faded!32!ash] (-5.25,0.38) rectangle (5.25,1.80);
+    \shade[inner color=faded!50!vellum, outer color=faded!32!ash, opacity=0.20]
+      (1.20,1.26) ellipse [x radius=4.70, y radius=1.90];
+    \fill[night!50!ink, opacity=0.22, path fading=north]
+      (-5.25,0.38) rectangle (5.25,0.94);
+    \fill[ink!58!faded, opacity=0.10, path fading=east]
+      (-5.25,0.38) rectangle (-3.60,1.80);
+    % the weather on it, laid in and made nothing of
+    \foreach \sx/\sy/\srx/\sry/\so in {
+      -4.20/1.44/1.10/0.42/0.07, -1.70/1.02/1.30/0.36/0.06,
+      1.30/1.58/1.20/0.34/0.06, 3.60/1.00/1.10/0.40/0.07}{
+      \shade[inner color=night!48!ink, outer color=faded!32!ash, opacity=\so]
+        (\sx,\sy) ellipse [x radius=\srx, y radius=\sry];
+    }
+
+    % —— the bed joints, wandering the way they were laid ————
+    \draw[ink!72!black, line width=0.52pt, opacity=0.38, line cap=round]
+      (-5.25,1.240) .. controls (-3.40,1.234) and (-1.60,1.252) .. (0.30,1.238)
+      .. controls (2.20,1.226) and (3.80,1.248) .. (5.25,1.236);
+    \draw[ash!30!vellum, line width=0.34pt, opacity=0.22, line cap=round]
+      (-5.25,1.208) .. controls (-3.40,1.202) and (-1.60,1.220) .. (0.30,1.206)
+      .. controls (2.20,1.194) and (3.80,1.216) .. (5.25,1.204);
+    \draw[ink!72!black, line width=0.52pt, opacity=0.38, line cap=round]
+      (-5.25,0.800) .. controls (-3.20,0.792) and (-1.40,0.812) .. (0.60,0.796)
+      .. controls (2.40,0.782) and (3.90,0.808) .. (5.25,0.794);
+    \draw[ash!30!vellum, line width=0.34pt, opacity=0.22, line cap=round]
+      (-5.25,0.768) .. controls (-3.20,0.760) and (-1.40,0.780) .. (0.60,0.764)
+      .. controls (2.40,0.750) and (3.90,0.776) .. (5.25,0.762);
+
+    % —— the upright joints, staggered, and never square ————
+    \foreach \jx/\jd in {-4.72/0.02, -3.94/-0.03, -3.16/0.02, -2.58/-0.02,
+      1.48/0.03, 2.24/-0.02, 3.02/0.02, 3.80/-0.03, 4.56/0.02}{
+      \draw[ink!76!black, line width=0.36pt, opacity=0.30, line cap=round]
+        (\jx,0.38) -- ({\jx+\jd},0.80);
+    }
+    \foreach \jx/\jd in {-5.10/0.03, -4.30/-0.02, -3.50/0.02, -2.70/-0.03,
+      -1.90/0.02, -1.10/-0.02, -0.30/0.03, 0.50/-0.02, 1.30/0.02, 2.10/-0.03,
+      2.90/0.02, 3.70/-0.02, 4.50/0.03}{
+      \draw[ink!76!black, line width=0.36pt, opacity=0.28, line cap=round]
+        (\jx,0.80) -- ({\jx+\jd},1.24);
+    }
+    \foreach \jx/\jd in {-4.86/0.02, -3.98/-0.03, -3.14/0.02, -2.30/-0.02,
+      -1.46/0.03, -0.62/-0.02, 0.22/0.02, 1.06/-0.03, 1.90/0.02, 2.74/-0.02,
+      3.58/0.03, 4.42/-0.02}{
+      \draw[ink!76!black, line width=0.36pt, opacity=0.26, line cap=round]
+        (\jx,1.24) -- ({\jx+\jd},1.80);
+    }
+    % the light finding the arris of a few of them, and going no further
+    \foreach \ax/\ay in {-4.30/0.792, -2.20/0.806, 0.20/0.796, 2.60/0.786, 4.20/0.800}{
+      \draw[faded!56!vellum, line width=0.40pt, opacity=0.18, line cap=round]
+        (\ax,\ay) -- ({\ax+0.52},{\ay-0.004});
+    }
+
+    % ============================================================
+    % —— the foot: dug out, and open to the air ————
+    % ============================================================
+    \fill[ink!94!black]
+      (-2.50,0.38) .. controls (-2.56,0.16) and (-2.44,-0.06) .. (-2.52,-0.36)
+      -- (1.44,-0.36) .. controls (1.38,-0.10) and (1.50,0.14) .. (1.40,0.38)
+      -- cycle;
+
+    \begin{scope}
+      \clip
+        (-2.50,0.38) .. controls (-2.56,0.16) and (-2.44,-0.06) .. (-2.52,-0.36)
+        -- (1.44,-0.36) .. controls (1.38,-0.10) and (1.50,0.14) .. (1.40,0.38)
+        -- cycle;
+
+      % the cut face of the mud behind, caught by what light gets in
+      \shade[inner color=night!58!ink, outer color=ink!94!black, opacity=0.30]
+        (-0.50,0.10) ellipse [x radius=2.60, y radius=0.62];
+      % its strata, one above another, and no hand has smoothed them
+      \draw[night!52!ink, line width=0.40pt, opacity=0.22, line cap=round]
+        (-2.60,0.08) .. controls (-1.20,0.04) and (0.20,0.12) .. (1.50,0.06);
+      \draw[night!48!ink, line width=0.34pt, opacity=0.16, line cap=round]
+        (-2.60,-0.10) .. controls (-1.10,-0.15) and (0.40,-0.06) .. (1.50,-0.12);
+
+      % the underside of the footing stones: ragged, and paler than the hole
+      \fill[ink!99!black]
+        (-2.52,0.38) -- (-2.52,0.30) -- (-2.18,0.30) -- (-2.18,0.25)
+        -- (-1.80,0.25) -- (-1.80,0.31) -- (-1.44,0.31) -- (-1.44,0.24)
+        -- (-1.04,0.24) -- (-1.04,0.30) -- (-0.64,0.30) -- (-0.64,0.23)
+        -- (-0.24,0.23) -- (-0.24,0.29) -- (0.18,0.29) -- (0.18,0.24)
+        -- (0.58,0.24) -- (0.58,0.31) -- (0.98,0.31) -- (0.98,0.26)
+        -- (1.42,0.26) -- (1.42,0.38) -- cycle;
+      \draw[ash!34!vellum, line width=0.55pt, opacity=0.20, line cap=round]
+        (-2.50,0.306) -- (-2.20,0.310) -- (-2.20,0.256) -- (-1.84,0.258)
+        -- (-1.84,0.312) -- (-1.46,0.312) -- (-1.46,0.248) -- (-1.06,0.250)
+        -- (-1.06,0.304) -- (-0.66,0.306) -- (-0.66,0.238) -- (-0.26,0.240)
+        -- (-0.26,0.292) -- (0.16,0.292) -- (0.16,0.248) -- (0.56,0.250)
+        -- (0.56,0.312) -- (0.96,0.312) -- (0.96,0.268) -- (1.40,0.268);
+
+      % the water standing in the bottom of it, the colour of the road
+      \fill[night!74!ink] (-2.60,-0.36) rectangle (1.50,-0.24);
+      \fill[faded!22!night, opacity=0.34] (-2.00,-0.320) rectangle (1.10,-0.244);
+      \draw[ash!40!vellum, line width=0.44pt, opacity=0.26, line cap=round]
+        (-2.60,-0.238) .. controls (-1.40,-0.230) and (0.20,-0.246) .. (1.50,-0.236);
+      \fill[ash!50!vellum, opacity=0.26]
+        (-1.62,-0.262) ellipse [x radius=0.34, y radius=0.012];
+      \fill[ash!50!vellum, opacity=0.20]
+        (-0.66,-0.268) ellipse [x radius=0.42, y radius=0.012];
+      \fill[ash!50!vellum, opacity=0.16]
+        (0.44,-0.260) ellipse [x radius=0.28, y radius=0.010];
+      % and the cold shadow the wall keeps at the top of the hole
+      \fill[ink!80!black, opacity=0.34, path fading=south]
+        (-2.60,0.38) rectangle (1.50,0.10);
+      % the wet margin where the foot's stones meet the cut
+      \draw[ash!26!vellum, line width=0.62pt, opacity=0.16, line cap=round]
+        (-2.500,0.360) .. controls (-2.556,0.150) and (-2.442,-0.060)
+        .. (-2.520,-0.340);
+      \draw[ash!26!vellum, line width=0.62pt, opacity=0.14, line cap=round]
+        (1.402,0.360) .. controls (1.382,-0.100) and (1.498,0.120)
+        .. (1.440,-0.340);
+    \end{scope}
+
+    % ============================================================
+    % —— the elm pad: black, soft, curled, and out ————
+    % ============================================================
+    \fill[ink!70!black, opacity=0.30]
+      (2.14,-0.318) ellipse [x radius=0.62, y radius=0.060];
+    \fill[ink!88!black]
+      (2.06,-0.176)
+      .. controls (2.20,-0.296) and (2.56,-0.322) .. (2.78,-0.226)
+      .. controls (2.92,-0.166) and (2.88,-0.082) .. (2.70,-0.078)
+      .. controls (2.52,-0.074) and (2.46,-0.148) .. (2.58,-0.176)
+      .. controls (2.66,-0.196) and (2.78,-0.186) .. (2.84,-0.152)
+      .. controls (2.86,-0.120) and (2.78,-0.108) .. (2.66,-0.118)
+      .. controls (2.48,-0.132) and (2.24,-0.128) .. (2.06,-0.176) -- cycle;
+    \draw[faded!30!vellum, line width=0.48pt, opacity=0.22, line cap=round]
+      (2.08,-0.186) .. controls (2.22,-0.276) and (2.48,-0.292) .. (2.66,-0.220);
+    \draw[ink!99!black, line width=0.40pt, opacity=0.44, line cap=round]
+      (2.20,-0.244) .. controls (2.36,-0.268) and (2.52,-0.252) .. (2.62,-0.216);
+    % the boot's print beside it, holding the morning
+    \fill[ink!64!black, opacity=0.36]
+      (3.18,-0.332) ellipse [x radius=0.170, y radius=0.088];
+    \fill[ink!64!black, opacity=0.26]
+      (3.16,-0.212) ellipse [x radius=0.080, y radius=0.046];
+    \draw[faded!28!ash, line width=0.34pt, opacity=0.20, line cap=round]
+      (3.02,-0.400) .. controls (3.18,-0.420) and (3.34,-0.412) .. (3.42,-0.386);
+
+    % ============================================================
+    % —— a flat stone off the yard's own heap, set down and not priced ————
+    % ============================================================
+    \fill[ink!60!black, opacity=0.26]
+      (-3.70,-0.400) ellipse [x radius=0.72, y radius=0.070];
+    \fill[ash!40!ink]
+      (-4.28,-0.300) -- (-3.24,-0.336) -- (-3.10,-0.160) -- (-4.10,-0.118)
+      -- cycle;
+    \fill[ash!24!vellum]
+      (-4.28,-0.300) -- (-3.24,-0.336) -- (-3.28,-0.300) -- (-4.24,-0.268)
+      -- cycle;
+    \draw[ink!70!black, line width=0.42pt, opacity=0.34, line cap=round]
+      (-4.28,-0.300) -- (-3.24,-0.336) -- (-3.10,-0.160) -- (-4.10,-0.118)
+      -- cycle;
+    \draw[ash!34!vellum, line width=0.60pt, opacity=0.28, line cap=round]
+      (-4.24,-0.268) -- (-3.28,-0.300);
+    % the chip beside it, and nothing made of it
+    \fill[ash!36!ink]
+      (-3.02,-0.206) -- (-2.84,-0.220) -- (-2.82,-0.184) -- (-3.00,-0.170)
+      -- cycle;
+
+    % ============================================================
+    % —— the mason's line: two stakes, and one cord drawn dead level ————
+    % ============================================================
+    % the stakes, in the near yard, and the cord knotted to their tops
+    \draw[ink!76!black, line width=1.60pt, opacity=0.66, line cap=round]
+      (-4.905,-0.270) -- (-4.888,0.078);
+    \draw[ink!76!black, line width=1.60pt, opacity=0.66, line cap=round]
+      (4.888,0.078) -- (4.905,-0.270);
+    \draw[ash!30!vellum, line width=0.50pt, opacity=0.26, line cap=round]
+      (-4.926,-0.250) -- (-4.910,0.070);
+    \draw[ash!30!vellum, line width=0.50pt, opacity=0.26, line cap=round]
+      (4.910,0.070) -- (4.926,-0.250);
+    % the cord, straight, and the truth of the frame
+    \draw[gold!48!ink, line width=2.60pt, opacity=0.16, line cap=round]
+      (-4.888,0.070) -- (4.888,0.070);
+    \draw[gold!72!vellum, line width=0.86pt, opacity=0.90, line cap=round]
+      (-4.888,0.070) -- (4.888,0.070);
+    \draw[gold!96!vellum, line width=0.34pt, opacity=0.46, line cap=round]
+      (-4.888,0.084) -- (4.888,0.084);
+    % the knots, and the ends of them
+    \fill[gold!52!ink] (-4.888,0.070) circle (0.030);
+    \fill[gold!52!ink] (4.888,0.070) circle (0.030);
+    \draw[gold!68!vellum, line width=0.48pt, opacity=0.64, line cap=round]
+      (-4.918,0.036) .. controls (-4.952,0.020) and (-4.966,0.004) .. (-4.960,-0.016);
+    \draw[gold!68!vellum, line width=0.48pt, opacity=0.64, line cap=round]
+      (4.918,0.036) .. controls (4.952,0.020) and (4.966,0.004) .. (4.960,-0.016);
+
+    % ============================================================
+    % —— the cold standing over all of it, owing nobody anything ————
+    % ============================================================
+    \fill[night!52!ink, opacity=0.16, path fading=south]
+      (-5.25,1.80) rectangle (5.25,1.20);
+    \fill[night!54!ink, opacity=0.20, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.34);
+    \fill[ash!40!night, opacity=0.07, path fading=east]
+      (-5.25,-1.80) rectangle (-3.80,1.80);
+
+    % ============================================================
+    % —— and what the line is, said flatly, in the wet quarter ————
+    % ============================================================
+    \node[font=\FellFont\itshape\small, text=vellum!54!faded, opacity=0.94,
+      anchor=west] at (-4.960,-1.612) {a stone under it, not a prop};
+  \end{scope}
+\end{tikzpicture}
