@@ -1427,6 +1427,11 @@ The two straw pallets on the loft's boards, laid along the middle where a man ca
 The far corner of the loft by the loft door, where the wind comes in at the threshold and the frost stands longest on the boards. On Frost 16, Y.H. 814 (Day 650) Tarn said the loft's corner was cold and he would sleep on the near side, and **nobody under the roof has ever named it**. It is a place of the room and not a place of the yard, and no figure is entered for it.
 **Relations:** In the south-east corner of the Debt Loft, between the sill and the loft door. Drawn on `atlas/the-debt-loft`.
 
+### the boards
+**Kind:** floor, ceiling. **Region:** the Vail kiln-house, Clay Yard, Low Kiln.
+The loft's floorboards, which are the ceiling of the room below: four nails, four and a knot the width of a thumb, and **three notes and a stop** when a weight comes up the loft stair. The boy has counted them from the wool for two years: four nails, four and a knot, three counts in three places that do not become one. They are the boards a man's boots cross that the child under them has never crossed, and they are heard and not seen.
+**Relations:** Over the room of the Vail kiln-house, under the two pallets of the Debt Loft. Drawn on `atlas/the-debt-loft`, in plan and in section.
+
 ### the straw of the loft
 **Kind:** straw, bedding store. **Region:** the Debt Loft, the Vail kiln-house.
 The loose straw kept at the loft's east end for the ticking of the two pallets and for the bed under the roof below, carried up by the loft door and not by the stair. A house that laid a foundling on the straw by its hearth knows exactly what the straw is worth and has never said.

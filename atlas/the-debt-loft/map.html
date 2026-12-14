@@ -310,14 +310,18 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
       var txp=1632+i*41, typ=514-Math.abs(txp-1928)*0.36;
       LN(txp,typ,txp+9,typ+4,{stroke:'#5f4a2e','stroke-width':0.7,opacity:0.35},gBld);
     }
+    /* the ridge beam, and the eaves standing out beyond the walls */
+    R(1914,398,28,12,{fill:WOOD2,stroke:INK,'stroke-width':1.2,opacity:0.95},gBld);
+    LN(1604,512,1660,514,{stroke:INK,'stroke-width':2.4,opacity:0.8},gBld);
+    LN(2196,514,2252,512,{stroke:INK,'stroke-width':2.4,opacity:0.8},gBld);
     /* the pallets in section */
     [[1660,1806],[2042,2188]].forEach(function(sp,idx){
       P([[sp[0],oy-2],[sp[0]+18,oy-26],[sp[0]+ (sp[1]-sp[0])*0.5,oy-34],
-         [sp[1]-18,oy-24],[sp[1],oy-2]],false,
-        {fill:'none',stroke:INK,'stroke-width':1.6,opacity:0.9},gBld);
-      for(i=0;i<10;i++){
+         [sp[1]-18,oy-24],[sp[1],oy-2]],true,
+        {fill:'#cfb686',stroke:INK,'stroke-width':1.6,opacity:0.9},gBld);
+      for(i=0;i<12;i++){
         LN(rr(sp[0]+8,sp[1]-8),oy-rr(4,26),rr(sp[0]+14,sp[1]-2),oy-rr(2,22),
-          {stroke:'#a98f5f','stroke-width':0.8,opacity:0.4},gBld);
+          {stroke:'#8f7547','stroke-width':0.8,opacity:0.5},gBld);
       }
       if(idx===1){ EL((sp[0]+sp[1])/2,oy-18,26,10,{fill:'#b39a68',opacity:0.4},gBld); }
     });
@@ -345,16 +349,14 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
     /* the wall the boots are turned to */
     R(2170,800,22,216,{fill:STONE2,stroke:INK,'stroke-width':1.1,opacity:0.9},gBld);
     for(i=0;i<12;i++){ LN(2174,812+i*17,2188,818+i*17,{stroke:'#8f754d','stroke-width':0.7,opacity:0.35},gBld); }
-    /* the stair: eight steps rising westwards into the dark */
-    for(i=0;i<8;i++){
-      var sxL=1812-i*29, sxR=sxL+58, syT=986-i*30, syB=syT+30;
-      R(sxL,syT,58,30,{fill:'#cdb98f',stroke:INK,'stroke-width':1.2,opacity:0.55},gBld);
+    /* the stair: six treads above the bottom step, rising westwards into the dark */
+    for(i=0;i<6;i++){
+      var sxL=1812-i*29, sxR=sxL+58, syT=986-i*34, syB=syT+34;
+      R(sxL,syT,58,34,{fill:'#cdb98f',stroke:INK,'stroke-width':1.2,opacity:0.55},gBld);
       LN(sxL,syT,sxR,syT,{stroke:INK,'stroke-width':2.4,opacity:0.9},gBld);
       LN(sxL,syT,sxR,syT,{stroke:PALE,'stroke-width':2.4,opacity:0.35},gBld);
       LN(sxL+2,syT+2,sxL+2,syB-2,{stroke:FADE,'stroke-width':0.7,opacity:0.32},gBld);
     }
-    /* the stringer under the treads */
-    LN(1870,1016,1634,776,{stroke:INK,'stroke-width':5,opacity:0.55},gBld);
     /* the bottom step, and the pale place where a man sat */
     R(1812,986,58,30,{fill:WOOD,stroke:INK,'stroke-width':2},gBld);
     EL(1841,1001,20,7,{fill:PALE,opacity:0.72},gBld);
