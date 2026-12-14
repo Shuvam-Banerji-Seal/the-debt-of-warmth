@@ -1,0 +1,281 @@
+\begin{tikzpicture}
+  % The chapter's heart: the clay dish set down at the door's width, one coal
+  % in it under drawn ash, and the flat hearth-stone standing at the flags'
+  % edge with the frost already in the hollow of it. Two things in one frame
+  % that each hold a hand's breadth of warmth --- and only one of them still
+  % holds it. Fire for fire, and no figure anywhere in the giving.
+  %
+  % The dish stands in the left two-thirds, low and wide, its mouth a shallow
+  % ellipse and its near face a thin crescent of clay below the lip. The coal
+  % is the only hot thing in the frame: a small dull gold in a black lump, and
+  % one pale stroke of a stranger's ash drawn across it. A thread of smoke goes
+  % up out of it and gives out before it reaches anything.
+  %
+  % The stone stands on edge to the right, square to the path, three-quarters
+  % turned: pale grey, colder than the room, its hollow a dark oval with the
+  % frost standing in the bottom of it and the warmth that was in it already
+  % gone to nothing. The dish's light lies across the flags between them and
+  % dies before it reaches the stone.
+  %
+  % No coin in the frame, no hand in the frame, no bread in the frame. Nothing
+  % is weighed here; nothing is priced. The two coals that crossed at that door
+  % are not both shown --- one went under a floor and is out of sight.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— the dark of the yard at the turn of the year, and the cold in it ————
+    % ============================================================
+    \fill[ink!78!night] (-5.25,-1.80) rectangle (5.25,1.80);
+    % the warmth off the coal, and how far it is allowed to go
+    \shade[inner color=gold!26!rubric, outer color=ink!78!night, opacity=0.42]
+      (-1.30,-0.40) ellipse [x radius=2.70, y radius=1.60];
+    % the cold standing off the stone, which owes nobody anything
+    \shade[inner color=ash!40!vellum, outer color=ink!78!night, opacity=0.16]
+      (3.00,-0.10) ellipse [x radius=1.55, y radius=1.70];
+    \fill[night!62!ink, opacity=0.34, path fading=south]
+      (-5.25,1.80) rectangle (5.25,0.62);
+    \fill[night!52!ink, opacity=0.22, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.28);
+    % the air's own unevenness, laid in and made nothing of
+    \foreach \sx/\sy/\srx/\sry/\so in {
+      -3.80/0.86/1.50/0.70/0.10, -0.40/1.20/1.60/0.58/0.08,
+      2.20/0.30/1.20/0.90/0.08, 4.40/1.00/1.10/0.60/0.06}{
+      \shade[inner color=ink!88!night, outer color=ink!78!night, opacity=\so]
+        (\sx,\sy) ellipse [x radius=\srx, y radius=\sry];
+    }
+
+    % ============================================================
+    % —— the flags: their face, their far edge, and the joints in them ————
+    % ============================================================
+    \shade[top color=faded!42!ink, bottom color=night!56!ink]
+      (-5.25,-1.80) rectangle (5.25,-0.60);
+    \draw[faded!22!ink, line width=0.74pt, opacity=0.34, line cap=round]
+      (-5.25,-0.604) .. controls (-2.20,-0.592) and (1.40,-0.618)
+      .. (5.25,-0.598);
+    \draw[vellum!90!white, line width=0.40pt, opacity=0.10, line cap=round]
+      (-5.25,-0.628) .. controls (-2.20,-0.616) and (1.40,-0.642)
+      .. (5.25,-0.622);
+    % the joints, running the way the flags were laid and not the way we look
+    \draw[faded!26!ink, line width=0.46pt, opacity=0.26, line cap=round]
+      (-5.25,-0.960) .. controls (-2.60,-0.926) and (0.80,-0.978)
+      .. (3.30,-0.936) .. controls (4.20,-0.926) and (4.80,-0.952)
+      .. (5.25,-0.944);
+    \draw[faded!26!ink, line width=0.40pt, opacity=0.20, line cap=round]
+      (-5.25,-1.380) .. controls (-2.20,-1.336) and (1.20,-1.398)
+      .. (3.60,-1.352) .. controls (4.40,-1.340) and (4.90,-1.362)
+      .. (5.25,-1.356);
+    \draw[faded!26!ink, line width=0.34pt, opacity=0.14, line cap=round]
+      (-5.25,-1.700) .. controls (-2.00,-1.664) and (1.60,-1.716)
+      .. (5.25,-1.680);
+    % the cross joints, short and never square
+    \foreach \jx/\jy/\jd in {-4.30/-0.980/0.150, -2.86/-0.980/0.140,
+      -0.90/-1.390/0.160, 1.62/-1.390/0.150, 4.36/-0.960/0.130}{
+      \draw[faded!26!ink, line width=0.36pt, opacity=0.16, line cap=round]
+        (\jx,\jy) .. controls ({\jx+0.020},{\jy+\jd/2}) and
+        ({\jx-0.014},{\jy+\jd}) .. ({\jx+0.030},{\jy+\jd});
+    }
+    % one flag cracked across itself, and nobody has mended it
+    \draw[faded!30!ink, line width=0.34pt, opacity=0.18, line cap=round]
+      (3.86,-1.36) .. controls (4.04,-1.42) and (4.16,-1.38) .. (4.30,-1.46)
+      .. controls (4.40,-1.52) and (4.52,-1.52) .. (4.64,-1.58);
+    % a few grits of the yard, and nothing made of them
+    \foreach \px/\py/\pr/\po in {-4.72/-0.760/0.014/0.16, -3.32/-1.120/0.012/0.14,
+      -2.24/-0.700/0.011/0.12, 0.34/-1.180/0.013/0.14, 1.06/-0.660/0.011/0.11,
+      2.42/-1.060/0.012/0.13, 4.10/-0.700/0.011/0.12, 4.72/-1.240/0.012/0.12}{
+      \fill[faded!44!ink, opacity=\po] (\px,\py) circle (\pr);
+    }
+
+    % ============================================================
+    % —— the light the coal puts down, and where it stops ————
+    % ============================================================
+    \fill[gold!48!faded, opacity=0.15, path fading=east]
+      (-1.90,-1.06) rectangle (2.24,-0.62);
+    \fill[gold!56!rubric, opacity=0.13, path fading=east]
+      (-1.90,-0.94) rectangle (0.86,-0.62);
+    % and the dark the dish keeps under it, in the light's own direction
+    \fill[night!46!ink, opacity=0.18, path fading=east]
+      (0.60,-1.34) -- (0.60,-1.02) -- (2.30,-1.06) -- (2.30,-1.30) -- cycle;
+
+    % ============================================================
+    % —— the clay dish: its body, its mouth, and the lip that holds light ————
+    % ============================================================
+    % what it puts down on the flags
+    \fill[night!52!ink, opacity=0.22]
+      (-1.45,-1.150) ellipse [x radius=1.32, y radius=0.120];
+    % the outer face of it: a thin crescent of clay under the near lip
+    \fill[rubric!42!faded]
+      (-2.75,-0.640)
+      .. controls (-2.70,-0.920) and (-2.20,-1.160) .. (-1.45,-1.160)
+      .. controls (-0.70,-1.160) and (-0.20,-0.920) .. (-0.15,-0.640)
+      -- cycle;
+    % the mouth: dark clay inside, lit warm on the side the coal is on
+    \fill[rubric!22!ink]
+      (-1.45,-0.640) ellipse [x radius=1.30, y radius=0.265];
+    \shade[inner color=gold!34!rubric, outer color=rubric!22!ink, opacity=0.30]
+      (-0.96,-0.660) ellipse [x radius=0.72, y radius=0.190];
+    \shade[inner color=night!70!ink, outer color=rubric!22!ink, opacity=0.28]
+      (-2.06,-0.680) ellipse [x radius=0.66, y radius=0.170];
+    % the far lip, drawn once and not broken
+    \draw[ink!62!black, line width=0.86pt, opacity=0.52, line cap=round]
+      (-2.750,-0.640) .. controls (-2.480,-0.372) and (-1.940,-0.376)
+      .. (-1.450,-0.376) .. controls (-0.960,-0.376) and (-0.420,-0.372)
+      .. (-0.150,-0.640);
+    \draw[faded!16!ink, line width=0.40pt, opacity=0.22, line cap=round]
+      (-2.680,-0.640) .. controls (-2.440,-0.418) and (-1.940,-0.420)
+      .. (-1.450,-0.420) .. controls (-0.960,-0.420) and (-0.460,-0.418)
+      .. (-0.220,-0.640);
+    % the near lip: thin, chipped, and taking the light in one stroke
+    \draw[ink!66!black, line width=0.92pt, opacity=0.56, line cap=round]
+      (-2.750,-0.640) .. controls (-2.460,-0.902) and (-1.960,-0.908)
+      .. (-1.450,-0.908) .. controls (-0.940,-0.908) and (-0.440,-0.902)
+      .. (-0.150,-0.640);
+    \draw[vellum!98!white, line width=0.92pt, opacity=0.30, line cap=round]
+      (-2.560,-0.800) .. controls (-2.340,-0.892) and (-2.040,-0.914)
+      .. (-1.820,-0.916);
+    \draw[vellum!92!white, line width=0.44pt, opacity=0.34, line cap=round]
+      (-1.140,-0.906) .. controls (-0.720,-0.902) and (-0.420,-0.830)
+      .. (-0.300,-0.736);
+    % the chip out of the near lip, and the pale clay it exposes
+    \fill[faded!22!vellum, opacity=0.54]
+      (-0.980,-0.892) -- (-0.884,-0.876) -- (-0.910,-0.918) -- (-1.020,-0.912)
+      -- cycle;
+    \draw[ink!60!black, line width=0.34pt, opacity=0.34, line cap=round]
+      (-1.020,-0.912) -- (-0.884,-0.876);
+    % the thumb that set it down, worn pale on the outer flank
+    \shade[inner color=vellum!60!white, outer color=rubric!42!faded, opacity=0.14]
+      (-0.62,-0.900) ellipse [x radius=0.22, y radius=0.110];
+    % the clay's own rings, pressed in when it was thrown
+    \draw[rubric!14!ink, line width=0.42pt, opacity=0.18, line cap=round]
+      (-2.42,-0.900) .. controls (-1.96,-1.062) and (-0.94,-1.062)
+      .. (-0.48,-0.900);
+    \draw[faded!14!vellum, line width=0.30pt, opacity=0.16, line cap=round]
+      (-2.36,-0.938) .. controls (-1.94,-1.086) and (-0.96,-1.086)
+      .. (-0.54,-0.938);
+
+    % ============================================================
+    % —— the coal under the ash: the one hot thing in the frame ————
+    % ============================================================
+    \shade[inner color=gold!86!rubric, outer color=rubric!22!ink, opacity=0.82]
+      (-1.020,-0.672) ellipse [x radius=0.210, y radius=0.118];
+    \fill[night!76!ink]
+      (-1.232,-0.600) .. controls (-1.190,-0.720) and (-1.120,-0.784)
+      .. (-1.020,-0.792) .. controls (-0.900,-0.796) and (-0.812,-0.720)
+      .. (-0.790,-0.618) .. controls (-0.850,-0.548) and (-0.960,-0.516)
+      .. (-1.070,-0.528) .. controls (-1.160,-0.538) and (-1.220,-0.556)
+      .. (-1.232,-0.600) -- cycle;
+    % the heat in its cracks, and the two that will not quite go out
+    \draw[gold!80!rubric, line width=0.62pt, opacity=0.60, line cap=round]
+      (-1.126,-0.616) .. controls (-1.070,-0.648) and (-1.010,-0.640)
+      .. (-0.966,-0.664);
+    \draw[gold!68!rubric, line width=0.44pt, opacity=0.44, line cap=round]
+      (-1.108,-0.690) .. controls (-1.050,-0.712) and (-0.982,-0.700)
+      .. (-0.930,-0.716);
+    \fill[gold!92!white, opacity=0.48] (-1.006,-0.660) circle (0.024);
+    \fill[gold!80!white, opacity=0.26] (-1.070,-0.686) circle (0.014);
+    % the stranger's ash, drawn over the top of it in one stroke
+    \draw[ash!52!vellum, line width=2.10pt, opacity=0.72, line cap=round]
+      (-1.214,-0.572) .. controls (-1.120,-0.594) and (-1.040,-0.560)
+      .. (-0.972,-0.580) .. controls (-0.902,-0.600) and (-0.846,-0.578)
+      .. (-0.798,-0.598);
+    \draw[ash!64!vellum, line width=0.70pt, opacity=0.40, line cap=round]
+      (-1.196,-0.596) .. controls (-1.100,-0.618) and (-1.020,-0.584)
+      .. (-0.952,-0.604);
+    % the ash's own dust lying in the mouth, and a flake of it at the lip
+    \foreach \ax/\ay/\ar/\ao in {-1.320/-0.620/0.014/0.26, -1.180/-0.540/0.011/0.22,
+      -0.900/-0.640/0.013/0.24, -0.820/-0.556/0.010/0.18, -1.060/-0.760/0.012/0.20}{
+      \fill[ash!54!vellum, opacity=\ao] (\ax,\ay) circle (\ar);
+    }
+
+    % ============================================================
+    % —— the smoke: one thread, and it gives out before anything ————
+    % ============================================================
+    \draw[ash!52!vellum, line width=1.30pt, opacity=0.16, line cap=round]
+      (-1.030,-0.500) .. controls (-0.900,-0.240) and (-1.140,0.020)
+      .. (-1.010,0.260) .. controls (-0.900,0.460) and (-1.070,0.600)
+      .. (-1.030,0.760);
+    \draw[ash!60!vellum, line width=0.50pt, opacity=0.24, line cap=round]
+      (-1.060,-0.480) .. controls (-0.940,-0.250) and (-1.150,-0.010)
+      .. (-1.030,0.210) .. controls (-0.940,0.400) and (-1.080,0.540)
+      .. (-1.050,0.680);
+
+    % ============================================================
+    % —— the flat hearth-stone: on edge, pale, and colder than the room ————
+    % ============================================================
+    % what it stands in
+    \fill[night!44!ink, opacity=0.28]
+      (2.930,-0.600) ellipse [x radius=0.54, y radius=0.085];
+    % the face of it, three-quarters turned, square to the path
+    \fill[ash!44!ink]
+      (2.550,-0.580) -- (2.650,0.600) -- (3.210,0.545) -- (3.300,-0.600)
+      -- cycle;
+    % the sliver of its top, and the frost sitting along it
+    \fill[ash!30!vellum]
+      (2.650,0.600) -- (2.800,0.720) -- (3.360,0.655) -- (3.210,0.545)
+      -- cycle;
+    % the thickness of it at the far side
+    \fill[ash!58!ink]
+      (3.300,-0.600) -- (3.375,-0.545) -- (3.360,0.655) -- (3.210,0.545)
+      -- cycle;
+    % the cold coming off its upper left, and the dark it keeps at its foot
+    \draw[ash!30!vellum, line width=0.86pt, opacity=0.44, line cap=round]
+      (2.552,-0.560) .. controls (2.586,-0.200) and (2.610,0.220)
+      .. (2.652,0.596);
+    \draw[ash!50!vellum, line width=0.48pt, opacity=0.30, line cap=round]
+      (2.560,-0.556) -- (2.800,0.718);
+    \fill[ink!72!black, opacity=0.24, path fading=north]
+      (2.550,-0.600) rectangle (3.360,-0.300);
+    % the grain of the stone, cut and left rough, and not smoothed
+    \foreach \gy in {0.420,0.180,-0.060,-0.300}{
+      \draw[ash!30!ink, line width=0.34pt, opacity=0.16, line cap=round]
+        ({2.575+\gy*0.075},{\gy}) .. controls ({2.900+\gy*0.075},{\gy+0.020})
+        .. ({3.285+\gy*0.075},{\gy-0.014});
+    }
+
+    % ============================================================
+    % —— the hollow of it: the warmth gone, the frost standing in it ————
+    % ============================================================
+    \shade[inner color=ink!74!black, outer color=ash!46!ink, opacity=0.66]
+      (2.920,0.050) ellipse [x radius=0.245, y radius=0.310];
+    \draw[ash!24!vellum, line width=0.54pt, opacity=0.40]
+      (2.920,0.050) ellipse [x radius=0.245, y radius=0.310];
+    % a hand's breadth of warmth, still in the upper part of it, almost gone
+    \shade[inner color=gold!40!faded, outer color=ink!74!black, opacity=0.16]
+      (2.930,0.170) ellipse [x radius=0.160, y radius=0.170];
+    % the frost, standing in the bottom of the hollow
+    \draw[ash!20!vellum, line width=1.10pt, opacity=0.62, line cap=round]
+      (2.760,-0.190) .. controls (2.840,-0.268) and (3.020,-0.268)
+      .. (3.086,-0.180);
+    \draw[vellum!98!white, line width=0.50pt, opacity=0.50, line cap=round]
+      (2.790,-0.172) .. controls (2.856,-0.230) and (3.000,-0.232)
+      .. (3.058,-0.166);
+    \foreach \fx/\fy/\fw/\fh/\fo in {
+      2.838/-0.088/0.052/0.030/0.54, 2.916/-0.126/0.044/0.026/0.46,
+      2.986/-0.084/0.048/0.028/0.52, 2.868/-0.024/0.036/0.022/0.40,
+      3.024/-0.032/0.040/0.024/0.44, 2.944/-0.030/0.030/0.020/0.34}{
+      \fill[ash!22!vellum, opacity=\fo] (\fx,\fy) ellipse [x radius=\fw, y radius=\fh];
+    }
+    % and one bright hair of it at the hollow's lower rim, unbroken
+    \fill[vellum!99!white, opacity=0.52] (2.912,-0.246) circle (0.020);
+    \fill[vellum!99!white, opacity=0.24] (2.960,-0.208) circle (0.012);
+    % the frost come over onto the top of it, thin, and not remarked
+    \draw[ash!26!vellum, line width=0.60pt, opacity=0.32, line cap=round]
+      (2.840,0.706) .. controls (2.980,0.700) and (3.100,0.686) .. (3.220,0.672);
+
+    % ============================================================
+    % —— the cold standing over all of it, owing nobody anything ————
+    % ============================================================
+    \fill[night!58!ink, opacity=0.20, path fading=south]
+      (-5.25,1.80) rectangle (5.25,1.10);
+    \fill[ash!40!night, opacity=0.08, path fading=west]
+      (2.10,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— and what the exchange was, said flatly, in the dark quarter ————
+    % ============================================================
+    \node[font=\FellFont\itshape\small, text=vellum!58!faded, opacity=0.94,
+      anchor=west] at (-4.920,1.180)
+      {fire for fire, and nothing counted};
+  \end{scope}
+\end{tikzpicture}
