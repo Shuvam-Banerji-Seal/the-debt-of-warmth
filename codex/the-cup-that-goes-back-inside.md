@@ -7,11 +7,11 @@ relates_to: [Sill, Low Kiln, High Kiln, Slate Row, the Court room, Greybank, the
 
 I keep birth-slates in Low Kiln and High Kiln and the yards between them, and I have kept them nineteen years. I am also the hand that goes out with the collector, because in this country the woman who writes a child into the world is the woman who stands by while the iron tube takes a measure back out of the house it came into, and no one at the Court has ever thought that a strange arrangement.
 
-I set this down because a clerk of the assessor's house stood at a door in High Kiln where I had just written a slate and asked what the women sang when the cup went round, and wrote the answer down while I was still saying it, and took the verbs out as he went. A song with the verbs taken out is not a song; it is a list of subjects with nobody doing anything to them. He has since had the leaf at the Court room and set his hand above mine, and I have put mine back underneath, as a hearth-maid puts a cloth back over a basin.
+I set this down because a clerk of the assessor's house stood at a door in High Kiln where I had just written a slate and asked what the women sang when the cup went round, and wrote the answer down while I was still saying it, and took the verbs out as he went. A song with the verbs taken out is not a song; it is a list of subjects with nobody doing anything to them. He has since set his hand above mine at the Court room, and I have put mine back underneath, as a hearth-maid puts a cloth back over a basin.
 
 # The manner of it
 
-- Standing, at the width of the door, with the leaf of the door between us and the room. Never sitting. A woman who sits down in a house where a child has just come will be asked to do the washing.
+- Standing, at the width of the door, with the leaf of the door between us and the room. Never sitting; a woman who sits down in a house that has just been brought to bed will be asked to do the washing.
 - After the slate is written and before the fire is banked. Not while the woman is still being worked on.
 - The cup is the house's own, and the house fills it once. It goes against the sun, hand to hand, and the hand that held the slate drinks last. No woman sets it down between hands, because a cup set down is a cup the house must pick up.
 - The name is not sung. Where the name would stand, hum it, and hum it low. A name hummed has no edges on it and cannot be carried off in a cuff.
@@ -22,7 +22,7 @@ I set this down because a clerk of the assessor's house stood at a door in High 
 
 # The song
 
-*Standing at the door's width with the cup in the left hand and the slate under the right. Refrain after every verse, said toward the room and not into it. The last line of the refrain is said last, by everybody, and is not sung.*
+*Standing at the door's width with the cup in the left hand and the slate under the right. Refrain after every verse, said toward the room and not into it. The last line is spoken by everybody and not sung.*
 
 The refrain, as the cup keeps it:
 
@@ -75,22 +75,22 @@ The refrain, as the cup keeps it:
 > Nobody says thank you at a door in this country.
 > The dark between houses is the same dark.
 
-There is a slit here, the width of a verse, cut clean through the leaf with the cord-knife. The clerk has written beside it in his narrow upright hand, and I have left his words where he set them.
+There is a slit here, the width of a verse, cut clean through the leaf with the cord-knife. The clerk has written beside it, and I have left his words where he set them.
 
 # What the clerk wrote
 
-He came up from Slate Row on the Account-day with the leaf in a wallet and his cuff soft from washing, and read it standing, as that office reads everything, as though the page were a man who might be about to sit down. He set his hand above mine and did not look at the slit.
+He came up from Slate Row on the Account-day with the leaf in a wallet and his cuff soft from washing, and read it standing, as though the page were a man who might be about to sit down. He set his hand above mine and did not look at the slit.
 
-- At *the day is the one thing I know* he wrote *date of entry; the day is the Keeping's*. The day is the one thing in that room nobody had to be told, and he has made it a thing that was given to me.
+- At *the day is the one thing I know* he wrote *date of entry; the day is the Keeping's*. The day is the one thing nobody had to be told, and he has made it a gift.
 - At *the name comes after, out of the house's mouth* he wrote *the name is the hearth's; the day is the Keeping's*. That is the truest line on the leaf and I have not crossed it out. It leaves out only the hand that writes both and is neither.
-- At *I give one and I do not keep it* he wrote *designation by the writer; no charge arises*. A name given by a woman at a door costs the house nothing and costs the woman something, and there is no column in his book for the second part.
+- At *I give one and I do not keep it* he wrote *designation by the writer; no charge arises*. A name given at a door costs the house nothing and costs the woman something, and there is no column for the second part.
 - At *we take the cup and we do not take the bread* he wrote *maintenance received; deduction at one in twelve*, and entered it. He has taken a twelfth of a cup of small ale off a house that had just been brought to bed, and washed the cup in the book after we had gone. The cup went back unwashed. His figure will stand in the account for years, and the cup stood on the shelf for one night.
 - At *He writes one day. I have stood in both* he wrote *the day is not divisible*. He is right. It is not divisible. It is only longer.
 - At the slit he wrote *verse wanting; no entry lies*. He has taken the whole of a winter and made it a want of paper.
 
 # What the old woman put underneath
 
-The thick charcoal belongs to a hearth-maid of the Low Kiln who has written slates longer than I have and has gone out with the tube in three districts. She pressed these in below the verses in the birth room, with the cup going round and nobody drinking, and would not read them over.
+The thick charcoal belongs to a hearth-maid of the Low Kiln who has written slates longer than I and gone out with the tube in three districts. She pressed these in below the verses, with the cup going round and nobody drinking, and would not read them over.
 
 > At *the name is the hearth's; the day is the Keeping's*: Eleven hundred days I have written and not one was mine. The name is the house's. The day is the child's. The clerk is neither, and has the best of the three, which is leaving it in a book.
 
@@ -100,7 +100,7 @@ The thick charcoal belongs to a hearth-maid of the Low Kiln who has written slat
 
 # At the head and in the gutter
 
-The tallow at the head is off the candle I write by, which is the house's and not mine. The grain dust in the gutter is off the weigh-slip this was copied on, a warrant voided in the Long Cold and given to me for the copying, because a voided leaf is worth nothing and a hearth-maid is worth less. The thread of grey cloth in the sewing came off the cloth the leaf is folded in. The round print on the second leaf is the warmed stone: it stood on the leaf while I found the fifth verse, and was cold before I had it, which is the order of a stone. The chip of slate in the crease is off the birth-slate the song was first set down on. The green bead is lead glaze, pressed in by a girl who came down from High Kiln with the water and has the sweetness at one mouth-corner, and who is not to be told what the bead is. The ring at the foot is small ale, set down at the first verse and never lifted, because the hand that held it was holding a child. The grey along the outer fold came off a cuff laid where no cuff has business lying in a birth room.
+The tallow at the head is off the candle I write by, which is the house's and not mine. The grain dust in the gutter is off the weigh-slip this was copied on, a warrant voided in the Long Cold and given to me for the copying, because a voided leaf is worth nothing and a hearth-maid is worth less. The thread of grey cloth in the sewing came off the cloth the leaf is folded in. The round print on the second leaf is the warmed stone: it stood there while I found the fifth verse, and was cold before I had it, which is the order of a stone. The chip of slate in the crease is off the birth-slate the song was first set down on. The green bead is lead glaze, pressed in by a girl come down from High Kiln with the water, who has the sweetness at one mouth-corner and is not to be told what the bead is. The ring at the foot is small ale, set down at the first verse and never lifted, because the hand that held it was holding a child. The grey along the outer fold came off a cuff laid where no cuff has business lying in a birth room.
 
 # The verse cut out of the leaf
 
@@ -116,7 +116,7 @@ The tallow at the head is off the candle I write by, which is the house's and no
 > and the hand that tied it can untie it.
 > This is the verse that is not in the leaf.
 
-Four women were asked what the verse was, and four said the same thing in four ways, and not one would set a hand to it.
+Four women were asked to say the verse, and four said it the same way in four voices, and not one would set a hand to it.
 
 # At the foot, in a hand nobody will own
 
@@ -125,4 +125,4 @@ Four women were asked what the verse was, and four said the same thing in four w
 > A house that opened its door has paid us, and we have paid it.
 > The dark between houses is the same dark.
 
-The leaf goes back into the birth-cloth and the cloth into the meal crock behind the lowest rack, where the damp does not come and the mice have not yet found it. Tomorrow there will be a door, and a voice through the wood asking whose house, and a slate on the bench before the face comes into it. I shall write the day first, because the day is the one thing I know; the clerk will have his figure and the house will have its name, and the cup will go round against the sun and will go back inside, and nobody will say thank you at the threshold.
+The leaf goes back into the birth-cloth and the cloth into the meal crock behind the lowest rack, where the damp does not come and the mice have not yet found it. Tomorrow there will be a door, and a voice through the wood asking whose house, and a slate on the bench before the face comes into it. I shall write the day first, because the day is the one thing I know, and the cup will go round against the sun and will go back inside, and nobody will say thank you at the threshold.
