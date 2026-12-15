@@ -1,0 +1,307 @@
+\begin{tikzpicture}
+  % The chapter's heart: a stone's a keeping --- the flat hearth-stone lying on
+  % the folded paper at the flags' edge, with the light standing in its hollow,
+  % and two rings of silt in the hollow holding that light and giving it back
+  % slowly. Two hands came to it in two days and neither put a hand out.
+  %
+  % Seen from a little above and close, so that the slab has a thickness you
+  % could trip on: the flags run out in their plates from under it, gone pale in
+  % one worn ring and sweating in their joints. The paper shows at the left and
+  % at the near edge, carried grey, creased twice, one corner gone soft, one
+  % turned up and laid down again. Off its rim to the right, the bare flags and
+  % one pale ring where a pail stood. No hand in the frame, no boot, no figure
+  % written anywhere in it, and the coin in the purse never shown.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— the flags, and the cold lying over them ————
+    % ============================================================
+    \fill[ash!30!vellum] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[top color=night!38!ink, bottom color=ash!34!vellum, opacity=0.30]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[inner color=ash!44!faded, outer color=ash!32!vellum, opacity=0.12]
+      (-0.20,-0.10) ellipse [x radius=4.60, y radius=1.70];
+
+    % ---- the plates: joints running away, no two of them true ----
+    \foreach \jx/\ja/\jo in {
+      -4.86/-0.06/0.30, -3.62/0.05/0.26, -2.40/-0.05/0.22,
+      -1.15/0.04/0.26, 0.28/-0.05/0.22, 1.62/0.05/0.24,
+      2.95/-0.04/0.22, 4.20/0.06/0.26, 4.96/-0.03/0.18}{
+      \draw[faded!26!ink, line width=0.60pt, opacity=\jo, line cap=round]
+        (\jx,1.80) .. controls ({\jx+\ja*0.35},{0.90})
+        and ({\jx+\ja*0.70},{-0.50}) .. ({\jx+\ja},-1.80);
+    }
+    % ---- and the cross-joints, in a few plates only ----
+    \foreach \ax/\ay/\bx/\by/\bo in {
+      -5.25/0.98/-3.62/0.94/0.22, -2.40/-0.22/-1.15/-0.26/0.20,
+      1.62/-0.58/2.95/-0.54/0.20, 2.95/1.28/5.25/1.24/0.20,
+      -3.62/-1.30/-2.40/-1.34/0.18}{
+      \draw[faded!26!ink, line width=0.50pt, opacity=\bo, line cap=round]
+        (\ax,\ay) .. controls ({0.5*(\ax+\bx)},{0.5*(\ay+\by)+0.05})
+        .. (\bx,\by);
+    }
+    % ---- the joints sweating: a pale bead along the dark of them ----
+    \foreach \jx/\ja/\jo in {
+      -3.62/0.05/0.20, -1.15/0.04/0.18, 0.28/-0.05/0.18,
+      2.95/-0.04/0.16, 4.20/0.06/0.18}{
+      \draw[ash!70!vellum, line width=0.44pt, opacity=\jo, line cap=round]
+        ({\jx+0.045},1.80) .. controls ({\jx+0.045+\ja*0.35},{0.90})
+        and ({\jx+0.045+\ja*0.70},{-0.50}) .. ({\jx+0.045+\ja},-1.80);
+    }
+    \foreach \px/\py/\pr/\po in {
+      -4.02/1.12/0.020/0.22, -1.84/0.44/0.017/0.18, 0.72/-0.86/0.019/0.18,
+      3.42/0.74/0.018/0.18, 4.62/-0.42/0.016/0.16, -2.86/-1.42/0.017/0.16,
+      1.18/1.34/0.015/0.14, -0.62/1.52/0.016/0.14}{
+      \fill[ash!56!vellum, opacity=\po] (\px,\py) circle (\pr);
+    }
+    % ---- grit, and nobody stooping for it ----
+    \foreach \px/\py/\pr/\po in {
+      -4.44/-0.74/0.013/0.22, -3.02/0.66/0.012/0.20, 1.24/-1.16/0.013/0.18,
+      3.78/-1.02/0.012/0.18, 4.34/1.42/0.011/0.16, -0.44/-1.56/0.012/0.16}{
+      \fill[faded!42!ash, opacity=\po] (\px,\py) circle (\pr);
+    }
+
+    % ============================================================
+    % —— the pale ring the wind wore, going round and going on ————
+    % ============================================================
+    \draw[ash!68!vellum, line width=1.40pt, opacity=0.09]
+      (-0.35,-0.02) ellipse [x radius=3.02, y radius=1.10];
+    \draw[ash!72!vellum, line width=0.44pt, opacity=0.09]
+      (-0.35,-0.02) ellipse [x radius=2.96, y radius=1.06];
+    % one pale ring off the right, where a pail's foot stood, and was carried in
+
+    % ============================================================
+    % —— the paper under it, carried grey, folded twice ————
+    % ============================================================
+    \begin{scope}[rotate=-15, shift={(-0.86,-0.28)}]
+      \fill[ink!82!black, opacity=0.20]
+        (-2.38,-1.12) .. controls (-1.00,-1.20) and (1.24,-1.16) .. (2.46,-1.04)
+        -- (2.40,0.82) .. controls (1.02,0.94) and (-1.22,0.90) .. (-2.44,0.80)
+        -- cycle;
+      \fill[vellum!80!white]
+        (-2.45,-1.02) .. controls (-1.00,-1.10) and (1.20,-1.06) .. (2.42,-0.94)
+        -- (2.36,0.92) .. controls (1.00,1.04) and (-1.20,1.00) .. (-2.48,0.90)
+        -- cycle;
+      \begin{scope}
+        \clip (-2.45,-1.02) .. controls (-1.00,-1.10) and (1.20,-1.06) .. (2.42,-0.94)
+          -- (2.36,0.92) .. controls (1.00,1.04) and (-1.20,1.00) .. (-2.48,0.90)
+          -- cycle;
+        % the grey of a thing carried a season in a coat, and no edge to it
+        \shade[top color=faded!36!ash, bottom color=vellum!90!white, opacity=0.52]
+          (-2.56,-1.20) rectangle (2.56,1.06);
+        \shade[inner color=faded!30!ash, outer color=vellum!90!white, opacity=0.30]
+          (1.72,0.44) ellipse [x radius=0.86, y radius=0.46];
+        % the soft corner, where the damp worked it
+        \shade[inner color=faded!38!ash, outer color=vellum!88!white, opacity=0.42]
+          (-2.06,-0.72) ellipse [x radius=0.56, y radius=0.30];
+        % the panel folded back along the near edge, and pressed with a thumb
+        \fill[faded!24!ash, opacity=0.18]
+          (-2.56,-1.20) rectangle (2.56,-0.84);
+        \draw[faded!30!ink, line width=0.46pt, opacity=0.34, line cap=round]
+          (-2.46,-0.842) .. controls (-0.60,-0.902) and (1.20,-0.856) .. (2.40,-0.766);
+        \draw[ash!76!vellum, line width=0.40pt, opacity=0.32, line cap=round]
+          (-2.46,-0.884) .. controls (-0.60,-0.944) and (1.20,-0.898) .. (2.40,-0.808);
+        % the two creases, pressed with a thumbnail and not an iron
+        \draw[faded!28!ink, line width=0.50pt, opacity=0.26, line cap=round]
+          (-1.02,-1.08) .. controls (-0.96,-0.20) and (-0.94,0.40) .. (-0.90,1.02);
+        \draw[ash!74!vellum, line width=0.40pt, opacity=0.30, line cap=round]
+          (-0.95,-1.08) .. controls (-0.89,-0.20) and (-0.87,0.40) .. (-0.83,1.02);
+        \draw[faded!28!ink, line width=0.44pt, opacity=0.22, line cap=round]
+          (0.56,-1.08) .. controls (0.48,-0.20) and (0.46,0.40) .. (0.42,1.00);
+        % the far corner turned up by the wind once, and laid down again
+        \fill[vellum!92!white, opacity=0.50]
+          (2.30,-0.90) .. controls (2.42,-0.74) and (2.42,-0.48) .. (2.34,-0.32)
+          .. controls (2.22,-0.48) and (2.20,-0.72) .. (2.24,-0.90) -- cycle;
+      \end{scope}
+      % its edge, all the way round, soft and a little furred
+      \draw[faded!30!ink, line width=0.46pt, opacity=0.34, line cap=round]
+        (-2.45,-1.02) .. controls (-1.00,-1.10) and (1.20,-1.06) .. (2.42,-0.94);
+      \draw[ash!72!vellum, line width=0.36pt, opacity=0.24, line cap=round]
+        (2.46,-0.96) -- (2.40,0.90);
+      % the fold's thickness standing under the near edge
+      \draw[ash!70!vellum, line width=0.42pt, opacity=0.26, line cap=round]
+        (-2.44,-1.055) .. controls (-1.00,-1.135) and (1.20,-1.095) .. (2.40,-0.975);
+    \end{scope}
+
+    % ============================================================
+    % —— the stone: a keeping, and it weighs what a stone weighs ————
+    % ============================================================
+    \begin{scope}[rotate=-6, shift={(-0.62,0.02)}]
+      % what it keeps of the light, lying off its own near edge
+      \fill[ink!84!black, opacity=0.22]
+        (-2.10,-0.90) .. controls (-0.10,-0.98) and (0.94,-1.00) .. (2.02,-0.72)
+        .. controls (1.60,-0.58) and (0.90,-0.52) .. (-0.10,-0.50)
+        .. controls (-1.10,-0.50) and (-1.94,-0.58) .. (-2.10,-0.90) -- cycle;
+
+      % the wall of the slab, standing between the flags and the top
+      \fill[ash!30!faded]
+        (-2.18,-0.66) -- (-0.10,-0.70)
+        .. controls (0.90,-0.72) and (1.84,-0.66) .. (2.08,-0.40)
+        -- (2.04,-0.68)
+        .. controls (1.80,-0.94) and (0.90,-1.00) .. (-0.10,-0.98)
+        .. controls (-1.10,-0.96) and (-2.04,-0.94) .. (-2.20,-0.90)
+        -- cycle;
+      \begin{scope}
+        \clip (-2.18,-0.66) -- (-0.10,-0.70)
+          .. controls (0.90,-0.72) and (1.84,-0.66) .. (2.08,-0.40)
+          -- (2.04,-0.68)
+          .. controls (1.80,-0.94) and (0.90,-1.00) .. (-0.10,-0.98)
+          .. controls (-1.10,-0.96) and (-2.04,-0.94) .. (-2.20,-0.90)
+          -- cycle;
+        \shade[left color=ash!26!faded, right color=ink!40!faded, opacity=0.42]
+          (-2.24,-1.02) rectangle (2.12,-0.36);
+        % it sits in its own shadow at the foot, and the shadow is all there is
+        \shade[top color=ink!60!faded, bottom color=ash!30!faded, opacity=0.30]
+          (-2.24,-1.04) rectangle (2.12,-0.60);
+      \end{scope}
+      % the wall's own grain, laid along it and made nothing of
+      \foreach \hx/\hy/\hl/\ho in {
+        -1.72/-0.82/0.34/0.26, -1.02/-0.86/0.40/0.22,
+        -0.18/-0.88/0.36/0.20, 0.72/-0.86/0.38/0.20, 1.54/-0.80/0.30/0.22}{
+        \draw[faded!34!ash, line width=0.30pt, opacity=\ho, line cap=round]
+          ({\hx-0.5*\hl},{\hy}) -- ({\hx+0.5*\hl},{\hy-0.014});
+      }
+
+      % the top face
+      \fill[ash!30!faded]
+        (-2.18,-0.66) .. controls (-2.30,-0.16) and (-2.24,0.28) .. (-2.04,0.56)
+        .. controls (-1.74,0.74) and (-0.80,0.68) .. (0.10,0.70)
+        .. controls (1.00,0.72) and (1.78,0.62) .. (2.04,0.44)
+        .. controls (2.22,0.24) and (2.22,-0.14) .. (2.08,-0.40)
+        .. controls (1.84,-0.66) and (0.90,-0.72) .. (-0.10,-0.70)
+        .. controls (-1.10,-0.68) and (-2.02,-0.70) .. (-2.18,-0.66) -- cycle;
+      \begin{scope}
+        \clip (-2.18,-0.66) .. controls (-2.30,-0.16) and (-2.24,0.28) .. (-2.04,0.56)
+          .. controls (-1.74,0.74) and (-0.80,0.68) .. (0.10,0.70)
+          .. controls (1.00,0.72) and (1.78,0.62) .. (2.04,0.44)
+          .. controls (2.22,0.24) and (2.22,-0.14) .. (2.08,-0.40)
+          .. controls (1.84,-0.66) and (0.90,-0.72) .. (-0.10,-0.70)
+          .. controls (-1.10,-0.68) and (-2.02,-0.70) .. (-2.18,-0.66) -- cycle;
+        % it is coldest at the two ends, and the middle holds the day
+        \shade[left color=faded!38!ash, right color=faded!38!ash, middle color=ash!22!faded,
+          opacity=0.46] (-2.36,-0.82) rectangle (2.24,0.82);
+        \shade[top color=ash!30!faded, bottom color=ash!18!faded, opacity=0.24]
+          (-2.36,-0.82) rectangle (2.24,0.82);
+        % the weathering: soft hollows, and no tool ever struck them
+        \shade[inner color=faded!28!ash, outer color=ash!26!faded, opacity=0.28]
+          (1.34,0.30) ellipse [x radius=0.62, y radius=0.22];
+        \shade[inner color=faded!26!ash, outer color=ash!26!faded, opacity=0.24]
+          (-1.74,-0.34) ellipse [x radius=0.52, y radius=0.20];
+        % one hairline, running from the rim and stopping
+        \draw[faded!26!ink, line width=0.30pt, opacity=0.26, line cap=round]
+          (1.92,0.06) .. controls (1.60,0.02) and (1.36,0.08) .. (1.14,0.02);
+        % the face's grain: a scratch here, a pale fleck there, nothing read into it
+        \foreach \ax/\ay/\bx/\by/\ao in {
+          -1.46/0.36/-1.12/0.30/0.18, -0.96/-0.42/-0.62/-0.46/0.14,
+          0.62/0.52/0.96/0.50/0.12, 1.44/-0.10/1.68/-0.16/0.12}{
+          \draw[faded!30!ink, line width=0.24pt, opacity=\ao, line cap=round]
+            (\ax,\ay) -- (\bx,\by);
+        }
+        \foreach \px/\py/\pr/\po in {
+          -1.62/0.14/0.016/0.20, -0.72/0.56/0.013/0.16, 0.34/-0.56/0.015/0.18,
+          1.16/0.28/0.012/0.14, 1.68/-0.28/0.013/0.16}{
+          \fill[ash!60!vellum, opacity=\po] (\px,\py) circle (\pr);
+        }
+
+        % ---- the hollow, up, holding what the weather put in it ----
+        \shade[inner color=faded!26!ash, outer color=ash!32!faded, opacity=0.44]
+          (-0.24,0.04) ellipse [x radius=1.24, y radius=0.46];
+        % the floor of it, a shade under the face and never a bowl
+        \fill[faded!16!ash, opacity=0.22]
+          (-0.24,0.02) ellipse [x radius=1.12, y radius=0.40];
+        % the far wall casts down into it, and the near wall catches the day
+        \fill[ink!72!faded, opacity=0.16]
+          (-1.46,0.04) .. controls (-1.44,0.34) and (-0.88,0.50) .. (-0.24,0.50)
+          .. controls (0.46,0.50) and (0.98,0.34) .. (0.98,0.04)
+          .. controls (0.86,0.30) and (0.34,0.42) .. (-0.24,0.42)
+          .. controls (-0.82,0.42) and (-1.34,0.30) .. (-1.46,0.04) -- cycle;
+        \draw[vellum!96!white, line width=0.80pt, opacity=0.26, line cap=round]
+          (-1.32,-0.10) .. controls (-0.90,-0.38) and (0.36,-0.38) .. (0.86,-0.10);
+        % the lip, standing a little proud of the face all the way round
+        \draw[ash!62!vellum, line width=0.70pt, opacity=0.24, line cap=round]
+          (-1.46,0.04) .. controls (-1.44,0.32) and (-0.88,0.48) .. (-0.24,0.48)
+          .. controls (0.44,0.48) and (0.96,0.32) .. (0.98,0.04);
+        % the two rings of silt, one inside the other, never quite round
+        \draw[faded!36!ink, line width=2.10pt, opacity=0.34, line cap=round,
+          decorate, decoration={random steps,segment length=3.2pt,amplitude=0.45pt}]
+          (-0.24,0.020) ellipse [x radius=0.94, y radius=0.335];
+        \draw[faded!34!ink, line width=1.30pt, opacity=0.30, line cap=round,
+          decorate, decoration={random steps,segment length=2.8pt,amplitude=0.35pt}]
+          (-0.26,0.015) ellipse [x radius=0.52, y radius=0.175];
+        % and the light standing in it, and not going anywhere
+        \shade[inner color=vellum!98!white, outer color=faded!22!ash, opacity=0.42]
+          (-0.12,-0.120) ellipse [x radius=0.27, y radius=0.078];
+        \draw[vellum!96!white, line width=0.70pt, opacity=0.26, line cap=round]
+          (-1.283,-0.144) arc [start angle=206, end angle=330, x radius=1.16, y radius=0.420];
+        % what the weather left at the rings' edge, grit and a little reed
+        \foreach \px/\py/\pr/\po in {
+          -1.02/0.20/0.014/0.24, -0.62/0.31/0.012/0.20, 0.30/0.28/0.013/0.22,
+          0.56/-0.14/0.011/0.18, -0.80/-0.18/0.012/0.18, -0.02/-0.26/0.013/0.20,
+          -0.36/0.10/0.010/0.16}{
+          \fill[faded!40!ink, opacity=\po] (\px,\py) circle (\pr);
+        }
+      \end{scope}
+
+      % the rim, all the way round, chipped at the near left
+      \draw[ink!48!faded, line width=0.88pt, opacity=0.58, line cap=round]
+        (-2.18,-0.66) .. controls (-2.30,-0.16) and (-2.24,0.28) .. (-2.04,0.56);
+      \draw[ink!46!faded, line width=0.84pt, opacity=0.52, line cap=round]
+        (-2.04,0.56) .. controls (-1.74,0.74) and (-0.80,0.68) .. (0.10,0.70);
+      \draw[ink!46!faded, line width=0.84pt, opacity=0.50, line cap=round]
+        (0.10,0.70) .. controls (1.00,0.72) and (1.78,0.62) .. (2.04,0.44);
+      \draw[ink!44!faded, line width=0.94pt, opacity=0.60, line cap=round]
+        (2.04,0.44) .. controls (2.22,0.24) and (2.22,-0.14) .. (2.08,-0.40);
+      \draw[ink!44!faded, line width=1.00pt, opacity=0.64, line cap=round]
+        (2.08,-0.40) .. controls (1.84,-0.66) and (0.90,-0.72) .. (-0.10,-0.70);
+      \draw[ink!44!faded, line width=1.00pt, opacity=0.64, line cap=round]
+        (-0.10,-0.70) .. controls (-1.10,-0.68) and (-2.02,-0.70) .. (-2.18,-0.66);
+      % the pale of it catching the sky along the far edge
+      \draw[ash!70!vellum, line width=0.44pt, opacity=0.34, line cap=round]
+        (-2.12,-0.62) .. controls (-2.22,-0.16) and (-2.16,0.26) .. (-1.98,0.50);
+      \draw[ash!70!vellum, line width=0.34pt, opacity=0.24, line cap=round]
+        (2.02,0.32) .. controls (2.14,0.16) and (2.14,-0.10) .. (2.02,-0.32);
+      % a bite out of the near left, where something broke it before it was kept
+      \fill[ash!30!vellum]
+        (-1.32,-0.676) .. controls (-1.20,-0.706) and (-1.06,-0.700) .. (-0.98,-0.670)
+        .. controls (-1.08,-0.646) and (-1.22,-0.646) .. (-1.32,-0.676) -- cycle;
+      \draw[faded!28!ink, line width=0.34pt, opacity=0.30, line cap=round]
+        (-1.32,-0.676) .. controls (-1.20,-0.706) and (-1.06,-0.700) .. (-0.98,-0.670);
+    \end{scope}
+
+    % ============================================================
+    % —— off its rim: bare flags, and one pale ring a pail made ————
+    % ============================================================
+    \draw[ash!64!vellum, line width=0.58pt, opacity=0.16]
+      (3.42,-0.44) ellipse [x radius=0.40, y radius=0.132];
+    \draw[ash!66!vellum, line width=0.26pt, opacity=0.11]
+      (3.44,-0.444) ellipse [x radius=0.33, y radius=0.106];
+    % and the smell of rain standing in the yard and not falling: a little dark
+    \shade[inner color=ink!72!faded, outer color=ash!32!vellum, opacity=0.14]
+      (2.30,-1.20) ellipse [x radius=1.40, y radius=0.34];
+
+    % ============================================================
+    % —— the cold closing in at the edges of the frame ————
+    % ============================================================
+    \fill[ink!80!faded, opacity=0.16, path fading=east]
+      (-5.25,-1.80) rectangle (-4.60,1.80);
+    \fill[ink!80!faded, opacity=0.18, path fading=west]
+      (4.62,-1.80) rectangle (5.25,1.80);
+    \fill[ink!84!faded, opacity=0.18, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.46);
+    \fill[night!58!ink, opacity=0.20, path fading=south]
+      (-5.25,1.80) rectangle (5.25,1.34);
+
+    % ============================================================
+    % —— and what the stone is, said flatly, low under it ————
+    % ============================================================
+    \draw[faded!40!ink, line width=0.40pt, opacity=0.28, line cap=round]
+      (-2.96,-1.594) -- (-2.40,-1.594);
+    \draw[faded!40!ink, line width=0.40pt, opacity=0.28, line cap=round]
+      (2.40,-1.594) -- (2.96,-1.594);
+    \node[font=\FellFont\itshape\small, text=faded!78!ink, opacity=0.94,
+      anchor=center] at (0,-1.600)
+      {it doesn’t spoil, and a stone doesn’t spoil it};
+  \end{scope}
+\end{tikzpicture}
