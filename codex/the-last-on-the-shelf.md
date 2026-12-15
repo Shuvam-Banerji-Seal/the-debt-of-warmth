@@ -1,15 +1,15 @@
 ---
 title: The Last on the Shelf, Being a Letter from Ord Stirk, Boot-Maker at Stonemouth, to His Sister Sonna at the North Bank in Sill, Concerning the Old Man's Boots, a Boy's Term at the Tile-Yard, the Last That Was Their Father's, and the Leather That Came Up in the Toe of a Boot; with Her Answer in the Margin, the Toll-Keeper's Chalk, and a Boot Scratched with a Nail
-kind: A private letter written in iron-gall on the back of a boot-pattern cut from stout paper, the boot drawn on the front showing through at the folds; folded twice and tied with a waxed end, carried down to Sill on the lime cart, answered in the margin in a small pressed hand, opened at the bridge toll and chalked there, and kept since in the pattern-box under the boot-bench at Stonemouth; with a tallow thumb at the head, a black seam of wax along the fold, a nail-hole where it hung on the bench, a tide-line from the thaw, the toll-keeper's chalk on the heel of the boot that came with it, and a boot scratched with a nail in the lower margin
-provenance: Written at Stonemouth on the twenty-second of Stone, Y.H. 814, by Ord Stirk, a boot-maker of that village, to his sister Sonna at the North Bank in Sill; carried down on the lime cart on the twenty-third, answered in her hand along the margin, and returned with the leather on the twenty-eighth; the boots went down on the thirtieth, before the Five. It survives in the pattern-box under the bench at Stonemouth, the iron-gall gone brown at the head, the paper soft at the folds, a tallow thumb at the corner, a black line of wax down the second fold, a nail-hole where it hung on the bench, a water-line across the foot from the thaw of Y.H. 815, the toll-keeper's chalk *worn, no toll* on the heel of the outgrown boot, and the boy's boot scratched through the paper at the lower margin
+kind: A private letter written in iron-gall on the back of a boot-pattern cut from stout paper, the boot drawn on the front showing through at the folds; folded twice and tied with a waxed end, carried down to Sill on the lime cart, answered in the margin in a small hard hand, opened at the bridge toll, where the boot that came up with it was chalked, and kept since in the pattern-box under the boot-bench at Stonemouth; with a tallow thumb at the head, a black seam of wax along the fold, a nail-hole where it hung on the bench, a tide-line from the thaw, the toll-keeper's chalk on the heel of the outgrown boot, and a boot scratched with a nail in the lower margin
+provenance: Written at Stonemouth on the twenty-second of Stone, Y.H. 814, by Ord Stirk, a boot-maker of that village, to his sister Sonna at the North Bank in Sill; carried down on the lime cart on the twenty-third, answered in her hand along the margin, and returned with the leather on the twenty-eighth; the boots went down on the thirtieth, before the Five. It survives in the pattern-box under the bench at Stonemouth, the iron-gall gone brown at the head, the paper soft at the folds, a tallow thumb at the corner, a black line of wax down the second fold, a nail-hole where it hung on the bench, a water-line across the foot from the thaw of Y.H. 815, the toll-keeper's chalk *worn, no toll* on the heel of the outgrown boot, and the boy's drawing of a boot scratched through the paper at the lower margin
 relates_to: [Stonemouth, Sill, the North Bank, the Cross, the tile-yard, the quarry, the lime kilns, the lime cart, the Ferr, the Ilm, the bridge toll, the Five, the Opening of the Slates, a term, clay-bound, bit, mark, alder, hemp, beeswax, tallow, hobnails, the last, the boot-pattern, Grath]
 ---
 
 To Sonna at the North Bank, from Ord at Stonemouth.
 
-I write on the back of a boot-pattern because the pattern is the shop's and the letter is mine, and there is more paper in the shop than in my coat. The boot on the other side is a quarry boot for a man with a high instep and a square toe. Do not look at it and think it is yours. The hand is bad. The gall has grit in it from the bench, and where the pen caught I have gone over the word twice, so if you find a word thickened it is not the shop's opinion of itself. It is the shop's dust.
+I write on the back of a boot-pattern because the pattern is the shop's and the letter is mine, and there is more paper in the shop than in my coat. The boot on the other side is a quarry boot for a man with a high instep and a square toe. Do not look at it and think it is yours. The hand is bad. The gall has grit in it from the bench, and where the pen caught I have gone over the word twice, so if you find a word thickened, put it down to the gall and not to the hand.
 
-The shop is above the weigh-bench, under the lime bank, and the dust comes down off the bank in the dry weather and gets into the wax. I have a cough the lime-wife calls the white cough and I call the rent. The quarrymen want a sole as thick as a thumb and a heel like a wedge, because they stand on stone all day and their feet spread. The clay men want the opposite, and it is the clay men who keep me in bits. A boot is not a bucket. You cannot make the one do the work of the other and say the difference is a matter of taste.
+The shop is above the weigh-bench, under the lime bank, and the dust comes down off the bank in the dry weather and gets into the wax. I have a cough the woman at the lime yard calls the white cough and I call the rent. The quarrymen want a sole as thick as a thumb and a heel like a wedge, because they stand on stone all day and their feet spread. The carters want the opposite, and it is the carters who keep me in bits. A boot is not a bucket. You cannot make the one do the work of the other and say the difference is a matter of taste.
 
 The lime cart brought your word on the twenty-first. I have the old man's boots here on the bench, and I have had them since the spring he died, and I know what you want done with them. I am not going to do it.
 
@@ -19,7 +19,7 @@ I have turned them over. The left heel is worn through at the outer corner to th
 
 I know what I am refusing. I wore them at twelve, and I have the corn yet, on the little toe's side, where the old man's right foot went in. I am not going to give it to Birk.
 
-There are three lasts on the shelf above the bench. The old man's is the broadest. It is alder, because alder does not split when the awl goes in, and it has gone dark at the heel where his hand held it. The old man's last made the pair he died in. Mine is the one with the notch out of the heel where I took the wood too far at twenty. The boy's is the smallest. I cut it the winter he was five, when you brought him up on the cart and he stood in the shavings and would not put his foot down. I have not cut a last since.
+There are three lasts on the shelf above the bench. The old man's is the broadest. It is alder, because alder does not split when the awl goes in, and it has gone dark at the heel where his hand held it. The old man's last made the pair he died in. Mine is the one with the notch out of the heel where I took the wood too far at twenty. The boy's is the smallest. I cut it the winter he was five, when you brought him up on the cart and he stood in the shavings and would not put his foot down. I have not cut a child's last since.
 
 Your district will say a last holds a man's luck, and that cutting it down lets the luck out. I do not care about the luck. I care that a last is a foot's copy and not a block of wood. I can cut an inch off the toe of a last. I cannot take the width out of the instep without taking the wood out, and then it is a block, and a boot made on a block is a boot for a foot that does not have to bend.
 
@@ -31,14 +31,14 @@ So this is what I am asking. Gurd has the side with the mark burned in it, the o
 
 Do not tell Gurd it is for me. Tell him it is for the boy's term, which is true, and let him think the leather is a gift to his son and not to his wife's brother. If he will not give it, send me the price and I will pay it at the thaw. If I cannot pay it, I will mend his boots for a year for nothing, and he can hold me to that at the Cross.
 
-I am not doing this because I am soft about the old man. He was not a kind man, and the boots are the only thing of his I kept. I am doing it because the boy is going into a clay yard and the old boots are nailed for stone. Nails are for stone. In the clay the clay takes the nail and the foot goes on and the sole stays where it was put. He would be barefoot by the third day and lame by the tenth.
+I am not doing this because I am soft about the old man. He was not a kind man, and the boots are the only thing of his I kept. I am doing it because the boy is going into the tile-yard below the Cross and the old boots are nailed for stone. Nails are for stone. In the clay the clay takes the nail and the foot goes on and the sole stays where it was put. He would be barefoot by the third day and lame by the tenth.
 
 Send the cord. Send the leather if you can. Do not send the boots back. I will keep them.
 
 Your brother,
 Ord.
 
-# In the margin, in a small pressed hand, the letters leaning back
+# In the margin, in a small hard hand, the letters pressed into the paper
 
 Ord. The boots are with you, so do not write to me about the chest. I sold the old man's coat in Frost for two bits and a cheese, and I did not write to you because I knew the letter I would get. The two bits went on the boy's term and the cheese went on the table, and neither of them was sentiment.
 
@@ -66,7 +66,7 @@ In the toll-keeper's chalk, the letters large and gone soft in the wet:
 
 The leather came up on the twenty-eighth. It was sound at the sole and the mark was in the middle, as she said. The boots went down on the thirtieth before the Five. The boy has not written. The carters say he is at the yard and has not been lame.
 
-The old man's last is on the shelf. I have not cut it. The old boots are in the chest.
+The old man's last is on the shelf. I have not cut it. The old boots are in my chest.
 
 # In the lower margin, scratched with a nail
 
