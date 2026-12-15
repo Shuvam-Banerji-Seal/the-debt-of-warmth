@@ -5,7 +5,7 @@ provenance: Chalked and wiped at the birth-flower shrine at the low end of Low K
 relates_to: [the Return, the First Breaking, the Nine Who Kept, the Hearth, the Waste, the measure, the whole return, the thin return, the common, the collector, cold iron, the tube, the bank, the deduction, one in twelve, one in three, the levy, the notice, the bell at the Cross, the clean voice, the Remembering, the Ash, the warmed stone, the full note, the flat note, the First Firing, the birth-flower, the birth-slate, the hearth-maids, the shrine, Low Kiln, Sill, the Clay Yard, Slate Row, Greybank]
 ---
 
-I chalk the askings on the board behind the birth-flower curtain and wipe them off before the light goes. Nineteen years of that. The board has gone pale where the chalk has been and dark where it has not, so the pale part is the shape of four fingers and a thumb, and nobody here remarks on it, because a board behind a curtain is not a thing people remark on. I chalk and I wipe because a lesson left standing is a lesson that can be copied, and a thing copied goes up the clay road and comes back with a figure on it. That is not a superstition in this end of Low Kiln. It is the whole history of the levy.
+I chalk the askings on the board behind the birth-flower curtain and wipe them off before the light goes. Nineteen years of that. The board has gone pale where the chalk has been and dark where it has not, so the pale part is the shape of four fingers and a thumb, and nobody here remarks on it, because a board behind a curtain is not a thing people remark on. I chalk and I wipe because a lesson left standing is a lesson that can be copied, and a thing copied goes up the clay road and comes back with a figure on it. That is not a superstition here. It is the whole history of the levy.
 
 What follows is on paper for one reason, and the reason is not mine. At nine I could not get the third asking into my head, and thought the fault lay in my memory and not in the asking, so I copied the board out in chalk on the back of a birth-rubbing, badly, and put it in the slate-box. The maid who kept the box that year did not burn it. I have kept it nineteen years and not burnt it either, which is the whole of my defence and I do not offer it as a good one.
 
@@ -15,7 +15,6 @@ What follows is on paper for one reason, and the reason is not mine. At nine I c
 - The children put up the left hand, palm out, and count the askings on the fingers, beginning at the little finger. The right hand is the hand that works, and a lesson put into the working hand gets used as a tool and worn out.
 - Four fingers are asked. The thumb is folded across the palm and is not asked, because the thumb is the finger that holds the cup while the eye is somewhere else.
 - A child who answers well is given the chalk and chalks the next asking out herself. That is why the board was never twice the same, and why a fair copy of it is worth nothing.
-- Every asking is given twice: long for the shrine, and short for the road, short enough to say while a cart goes by.
 - Nobody is corrected in front of a stranger. A wrong answer said in front of the district becomes the district's answer, and the district's answers keep better than ours.
 - If the collector's clerk comes, the board is wiped before he is through the door. If the priest comes, it is not. A priest forgets a thing he has seen. A clerk writes it down.
 
@@ -33,7 +32,7 @@ What follows is on paper for one reason, and the reason is not mine. At nine I c
 
 *What is chalked.* Under the Keel is a chamber of stone that was found already warm. No hand lit it. It did not begin in a house. What is in you was in the ground before it was in your mother, and will be in the ground after, and the ground is not a thief. It is a keeping.
 
-*What I say after.* We say *keeping* to the children and *bank* to the clerks: the same work done differently, which is the whole of Grath. The small one's *in my mother* I chalked in the margin and did not rub out. A priest would strike it. I would write it in again, which is why he has not.
+*What I say after.* We say *keeping* to the children and *bank* to the clerks: the same work done differently, which is the whole of Grath. The small one's *in my mother* I chalked in the margin and did not rub out. A priest would strike it; I would write it in again.
 
 ## II. On the ring finger: why is it cracked?
 
@@ -59,7 +58,7 @@ What follows is on paper for one reason, and the reason is not mine. At nine I c
 
 *What is chalked.* Tap it with the knuckle and do not lean over it. Whole answers full. Cracked answers flat, a small dead sound that stops at the surface and will not go through. A good repair answers nearly full and never quite; the nearly is the honest sound, the full one is the liar's.
 
-*What I say after.* They know this asking before they are taught it, because it is the First Firing's test at twelve and every child in the yard has watched an older brother knock a pot and hold his breath. A child of nine who can tell a flat note from a full is not learning the Return; she is learning her trade, and no priest has got the two apart. The smallest child's line I chalked in a place of its own: I have leaned over a pot and heard nothing, and heard it plain the moment I stopped wanting it, and I will not tell a child she is wrong about a thing I have done myself.
+*What I say after.* They know this asking before they are taught it, because it is the First Firing's test at twelve and every child in the yard has watched an older brother knock a pot and hold his breath. A child of nine who can tell a flat note from a full is not learning the Return; she is learning her trade, and no priest has got the two apart. The smallest child's line I chalked in a place of its own: I have leaned over a pot and heard nothing, and heard it plain the moment I stopped wanting it.
 
 ## IV. On the forefinger: who comes for it?
 
@@ -77,13 +76,13 @@ Here the clerk's strip is pasted over my chalk, and I have left it, and the past
 
 > ONE IN TWELVE, AS THE NOTICE SAYS. --- *printed, in the flat letters they cut at Greybank*
 >
-> one in three, and the bell goes four and a gap either way. --- *chalked under it, in the yard's hand, still coming up through the paste*
+> one in three, and the bell goes four, four and a gap either way. --- *chalked under it, in the yard's hand, still coming up through the paste*
 
-*What I say after.* Both figures are read at that block by the same mouth, and the mouth does not stop between them, and the bell does not stop either. I have chalked this asking nineteen years and never chalked the figure that is paid, because a figure chalked on a board is a figure a clerk may lift off it. The yard says it, and says it better than I do. The priest's red stands above the paste, which is the only hand that has ever got above a clerk's: *The collector is not the Return. He is the hand that comes before it, and the hand is not the mercy.* I have left it and written nothing under it, because it is a true sentence and it has cost this district more than any lie told at that block.
+*What I say after.* Both figures are read at that block by the same mouth, and the mouth does not stop between them, and the bell does not stop either. I have chalked this asking nineteen years and never chalked the figure that is paid, because a figure chalked on a board is a figure a clerk may lift off it. The priest's red stands above the paste, which is the only hand that has ever got above a clerk's: *The collector is not the Return. He is the hand that comes before it, and the hand is not the mercy.* I have left it and written nothing under it, because it is true and it has cost this district more than any lie told at that block.
 
 # The holding
 
-*The thumb is folded across the palm and nobody asks it anything. What the hand does with the thumb is the fifth part of the litany, and no one mouth says it. The row says the last line together, which is the only line they are allowed to shout.*
+*The thumb is folded across the palm and nobody asks it anything. The row says the last line together, the only line they are allowed to shout.*
 
 Warm the stone before you put it to the belly. A cold stone is a stone and not a kindness.
 Set a cup at his place and take it up again in the morning.
@@ -99,7 +98,7 @@ and a girl at the end of the row, once, in a year I have written down nowhere:
 
 > “Keep her.”
 
-I chalked her word too, small, in the corner, because half that row is girls and half the poured are women, and the board says *him* because it was chalked a long time ago and I have never found the day to chalk it different.
+I chalked her word too, small, in the corner, because half that row is girls and half the poured are women, and the board says *him* because it was chalked a long time ago.
 
 Then the four lines said into the curtain, the children and the maid and whatever woman has come in off the flags to stand at the back:
 
@@ -115,7 +114,7 @@ Then the four lines said into the curtain, the children and the maid and whateve
 > Twelve bits to the mark, and the mark is a day;
 > twelve hundred for a whole one and forty to pay;
 > thirty for the thin one, and the district pays;
-> and the bell goes four and a gap always.
+> and the bell goes four, four and a gap always.
 >
 > One in twelve, the notice says;
 > one in three, the yard weighs;
@@ -127,7 +126,7 @@ The children of this end do not say the sixth line. They say:
 
 > one in three is what comes down,
 
-and I have heard a whole row do it in the same breath and the same tune, without one child breaking the rhythm. A woman of the yard stopped them in Frost and made them say the notice's line twice and the yard's once; the row said it her way and went back to its own the next evening, and she has not tried again.
+and I have heard a whole row do it in the same breath and the same tune, without one child breaking the rhythm.
 
 # The askings the board has not got
 
@@ -135,13 +134,11 @@ and I have heard a whole row do it in the same breath and the same tune, without
 
 **Will he know me?** A girl asked it the week her mother was drawn. The cloth keeps the shape and the slate keeps the name, and whether the shape keeps the name no hand has said, and I told her the first part and not the second and have been sorry since. What I should have said: if he does not know you, it is not because you were not worth the keeping. A thing poured is poured, and comes back in the shape of the vessel and not the shape of the house it left.
 
-**What if it doesn't come back?** The board has nothing. The house keeps the place and the corner, and the name is read with the year's dead and never read again. I chalked nothing. There are houses here that would rather have no answer than a read one.
-
 # What the woman returned thin wrote in charcoal
 
 At the fourth asking:
 
-*I stood in that row and said the man with the tube with the rest of them, and he came for my mother on a Frost morning, and he was polite, and he wiped his hand on the cloth before he set it on her, and I have never once been able to hate him. That is the worst thing I know about the Return. It is not done by cruel men. It is done by a man with a cloth and a good manner, and he goes home.*
+*I stood in that row and said the man with the tube with the rest of them, and he came for my mother on a Frost morning, and he was polite, and he wiped his hand on the cloth before he set it on her, and I have never been able to hate him. That is the worst thing I know about the Return. It is not done by cruel men. It is done by a man with a cloth and a good manner, and he goes home.*
 
 At the holding, under the row's shout:
 
@@ -153,6 +150,6 @@ In a hand that is nine years old, the letters round and pressed too hard, the ch
 
 > It comes back as it can.
 
-That is mine. I was the girl who copied the board out and could not get the third asking into her head, and I chalked that line at the foot of my copy because there was no room at the answers, and I have looked at it for thirty-two years. At nine I understood it to mean that a thing can come back cheap and still be worth the keeping, and I said it in that sense for a good many years. I am forty-one and I say it now in a worse sense and a better one, and I do not intend to decide, because the evening I decide it I shall stop being any use at that curtain.
+That is mine. I was the girl who copied the board out and could not get the third asking into her head, and I chalked that line at the foot of my copy because there was no room at the answers. At nine I took it to mean that a thing can come back cheap and still be worth the keeping, and I said it so for years. I am forty-one and I say it now in a worse sense and a better one, and I do not intend to decide, because the evening I decide it I shall stop being any use at that curtain.
 
-The leaf goes back into the slate-box with the born and the answered, where the damp comes up through the flags in Silt and takes a corner of it a little more each year. Tomorrow there will be a row at the curtain with their left hands up, and one of them will give an answer that is not on the board, and I shall chalk it in the margin and not on the board, and wipe the board at dark all the same. Somewhere a clerk is cutting a strip off a notice with his thumb for a ruler. The paste in this district is always made thin, and the chalk always reads through it.
+The leaf goes back into the slate-box with the born and the answered, where the damp comes up through the flags in Silt and takes a corner of it a little more each year. Tomorrow there will be a row at the curtain with their left hands up, and one of them will give an answer that is not on the board, and I shall chalk it in the margin and wipe the board at dark all the same. Somewhere a clerk is cutting a strip off a notice with his thumb for a ruler. The paste in this district is always made thin, and the chalk always reads through it.
