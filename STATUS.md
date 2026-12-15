@@ -2,7 +2,7 @@
 
 - Chapters complete: **244**
 - Words of story: **4,810,173**
-- Current chapter: 244 (step: publish, scene 7)
+- Current chapter: 245 (step: plan, scene 1)
 - Last chapter: What a Bowl Is Worth (Days 784–786 · Ilmen 25–27, Y.H. 815)
 - Author calls so far: 2669 (tokens in 501,223,376, out 75,785,311)
 - Updated: 2026-12-15 12:49
