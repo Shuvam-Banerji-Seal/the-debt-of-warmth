@@ -2,7 +2,7 @@
 
 - Chapters complete: **242**
 - Words of story: **4,761,327**
-- Current chapter: 242 (step: publish, scene 7)
+- Current chapter: 243 (step: plan, scene 1)
 - Last chapter: The Colour and Not the Day (Days 778–780 · Ilmen 19–21, Y.H. 815)
 - Author calls so far: 2649 (tokens in 498,515,364, out 74,901,542)
 - Updated: 2026-12-15 07:17
