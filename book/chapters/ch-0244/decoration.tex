@@ -1,0 +1,273 @@
+\begin{tikzpicture}
+  % The chapter's heart: ware standing on a stranger's cloth --- the one cloth
+  % in that yard the house did not own.
+  %
+  % Cut into the page as a potter's mark is cut into a shard: line, and the
+  % burin's hatch for tone. The bowl is the house's own ware, thrown off true
+  % --- the flank the fire reached left pale, the flank turned from it hatched
+  % over --- and its mouth is open and holds nothing. It stands on a coarse
+  % cloth that runs in off the left of the frame, doubled at the hem and mended
+  % at a palm's breadth with a darn of smaller stitches; and where it ends, at
+  % the right, the hem has gone unstitched and the threads stand off it.
+  %
+  % A bit lies on the cloth forward of the foot, its face blank, because no
+  % hand under that roof ever turned it over. Beyond, faint on the flags, the
+  % pale rings of feet that are not standing there any more, going away into
+  % the cold. No hand in the frame, and no figure written anywhere in it.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— the page, and the two weathers lying on it ————
+    % ============================================================
+    \fill[vellum!98!white] (-5.25,-1.80) rectangle (5.25,1.80);
+    \fill[gold!34!vellum, opacity=0.14, path fading=east]
+      (-5.25,-1.80) rectangle (-0.60,1.80);
+    \fill[ash!44!vellum, opacity=0.18, path fading=west]
+      (0.70,-1.80) rectangle (5.25,1.80);
+    \fill[night!34!ink, opacity=0.09, path fading=south]
+      (-5.25,1.80) rectangle (5.25,1.16);
+
+    % ============================================================
+    % —— the cloth: coarse, doubled at the hem, running off the left ————
+    % ============================================================
+    \fill[ash!34!faded, opacity=0.52]
+      (-5.25,-0.600)
+      .. controls (-4.40,-0.500) and (-3.80,-0.620) .. (-3.20,-0.560)
+      .. controls (-2.30,-0.480) and (-1.60,-0.620) .. (-0.60,-0.590)
+      .. controls (-0.10,-0.570) and (0.30,-0.596) .. (0.56,-0.620)
+      .. controls (0.44,-0.900) and (0.36,-1.160) .. (0.30,-1.320)
+      .. controls (-0.86,-1.452) and (-2.28,-1.164) .. (-3.44,-1.306)
+      .. controls (-4.24,-1.396) and (-4.86,-1.184) .. (-5.25,-1.248) -- cycle;
+    % the far hem, doubled and pressed flat
+    \draw[faded!32!ink, line width=0.42pt, opacity=0.34, line cap=round]
+      (-5.25,-0.600)
+      .. controls (-4.40,-0.500) and (-3.80,-0.620) .. (-3.20,-0.560)
+      .. controls (-2.30,-0.480) and (-1.60,-0.620) .. (-0.60,-0.590)
+      .. controls (-0.10,-0.570) and (0.30,-0.596) .. (0.56,-0.620);
+    \draw[faded!32!ink, line width=0.32pt, opacity=0.22, line cap=round]
+      (-5.25,-0.518)
+      .. controls (-4.40,-0.424) and (-3.80,-0.544) .. (-3.20,-0.484)
+      .. controls (-2.30,-0.404) and (-1.60,-0.544) .. (-0.60,-0.514)
+      .. controls (-0.10,-0.494) and (0.28,-0.518) .. (0.50,-0.540);
+    % the near hem, and the fold laid over it a hand's width in
+    \draw[faded!30!ink, line width=0.46pt, opacity=0.34, line cap=round]
+      (-5.25,-1.248)
+      .. controls (-4.86,-1.184) and (-4.24,-1.396) .. (-3.44,-1.306)
+      .. controls (-2.28,-1.164) and (-0.86,-1.452) .. (0.30,-1.320);
+    \draw[faded!30!ink, line width=0.28pt, opacity=0.20, line cap=round]
+      (-5.25,-1.160)
+      .. controls (-4.86,-1.096) and (-4.24,-1.308) .. (-3.44,-1.218)
+      .. controls (-2.28,-1.076) and (-0.86,-1.364) .. (0.34,-1.232);
+    % the folds in it, with the fire caught along them
+    \foreach \ax/\ay/\bx/\by/\bo in {
+      -4.62/-0.700/-4.18/-1.180/0.24, -3.62/-0.636/-3.36/-1.250/0.20,
+      -1.94/-0.560/-1.70/-1.270/0.18, -1.06/-0.586/-0.86/-1.280/0.16}{
+      \draw[ash!66!vellum, line width=0.74pt, opacity=\bo, line cap=round]
+        (\ax,\ay) .. controls ({\ax+0.14},{0.5*(\ay+\by)}) .. (\bx,\by);
+      \draw[faded!30!ink, line width=0.24pt, opacity=0.16, line cap=round]
+        ({\ax-0.050},\ay) .. controls ({\ax+0.090},{0.5*(\ay+\by)}) .. ({\bx-0.045},\by);
+    }
+    % the weave, a stroke here and a stroke there, and never a lattice
+    \foreach \wx/\wy/\wl/\wa in {
+      -4.94/-0.760/0.20/8, -4.46/-0.930/0.18/-6, -3.88/-0.700/0.16/4,
+      -3.36/-1.060/0.19/-8, -2.70/-0.756/0.17/6, -1.82/-0.940/0.18/-5,
+      -1.28/-0.690/0.16/9, -0.72/-1.100/0.17/-7, -2.18/-1.180/0.18/3,
+      -4.26/-1.250/0.16/-4, -0.54/-0.860/0.15/6, -3.04/-0.870/0.16/-6,
+      -2.42/-0.680/0.15/-9, -0.28/-1.180/0.16/5}{
+      \draw[faded!34!ink, line width=0.24pt, opacity=0.18, line cap=round,
+        rotate around={\wa:(\wx,\wy)}]
+        ({\wx-0.5*\wl},{\wy}) -- ({\wx+0.5*\wl},{\wy-0.004});
+    }
+    % the darn, a palm's breadth of smaller stitches, not the cloth's grey
+    \begin{scope}[shift={(-4.08,-0.902)}, rotate=-5]
+      \fill[ash!46!faded, opacity=0.22]
+        (-0.32,-0.15) .. controls (-0.10,-0.18) and (0.14,-0.16) .. (0.31,-0.12)
+        .. controls (0.34,0.00) and (0.32,0.10) .. (0.28,0.15)
+        .. controls (0.05,0.18) and (-0.15,0.17) .. (-0.31,0.13)
+        .. controls (-0.34,0.01) and (-0.34,-0.06) .. (-0.32,-0.15) -- cycle;
+      \foreach \dx in {-0.25,-0.18,...,0.25}{
+        \draw[faded!36!ink, line width=0.26pt, opacity=0.28, line cap=round]
+          (\dx,-0.142) -- ({\dx+0.012},0.142);
+      }
+      \foreach \dy in {-0.10,-0.03,...,0.13}{
+        \draw[faded!36!ink, line width=0.26pt, opacity=0.20, line cap=round]
+          (-0.30,{\dy-0.006}) -- (0.29,{\dy+0.010});
+      }
+      \draw[faded!38!ink, line width=0.30pt, opacity=0.20, line cap=round]
+        (-0.32,-0.150) .. controls (-0.10,-0.180) and (0.14,-0.160) .. (0.31,-0.120);
+    \end{scope}
+
+    % ============================================================
+    % —— the bowl: the house's ware, thrown off true, empty ————
+    % ============================================================
+    % what it lays on the cloth, hatched, going away from the fire
+    \begin{scope}
+      \clip (-3.10,-1.080) .. controls (-2.60,-1.140) and (-2.20,-1.120) .. (-1.86,-1.060)
+        .. controls (-1.90,-0.980) and (-2.40,-0.950) .. (-2.70,-0.956)
+        .. controls (-2.95,-0.962) and (-3.10,-1.000) .. (-3.10,-1.080) -- cycle;
+      \foreach \hx in {-3.24,-3.12,...,-1.80}{
+        \draw[ink!70!faded, line width=0.32pt, opacity=0.15, line cap=round]
+          (\hx,-0.94) -- ({\hx-0.26},-1.14);
+      }
+    \end{scope}
+    % the body, laid in pale
+    \fill[ash!20!vellum]
+      (-3.58,-0.080)
+      .. controls (-3.74,-0.400) and (-3.68,-0.740) .. (-3.42,-0.940)
+      .. controls (-3.30,-1.030) and (-3.16,-1.055) .. (-3.05,-1.060)
+      .. controls (-2.88,-1.075) and (-2.22,-1.075) .. (-2.05,-1.060)
+      .. controls (-1.94,-1.055) and (-1.80,-1.030) .. (-1.68,-0.940)
+      .. controls (-1.42,-0.740) and (-1.36,-0.400) .. (-1.52,-0.100)
+      .. controls (-1.80,-0.340) and (-3.30,-0.320) .. (-3.58,-0.080) -- cycle;
+    \begin{scope}
+      \clip (-3.58,-0.080)
+        .. controls (-3.74,-0.400) and (-3.68,-0.740) .. (-3.42,-0.940)
+        .. controls (-3.30,-1.030) and (-3.16,-1.055) .. (-3.05,-1.060)
+        .. controls (-2.88,-1.075) and (-2.22,-1.075) .. (-2.05,-1.060)
+        .. controls (-1.94,-1.055) and (-1.80,-1.030) .. (-1.68,-0.940)
+        .. controls (-1.42,-0.740) and (-1.36,-0.400) .. (-1.52,-0.100)
+        .. controls (-1.80,-0.340) and (-3.30,-0.320) .. (-3.58,-0.080) -- cycle;
+      % the fire lying on the left of it, the yard's cold on the right
+      \shade[left color=vellum!96!white, right color=ash!48!faded, opacity=0.54]
+        (-3.92,-1.16) rectangle (-1.20,0.26);
+      % the burin laid along the flank turned from the fire
+      \foreach \o/\oo in {0.05/0.18, 0.11/0.15, 0.18/0.12, 0.26/0.10}{
+        \draw[ink!70!faded, line width=0.26pt, opacity=\oo, line cap=round]
+          ({-1.52-\o},-0.020) .. controls ({-1.38-\o},-0.400)
+          and ({-1.44-\o},-0.720) .. ({-1.70-\o},-0.900);
+      }
+      % the one throwing ring he can see, and it is not level
+      \draw[faded!30!ink, line width=0.26pt, opacity=0.12, line cap=round]
+        (-3.54,-0.330) .. controls (-3.04,-0.386) and (-2.00,-0.384) .. (-1.54,-0.326);
+    \end{scope}
+    % the mouth: the inside in shadow, and nothing standing in it
+    \shade[top color=faded!32!ash, bottom color=ink!64!faded]
+      (-3.58,-0.080) .. controls (-3.34,0.180) and (-1.76,0.170) .. (-1.52,-0.100)
+      .. controls (-1.80,-0.340) and (-3.30,-0.320) .. (-3.58,-0.080) -- cycle;
+    % the wall under the near lip gone deeper, and the far wall let into
+    \begin{scope}
+      \clip (-3.58,-0.080) .. controls (-3.34,0.180) and (-1.76,0.170) .. (-1.52,-0.100)
+        .. controls (-1.80,-0.340) and (-3.30,-0.320) .. (-3.58,-0.080) -- cycle;
+      \fill[ink!86!black, opacity=0.20]
+        (-1.52,-0.100) .. controls (-1.80,-0.340) and (-3.30,-0.320) .. (-3.58,-0.080)
+        .. controls (-3.32,-0.174) and (-1.84,-0.184) .. (-1.56,-0.044) -- cycle;
+      \draw[ash!56!vellum, line width=1.20pt, opacity=0.22, line cap=round]
+        (-3.44,-0.004) .. controls (-3.18,0.116) and (-1.96,0.112) .. (-1.66,-0.020);
+      \foreach \hx in {-1.98,-1.88,-1.78}{
+        \draw[ink!82!black, line width=0.24pt, opacity=0.13, line cap=round]
+          (\hx,0.130) -- ({\hx+0.09},-0.090);
+      }
+    \end{scope}
+    % the rim: the far lip, and the near one with the wall's thickness under it
+    \draw[faded!30!ink, line width=0.70pt, opacity=0.50, line cap=round]
+      (-3.58,-0.080) .. controls (-3.34,0.180) and (-1.76,0.170) .. (-1.52,-0.100);
+    \draw[vellum!96!white, line width=0.46pt, opacity=0.46, line cap=round]
+      (-3.52,-0.062) .. controls (-3.30,0.164) and (-1.80,0.154) .. (-1.58,-0.086);
+    \draw[ink!46!faded, line width=0.88pt, opacity=0.58, line cap=round]
+      (-1.52,-0.100) .. controls (-1.80,-0.340) and (-3.30,-0.320) .. (-3.58,-0.080);
+    \draw[faded!34!ash, line width=0.32pt, opacity=0.30, line cap=round]
+      (-1.58,-0.128) .. controls (-1.84,-0.360) and (-3.28,-0.340) .. (-3.54,-0.104);
+    % the outer contour
+    \draw[ink!44!faded, line width=0.92pt, opacity=0.64, line cap=round]
+      (-3.58,-0.080)
+      .. controls (-3.74,-0.400) and (-3.68,-0.740) .. (-3.42,-0.940)
+      .. controls (-3.30,-1.030) and (-3.16,-1.055) .. (-3.05,-1.060);
+    \draw[ink!44!faded, line width=0.92pt, opacity=0.64, line cap=round]
+      (-1.52,-0.100)
+      .. controls (-1.36,-0.400) and (-1.42,-0.740) .. (-1.68,-0.940)
+      .. controls (-1.80,-1.030) and (-1.94,-1.055) .. (-2.05,-1.060);
+    \draw[ink!48!faded, line width=0.78pt, opacity=0.48, line cap=round]
+      (-3.05,-1.060) .. controls (-2.88,-1.075) and (-2.22,-1.075) .. (-2.05,-1.060);
+    % the foot it was turned on, standing a little proud of the belly
+    \draw[faded!34!ink, line width=0.40pt, opacity=0.28, line cap=round]
+      (-3.04,-0.962) .. controls (-2.88,-0.996) and (-2.24,-0.996) .. (-2.08,-0.962);
+    \draw[vellum!92!white, line width=0.38pt, opacity=0.30, line cap=round]
+      (-3.02,-0.990) .. controls (-2.86,-1.020) and (-2.26,-1.020) .. (-2.10,-0.990);
+
+    % ============================================================
+    % —— a bit on the cloth, forward of the foot, never turned over ————
+    % ============================================================
+    \foreach \sx in {-1.62,-1.54,...,-1.30}{
+      \draw[ink!70!faded, line width=0.28pt, opacity=0.16, line cap=round]
+        (\sx,-1.190) -- ({\sx-0.14},-1.232);
+    }
+    \fill[gold!44!faded, opacity=0.88]
+      (-1.44,-1.090) ellipse [x radius=0.196, y radius=0.094];
+    \draw[gold!20!faded, line width=0.44pt, opacity=0.52]
+      (-1.44,-1.090) ellipse [x radius=0.196, y radius=0.094];
+    \draw[gold!26!vellum, line width=0.28pt, opacity=0.42]
+      (-1.44,-1.092) ellipse [x radius=0.144, y radius=0.068];
+    \draw[vellum!82!gold, line width=0.42pt, opacity=0.56, line cap=round]
+      (-1.58,-1.052) .. controls (-1.52,-1.040) and (-1.44,-1.036) .. (-1.36,-1.046);
+
+    % ============================================================
+    % —— the end of the cloth: hem unstitched, and threads off it ————
+    % ============================================================
+    \foreach \k in {0.08,0.24,0.40,0.56,0.72,0.88}{
+      \draw[faded!30!ink, line width=0.34pt, opacity=0.28, line cap=round]
+        ({0.556-0.256*\k},{-0.620-0.700*\k})
+        -- ({0.512-0.238*\k},{-0.660-0.700*\k});
+    }
+    \foreach \k in {0.15,0.37,0.62,0.85}{
+      \draw[faded!30!ink, line width=0.28pt, opacity=0.24, line cap=round]
+        ({0.556-0.256*\k},{-0.620-0.700*\k})
+        -- ({0.578-0.246*\k},{-0.700-0.700*\k});
+    }
+    % threads come out of the hem where the stitching has gone
+    \draw[faded!34!ink, line width=0.24pt, opacity=0.30, line cap=round]
+      (0.44,-0.780) .. controls (0.60,-0.760) and (0.62,-0.700) .. (0.80,-0.716);
+    \draw[faded!34!ink, line width=0.22pt, opacity=0.28, line cap=round]
+      (0.40,-0.900) .. controls (0.54,-0.950) and (0.60,-1.040) .. (0.76,-1.056);
+    \draw[faded!34!ink, line width=0.22pt, opacity=0.26, line cap=round]
+      (0.36,-1.060) .. controls (0.50,-1.060) and (0.58,-1.100) .. (0.72,-1.060);
+    \draw[faded!34!ink, line width=0.20pt, opacity=0.22, line cap=round]
+      (0.32,-1.200) .. controls (0.44,-1.250) and (0.48,-1.300) .. (0.62,-1.270);
+    \draw[faded!34!ink, line width=0.24pt, opacity=0.24, line cap=round]
+      (0.10,-1.360) .. controls (0.22,-1.410) and (0.30,-1.430) .. (0.42,-1.400);
+    % the wind going away off that edge, and the flags receiving it
+    \draw[ash!58!vellum, line width=0.66pt, opacity=0.18, line cap=round]
+      (0.70,-0.560) .. controls (2.10,-0.660) and (3.60,-0.800) .. (5.20,-0.760);
+    \draw[ash!58!vellum, line width=0.42pt, opacity=0.14, line cap=round]
+      (0.62,-0.820) .. controls (2.00,-0.960) and (3.50,-1.060) .. (5.20,-1.000);
+
+    % ============================================================
+    % —— the pale rings of feet not standing there any more ————
+    % ============================================================
+    \foreach \rx/\ry/\rxx/\ryy/\ro/\sa in {
+      2.34/-0.760/0.40/0.135/0.22/0.14,
+      3.06/-0.660/0.36/0.122/0.19/0.12,
+      3.68/-0.580/0.31/0.106/0.16/0.10,
+      4.24/-0.518/0.27/0.092/0.13/0.08}{
+      \draw[ash!58!vellum, line width=0.54pt, opacity=\ro]
+        (\rx,\ry) ellipse [x radius=\rxx, y radius=\ryy];
+      \draw[ash!64!vellum, line width=0.26pt, opacity=\sa]
+        ({\rx+0.015},{\ry+0.008}) ellipse [x radius={\rxx-0.04}, y radius={\ryy-0.016}];
+      \draw[vellum!96!white, line width=0.42pt, opacity=\sa, line cap=round]
+        ({\rx-0.22},{\ry+0.060}) .. controls ({\rx-0.08},{\ry+0.098})
+        and ({\rx+0.09},{\ry+0.092}) .. ({\rx+0.22},{\ry+0.058});
+    }
+    % and one broken open, where a foot was pulled out of it
+    \draw[ash!58!vellum, line width=0.48pt, opacity=0.11, line cap=round]
+      (4.68,-0.464) arc [start angle=192, end angle=326, x radius=0.22, y radius=0.076];
+
+    % ============================================================
+    % —— the cold closing in at the edges ————
+    % ============================================================
+    \fill[ink!80!faded, opacity=0.14, path fading=east]
+      (-5.25,-1.80) rectangle (-4.72,1.80);
+    \fill[ink!80!faded, opacity=0.16, path fading=west]
+      (4.72,-1.80) rectangle (5.25,1.80);
+    \fill[ink!84!faded, opacity=0.16, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.52);
+    \fill[night!56!ink, opacity=0.16, path fading=south]
+      (-5.25,1.80) rectangle (5.25,1.48);
+
+    % ============================================================
+    % —— and what the frame is, said flatly, over the pale rings ————
+    % ============================================================
+    \node[font=\CinzelFont\scriptsize, text=rubric, opacity=0.92,
+      anchor=center] at (2.860,0.560) {no cloth of its own};
+  \end{scope}
+\end{tikzpicture}
