@@ -1,0 +1,270 @@
+\begin{tikzpicture}
+  % The chapter's heart: the book that can be opened, ruled from margin to
+  % margin and holding no name --- and the folded packet lying off its fore-edge
+  % at the flags' edge, its figure folded inside where no yard may read it, and
+  % no hand out for it.
+  %
+  % Seen from above and close: the gutter runs across the frame, the far page
+  % foreshortened and crowded with ruling, the near page wider and looser, both
+  % blank between the red margin rules and the head-rule, both foxed and stained
+  % with years of being carried about and never written in. The left fore-edge
+  % shows the thickness of the leaves. Off the fore-edge, at the lower right,
+  % the flags: the packet where it was set down and left, creased twice with a
+  % thumbnail, its near corner turned up by the wind, its far corner gone soft,
+  % and two pale places where two fingers held it flat. Beyond, the yard's dark,
+  % and one scuffed pale curve where a boot's outer toe came down a half-beat
+  % late.
+  %
+  % There is no figure anywhere in the frame, and nothing in it to read.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— the flags the book lies on, and the dark beyond them ————
+    % ============================================================
+    \fill[ash!40!faded] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[top color=night!46!ink, bottom color=ash!42!faded, opacity=0.46]
+      (-5.25,-1.80) rectangle (5.25,1.80);
+    % their unevenness, laid in and made nothing of
+    \foreach \sx/\sy/\srx/\sry/\so in {
+      -3.20/1.20/2.20/0.50/0.14, 1.60/1.54/1.80/0.36/0.10,
+      3.90/0.36/1.30/0.58/0.12, 4.46/-1.28/1.10/0.40/0.12,
+      -1.80/-1.68/2.40/0.26/0.10}{
+      \shade[inner color=ink!84!black, outer color=ash!42!faded, opacity=\so]
+        (\sx,\sy) ellipse [x radius=\srx, y radius=\sry];
+    }
+    % the joints of them, running away under the book and past its edge
+    \foreach \jx/\ja/\jo in {2.84/-3/0.24, 3.92/2/0.20, 4.84/-2/0.16}{
+      \draw[faded!24!ink, line width=0.60pt, opacity=\jo, line cap=round]
+        (\jx,1.80) -- ({\jx+\ja*0.04},-1.80);
+    }
+    \foreach \jx/\jo in {-4.30/0.18, -1.90/0.20, 0.70/0.18, 3.10/0.20}{
+      \draw[faded!24!ink, line width=0.50pt, opacity=\jo, line cap=round]
+        (\jx,-1.44) -- ({\jx-0.02},-1.80);
+    }
+    % grit on them, and nobody stooping for it
+    \foreach \px/\py/\pr/\po in {
+      -4.90/1.54/0.014/0.20, 3.16/1.62/0.013/0.18, 4.62/0.96/0.012/0.16,
+      2.94/-1.64/0.014/0.18, 4.10/-1.58/0.013/0.16, 4.94/1.70/0.011/0.14,
+      3.34/-0.14/0.012/0.14, 2.66/1.04/0.011/0.14}{
+      \fill[faded!42!ash, opacity=\po] (\px,\py) circle (\pr);
+    }
+    % one pale ring on the flags, broken, where a bowl's foot stood
+    \draw[ash!62!vellum, line width=0.80pt, opacity=0.12]
+      (3.32,0.86) arc [start angle=196, end angle=344, x radius=0.40, y radius=0.13];
+    % and the scuff of a right boot's outer toe, a long pale curve
+    \draw[ash!64!vellum, line width=1.50pt, opacity=0.14, line cap=round]
+      (3.88,1.36) .. controls (4.28,1.26) and (4.62,1.14) .. (4.92,0.96);
+    \draw[ash!64!vellum, line width=0.50pt, opacity=0.11, line cap=round]
+      (3.96,1.42) .. controls (4.32,1.32) and (4.66,1.20) .. (4.96,1.00);
+
+    % ============================================================
+    % —— what the book keeps of the light, lying behind it ————
+    % ============================================================
+    \begin{scope}[rotate=-1.6, shift={(0.12,-0.11)}]
+      \fill[ink!88!black, opacity=0.20]
+        (-4.96,1.24) -- (2.46,1.14) -- (2.60,0.24) -- (2.46,-1.44)
+        -- (-5.02,-1.50) -- cycle;
+      \shade[inner color=ink!92!black, outer color=ash!42!faded, opacity=0.18]
+        (-1.30,-0.20) ellipse [x radius=4.10, y radius=1.44];
+    \end{scope}
+
+    % ============================================================
+    % —— the book ————
+    % ============================================================
+    \begin{scope}[rotate=-1.6]
+      % the thickness of the leaves, showing at the left fore-edge
+      \fill[faded!40!vellum]
+        (-5.10,1.22) -- (-4.96,1.24) -- (-5.02,-1.50) -- (-5.16,-1.48) -- cycle;
+      \foreach \hx/\hy/\ho in {
+        -5.088/0.80/0.44, -5.115/0.20/0.38, -5.140/-0.46/0.32, -5.165/-1.12/0.26}{
+        \draw[faded!28!ink, line width=0.34pt, opacity=\ho, line cap=round]
+          (\hx,\hy) -- ({\hx-0.012},{\hy-0.56});
+      }
+
+      % the leaf itself, hand-trimmed and lying not quite flat
+      \fill[vellum!90!white]
+        (-4.96,1.24) .. controls (-2.10,1.285) and (0.40,1.205) .. (2.46,1.14)
+        -- (2.60,0.24) -- (2.46,-1.44)
+        .. controls (0.20,-1.50) and (-2.40,-1.545) .. (-5.02,-1.50) -- cycle;
+
+      \begin{scope}
+        \clip (-4.96,1.24) .. controls (-2.10,1.285) and (0.40,1.205) .. (2.46,1.14)
+          -- (2.60,0.24) -- (2.46,-1.44)
+          .. controls (0.20,-1.50) and (-2.40,-1.545) .. (-5.02,-1.50) -- cycle;
+        % the far page is the colder of the two
+        \shade[top color=ash!34!vellum, bottom color=vellum!96!white, opacity=0.58]
+          (-5.02,-1.50) rectangle (2.60,1.24);
+        % and the near page has taken what warmth was left in the room
+        \shade[top color=vellum!95!white, bottom color=gold!15!vellum, opacity=0.30]
+          (-5.02,-1.50) rectangle (2.60,0.24);
+        % the gutter, and the two pages curving down into it
+        \fill[ink!62!faded, opacity=0.22, path fading=north]
+          (-5.02,0.24) rectangle (2.60,0.66);
+        \fill[ink!62!faded, opacity=0.18, path fading=south]
+          (-5.02,-0.18) rectangle (2.60,0.24);
+        % the fore-edges, dark where they turn over
+        \fill[ink!58!faded, opacity=0.16, path fading=west]
+          (2.00,1.24) rectangle (2.60,-1.50);
+        \fill[ink!58!faded, opacity=0.13, path fading=east]
+          (-5.02,1.24) rectangle (-4.40,-1.50);
+        % one smear of warmth where a hand rested, and no print left in it
+        \shade[inner color=gold!24!vellum, outer color=vellum!95!white, opacity=0.16]
+          (-1.90,-0.66) ellipse [x radius=1.70, y radius=0.40];
+        % two years of being carried about: foxing, and the damp's tide-mark
+        \foreach \fx/\fy/\fr/\fo in {
+          -3.60/0.86/0.075/0.16, -2.34/0.52/0.050/0.14, -0.86/0.92/0.062/0.14,
+          0.42/0.72/0.048/0.12, -4.02/-0.62/0.070/0.15, -1.20/-1.04/0.058/0.14,
+          0.86/-1.18/0.066/0.13, 1.42/-0.34/0.044/0.12, -2.86/-1.32/0.052/0.12}{
+          \shade[inner color=faded!40!ash, outer color=vellum!93!white, opacity=\fo]
+            (\fx,\fy) circle (\fr);
+        }
+        \draw[faded!34!ash, line width=0.50pt, opacity=0.16]
+          (-3.30,-1.44) .. controls (-3.14,-0.90) and (-2.70,-0.62) .. (-2.20,-0.56);
+        \draw[faded!34!ash, line width=0.34pt, opacity=0.12]
+          (-0.30,1.19) .. controls (-0.46,0.92) and (-0.40,0.74) .. (-0.52,0.58);
+      \end{scope}
+
+      % ============================================================
+      % —— the ruling: the book is ruled, and there is nothing in it ————
+      % ============================================================
+      % the far page: the lines crowd as they go away from the gutter
+      \foreach \ly in {0.40,0.50,0.595,0.685,0.765,0.840,0.905,0.960,1.005}{
+        \draw[faded!38!ink, line width=0.34pt, opacity=0.26, line cap=round]
+          (-4.50,\ly) .. controls (-1.20,{\ly+0.016}) and (0.90,{\ly-0.004})
+          .. (2.00,{\ly-0.010});
+      }
+      % the near page: fewer, wider, and the hand that ruled them hurried
+      \foreach \ly in {-0.02,-0.19,-0.38,-0.58,-0.80,-1.03,-1.26}{
+        \draw[faded!38!ink, line width=0.34pt, opacity=0.26, line cap=round]
+          (-4.50,\ly) .. controls (-1.20,{\ly-0.020}) and (0.90,{\ly+0.004})
+          .. (2.00,{\ly+0.012});
+      }
+      % one line ruled off true, and left to stand as it was ruled
+      \draw[faded!38!ink, line width=0.30pt, opacity=0.20, line cap=round]
+        (-4.50,-0.70) .. controls (-1.20,-0.664) and (0.90,-0.716) .. (1.62,-0.688);
+      % the margin rules, in the red that rules were ruled in
+      \draw[rubric!58!faded, line width=0.44pt, opacity=0.32, line cap=round]
+        (-4.58,0.34) -- (-4.58,1.06);
+      \draw[rubric!58!faded, line width=0.28pt, opacity=0.22, line cap=round]
+        (-4.50,0.34) -- (-4.50,1.06);
+      \draw[rubric!58!faded, line width=0.44pt, opacity=0.32, line cap=round]
+        (-4.58,-1.32) -- (-4.58,-0.06);
+      \draw[rubric!58!faded, line width=0.28pt, opacity=0.22, line cap=round]
+        (-4.50,-1.32) -- (-4.50,-0.06);
+      % the head-rules, thicker, with nothing under them
+      \draw[faded!30!ink, line width=0.80pt, opacity=0.28, line cap=round]
+        (-4.72,0.36) .. controls (-2.00,0.372) and (0.40,0.352) .. (2.20,0.348);
+      \draw[faded!30!ink, line width=0.80pt, opacity=0.26, line cap=round]
+        (-4.72,-0.04) .. controls (-2.00,-0.020) and (0.40,-0.048) .. (2.20,-0.052);
+
+      % ============================================================
+      % —— the seam: two edges, the dark between them, and no word in it ————
+      % ============================================================
+      \draw[ink!66!faded, line width=1.30pt, opacity=0.32, line cap=round]
+        (-4.99,0.240) .. controls (-2.00,0.278) and (1.20,0.214) .. (2.60,0.228);
+      \draw[ash!72!vellum, line width=0.60pt, opacity=0.26, line cap=round]
+        (-4.99,0.284) .. controls (-2.00,0.322) and (1.20,0.258) .. (2.60,0.272);
+      \draw[ash!70!vellum, line width=0.50pt, opacity=0.20, line cap=round]
+        (-4.99,0.198) .. controls (-2.00,0.236) and (1.20,0.172) .. (2.60,0.186);
+      % the leaf's two long edges, and the pale of the cut page at the fore-edge
+      \draw[faded!36!vellum, line width=0.90pt, opacity=0.36, line cap=round]
+        (-4.96,1.24) .. controls (-2.10,1.285) and (0.40,1.205) .. (2.46,1.14);
+      \draw[ash!68!vellum, line width=0.60pt, opacity=0.28, line cap=round]
+        (-5.02,-1.50) .. controls (-2.40,-1.545) and (0.20,-1.50) .. (2.46,-1.44);
+      \draw[faded!30!ink, line width=0.44pt, opacity=0.20, line cap=round]
+        (-4.98,1.204) .. controls (-2.10,1.248) and (0.40,1.168) .. (2.44,1.104);
+    \end{scope}
+
+    % ============================================================
+    % —— the folded packet, set down at the flags' edge and left ————
+    % ============================================================
+    \begin{scope}[shift={(3.80,-0.74)}, rotate=-13, scale=0.95]
+      % what it keeps of the light, lying a little off its own edge
+      \fill[ink!80!black, opacity=0.24]
+        (-1.08,-0.70) .. controls (-0.24,-0.74) and (0.72,-0.66) .. (1.12,-0.58)
+        -- (1.04,0.52) .. controls (0.32,0.58) and (-0.58,0.60) .. (-1.14,0.56)
+        -- cycle;
+      \fill[ink!80!black, opacity=0.10]
+        (-0.44,-0.68) ellipse [x radius=1.02, y radius=0.16];
+      % the paper: folded twice, and carried through weather in a coat
+      \fill[vellum!84!white]
+        (-1.04,-0.60) .. controls (-0.36,-0.66) and (0.50,-0.58) .. (1.06,-0.52)
+        -- (0.98,0.50) .. controls (0.24,0.56) and (-0.56,0.56) .. (-1.10,0.52)
+        -- cycle;
+      \begin{scope}
+        \clip (-1.04,-0.60) .. controls (-0.36,-0.66) and (0.50,-0.58) .. (1.06,-0.52)
+          -- (0.98,0.50) .. controls (0.24,0.56) and (-0.56,0.56) .. (-1.10,0.52)
+          -- cycle;
+        % the grey of a thing carried in a coat, mottled, with no edge to it
+        \shade[top color=faded!34!ash, bottom color=vellum!88!white, opacity=0.42]
+          (-1.16,-0.70) rectangle (1.16,0.58);
+        \shade[inner color=faded!30!ash, outer color=vellum!86!white, opacity=0.26]
+          (0.52,-0.20) ellipse [x radius=0.60, y radius=0.38];
+        \shade[inner color=faded!28!ash, outer color=vellum!86!white, opacity=0.20]
+          (-0.58,-0.38) ellipse [x radius=0.44, y radius=0.22];
+        % the middle panel, which stood proud of the two folds
+        \fill[vellum!94!white, opacity=0.28]
+          (-0.34,-0.62) rectangle (0.30,0.54);
+        % the far corner gone soft, where the wind and the damp worked it
+        \shade[inner color=faded!34!ash, outer color=vellum!91!white, opacity=0.34]
+          (-0.88,0.38) ellipse [x radius=0.46, y radius=0.24];
+        % the two pale places where two fingers held it flat
+        \shade[inner color=vellum!99!white, outer color=faded!34!ash, opacity=0.28]
+          (0.40,-0.26) ellipse [x radius=0.11, y radius=0.05];
+      \end{scope}
+      % and its edge gone the colour of a wet cloth wrung and hung
+      \draw[ash!60!faded, line width=0.44pt, opacity=0.28, line cap=round]
+        (-1.08,0.30) .. controls (-0.86,0.40) and (-0.62,0.48) .. (-0.48,0.505);
+      % the two creases, pressed with a thumbnail and not an iron
+      \foreach \cx/\cd in {-0.36/0.03, 0.32/-0.04}{
+        \draw[faded!28!ink, line width=0.50pt, opacity=0.30, line cap=round]
+          (\cx,-0.625) .. controls ({\cx+\cd},-0.16) and ({\cx-\cd},0.22)
+          .. ({\cx+0.5*\cd},0.545);
+        \draw[ash!74!vellum, line width=0.40pt, opacity=0.32, line cap=round]
+          ({\cx+0.055},-0.625) .. controls ({\cx+0.055+\cd},-0.16)
+          and ({\cx+0.055-\cd},0.22) .. ({\cx+0.055+0.5*\cd},0.545);
+      }
+      % the near corner turned up by the wind, and laid down again
+      \fill[ink!72!black, opacity=0.26]
+        (0.62,-0.58) .. controls (0.86,-0.52) and (1.02,-0.42) .. (1.04,-0.28)
+        .. controls (0.96,-0.38) and (0.84,-0.46) .. (0.70,-0.52) -- cycle;
+      \fill[vellum!86!white]
+        (0.68,-0.50) .. controls (0.88,-0.46) and (1.00,-0.38) .. (1.02,-0.28)
+        .. controls (0.92,-0.30) and (0.80,-0.38) .. (0.72,-0.44) -- cycle;
+      \draw[faded!30!ink, line width=0.36pt, opacity=0.34, line cap=round]
+        (0.68,-0.50) .. controls (0.88,-0.46) and (1.00,-0.38) .. (1.02,-0.28);
+      \draw[ash!76!vellum, line width=0.44pt, opacity=0.50, line cap=round]
+        (0.72,-0.44) .. controls (0.80,-0.38) and (0.92,-0.30) .. (1.02,-0.28);
+      % the inner leaf, standing a little inside the fold
+      \draw[faded!28!ink, line width=0.34pt, opacity=0.22, line cap=round]
+        (0.94,-0.44) .. controls (0.40,-0.50) and (-0.30,-0.57) .. (-0.96,-0.50);
+      \draw[ash!74!vellum, line width=0.36pt, opacity=0.28, line cap=round]
+        (0.94,-0.48) .. controls (0.40,-0.54) and (-0.30,-0.61) .. (-0.96,-0.54);
+      % its edge, all the way round, and the fold's thickness under it
+      \draw[faded!32!ink, line width=0.46pt, opacity=0.32, line cap=round]
+        (-1.04,-0.60) .. controls (-0.36,-0.66) and (0.50,-0.58) .. (1.06,-0.52);
+      \draw[ash!72!vellum, line width=0.40pt, opacity=0.24, line cap=round]
+        (1.04,-0.585) .. controls (0.48,-0.645) and (-0.34,-0.728) .. (-1.02,-0.668);
+    \end{scope}
+
+    % ============================================================
+    % —— the cold closing in at the edges of the frame ————
+    % ============================================================
+    \fill[ink!80!faded, opacity=0.20, path fading=east]
+      (-5.25,-1.80) rectangle (-4.60,1.80);
+    \fill[ink!80!faded, opacity=0.24, path fading=west]
+      (4.64,-1.80) rectangle (5.25,1.80);
+    \fill[ink!84!faded, opacity=0.26, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.46);
+    \fill[night!58!ink, opacity=0.22, path fading=south]
+      (-5.25,1.80) rectangle (5.25,1.36);
+
+    % ============================================================
+    % —— and what the frame is, said flatly, over the dark at the right ————
+    % ============================================================
+    \node[font=\FellFont\itshape\small, text=ash!64!vellum, opacity=0.90,
+      anchor=east] at (5.060,1.560) {ruled, and not one name in it};
+  \end{scope}
+\end{tikzpicture}
