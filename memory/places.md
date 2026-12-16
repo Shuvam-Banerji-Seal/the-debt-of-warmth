@@ -1811,7 +1811,82 @@ The trough outside the smithy door in which hot iron is cooled. It is not the tr
 A small water-mill grinding the barley baked into the brown-edged loaf of Low Kiln. The miller keeps the meal-book; his daughter writes in it on the back of a quire spoiled by a wet figure out of the Glaze Room, with a barleycorn shut in the fold. A foundling left at the mill has a stone under him and no name until a hearth claims him. **The board is worn white in the middle; the toll-bag hangs on its hook; two dressed millstones stand under the roof, the hopper above them, the dust-white sacks ranked along the wall, and the meal-book lies open on the back of the spoiled quire.** On Silt 6, Y.H. 815 (Day 795) the miller named **four bits the quarter** — *the water was in my loft on the first; three the peck was before the water* — took the four bits and **turned one over and looked at its face once**, and struck the measure level into **a grey buyer's cloth with a darn in one corner the size of a thumbnail, tied with a piece of the mill's own cord**. The wheel stood in a coat of ice at the year's turn and was turning again by that morning.
 **Relations:** On the south bank just below the south bridge, downriver of the Cross; the river road runs to it from the bridge.
 
-*The close ground of the mill drawn on `atlas/meal-mill`: the Ilm coming down from the Cross, the south bridge, the race and the tail about the great wheel, the two dressed millstones, the hopper, the meal-book with its barleycorn, the toll-bag and the dust-white sacks, the brown silt tideline and the dotted high water of the Breaking; the Cross and Slate Row faint on the far bank, High Kiln above them and Low Kiln with the Vail kiln-house across the water. Direction is from the mill door.*
+*The mill drawn on `atlas/meal-mill`, re-inked in Y.H. 815, the month of Silt, in three plates: the mill from the water side at walking scale — the Ilm and its shoals, the south bridge, the river road and the lane, the race and its sluice, the great wheel and the tail, the mill door with the dust standing in its light, the store, the yard wall, the cart and the millstone, the silt tideline and the dotted high water of the Breaking, Low Kiln faint upriver with the Vail kiln-house, the drying racks, the yard well and the pot stacks, the Cross and Slate Row faint on the far bank and High Kiln above; the stone floor cut away at the scale of a hand laid on the board — the stones in their tun, the hopper hung from the beam, the meal bin, the board worn white with the measure and the strickle, the grey buyer's cloth, the iron box, the meal-book on its spoiled quire, the toll-bag, the sacks and the coat on its peg; and the mill in section through the wheel and the stones. Direction is from the board; the miller is drawn nowhere.*
+
+### the mill race
+**Kind:** lade, channel. **Region:** the meal mill, below the south bridge at Sill.
+The short cut of water ledoff the Ilm above the mill and carried down the bank to the wheel, with a sluice of two posts and a board at its head. The wheel stood in a coat of ice at the year's turn and the race was a brown shelf; on the sixth of Silt the water lay on the wheel again.
+**Relations:** Takes water from the Ilm above the meal mill and runs east and south to the great wheel; the tail returns it below.
+
+### the sluice
+**Kind:** sluice, gate. **Region:** the mill race, below the south bridge at Sill.
+The gate at the head of the mill race where the water is taken out of the Ilm: two posts and a board in the bank, drawn on the chart closed. It is the only place on the river the mill may stop.
+**Relations:** At the head of the mill race, on the south bank of the Ilm above the meal mill.
+
+### the tail
+**Kind:** tail race. **Region:** the meal mill, below the south bridge at Sill.
+The water that has turned the wheel, returning down and east under the mill's south side to the Ilm. It is drawn as a narrowed channel with its own ripples, and on the chart it carries the water back to the river a little below the mill.
+**Relations:** Runs from the great wheel past the mill's south wall into the Ilm; the race is its head.
+
+### the great wheel
+**Kind:** water wheel. **Region:** the meal mill, below the south bridge at Sill.
+The wheel on the mill's west end, in its stone pit under a timber hood, taking the race across its top. It stood stopped in a coat of ice at the year's turn of Y.H. 815 and was turning again by the sixth of Silt, the water lying on it in a brown shelf.
+**Relations:** At the west end of the meal mill, between the race and the tail; the axle passes through the wall to the stones.
+
+### the millstones
+**Kind:** millstones, pair. **Region:** the meal mill, below the south bridge at Sill.
+Two dressed stones in a timber tun on the stone floor, the runner over the bed, the hopper above them and the meal spout below. The stone keeps an hour of its own, and the chart's note warns against laying it over the mill's.
+**Relations:** On the stone floor of the meal mill, beneath the hopper, above the meal bin.
+
+### the hopper
+**Kind:** hopper, funnel. **Region:** the meal mill, below the south bridge at Sill.
+The great square funnel hung from the ceiling beam above the stones, its spout and shoe feeding the barley between them. It is drawn hanging on two chains, which the miller's own beam carries.
+**Relations:** Above the millstones, hung from the beam over the stone floor of the meal mill.
+
+### the board at the mill
+**Kind:** board, bench. **Region:** the meal mill, below the south bridge at Sill.
+The long trestle board on the stone floor where the measures are struck, worn white in the middle where the peck has been levelled a thousand times. A measure was struck off level with the strickle on the sixth of Silt, Y.H. 815, and entered nowhere.
+**Relations:** On the stone floor of the meal mill, before the door; the meal-book lies open at its end.
+
+### the toll-bag
+**Kind:** bag, measure. **Region:** the meal mill, below the south bridge at Sill.
+The bag on its hook by the mill door into which the miller's toll barley goes. What it holds is not weighed on the chart.
+**Relations:** Hanging on a hook on the mill's inner wall, near the door.
+
+### the meal-book
+**Kind:** book, account. **Region:** the meal mill, below the south bridge at Sill.
+The miller's book, kept by his daughter on the back of a quire spoiled by a wet figure out of the Glaze Room. The figure dried brown at the head of the page and was never written over; one barleycorn is shut in the fold.
+**Relations:** Open on the board at the meal mill, its pen laid across.
+
+### the mill door
+**Kind:** door, entrance. **Region:** the meal mill, below the south bridge at Sill.
+The door on the mill's north wall, facing the lane off the river road. The dust stands in its light like fog in a hollow, and the chart's direction is taken from it.
+**Relations:** In the north wall of the meal mill; the lane from the river road comes to it.
+
+### the lane to the mill
+**Kind:** lane, way. **Region:** the meadow between the river road and the mill.
+The short way that leaves the river road and comes down between the millstone and the wall to the mill door. A cart makes it in the dry and does not make it in the Breaking. Lettered simply *the lane* on the chart.
+**Relations:** Between the river road on the south bank and the mill door of the meal mill.
+
+### the silt tideline
+**Kind:** flood mark. **Region:** the meal mill, below the south bridge at Sill.
+The brown line the flood left round the mill's foot, drawn on the chart as a band of silt with its own edge. On the sixth of Silt, Y.H. 815 it stood dry and unwashed, and the miller said the water had been in his loft on the first.
+**Relations:** Round the west and south foot of the meal mill, below the dotted high water of the Breaking.
+
+### the mill loft
+**Kind:** loft, bin floor. **Region:** the meal mill, below the south bridge at Sill.
+The upper floor of the mill over the stones, where the grain is kept and the sacks stand in the loft door. The miller spoke of the water being in his loft on the first of Silt.
+**Relations:** Above the stone floor of the meal mill; the hopper is fed from it.
+
+### the little iron box
+**Kind:** box, keeping. **Region:** the meal mill, below the south bridge at Sill.
+The small iron box at the board's end, its lid shut with the heel of a hand. On the sixth of Silt four bits went into it for the quarter's toll and the miller turned one over and looked at its face once. The chart draws it shut.
+**Relations:** On the board at the meal mill, beside the measure.
+
+### the grey buyer's cloth
+**Kind:** cloth, measure. **Region:** the meal mill, below the south bridge at Sill.
+A buyer's grey cloth with a darn in one corner the size of a thumbnail, tied at the neck with a piece of the mill's own cord, the quarter's toll barley struck level into it. It is not opened on the chart.
+**Relations:** On the board at the meal mill; the sack on the shelf above the Vail pot board was once its like.
 
 ### The birth-flower shrine
 **Kind:** shrine, niche. **Region:** Low Kiln, Sill.
