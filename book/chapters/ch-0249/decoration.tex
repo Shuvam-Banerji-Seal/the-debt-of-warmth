@@ -1,0 +1,373 @@
+\begin{tikzpicture}
+  % The chapter's heart: three vessels on a shelf, a hand's width apart, and the
+  % cold coming up out of the ground under them.
+  %
+  % Set as a frieze and not a still life. The shelf's edge runs the whole width
+  % and is cropped at both ends, so the shelf cannot be measured; the floor lies
+  % below it, going pale as it comes toward the eye.
+  %
+  % The three are not alike and are not a row. On the left a bowl stands heaped
+  % past its lip with a stranger's meal, the light lying along the heap --- full,
+  % and nobody's under that roof. In the middle a sack stands turned inside out:
+  % the seams standing proud on the outside of it, the raw edge of its cuff
+  % standing up ragged, and the mouth gaping because there is nothing in it to
+  % hold a shape. On the right the one that came home, empty, its foot gone the
+  % colour of a wet stone, a hairline open in the belly.
+  %
+  % In the joints of the flags the whiteness stands: brightest at the foot of the
+  % frame and thinning as it climbs, because it comes up out of the ground and
+  % not down out of the sky. At the right edge the door stands two fingers open
+  % and gives the only light there is. No hand in the frame, no coin, no fire,
+  % and no figure written on any surface.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— the wall, and the dark standing up it ————
+    % ============================================================
+    \fill[vellum!97!white] (-5.25,-1.80) rectangle (5.25,1.80);
+    \fill[ash!30!faded] (-5.25,-0.86) rectangle (5.25,1.80);
+    \shade[bottom color=ash!30!faded, top color=night!48!ink, opacity=0.42]
+      (-5.25,-0.86) rectangle (5.25,1.80);
+    % daub, and hairlines through it
+    \foreach \ax/\ay/\bx/\by/\bo in {
+      -4.60/1.24/-3.20/1.18/0.13, -1.90/1.52/-0.50/1.46/0.11,
+      1.10/1.28/2.60/1.24/0.11, 3.40/1.58/4.70/1.52/0.10,
+      -3.80/0.66/-2.70/0.62/0.10, 0.90/0.72/2.20/0.68/0.09}{
+      \draw[faded!26!ink, line width=0.32pt, opacity=\bo, line cap=round]
+        (\ax,\ay) .. controls ({0.5*(\ax+\bx)},{0.5*(\ay+\by)+0.05}) .. (\bx,\by);
+    }
+    \foreach \dx/\dy/\do in {
+      -4.86/1.60/0.12, -2.94/1.30/0.10, 0.36/1.62/0.10, 2.42/1.36/0.09}{
+      \draw[faded!26!ink, line width=0.28pt, opacity=\do, line cap=round]
+        (\dx,\dy) -- ({\dx+0.06},{\dy-0.22}) -- ({\dx+0.02},{\dy-0.36});
+    }
+
+    % ============================================================
+    % —— the flags, and the whiteness come up out of them ————
+    % ============================================================
+    \fill[ash!20!vellum] (-5.25,-1.80) rectangle (5.25,-0.86);
+    \shade[top color=ink!48!faded, bottom color=ash!20!vellum, opacity=0.40]
+      (-5.25,-1.80) rectangle (5.25,-0.86);
+    % the wall's foot, worn out of true and stopping the eye
+    \draw[faded!28!ink, line width=0.95pt, opacity=0.32, line cap=round,
+      line join=round]
+      (-5.25,-0.868) -- (-4.62,-0.903) -- (-3.98,-0.876) -- (-3.10,-0.898)
+      -- (-2.24,-0.871) -- (-1.40,-0.891) -- (-0.52,-0.874) -- (0.36,-0.896)
+      -- (1.24,-0.872) -- (2.10,-0.889) -- (3.02,-0.869) -- (4.06,-0.884)
+      -- (5.25,-0.860);
+    \draw[ash!86!vellum, line width=0.40pt, opacity=0.16, line cap=round]
+      (-5.25,-0.906) -- (5.25,-0.898);
+
+    % the joints, running away to the wall's foot, and out of true
+    \foreach \xb/\xt/\jo in {
+      -5.02/-4.54/0.36, -3.62/-3.30/0.38, -2.22/-2.06/0.38,
+      -0.82/-0.82/0.36, 0.58/0.38/0.36, 1.98/1.66/0.34,
+      3.38/3.02/0.32, 4.78/4.44/0.28}{
+      \draw[faded!28!ink, line width=0.62pt, opacity=\jo, line cap=round]
+        (\xb,-1.80) .. controls ({\xb+0.12*(\xt-\xb)},-1.36)
+        and ({\xt-0.10*(\xt-\xb)},-1.06) .. (\xt,-0.88);
+      % the whiteness standing in it: a hand's breadth at the foot of the frame,
+      % a hair above it, and gone before the wall
+      \draw[vellum!99!white, line width=0.95pt, opacity=0.74, line cap=round]
+        ({\xb+0.058},-1.80) .. controls ({\xb+0.058+0.12*(\xt-\xb)},-1.42)
+        and ({\xt+0.034},-1.16) .. ({\xt+0.058},-1.06);
+      \draw[vellum!99!white, line width=0.55pt, opacity=0.34, line cap=round]
+        ({\xt+0.058},-1.06) .. controls ({\xt+0.044},-1.00) and ({\xt+0.028},-0.95)
+        .. ({\xt+0.016},-0.90);
+      % and a spur of it climbing out of the joint
+      \draw[vellum!99!white, line width=0.36pt, opacity=0.38, line cap=round]
+        ({\xb+0.058},-1.64) .. controls ({\xb+0.150},-1.64) and ({\xb+0.170},-1.58)
+        .. ({\xb+0.180},-1.50);
+    }
+    % two cross-joints, and neither of them straight
+    \draw[faded!28!ink, line width=0.50pt, opacity=0.22, line cap=round]
+      (-5.25,-1.22) .. controls (-2.00,-1.26) and (1.40,-1.18) .. (5.25,-1.24);
+    \draw[vellum!99!white, line width=0.44pt, opacity=0.20, line cap=round]
+      (-5.25,-1.256) .. controls (-2.00,-1.296) and (1.40,-1.216) .. (5.25,-1.276);
+    \draw[faded!28!ink, line width=0.42pt, opacity=0.18, line cap=round]
+      (-5.25,-1.52) .. controls (-1.60,-1.56) and (2.40,-1.48) .. (5.25,-1.54);
+
+    % rime in needles, and not in any pattern
+    \foreach \rx/\ry/\ra/\rl/\ro in {
+      -4.46/-1.62/68/0.13/0.40, -3.86/-1.34/52/0.10/0.30,
+      -2.92/-1.70/76/0.12/0.38, -2.10/-1.40/58/0.10/0.28,
+      -1.34/-1.66/70/0.11/0.36, -0.42/-1.30/64/0.10/0.28,
+      0.16/-1.72/82/0.13/0.38, 1.02/-1.44/54/0.10/0.28,
+      1.72/-1.68/72/0.11/0.36, 2.58/-1.34/60/0.10/0.28,
+      3.24/-1.70/78/0.12/0.36, 4.06/-1.42/50/0.10/0.26,
+      4.64/-1.66/66/0.11/0.32, -4.12/-1.02/58/0.09/0.24,
+      -1.86/-0.98/72/0.10/0.24, 1.34/-1.02/56/0.09/0.22,
+      3.56/-1.04/68/0.10/0.24, 0.62/-1.06/52/0.09/0.22}{
+      \draw[vellum!99!white, line width=0.36pt, opacity=\ro, line cap=round,
+        rotate around={\ra:(\rx,\ry)}]
+        ({\rx-0.5*\rl},\ry) -- ({\rx+0.5*\rl},\ry);
+    }
+
+    % ============================================================
+    % —— the shelf: one edge, cropped at both ends ————
+    % ============================================================
+    % what it keeps under it
+    \shade[top color=ink!86!black, bottom color=ash!22!faded, opacity=0.40]
+      (-5.25,-0.56) rectangle (5.25,-0.20);
+    % the board: one plank, and no bracket shown because the frame is close
+    \fill[ash!32!faded] (-5.25,-0.20) rectangle (5.25,0.06);
+    \shade[left color=ink!46!faded, right color=ash!38!faded, opacity=0.36]
+      (-5.25,-0.20) rectangle (5.25,0.06);
+    \shade[top color=ash!46!faded, bottom color=ink!60!faded, opacity=0.42]
+      (-5.25,-0.20) rectangle (5.25,0.06);
+    % the grain, run the length of it and never joined
+    \foreach \gh in {-0.152,-0.104,-0.056,-0.008,0.028}{
+      \draw[faded!32!ink, line width=0.34pt, opacity=0.20, line cap=round]
+        (-5.25,\gh) .. controls (-2.60,{\gh+0.010}) and (1.80,{\gh-0.008})
+        .. (5.25,{\gh+0.006});
+    }
+    % its top edge, where the cold lies along it
+    \draw[vellum!98!white, line width=1.20pt, opacity=0.58, line cap=round]
+      (-5.25,0.066) -- (5.25,0.058);
+    \draw[gold!46!vellum, line width=2.60pt, opacity=0.14, line cap=round]
+      (-5.25,0.036) -- (5.25,0.028);
+    % and its underside: a hard line, and then the dark
+    \draw[ink!66!faded, line width=0.85pt, opacity=0.46, line cap=round]
+      (-5.25,-0.204) -- (5.25,-0.196);
+
+    % ============================================================
+    % —— the left: full, and a stranger's ————
+    % ============================================================
+    \begin{scope}[shift={(-2.62,0.06)}, scale=1.28]
+      \fill[ink!74!faded, opacity=0.26]
+        (0.00,-0.026) ellipse [x radius=0.42, y radius=0.064];
+      % the ware
+      \begin{scope}
+        \clip
+          (-0.596,0.420) arc [start angle=180, end angle=0, x radius=0.596, y radius=0.155]
+          .. controls (0.600,0.280) and (0.520,0.120) .. (0.300,0.010)
+          .. controls (0.110,-0.030) and (-0.110,-0.030) .. (-0.300,0.010)
+          .. controls (-0.520,0.120) and (-0.600,0.280) .. (-0.596,0.420) -- cycle;
+        \fill[ash!16!vellum] (-0.64,-0.06) rectangle (0.64,0.60);
+        \shade[left color=ink!46!faded, right color=ash!16!vellum, opacity=0.34]
+          (-0.64,-0.06) rectangle (0.64,0.60);
+        % the day along the far shoulder
+        \draw[ash!76!vellum, line width=0.50pt, opacity=0.36, line cap=round]
+          (0.512,0.230) .. controls (0.478,0.140) and (0.428,0.070) .. (0.356,0.020);
+        % the shade the heap lays in the mouth, just under the lip
+        \shade[inner color=ink!38!faded, outer color=ash!16!vellum, opacity=0.22]
+          (0.00,0.300) ellipse [x radius=0.46, y radius=0.062];
+      \end{scope}
+      % its contour, and the base sitting true on the board
+      \draw[moss!30!ink, line width=0.92pt, opacity=0.64, line cap=round]
+        (-0.596,0.420) .. controls (-0.600,0.280) and (-0.520,0.120) .. (-0.300,0.010);
+      \draw[moss!30!ink, line width=0.92pt, opacity=0.64, line cap=round]
+        (0.596,0.420) .. controls (0.600,0.280) and (0.520,0.120) .. (0.300,0.010);
+      \draw[moss!30!ink, line width=0.80pt, opacity=0.56, line cap=round]
+        (0.300,0.010) .. controls (0.110,-0.030) and (-0.110,-0.030) .. (-0.300,0.010);
+      % the heap: past the lip, and no hand out for it
+      \begin{scope}
+        \clip
+          (-0.586,0.424)
+          .. controls (-0.470,0.508) and (-0.360,0.560) .. (-0.210,0.588)
+          .. controls (-0.050,0.624) and (0.090,0.606) .. (0.240,0.566)
+          .. controls (0.400,0.522) and (0.520,0.478) .. (0.586,0.424)
+          .. controls (0.300,0.336) and (-0.300,0.336) .. (-0.586,0.424) -- cycle;
+        \fill[vellum!95!white] (-0.62,0.32) rectangle (0.62,0.64);
+        \shade[left color=ash!42!faded, right color=vellum!99!white, opacity=0.32]
+          (-0.62,0.32) rectangle (0.62,0.64);
+        % the grain of it
+        \foreach \mx/\my/\mr in {
+          -0.38/0.470/0.013, -0.16/0.552/0.012, 0.06/0.580/0.013,
+          0.26/0.542/0.012, 0.44/0.468/0.011, -0.28/0.520/0.010,
+          0.12/0.512/0.010, 0.34/0.500/0.009, -0.06/0.470/0.010,
+          -0.48/0.436/0.009}{
+          \fill[faded!46!ash, opacity=0.26] (\mx,\my) circle (\mr);
+        }
+        \shade[inner color=ash!36!faded, outer color=vellum!99!white, opacity=0.20]
+          (0.30,0.430) ellipse [x radius=0.16, y radius=0.050];
+      \end{scope}
+      % the lip in front of the heap, and the light on it
+      \draw[ash!56!ink, line width=0.92pt, opacity=0.68, line cap=round]
+        (-0.586,0.424) .. controls (-0.300,0.336) and (0.300,0.336) .. (0.586,0.424);
+      \draw[ash!72!vellum, line width=0.66pt, opacity=0.38, line cap=round]
+        (-0.596,0.452) arc [start angle=180, end angle=0, x radius=0.596, y radius=0.155];
+    \end{scope}
+
+    % ============================================================
+    % —— the middle: turned inside out ————
+    % ============================================================
+    \begin{scope}[shift={(-0.06,0.06)}, scale=1.30]
+      \fill[ink!74!faded, opacity=0.26]
+        (0.02,-0.026) ellipse [x radius=0.44, y radius=0.062];
+      \begin{scope}
+        \clip
+          (-0.280,0.000)
+          .. controls (-0.366,0.120) and (-0.404,0.240) .. (-0.390,0.370)
+          .. controls (-0.382,0.470) and (-0.372,0.560) .. (-0.348,0.620)
+          .. controls (-0.334,0.650) and (-0.316,0.678) .. (-0.300,0.700)
+          .. controls (-0.240,0.660) and (-0.170,0.612) .. (-0.090,0.586)
+          .. controls (-0.010,0.560) and (0.070,0.560) .. (0.130,0.582)
+          .. controls (0.210,0.612) and (0.280,0.652) .. (0.334,0.690)
+          .. controls (0.392,0.680) and (0.428,0.630) .. (0.430,0.560)
+          .. controls (0.448,0.440) and (0.430,0.280) .. (0.392,0.170)
+          .. controls (0.362,0.080) and (0.318,0.028) .. (0.268,0.002)
+          .. controls (0.120,-0.030) and (-0.120,-0.034) .. (-0.280,0.000) -- cycle;
+        \fill[ash!34!vellum] (-0.50,-0.06) rectangle (0.48,0.74);
+        \shade[left color=ink!56!faded, right color=ash!34!vellum, opacity=0.34]
+          (-0.50,-0.06) rectangle (0.48,0.74);
+        % the slack of it: creases running every way, as cloth does
+        \foreach \cx/\cy/\ca/\cl/\co in {
+          -0.260/0.320/82/0.26/0.30, -0.200/0.180/68/0.20/0.26,
+          0.240/0.340/78/0.22/0.24, 0.300/0.190/70/0.18/0.22,
+          -0.330/0.140/88/0.16/0.20, 0.060/0.430/46/0.24/0.22,
+          -0.100/0.480/-38/0.20/0.18}{
+          \draw[ash!54!ink, line width=0.34pt, opacity=\co, line cap=round,
+            rotate around={\ca:(\cx,\cy)}]
+            ({\cx-0.5*\cl},\cy) -- ({\cx+0.5*\cl},\cy);
+        }
+      \end{scope}
+      % the seams, standing on the outside of it, where no seam should stand
+      \draw[ash!50!ink, line width=0.90pt, opacity=0.38, line cap=round]
+        (-0.320,0.560) .. controls (-0.352,0.380) and (-0.336,0.180) .. (-0.302,0.016);
+      \draw[ash!78!vellum, line width=0.46pt, opacity=0.42, line cap=round]
+        (-0.286,0.558) .. controls (-0.318,0.380) and (-0.302,0.180) .. (-0.268,0.018);
+      \draw[ash!50!ink, line width=0.90pt, opacity=0.34, line cap=round]
+        (0.352,0.500) .. controls (0.376,0.340) and (0.366,0.170) .. (0.314,0.024);
+      \draw[ash!78!vellum, line width=0.46pt, opacity=0.36, line cap=round]
+        (0.318,0.496) .. controls (0.342,0.340) and (0.332,0.170) .. (0.280,0.026);
+      % the mouth: two cuffs standing up, one of them gone over, and the dark
+      % down in the throat between them
+      \fill[ink!48!faded, opacity=0.30]
+        (-0.300,0.700)
+        .. controls (-0.240,0.640) and (-0.140,0.586) .. (-0.020,0.556)
+        .. controls (0.080,0.540) and (0.230,0.610) .. (0.334,0.690)
+        .. controls (0.240,0.616) and (0.060,0.582) .. (-0.090,0.606)
+        .. controls (-0.180,0.622) and (-0.250,0.664) .. (-0.300,0.700) -- cycle;
+      % its contour
+      \draw[ash!48!ink, line width=0.96pt, opacity=0.66, line cap=round]
+        (-0.280,0.000)
+        .. controls (-0.366,0.120) and (-0.404,0.240) .. (-0.390,0.370)
+        .. controls (-0.382,0.470) and (-0.372,0.560) .. (-0.348,0.620);
+      \draw[ash!48!ink, line width=0.96pt, opacity=0.66, line cap=round]
+        (0.430,0.560)
+        .. controls (0.448,0.440) and (0.430,0.280) .. (0.392,0.170)
+        .. controls (0.362,0.080) and (0.318,0.028) .. (0.268,0.002);
+      \draw[ash!48!ink, line width=0.84pt, opacity=0.56, line cap=round]
+        (0.268,0.002) .. controls (0.120,-0.030) and (-0.120,-0.034) .. (-0.280,0.000);
+      % the cuff's raw edge, ragged, and the hem standing below it
+      \draw[ash!48!ink, line width=0.88pt, opacity=0.62, line cap=round]
+        (-0.300,0.700)
+        .. controls (-0.240,0.660) and (-0.170,0.612) .. (-0.090,0.586)
+        .. controls (-0.010,0.560) and (0.070,0.560) .. (0.130,0.582)
+        .. controls (0.210,0.612) and (0.280,0.652) .. (0.334,0.690);
+      \draw[ash!56!ink, line width=0.64pt, opacity=0.46, line cap=round]
+        (-0.286,0.636)
+        .. controls (-0.230,0.598) and (-0.160,0.556) .. (-0.086,0.534)
+        .. controls (-0.006,0.512) and (0.074,0.516) .. (0.138,0.536)
+        .. controls (0.216,0.564) and (0.282,0.600) .. (0.330,0.634);
+      % loose fibres on the raw edge, standing every which way
+      \foreach \tx/\ty/\ta in {
+        -0.272/0.664/72, -0.196/0.626/64, -0.120/0.598/56,
+        -0.044/0.586/48, 0.036/0.586/44, 0.112/0.600/38,
+        0.190/0.630/32, 0.262/0.660/26}{
+        \draw[ash!48!ink, line width=0.32pt, opacity=0.42, line cap=round,
+          rotate around={\ta:(\tx,\ty)}]
+          ({\tx-0.030},{\ty}) -- ({\tx+0.030},{\ty});
+      }
+      % the hem's stitches, on the outside where nobody would have sewn them
+      \foreach \hx/\hy/\ha in {
+        -0.246/0.606/72, -0.170/0.566/70, -0.088/0.540/68,
+        0.000/0.526/66, 0.088/0.536/64, 0.174/0.560/62, 0.254/0.594/60}{
+        \draw[ash!58!ink, line width=0.30pt, opacity=0.36, line cap=round,
+          rotate around={\ha:(\hx,\hy)}]
+          ({\hx-0.028},{\hy}) -- ({\hx+0.028},{\hy});
+      }
+      % and the right cuff gone over, hanging, because there is nothing in the
+      % bag to hold it up
+      \fill[ash!40!vellum]
+        (0.334,0.690) .. controls (0.430,0.700) and (0.480,0.640) .. (0.470,0.556)
+        .. controls (0.428,0.540) and (0.396,0.570) .. (0.372,0.610) -- cycle;
+      \draw[ash!48!ink, line width=0.70pt, opacity=0.50, line cap=round]
+        (0.334,0.690) .. controls (0.430,0.700) and (0.480,0.640) .. (0.470,0.556);
+      \draw[ash!56!ink, line width=0.44pt, opacity=0.34, line cap=round]
+        (0.360,0.664) .. controls (0.424,0.664) and (0.452,0.620) .. (0.446,0.572);
+    \end{scope}
+
+    % ============================================================
+    % —— the right: come home, and empty ————
+    % ============================================================
+    \begin{scope}[shift={(2.46,0.06)}, scale=1.24]
+      \fill[ink!74!faded, opacity=0.24]
+        (0.00,-0.026) ellipse [x radius=0.38, y radius=0.062];
+      \begin{scope}
+        \clip
+          (-0.500,0.420) arc [start angle=180, end angle=0, x radius=0.500, y radius=0.126]
+          .. controls (0.504,0.270) and (0.430,0.110) .. (0.258,0.008)
+          .. controls (0.096,-0.026) and (-0.096,-0.026) .. (-0.264,0.008)
+          .. controls (-0.430,0.110) and (-0.504,0.270) .. (-0.500,0.420) -- cycle;
+        \fill[moss!44!faded] (-0.56,-0.06) rectangle (0.56,0.54);
+        \shade[left color=moss!26!ink, right color=moss!52!faded, opacity=0.42]
+          (-0.56,-0.06) rectangle (0.56,0.54);
+        % the foot gone the colour of a wet stone, and the line where the wet
+        % stopped
+        \fill[faded!44!ash] (-0.56,-0.06) rectangle (0.56,0.076);
+        \shade[bottom color=ash!54!vellum, top color=faded!44!ash, opacity=0.32]
+          (-0.56,-0.06) rectangle (0.56,0.076);
+        \draw[ash!82!vellum, line width=0.40pt, opacity=0.22, line cap=round]
+          (-0.380,0.086) .. controls (-0.180,0.066) and (0.180,0.066) .. (0.380,0.086);
+        % the day along the far shoulder, and three strokes at the belly
+        \draw[ash!78!vellum, line width=0.46pt, opacity=0.34, line cap=round]
+          (0.452,0.264) .. controls (0.424,0.170) and (0.386,0.106) .. (0.322,0.052);
+        % the hairline open in it, and the dark in the hairline
+        \draw[faded!22!ink, line width=0.48pt, opacity=0.54, line cap=round]
+          (0.318,0.404) -- (0.288,0.330) -- (0.310,0.274) -- (0.274,0.198)
+          -- (0.292,0.136);
+        \draw[ash!92!vellum, line width=0.34pt, opacity=0.32, line cap=round]
+          (0.292,0.406) -- (0.262,0.332) -- (0.284,0.276) -- (0.248,0.200)
+          -- (0.266,0.138);
+      \end{scope}
+      % its mouth, open, with the cold lying in it and nothing else
+      \fill[moss!16!ink] (0.00,0.420) ellipse [x radius=0.452, y radius=0.108];
+      \shade[inner color=ink!56!moss, outer color=moss!22!ink, opacity=0.46]
+        (0.00,0.414) ellipse [x radius=0.452, y radius=0.108];
+      % the far wall of the mouth catching what light there is
+      \draw[moss!56!faded, line width=1.70pt, opacity=0.34, line cap=round]
+        (-0.420,0.432) arc [start angle=200, end angle=340, x radius=0.452, y radius=0.108];
+      % its contours: the lip, and the sides standing down to the board
+      \draw[moss!22!ink, line width=1.00pt, opacity=0.68, line cap=round]
+        (-0.520,0.400) .. controls (-0.524,0.260) and (-0.446,0.110) .. (-0.264,0.008);
+      \draw[moss!22!ink, line width=1.00pt, opacity=0.68, line cap=round]
+        (0.520,0.400) .. controls (0.504,0.270) and (0.430,0.110) .. (0.258,0.008);
+      \draw[moss!22!ink, line width=0.88pt, opacity=0.58, line cap=round]
+        (0.264,0.008) .. controls (0.096,-0.026) and (-0.096,-0.026) .. (-0.264,0.008);
+      \draw[moss!20!ink, line width=1.15pt, opacity=0.70]
+        (0.478,0.400) arc [start angle=0, end angle=180, x radius=0.478, y radius=0.114];
+      \draw[ash!86!vellum, line width=0.48pt, opacity=0.28, line cap=round]
+        (0.410,0.316) arc [start angle=330, end angle=398, x radius=0.520, y radius=0.128];
+    \end{scope}
+
+    % ============================================================
+    % —— the door, standing two fingers open at the frame's edge ————
+    % ============================================================
+    \fill[vellum!99!white, opacity=0.34, path fading=west]
+      (4.30,-1.80) rectangle (5.25,1.80);
+    \draw[faded!32!ink, line width=0.70pt, opacity=0.34, line cap=round]
+      (5.136,-1.80) -- (5.140,1.80);
+    \draw[faded!32!ink, line width=0.40pt, opacity=0.22, line cap=round]
+      (5.202,-1.80) -- (5.206,1.80);
+
+    % ============================================================
+    % —— the cold closing in at the edges of the frame ————
+    % ============================================================
+    \fill[ink!80!faded, opacity=0.26, path fading=east]
+      (-5.25,-1.80) rectangle (-4.70,1.80);
+    \fill[ink!84!faded, opacity=0.24, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.56);
+    \fill[night!58!ink, opacity=0.26, path fading=south]
+      (-5.25,1.80) rectangle (5.25,1.34);
+
+    % ============================================================
+    % —— and what a shelf is, said flatly, under the flags ————
+    % ============================================================
+    \node[font=\CinzelFont\scriptsize, text=rubric!78!ink, opacity=0.92,
+      anchor=center] at (0.30,-1.408) {a shelf is not a ledger};
+  \end{scope}
+\end{tikzpicture}
