@@ -2,7 +2,7 @@
 
 - Chapters complete: **249**
 - Words of story: **4,934,193**
-- Current chapter: 249 (step: publish, scene 7)
+- Current chapter: 250 (step: plan, scene 1)
 - Last chapter: A Soft Foot (Days 799–801 · Silt 10–12, Y.H. 815)
 - Author calls so far: 2720 (tokens in 516,094,965, out 78,316,376)
 - Updated: 2026-12-16 18:02
