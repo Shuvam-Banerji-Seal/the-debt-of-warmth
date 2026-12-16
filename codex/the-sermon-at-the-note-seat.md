@@ -5,24 +5,23 @@ provenance: "Preached on Stone 4, Y.H. 814, in the deep cold, with the Ilm under
 relates_to: [the note-seat, the Singing Sill, the Fishstairs, Sill, the Ilm, the north bridge, the turn of the stair, the eel-bills, the dawn sale, the eel-women, the Breaking, the thaw, weather, Ilmen, Stone, the stopping, the stopper, the chalk, the Temple of the Return, the Nine Who Kept, the First Breaking, the Hearth, Vhal, the dippers, the Fish Blessing, the Weir, the survey, the Court, the stray bits, the goose wing, Grathic, Y.H. 814, the Thin Year, the Long Cold]
 ---
 
-I chalk the eel-bills at the dawn sale and have never written anything longer than a bill. Nobody asked me for this. I write because Halla stopped the seat on the fourth of Stone and said a thing to the stair that the stair will not keep, and because a saying said over a stone goes up the road in a clean hand and comes back as something a household owes.
+I chalk the eel-bills at the dawn sale and have never written anything longer than a bill. Nobody asked me for this. I write because Halla stopped the seat on the fourth of Stone and said a thing to the stair that the stair will not keep.
 
-She spoke to the hollow, then to the stopper, then to the chalk in its net, then to the water under the ice at the foot of the stair, and last to us. That is the order she uses when there are children in front and a man in a clean coat at the back. I have seen her change it once, for a dog.
+She spoke to the hollow, then the stopper, then the chalk in its net, then the water under the ice, and last to us: the order she uses when there are children in front and a man in a clean coat at the back. I have seen her change it once, for a dog.
 
-The scales at the head are off my sleeve. The salt bloom is the fold. The tallow ring is the candle I copied the tally by. The heel is mine, from standing on the bill to hold it flat. The chalk across 809 is my thumbnail, and I have left it, because Halla says a date rubbed out is a date a clerk may say was never written.
+The scales at the head are off my sleeve. The salt bloom is the fold. The tallow ring is the candle I copied the tally by. The chalk across 809 is my thumbnail, and I have left it, because Halla says a date rubbed out is a date a clerk may say was never written.
 
 # The manner of the listening, as the stair has it
 
 *Written small, from watching, not from any order the Temple has printed.*
 
 - Come at first grey, before the boards are turned. The trade comes up the stair like water up a drain.
-- Come alone. Two ears at the hollow make a crowd, and a crowd is a thing a god can be asked to perform for.
-- Take off the left boot and stand with the sole on the stone. The note comes up through the foot a breath before the air; a man who says he heard it first with his ear is telling you about his ear.
+- Take off the left boot and stand with the sole on the stone. The note comes through the foot a breath before the air; a man who says he heard it first with his ear is telling you about his ear.
 - Put the ear to the hollow and the flat of the hand above it. The hand is there to feel the stone, not to be answered.
-- A child goes first. A child has no day to keep and hears it before the rest of us, and tells us with his face and not a word.
-- Say nothing while the water is saying. When the note stops, count ten, then say what you came to say in fewer words than you brought.
+- A child goes first. A child has no day to keep and hears it before the rest of us.
+- Say nothing while the water is saying. When it stops, count ten, then say what you came to say in fewer words.
 - Leave nothing. A bit carried up the stair goes to somebody at the boards who is short of one, and you do not say why.
-- Do not tell a man with a slate the day. He will want it for the year's book, and the year's book has never once kept a note.
+- Do not tell a man with a slate the day. He will want it for the year's book, and the year's book has never kept a note.
 
 Halla keeps these on her tongue: a rule written down is a rule looking for a wage.
 
@@ -30,19 +29,19 @@ Halla keeps these on her tongue: a rule written down is a rule looking for a wag
 
 ## Of the seat
 
-She put her palm on the wall above the hollow, where the stone is worn pale in the shape of a hand and a little to the left, because most people are right-handed.
+She put her palm on the wall above the hollow, where the stone is worn pale in the shape of a hand.
 
-“There is no figure in this shrine,” she said. “A figure is a thing a man can carry off, and this one would not go in a boat. There is a hole in the wall of a working stair, the size of the side of your head, worn smooth and dark, and the dark is ears and not knees. That tells you what this town has done with its god. It has given him a place where the eels come up and the wind does not, and no door, because a door is a thing a man can shut.
+“There is no figure in this shrine. A figure is a thing a man can carry off, and this one would not go in a boat. There is a hole in the wall of a working stair, the size of the side of your head, worn smooth and dark, and the dark is ears and not knees. That tells you what this town has done with its god: given him a place where the eels come up and the wind does not, and no door, because a door is a thing a man can shut.
 
-“The hollow smells of a pocket. I have smelled it forty-one years and it has never smelled of anything else. A temple smells of tallow and money. This smells of a coat rained on and put away wet. I do not say one is better. I say only that one of them is in this stair.”
+“The hollow smells of a pocket. I have smelled it forty-one years and it has never smelled of anything else. A temple smells of tallow and money. I say only that one of them is in this stair.”
 
 ## Of the note
 
-“You will have heard it called singing,” she said. “A bell is a thing a man makes to be heard, and it is rung by a hand. This is rung by the water. It has never said a word, and any man who tells you what it said is selling something, usually a date.
+“You will have heard it called singing. A bell is a thing a man makes to be heard, and it is rung by a hand. This is rung by the water. It has never said a word, and any man who tells you what it said is selling something, usually a date.
 
-“It comes up through the stone and not round the wall. The eel-women feel it in the boards before I hear it at the hollow, and the children feel it in their teeth. It is low, and it is under the fall instead of above it, like a word said in another room.
+“The eel-women feel it in the boards before I hear it at the hollow, and the children feel it in their teeth. It is low, and under the fall instead of above it.
 
-“I have heard it forty-one times and I will tell you the one thing I have. It is not singing to us. It is the noise a pressed thing makes. The water comes up, the stone is hard, and the note is what happens where the two meet; it would happen if this stair were empty and every one of us were up the hill in our beds.
+“I have heard it forty-one times, and the one thing I have is this. It is not singing to us. It is the noise a pressed thing makes. The water comes up, the stone is hard, and the note is what happens where the two meet; it would happen if this stair were empty and every one of us were up the hill in our beds.
 
 “The stone does not keep us. It tells us the water is moving. Whether we are kept is another question, asked in another room, by a man with a wider book.”
 
@@ -50,33 +49,33 @@ She put her palm on the wall above the hollow, where the stone is worn pale in t
 
 She took the stopper out of the net and set it in the hollow, and it went in to its own rim, worn thin at one side by a hundred thumbs.
 
-“This is the morning we stop it,” she said. “The stone in the hole, the chalk on the stone, and the seat is a seat until Ilmen. A shrine that is only a shrine when it answers is a shop with a counter. In Stone the water is under a lid and the stone has nothing to say. If we came up and found nothing and went home, we should have learned the truth about our own wanting: we come for the note and not for the stone.
+“This is the morning we stop it: the stone in the hole, the chalk on the stone, and the seat is a seat until Ilmen. A shrine that is only a shrine when it answers is a shop with a counter. In Stone the water is under a lid.
 
-“The children put their ears to the stopper and hear nothing, and their mothers tell them it is the note in its winter coat. That is a lie and a good lie and I have told it myself. The truth is that the stone is a stone and the year is dark, and we stop the hole so that nobody has to stand in the cold listening to a thing that is not going to speak.
+“The children put their ears to the stopper and hear nothing, and their mothers tell them it is the note in its winter coat. That is a good lie and I have told it myself. The truth is that the stone is a stone and the year is dark, and we stop the hole so nobody has to stand in the cold listening to a thing that is not going to speak.
 
 “The chalk is the count of the years the seat has been kept. No clerk has asked this stone for a figure, and I have been grateful to the survey for thirty years without knowing the man's name. It entered the hollow as a hollow and the seat as nothing. A shrine entered as nothing pays no levy.”
 
 ## Of the word weather
 
-“Last Ilmen the note came before its day,” she said. “The eighteenth, when we look for it at the four-and-twentieth or later, and it came up through the boards, and the town said weather. I said weather myself, standing at this wall, because a woman who says anything else at that hour has to go home and lie down.
+“Last Ilmen the note came before its day. The eighteenth, when we look for it at the four-and-twentieth or later, and the town said weather. I said weather myself, standing at this wall, because a woman who says anything else at that hour has to go home and lie down.
 
-“Weather is the word a district uses for a wonder it has decided not to be afraid of. It is a true word and an empty one. When we say weather we mean that nothing is required of us, and that is the lie in it.
+“Weather is the word a district uses for a wonder it has decided not to be afraid of. It is true and it is empty. When we say weather we mean that nothing is required of us, and that is the lie in it.
 
-“In Silt the water came over the stairs and stood at the third step, and a landing that should have been a step was a hand's breadth out of line and a whole market walked over it carefully without a fall. I do not say the note brought the water. I say we were told the water was moving, in the only way this stair has of telling anybody anything, and we had a word for it that cost nothing, and the word was weather.
+“In Silt the water came over the stairs and stood at the third step, and a landing that should have been a step was a hand's breadth out of line and a whole market walked over it carefully without a fall. I do not say the note brought the water. I say we were told the water was moving, and we had a word for it that cost nothing, and the word was weather.
 
-“The note is not early. The note has no day. We have a day, and our day was wrong. When a thing that has kept its own time for eight hundred years disagrees with the paper in your hand, the paper is the thing that has moved.”
+“The note is not early. The note has no day. We have a day, and our day was wrong. When a thing that has kept its own time for eight hundred years disagrees with the paper in your hand, the paper is what has moved.”
 
 ## Of what the note does not say
 
-“It does not bless the year. It does not say the barley will come, or the child will hold, or the sum will be met. It does not count the dead. I have heard the Return said over this wall on the Remembering, in a clean voice, and the stone went on being a stone through all of it. Both may be true. Only one of them is in this stair.
+“It does not bless the year. It does not say the barley will come, or the child will hold, or the sum will be met. It does not count the dead. I have heard the Return said over this wall on the Remembering, in a clean voice, and the stone went on being a stone through all of it.
 
-“Nor does it say what it costs. The water comes up, the stone answers, and somewhere a bank is a little lower for it, or a well, or a street of houses that agreed to nothing. Nobody at this wall has been told which. A note that will not say who paid is not a promise. It is a report, and I would rather have a report. A promise is a thing a man can hold you to, and the men who hold people to things come down this stair only to count the eels.”
+“Nor does it say what it costs. Somewhere a bank is a little lower for it, or a well, or a street of houses that agreed to nothing, and nobody at this wall is told which. A note that will not say who paid is not a promise. It is a report. I would rather have a report, for the men who hold people to promises come down this stair only to count the eels.”
 
 ## Of the ear
 
-“I have lost the left ear. It went the way the yard goes — a little in a year, and nobody says the year. The right is going after it. I hear the note now in the jaw, where the bone goes up to the hinge. A note heard in the jaw is a worse note and an honest one; it comes to me like a hand on a rail in the dark.
+“I have lost the left ear. It went the way the yard goes — a little in a year, and nobody says the year. The right is going after it. I hear the note now in the jaw, where the bone goes up to the hinge. A note heard in the jaw is a worse note and an honest one; it comes like a hand on a rail in the dark.
 
-“The girl who chalks the bills will put her hand flat on the stone and I shall put my hand on hers, and it will come up through two hands instead of one. That is not a figure of speech. It is how it was done to me at fourteen, when I could not hear it at all, by a woman whose name I have and will not say.
+“The girl who chalks the bills will put her hand flat on the stone and I shall put my hand on hers, and it will come through two hands instead of one. That is how it was done to me at fourteen, when I could not hear it at all, by a woman whose name I have and will not say.
 
 “A shrine is not a hole. It is a row of hands on a stone, one behind the other, in the cold, at an hour nobody is paid for. The hole is where the hands go.”
 
@@ -106,7 +105,7 @@ She took the stopper out of the net and set it in the hollow, and it went in to 
 > then the seat is a seat and the year is a year
 > and the water is under us all.
 
-Halla cannot write her name. She gave me the fourth verse word for word, and would not say where she had it. She made me write it under the others and promise not to sing it until the last of Ilmen has gone over the stair and the stone has not spoken. I set it here so the promise can fall to somebody else if it falls in a year when she is not at the wall.
+Halla cannot write her name. She gave me that verse word for word and would not say where she had it. She made me write it under the others and promise not to sing it until the last of Ilmen has gone over the stair and the stone has not spoken.
 
 # The years of the note
 
@@ -124,24 +123,24 @@ Halla cannot write her name. She gave me the fourth verse word for word, and wou
 | 813 | Ilmen 18 | a child at the turn | early; the yard said weather |
 | 814 | not yet | — | — |
 
-Above 796 the rock is worn past reading, by thumbs as much as by weather; eleven marks are older than the oldest year and nobody living can say what they counted. In 806 the stopper lay on the third step with weed on its underside. Halla chalked the year again and said nothing, and a family went out of the row above the stair that spring, and no one has put the two things in one sentence at this wall.
+Above 796 the rock is worn past reading. Eleven marks are older than the oldest year and nobody living can say what they counted. In 806 the stopper lay on the third step with weed on its underside; a family went out of the row above the stair that spring, and nobody has put the two things in one sentence at this wall.
 
 # What is in the hollow
 
 The rule is leave nothing. The hollow has never been empty. Halla sweeps it with the goose wing — the wing is bald at the tip and the stair is not — and puts everything back.
 
 - a fish scale, silver gone brown
-- nine bits, none of them claimed, one clipped at the edge
+- nine bits, none claimed, one clipped at the edge
 - a child's tooth with the root still in it
 - a dry reed, cut at both ends
-- one square nail, old, with the head worn to a knob
+- one square nail, the head worn to a knob
 - a twist of net with three knots in it, never counted
 
 > *In Halla's words, to the wing and not to me:* A thing left is a thing somebody needed to leave. Sweep the dust and leave the need.
 
 # The dipper's correction
 
-I had written *tide* in three places, because a thing that comes up the stair once a year is a tide in the mouth of a girl who chalks bills. In Ilmen a dipper came up from Vhal with the salt boats for the Fish Blessing, read the leaf in the shed by the boards, and took the chalk out of my hand. Where I had written *tide* she wrote *note*, and in the margin:
+I had written *tide* in three places, because a thing that comes up the stair once a year is a tide in the mouth of a girl who chalks bills. In Ilmen a dipper came up from Vhal with the salt boats for the Fish Blessing and took the chalk out of my hand. Where I had written *tide* she wrote *note*, and in the margin:
 
 > A tide goes out and comes back and can be counted. This comes once and cannot. Do not give the Court the word tide. It will send a man with a slate.
 
@@ -149,7 +148,7 @@ She left the salt of her cuff in the margin and I have not rubbed it out. Where 
 
 # Cut under the seat
 
-The line is cut, not written, beneath the lip of the hollow, where a hand goes to feel for the stopper. The letters are small and older than the niche, and the stair has worn their lower parts until a stranger would take them for a mason's marks. As I read them, they say:
+The line is cut, not written, beneath the lip of the hollow, where a hand goes to feel for the stopper. The letters are small and older than the niche, and the stair has worn them past a stranger's reading. As I read them, they say:
 
 > IT DID NOT ASK TO BE KEPT.
 
