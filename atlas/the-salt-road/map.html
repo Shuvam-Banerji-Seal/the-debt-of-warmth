@@ -126,7 +126,7 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
 
   /* the land, pale clay, the sea below it in the sheet */
   P(coast.concat([[2290,1116],[96,1116],[96,884]]),true,{fill:SAND,opacity:0.32},gTerr);
-  P(coast.concat([[2290,252],[96,252]]),true,{fill:SEA,opacity:0.34},gWater);
+  P(coast.concat([[2290,252],[96,252]]),true,{fill:SEA,opacity:0.40},gWater);
   P(coast.concat([[2290,1116],[96,1116],[96,884]]),true,{fill:'none',stroke:INK,'stroke-width':1.1,opacity:0.42},gTerr);
 
   /* open-water washes and the milk of the Sallow */
@@ -555,6 +555,11 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
     hut(1276,690,8,{}); hut(1298,696,7,{}); hut(1316,700,6,{});
     hut(1786,494,8,{}); hut(1806,500,6.5,{});
     hut(1852,478,7,{}); boiling(1874,482,7.5);
+    /* inland steadings between the road and the hills */
+    hut(1612,864,7,{}); hut(1630,870,6,{}); hut(1596,872,5,{});
+    hut(1936,946,7,{}); hut(1954,952,6,{}); hut(1920,954,5,{});
+    field(1676,894,96,42,5,-3);
+    field(1850,980,84,36,4,-2);
     /* a cart on the middle reach, sacks counted out of the bed */
     cart(1206,704,9);
     /* the rock of the pass: two masses closing the road to a notch */
@@ -780,29 +785,35 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
     /* ---- the same cut, across ---- */
     var gy=1352;
     /* the cliff mass and the rock beneath the ledge */
-    P([[1264,1424],[1264,1244],[1290,1230],[1320,1242],[1334,1288],[1348,1298],
-      [1352,gy],[1264,gy]],true,{fill:'#d3c4a0',stroke:INK,'stroke-width':1.4,opacity:0.96},gTerr);
-    for(i=0;i<7;i++){
-      LN(1272+i*11,1262+i*9,1298+i*11,1274+i*9,{stroke:INK,'stroke-width':0.8,opacity:0.3},gTerr);
+    P([[1264,1424],[1264,1268],[1276,1252],[1302,1244],[1326,1256],[1340,1290],
+      [1352,1300],[1358,gy],[1264,gy]],true,{fill:'#d3c4a0',stroke:INK,'stroke-width':1.4,opacity:0.96},gTerr);
+    for(i=0;i<8;i++){
+      LN(1272+i*10,1284+i*8,1296+i*10,1294+i*8,{stroke:INK,'stroke-width':0.8,opacity:0.3},gTerr);
     }
-    P([[1352,gy],[1412,1362],[1424,1424],[1352,1424]],true,
+    /* the seaward face, hatched */
+    for(i=0;i<7;i++){
+      LN(1318+i*6,1266+i*11,1326+i*6,1274+i*11,{stroke:INK,'stroke-width':0.8,opacity:0.3},gTerr);
+    }
+    P([[1358,gy],[1416,1362],[1428,1424],[1358,1424]],true,
       {fill:'#bfae8a',stroke:INK,'stroke-width':1.1,opacity:0.95},gTerr);
     for(i=0;i<4;i++){
-      LN(1356+i*14,1366+i*12,1370+i*14,1372+i*12,{stroke:INK,'stroke-width':0.8,opacity:0.3},gTerr);
+      LN(1362+i*14,1366+i*12,1376+i*14,1372+i*12,{stroke:INK,'stroke-width':0.8,opacity:0.3},gTerr);
     }
     /* the ledge's road, and the ditch at its inland edge */
-    LN(1352,gy,1412,1362,{stroke:INK,'stroke-width':2.4,opacity:0.85},gTerr);
-    LN(1350,gy-4,1412,1358,{stroke:INK,'stroke-width':0.8,opacity:0.4},gTerr);
-    P([[1348,1298],[1338,1306],[1338,1318]],false,{fill:'none',stroke:INK,'stroke-width':1,opacity:0.6},gTerr);
+    LN(1358,gy,1416,1362,{stroke:INK,'stroke-width':2.4,opacity:0.85},gTerr);
+    LN(1356,gy-4,1416,1358,{stroke:INK,'stroke-width':0.8,opacity:0.4},gTerr);
+    P([[1352,1300],[1342,1308],[1342,1320]],false,{fill:'none',stroke:INK,'stroke-width':1,opacity:0.6},gTerr);
     /* the sea in section */
-    P([[1412,1362],[1494,1356],[1494,1424],[1412,1424]],true,{fill:SEA,opacity:0.30},gWater);
-    LN(1412,1362,1494,1356,{stroke:INK,'stroke-width':1,opacity:0.5},gWater);
+    P([[1416,1362],[1494,1356],[1494,1424],[1416,1424]],true,{fill:SEA,opacity:0.30},gWater);
+    LN(1416,1362,1494,1356,{stroke:INK,'stroke-width':1,opacity:0.5},gWater);
     for(i=0;i<4;i++){
-      LN(1420+i*18,1384+i*8,1452+i*10,1380+i*8,{stroke:SEA2,'stroke-width':0.9,opacity:0.55},gWater);
+      LN(1422+i*18,1384+i*8,1450+i*12,1380+i*8,{stroke:SEA2,'stroke-width':0.9,opacity:0.55},gWater);
     }
+    /* a wave-cut notch at the waterline */
+    P([[1408,1360],[1402,1368],[1406,1374],[1416,1372]],false,{fill:'none',stroke:INK,'stroke-width':1,opacity:0.6},gTerr);
     /* the tide's rise marked at the cliff's foot */
     for(i=0;i<5;i++){
-      LN(1406,1366+i*11,1412,1366+i*11,{stroke:INK,'stroke-width':0.8,opacity:0.45},gTerr);
+      LN(1410,1366+i*11,1416,1366+i*11,{stroke:INK,'stroke-width':0.8,opacity:0.45},gTerr);
     }
   })();
 
@@ -863,6 +874,16 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
     P([[1648,1300],[1760,1290],[1880,1294],[1988,1288]],false,
       {fill:'none',stroke:RED,'stroke-width':1.3,opacity:0.6},gStruct);
     P([[1986,1282],[1996,1288],[1986,1294]],false,{fill:'none',stroke:RED,'stroke-width':1.3,opacity:0.7},gStruct);
+    /* the sea's own texture, and a salt barge standing off */
+    for(i=0;i<5;i++){
+      P(jit([[1580+i*20,1246+i*10],[1760+i*16,1240+i*10]],1,22),false,
+        {fill:'none',stroke:SEA,'stroke-width':0.9,opacity:0.28},gWater);
+    }
+    P([[2140,1240],[2172,1236],[2186,1250],[2160,1258],[2136,1252]],true,
+      {fill:'#9c8358',stroke:INK,'stroke-width':1,opacity:0.85},gStruct);
+    LN(2156,1238,2156,1214,{stroke:INK,'stroke-width':1,opacity:0.7},gStruct);
+    P([[2156,1216],[2180,1222],[2178,1234],[2156,1230]],true,
+      {fill:'#e2d5b4',stroke:INK,'stroke-width':0.8,opacity:0.8},gStruct);
     /* tide-lines and a standing brine-gull */
     for(i=0;i<4;i++){
       P(jit([[1600+i*44,1348+i*3],[1680+i*44,1342+i*3]],1,16),false,
@@ -984,40 +1005,46 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   T(1200,204,'Y.H. 815 · the month of Silt',{font:'FellSC',size:14,ls:3,anchor:'middle',fill:RED,opacity:0.9});
 
   /* the sea and its shores */
-  T(770,394,'THE SALLOW SEA',{font:'Cinzel',size:30,ls:12,anchor:'middle',fill:INK,opacity:0.88});
-  T(770,420,'the milk sea',{font:'FellIt',size:14,anchor:'middle',fill:'#445247',opacity:0.9});
+  T(950,382,'THE SALLOW SEA',{font:'Cinzel',size:30,ls:12,anchor:'middle',fill:INK,opacity:0.88});
+  T(950,410,'the milk sea',{font:'FellIt',size:14,anchor:'middle',fill:'#445247',opacity:0.9});
 
   note(132,300,[
-    'Notes of the road, in the factor\'s hand: the nearer reach is walked and',
-    'measured; past the pass the way is entered by report, and the shore beyond',
-    'the pans is left as the Vhaleni leave it, in fog.',
+    'Notes of the road, in the factor\'s hand:',
+    'the nearer reach is walked and measured;',
+    'past the pass the way is entered by report,',
+    'and the shore beyond the pans is left in fog.',
     '',
-    'At the pass a sack pays a mark, and the Council calls it a contribution;',
-    'a sheet of glass pays a bit. The board at the pass has the words struck',
-    'through and the figures standing, which is the whole of the salt trade.'
-  ],{size:11.4,lh:17});
+    'The Council\'s book gives the road sixty-two',
+    'leagues from the quay; no mouth on it would',
+    'give a figure at all, and the factor has not',
+    'walked the half of it.',
+    '',
+    'At the pass a sack pays a mark, and the Council',
+    'calls it a contribution; a sheet of glass a bit.',
+    'The board has the words struck through and the',
+    'figures standing, which is the whole salt trade.'
+  ],{size:11,lh:16});
 
   T(150,786,'the Ilm, and the shoals at its mouth',{font:'FellIt',size:12.5,fill:'#445247',opacity:0.95,halo:true});
   T(330,918,'the estuary',{font:'FellIt',size:11.5,fill:'#445247',opacity:0.9,halo:true});
 
   /* the clay country and the salt country */
-  T(742,946,'THE CLAY COUNTRY',{font:'FellSC',size:15,ls:4,anchor:'middle',fill:'#4d3a22',opacity:0.85});
+  T(856,1002,'THE CLAY COUNTRY',{font:'FellSC',size:14,ls:4,anchor:'middle',fill:'#4d3a22',opacity:0.85});
   T(1780,704,'the salt shore',{font:'FellIt',size:13.5,anchor:'middle',fill:'#4d3a22',opacity:0.9});
   T(2140,862,'V H A L E N',{font:'FellSC',size:21,ls:8,anchor:'middle',fill:'#4d3a22',opacity:0.88});
 
   /* Greybank */
-  T(496,1024,'GREYBANK',{font:'Cinzel',size:24,ls:6,anchor:'start',fill:INK,halo:true});
-  T(496,1042,'the Court\'s gate on the Ilm',{font:'FellIt',size:11.5,fill:'#4d3a22',halo:true});
-  T(150,1106,'the granaries, and the burial grounds',{font:'FellIt',size:9.5,fill:'#574226',opacity:0.95,halo:true});
-  T(420,1102,'the Counting House',{font:'FellIt',size:10,fill:'#574226',opacity:0.95,halo:true});
+  T(494,962,'GREYBANK',{font:'Cinzel',size:23,ls:5,anchor:'start',fill:INK,halo:true});
+  T(494,980,'the Court\'s gate on the Ilm',{font:'FellIt',size:11,fill:'#4d3a22',halo:true});
+  T(520,1002,'the winter ford',{font:'FellIt',size:10,fill:'#574226',opacity:0.95,halo:true});
+  LN(518,998,458,1042,{stroke:INK,'stroke-width':0.7,opacity:0.4},gText);
+  T(520,1032,'the Counting House',{font:'FellIt',size:10,fill:'#574226',opacity:0.95,halo:true});
+  LN(518,1028,444,1054,{stroke:INK,'stroke-width':0.7,opacity:0.4},gText);
   T(344,944,'the quay',{font:'FellIt',size:11,fill:'#574226',opacity:0.95,halo:true});
-  T(446,1018,'the winter ford',{font:'FellIt',size:10,fill:'#574226',opacity:0.95,halo:true});
 
   /* the roads */
-  T(166,1044,'the Clay Road',{font:'FellIt',size:12,rot:-22,fill:'#4d3a22',halo:true});
-  T(150,1066,'to Sill · eighteen leagues',{font:'FellIt',size:9.5,rot:-22,fill:'#574226',halo:true});
-  T(540,1056,'the Hearth Road',{font:'FellIt',size:11.5,rot:50,fill:'#4d3a22',halo:true});
-  T(558,1070,'to the Hearthseat · a hundred and forty',{font:'FellIt',size:9,rot:50,fill:'#574226',halo:true});
+  T(104,1024,'the Clay Road, to Sill · eighteen leagues',{font:'FellIt',size:9.5,fill:'#4d3a22',halo:true});
+  T(508,1104,'the Hearth Road, to the Hearthseat · a hundred and forty leagues',{font:'FellIt',size:9,fill:'#4d3a22',halo:true});
 
   T(700,920,'the Salt Road',{font:'FellIt',size:16,rot:-20,fill:'#3b2a16',halo:true});
   T(1512,472,'the Salt Road',{font:'FellIt',size:12,rot:-22,fill:'#3b2a16',halo:true});
