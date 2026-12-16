@@ -140,16 +140,23 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
 
   /* ripple lines, drawn against the wind and parallel to the shore */
   (function(){
-    var offs=[-16,-34,-54,-76,-100,-126,-156,-190,-228,-270];
+    var offs=[-18,-40,-66,-96,-132,-176,-228,-288];
     offs.forEach(function(off,oi){
       var line=parallel(coast,off);
-      for(i=2;i<line.length-2;i+=3){
+      for(i=2;i<line.length-4;i+=4){
         if(line[i][1]<262) continue;
-        var a=line[i],b=line[i+3]||line[i];
-        E('path',{d:'M'+a[0].toFixed(1)+' '+a[1].toFixed(1)+' q'+((a[0]+b[0])/2-line[i][0]*0).toFixed(1)+' '+((a[1]+b[1])/2).toFixed(1)+' '+b[0].toFixed(1)+' '+b[1].toFixed(1),
-          fill:'none',stroke:SEA,'stroke-width':0.9,opacity:(0.30-oi*0.02).toFixed(2)},gWater);
+        if(rnd()<0.34) continue;
+        var a=line[i],b=line[i+2]||line[i];
+        E('path',{d:'M'+a[0].toFixed(1)+' '+a[1].toFixed(1)+' Q'+((a[0]+b[0])/2).toFixed(1)+' '+((a[1]+b[1])/2-1.2).toFixed(1)+' '+b[0].toFixed(1)+' '+b[1].toFixed(1),
+          fill:'none',stroke:SEA,'stroke-width':0.9,opacity:(0.26-oi*0.018).toFixed(2)},gWater);
       }
     });
+    /* long swells on the open water */
+    for(i=0;i<7;i++){
+      var sy=300+i*46, sx=120+rr(0,160);
+      P(jit([[sx,sy],[sx+rr(220,420),sy+rr(-6,6)]],1.2,26),false,
+        {fill:'none',stroke:SEA,'stroke-width':1.0,opacity:0.22},gWater);
+    }
     /* a race off the pass headland and one off the cliffs */
     for(i=0;i<6;i++){
       var rx=1400+i*14, ry=470+i*10;
@@ -708,8 +715,6 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   });
   LN(754,140,1646,140,{stroke:INK,'stroke-width':0.8,opacity:0.3},gFrame);
   LN(754,164,1646,164,{stroke:INK,'stroke-width':0.8,opacity:0.3},gFrame);
-  /* a small salt-cake cut in the cartouche's foot */
-  P([[1186,186],[1200,180],[1214,186],[1200,196]],true,{fill:'none',stroke:INK,'stroke-width':1,opacity:0.5},gFrame);
 
   /* the compass */
   var rx0=2206, ry0=146;
@@ -833,7 +838,10 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
     /* the salt-house, its door and a row of empty sacks */
     hut(1608,1388,11,{});
     R(1598,1394,7,10,{fill:'#5d4b33',opacity:0.35},gStruct);
-    for(i=0;i<3;i++){ R(1626+i*7,1400,5,8,{fill:'#ded3b6',stroke:INK,'stroke-width':0.8,opacity:0.9},gStruct); }
+    [[1632,1400],[1642,1403],[1637,1407]].forEach(function(pn){
+      P([[pn[0]-4,pn[1]],[pn[0]-2,pn[1]-6],[pn[0]+3,pn[1]-6],[pn[0]+4,pn[1]]],true,
+        {fill:'#ded3b6',stroke:INK,'stroke-width':0.8,opacity:0.9},gStruct);
+    });
     /* heaps under their cloths */
     [[1700,1400],[1820,1404],[1970,1398],[2090,1402],[2200,1396]].forEach(function(pn){
       P([[pn[0]-11,pn[1]],[pn[0]-5,pn[1]-13],[pn[0]+3,pn[1]-14],[pn[0]+11,pn[1]]],true,
@@ -868,46 +876,51 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
      the legend glyphs
      ===================================================================== */
   (function(){
-    var g=E('g',{},gFrame), x0=126, y0=1204, pitch=25;
-    /* 1 a port city: Vhal */
-    hut(x0+10,y0+6,9,{}); hut(x0+24,y0+4,7,{});
-    /* 2 a town: Greybank */
-    hut(x0+8,y0+6+pitch,7,{}); hut(x0+20,y0+8+pitch,5.5,{});
-    /* 3 a hamlet with a boiling-house */
-    boiling(x0+14,y0+8+2*pitch,7);
-    /* 4 the salt pans */
-    P([[x0+2,y0+8+3*pitch],[x0+10,y0+4+3*pitch],[x0+20,y0+6+3*pitch],[x0+22,y0+14+3*pitch],
-      [x0+12,y0+16+3*pitch],[x0+4,y0+14+3*pitch]],true,{fill:'#dee6da',stroke:INK,'stroke-width':1,opacity:0.9},g);
-    /* 5 a glass furnace */
-    kiln(x0+12,y0+13+4*pitch,7,{glow:true});
-    /* 6 cliffs and an adit */
-    for(i=0;i<4;i++){
-      LN(x0+4+i*7,y0+4+5*pitch,x0+5+i*7,y0+15+5*pitch,{stroke:INK,'stroke-width':1,opacity:0.5},g);
+    var g=E('g',{},gFrame);
+    function glyph(idx,gx,gy){
+      if(idx===0){ hut(gx+10,gy+6,9,{}); hut(gx+24,gy+4,7,{}); }
+      if(idx===1){ hut(gx+8,gy+6,7,{}); hut(gx+20,gy+8,5.5,{}); }
+      if(idx===2){ boiling(gx+14,gy+8,7); }
+      if(idx===3){
+        P([[gx+2,gy+8],[gx+10,gy+4],[gx+20,gy+6],[gx+22,gy+14],[gx+12,gy+16],[gx+4,gy+14]],true,
+          {fill:'#dee6da',stroke:INK,'stroke-width':1,opacity:0.9},g);
+      }
+      if(idx===4){ kiln(gx+12,gy+13,7,{glow:true}); }
+      if(idx===5){
+        for(i=0;i<4;i++){
+          LN(gx+4+i*7,gy+4,gx+5+i*7,gy+15,{stroke:INK,'stroke-width':1,opacity:0.5},g);
+        }
+        P([[gx+16,gy+9],[gx+22,gy+9],[gx+22,gy+15],[gx+16,gy+15]],true,{fill:INK,opacity:0.6},g);
+      }
+      if(idx===6){
+        P([[gx+2,gy+16],[gx+10,gy+6],[gx+15,gy+13],[gx+21,gy+6],[gx+28,gy+16]],false,
+          {fill:'none',stroke:INK,'stroke-width':1.3,opacity:0.7},g);
+      }
+      if(idx===7){
+        P([[gx+2,gy+9],[gx+12,gy+6],[gx+24,gy+9]],false,
+          {fill:'none',stroke:INK,'stroke-width':2.2,opacity:0.8},g);
+        P([[gx+2,gy+12],[gx+12,gy+9],[gx+24,gy+12]],false,
+          {fill:'none',stroke:INK,'stroke-width':0.8,opacity:0.5},g);
+      }
+      if(idx===8){
+        E('path',{d:'M'+gx+' '+(gy+10)+' l26 -3',fill:'none',stroke:INK,'stroke-width':1.6,
+          'stroke-dasharray':'6 5',opacity:0.7},g);
+      }
+      if(idx===9){
+        for(i=0;i<3;i++){
+          P([[gx+3+i*8,gy+15],[gx+8+i*8,gy+9]],false,
+            {fill:'none',stroke:SEA,'stroke-width':1.2,opacity:0.75},g);
+        }
+        P([[gx,gy+18],[gx+28,gy+16]],false,{fill:'none',stroke:SEA2,'stroke-width':1,opacity:0.7},g);
+      }
     }
-    P([[x0+16,y0+9+5*pitch],[x0+22,y0+9+5*pitch],[x0+22,y0+15+5*pitch],[x0+16,y0+15+5*pitch]],true,
-      {fill:INK,opacity:0.6},g);
-    /* 7 the coast pass: a notch */
-    P([[x0+2,y0+16+6*pitch],[x0+10,y0+6+6*pitch],[x0+15,y0+13+6*pitch],[x0+21,y0+6+6*pitch],
-      [x0+28,y0+16+6*pitch]],false,{fill:'none',stroke:INK,'stroke-width':1.3,opacity:0.7},g);
-    /* 8 the Salt Road */
-    P([[x0+2,y0+9+7*pitch],[x0+12,y0+6+7*pitch],[x0+24,y0+9+7*pitch]],false,
-      {fill:'none',stroke:INK,'stroke-width':2.2,opacity:0.8},g);
-    P([[x0+2,y0+12+7*pitch],[x0+12,y0+9+7*pitch],[x0+24,y0+12+7*pitch]],false,
-      {fill:'none',stroke:INK,'stroke-width':0.8,opacity:0.5},g);
-    /* 9 roads of the clay country */
-    E('path',{d:'M'+x0+' '+(y0+10+8*pitch)+' l26 -3',fill:'none',stroke:INK,'stroke-width':1.6,
-      'stroke-dasharray':'6 5',opacity:0.7},g);
-    /* 10 shoal and tide-line */
-    for(i=0;i<3;i++){
-      P([[x0+3+i*8,y0+15+9*pitch],[x0+8+i*8,y0+9+9*pitch]],false,
-        {fill:'none',stroke:SEA,'stroke-width':1.2,opacity:0.75},g);
-    }
-    P([[x0,y0+18+9*pitch],[x0+28,y0+16+9*pitch]],false,{fill:'none',stroke:SEA2,'stroke-width':1,opacity:0.7},g);
+    for(i=0;i<5;i++){ glyph(i,130,1210+i*26); }
+    for(i=0;i<5;i++){ glyph(i+5,398,1210+i*26); }
   })();
 
   /* the scale bar */
   (function(){
-    var sbx=330, sby=1466, sbw=230;
+    var sbx=150, sby=1400, sbw=300;
     R(sbx,sby,sbw,13,{fill:PALE,stroke:INK,'stroke-width':1.4},gFrame);
     E('rect',{x:sbx,y:sby,width:sbw/4,height:13,fill:INK,stroke:INK,'stroke-width':0.8},gFrame);
     R(sbx+sbw/4,sby,sbw/4,13,{fill:PALE,stroke:INK,'stroke-width':0.8},gFrame);
@@ -920,20 +933,26 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
 
   /* the engraved salt sack in the margin */
   (function(){
-    var lx=618, ly=1290;
-    EL(lx,ly+52,60,12,{fill:'#6f5a3c',opacity:0.13},gFrame);
-    P([[lx-34,ly-6],[lx-26,ly-40],[lx-12,ly-50],[lx+14,ly-46],[lx+30,ly-30],
-      [lx+34,ly-2],[lx+26,ly+34],[lx-2,ly+42],[lx-27,ly+28]],true,
-      {fill:'#d9cba6',stroke:INK,'stroke-width':2,opacity:0.98},gFrame);
-    LN(lx-22,ly-38,lx+24,ly-32,{stroke:INK,'stroke-width':1.2,opacity:0.7},gFrame);
-    LN(lx-18,ly-30,lx+22,ly-25,{stroke:INK,'stroke-width':1.5,opacity:0.8},gFrame);
-    C(lx+2,ly-28,3,{fill:'none',stroke:INK,'stroke-width':1,opacity:0.7},gFrame);
+    var lx=620, ly=1390;
+    EL(lx,ly+44,52,10,{fill:'#6f5a3c',opacity:0.12},gFrame);
+    /* body: a sack gathered at the neck, salt in its seam */
+    P([[lx-30,ly+34],[lx-36,ly+4],[lx-26,ly-26],[lx-14,ly-38],[lx+4,ly-40],
+      [lx+22,ly-30],[lx+32,ly-6],[lx+30,ly+26],[lx+18,ly+42],[lx-12,ly+44]],true,
+      {fill:'#dbcea8',stroke:INK,'stroke-width':2,opacity:0.98},gFrame);
+    /* the gathered neck and its two ears */
+    P([[lx-16,ly-36],[lx-22,ly-50],[lx-8,ly-44],[lx+2,ly-52],[lx+14,ly-42],[lx+22,ly-46]],false,
+      {fill:'none',stroke:INK,'stroke-width':1.6,opacity:0.9},gFrame);
+    LN(lx-20,ly-34,lx+20,ly-34,{stroke:INK,'stroke-width':1.8,opacity:0.85},gFrame);
+    LN(lx-18,ly-28,lx+18,ly-28,{stroke:INK,'stroke-width':1.1,opacity:0.6},gFrame);
+    /* folds down the belly */
     for(i=0;i<3;i++){
-      LN(lx-16+i*12,ly-8,lx-10+i*12,ly+20,{stroke:'#a3946f','stroke-width':0.9,opacity:0.45},gFrame);
+      LN(lx-22+i*9,ly-14,lx-16+i*10,ly+30,{stroke:'#a3946f','stroke-width':0.9,opacity:0.5},gFrame);
     }
-    P([[lx-20,ly+12],[lx+2,ly+8],[lx+22,ly+14]],false,{fill:'none',stroke:INK,'stroke-width':1.1,opacity:0.6},gFrame);
-    /* a pinch of salt spilled at the sack's foot */
-    for(i=0;i<9;i++){ C(lx+rr(-14,16),ly+rr(30,44),rr(0.8,1.6),{fill:INK,opacity:0.3},gFrame); }
+    P([[lx-24,ly+8],[lx+2,ly+2],[lx+26,ly+10]],false,{fill:'none',stroke:INK,'stroke-width':1.1,opacity:0.5},gFrame);
+    /* a twist of cord at the neck, and a pinch of salt at the foot */
+    P([[lx-22,ly-40],[lx-14,ly-34],[lx-4,ly-38],[lx+4,ly-32],[lx+14,ly-38],[lx+22,ly-34]],false,
+      {fill:'none',stroke:RED,'stroke-width':1.2,opacity:0.55},gFrame);
+    for(i=0;i<10;i++){ C(lx+rr(-18,20),ly+rr(34,50),rr(0.8,1.6),{fill:INK,opacity:0.28},gFrame); }
   })();
 
   /* =====================================================================
@@ -965,124 +984,124 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   T(1200,204,'Y.H. 815 · the month of Silt',{font:'FellSC',size:14,ls:3,anchor:'middle',fill:RED,opacity:0.9});
 
   /* the sea and its shores */
-  T(770,392,'THE SALLOW SEA',{font:'Cinzel',size:31,ls:13,anchor:'middle',fill:INK,opacity:0.9});
-  T(770,420,'the milk sea',{font:'FellIt',size:15,anchor:'middle',fill:'#445247',opacity:0.9});
+  T(770,394,'THE SALLOW SEA',{font:'Cinzel',size:30,ls:12,anchor:'middle',fill:INK,opacity:0.88});
+  T(770,420,'the milk sea',{font:'FellIt',size:14,anchor:'middle',fill:'#445247',opacity:0.9});
 
-  note(140,308,[
+  note(132,300,[
     'Notes of the road, in the factor\'s hand: the nearer reach is walked and',
-    'measured; past the pass the way is entered by report and the shore beyond',
+    'measured; past the pass the way is entered by report, and the shore beyond',
     'the pans is left as the Vhaleni leave it, in fog.',
     '',
     'At the pass a sack pays a mark, and the Council calls it a contribution;',
     'a sheet of glass pays a bit. The board at the pass has the words struck',
     'through and the figures standing, which is the whole of the salt trade.'
-  ],{size:11.6,lh:17});
+  ],{size:11.4,lh:17});
 
-  T(150,782,'the Ilm, and the shoals at its mouth',{font:'FellIt',size:12.5,fill:'#445247',opacity:0.95,halo:true});
-  T(336,912,'the estuary',{font:'FellIt',size:11.5,fill:'#445247',opacity:0.85,halo:true});
+  T(150,786,'the Ilm, and the shoals at its mouth',{font:'FellIt',size:12.5,fill:'#445247',opacity:0.95,halo:true});
+  T(330,918,'the estuary',{font:'FellIt',size:11.5,fill:'#445247',opacity:0.9,halo:true});
 
   /* the clay country and the salt country */
-  T(640,986,'THE CLAY COUNTRY',{font:'FellSC',size:16,ls:5,anchor:'middle',fill:'#4d3a22',opacity:0.85});
-  T(1930,606,'V H A L E N',{font:'FellSC',size:20,ls:7,anchor:'middle',fill:'#4d3a22',opacity:0.9});
-  T(1840,626,'the salt shore',{font:'FellIt',size:13,anchor:'middle',fill:'#4d3a22',opacity:0.85});
+  T(742,946,'THE CLAY COUNTRY',{font:'FellSC',size:15,ls:4,anchor:'middle',fill:'#4d3a22',opacity:0.85});
+  T(1780,704,'the salt shore',{font:'FellIt',size:13.5,anchor:'middle',fill:'#4d3a22',opacity:0.9});
+  T(2140,862,'V H A L E N',{font:'FellSC',size:21,ls:8,anchor:'middle',fill:'#4d3a22',opacity:0.88});
 
   /* Greybank */
-  T(470,1000,'GREYBANK',{font:'Cinzel',size:25,ls:6,anchor:'start',fill:INK,halo:true});
-  T(470,1018,'the Court\'s gate on the Ilm',{font:'FellIt',size:11.5,fill:'#4d3a22',halo:true});
-  T(240,1006,'the burial grounds',{font:'FellIt',size:10.5,fill:'#574226',opacity:0.95,halo:true});
-  T(442,1072,'the Counting House',{font:'FellIt',size:10.5,fill:'#574226',opacity:0.95,halo:true});
-  T(292,1032,'the Court\'s granaries',{font:'FellIt',size:10.5,fill:'#574226',opacity:0.95,halo:true});
-  T(352,948,'the quay',{font:'FellIt',size:11,fill:'#574226',opacity:0.95,halo:true});
-  T(430,1042,'the winter ford',{font:'FellIt',size:11,fill:'#574226',opacity:0.95,halo:true});
+  T(496,1024,'GREYBANK',{font:'Cinzel',size:24,ls:6,anchor:'start',fill:INK,halo:true});
+  T(496,1042,'the Court\'s gate on the Ilm',{font:'FellIt',size:11.5,fill:'#4d3a22',halo:true});
+  T(150,1106,'the granaries, and the burial grounds',{font:'FellIt',size:9.5,fill:'#574226',opacity:0.95,halo:true});
+  T(420,1102,'the Counting House',{font:'FellIt',size:10,fill:'#574226',opacity:0.95,halo:true});
+  T(344,944,'the quay',{font:'FellIt',size:11,fill:'#574226',opacity:0.95,halo:true});
+  T(446,1018,'the winter ford',{font:'FellIt',size:10,fill:'#574226',opacity:0.95,halo:true});
 
   /* the roads */
-  T(212,1064,'the Clay Road',{font:'FellIt',size:13,rot:-26,fill:'#4d3a22',halo:true});
-  T(196,1086,'to Sill, eighteen leagues',{font:'FellIt',size:10.5,rot:-26,fill:'#574226',halo:true});
-  T(470,1090,'the Hearth Road',{font:'FellIt',size:12.5,rot:52,fill:'#4d3a22',halo:true});
-  T(492,1102,'to the Hearthseat, a hundred and forty',{font:'FellIt',size:10,rot:52,fill:'#574226',halo:true});
+  T(166,1044,'the Clay Road',{font:'FellIt',size:12,rot:-22,fill:'#4d3a22',halo:true});
+  T(150,1066,'to Sill · eighteen leagues',{font:'FellIt',size:9.5,rot:-22,fill:'#574226',halo:true});
+  T(540,1056,'the Hearth Road',{font:'FellIt',size:11.5,rot:50,fill:'#4d3a22',halo:true});
+  T(558,1070,'to the Hearthseat · a hundred and forty',{font:'FellIt',size:9,rot:50,fill:'#574226',halo:true});
 
-  T(700,872,'the Salt Road',{font:'FellIt',size:16,rot:-22,fill:'#3b2a16',halo:true});
-  T(1130,762,'the Salt Road',{font:'FellIt',size:14,rot:-27,fill:'#3b2a16',halo:true});
-  T(1712,486,'the Salt Road',{font:'FellIt',size:14,rot:-8,fill:'#3b2a16',halo:true});
-  T(1186,716,'a way-stone, and metal for the ruts',{font:'FellIt',size:10.5,rot:-20,fill:'#574226',halo:true});
-  T(1020,808,'the road keeps the shore when the clay is foul',{font:'FellIt',size:11,rot:-24,fill:'#574226',opacity:0.95,halo:true});
+  T(700,920,'the Salt Road',{font:'FellIt',size:16,rot:-20,fill:'#3b2a16',halo:true});
+  T(1512,472,'the Salt Road',{font:'FellIt',size:12,rot:-22,fill:'#3b2a16',halo:true});
 
   /* the pass and its booth */
-  T(1424,624,'THE COAST PASS',{font:'FellSC',size:16,ls:4,anchor:'middle',fill:INK,halo:true});
-  T(1424,644,'a mark a sack, and a bit a sheet of glass',{font:'FellIt',size:11,anchor:'middle',fill:'#574226',halo:true});
-  T(1462,600,'the notch, and the booth',{font:'FellIt',size:10.5,anchor:'middle',fill:'#574226',halo:true});
-  LN(1462,606,1468,568,{stroke:INK,'stroke-width':0.8,opacity:0.45},gText);
+  T(1402,650,'the coast pass',{font:'FellIt',size:13,fill:'#3b2a16',halo:true});
+  LN(1442,644,1458,582,{stroke:INK,'stroke-width':0.8,opacity:0.45},gText);
+  T(1310,572,'a bothy',{font:'FellIt',size:10.5,anchor:'end',fill:'#574226',halo:true});
 
   /* the cliffs and the pans */
-  T(1740,536,'the Glaze Cliffs',{font:'FellIt',size:14,anchor:'start',fill:'#3b2a16',halo:true});
-  T(1748,552,'blue-green, and sweet in the heat',{font:'FellIt',size:10.5,fill:'#574226',halo:true});
-  LN(1736,528,1712,492,{stroke:INK,'stroke-width':0.8,opacity:0.4},gText);
-  T(1842,466,'the Salt Pans',{font:'FellIt',size:13,anchor:'middle',fill:'#3b2a16',halo:true});
-  T(1842,482,'heaps under cloth',{font:'FellIt',size:10.5,anchor:'middle',fill:'#574226',halo:true});
-  LN(1848,470,1868,440,{stroke:INK,'stroke-width':0.8,opacity:0.4},gText);
+  T(1690,398,'the Glaze Cliffs',{font:'FellIt',size:14,anchor:'middle',fill:'#2d3a30',halo:true});
+  T(1690,416,'blue-green, and sweet in the heat',{font:'FellIt',size:10,anchor:'middle',fill:'#3f4c42',halo:true});
+  LN(1690,424,1690,452,{stroke:INK,'stroke-width':0.8,opacity:0.4},gText);
+  T(1880,486,'the Salt Pans',{font:'FellIt',size:13,anchor:'middle',fill:'#3b2a16',halo:true});
+  T(1880,502,'heaps under cloth, and the pans in rows',{font:'FellIt',size:10,anchor:'middle',fill:'#574226',halo:true});
+  LN(1884,490,1884,438,{stroke:INK,'stroke-width':0.8,opacity:0.4},gText);
+  T(1806,546,'the cliff\'s foot',{font:'FellIt',size:10,fill:'#574226',halo:true});
 
   /* Vhal and its works */
-  T(2062,548,'VHAL',{font:'Cinzel',size:28,ls:8,anchor:'middle',fill:INK,halo:true});
-  T(2062,566,'the Quay',{font:'FellIt',size:11.5,anchor:'middle',fill:'#574226',halo:true});
-  T(1906,566,'the pulled benches',{font:'FellIt',size:10.5,fill:'#574226',halo:true});
-  LN(1904,562,1972,424,{stroke:INK,'stroke-width':0.7,opacity:0.4},gText);
-  T(2146,524,'the glass furnaces',{font:'FellIt',size:10.5,anchor:'end',fill:'#574226',halo:true});
-  LN(2148,520,2158,446,{stroke:INK,'stroke-width':0.7,opacity:0.4},gText);
-  T(1940,588,'the Council room',{font:'FellIt',size:10.5,anchor:'end',fill:'#574226',halo:true});
-  LN(1942,584,2012,528,{stroke:INK,'stroke-width':0.7,opacity:0.4},gText);
-  T(1938,610,'the tide-tally house',{font:'FellIt',size:10.5,anchor:'end',fill:'#574226',halo:true});
-  LN(1940,606,1962,570,{stroke:INK,'stroke-width':0.7,opacity:0.4},gText);
-  T(2200,300,'the Quay, and the boats that pass through mothers',{font:'FellIt',size:10.5,anchor:'end',fill:'#445247',halo:true});
+  T(2024,592,'VHAL',{font:'Cinzel',size:27,ls:8,anchor:'middle',fill:INK,halo:true});
+  T(2024,610,'the Quay',{font:'FellIt',size:11,anchor:'middle',fill:'#574226',halo:true});
+  var vkey=['the pulled benches','the glass furnaces','the Council room','the tide-tally house'];
+  vkey.forEach(function(s,idx){
+    T(1974,650+idx*18,s,{font:'FellIt',size:10.5,fill:'#574226',halo:true});
+  });
+  LN(1970,632,2032,518,{stroke:INK,'stroke-width':0.7,opacity:0.4},gText);
+  T(2196,350,'the boats that pass through mothers',{font:'FellIt',size:10,anchor:'end',fill:'#445247',halo:true});
 
   /* the hamlets and the shore works */
-  T(560,910,'a boiling-house',{font:'FellIt',size:10.5,anchor:'end',fill:'#574226',halo:true});
-  T(900,820,'three houses and a well',{font:'FellIt',size:10.5,anchor:'end',fill:'#574226',halo:true});
-  T(1256,720,'four houses, and a shrine of three stones',{font:'FellIt',size:10,anchor:'end',fill:'#574226',halo:true});
-  T(1836,520,'the cliff\'s foot',{font:'FellIt',size:10.5,fill:'#574226',halo:true});
-  T(1380,604,'a bothy',{font:'FellIt',size:10.5,anchor:'end',fill:'#574226',halo:true});
+  T(540,900,'a boiling-house',{font:'FellIt',size:10.5,anchor:'end',fill:'#574226',halo:true});
+  T(884,828,'three houses and a well',{font:'FellIt',size:10.5,anchor:'end',fill:'#574226',halo:true});
+  T(1336,742,'four houses, and a shrine of three stones',{font:'FellIt',size:9.5,anchor:'start',fill:'#574226',halo:true});
 
   /* the sea's few names */
-  T(930,494,'a salt galley, its oars out',{font:'FellIt',size:11,anchor:'middle',fill:'#445247',opacity:0.95,halo:true});
-  T(1600,362,'a brine-gull, carrying its coal',{font:'FellIt',size:10.5,anchor:'middle',fill:'#445247',opacity:0.9,halo:true});
-  T(1490,246,'a salt-thing, by report',{font:'FellIt',size:10.5,anchor:'middle',fill:'#445247',opacity:0.85,halo:true});
-  T(1880,268,'beyond the pans the shore is entered by report',{font:'FellIt',size:10.5,anchor:'middle',fill:'#445247',opacity:0.9,halo:true});
-  T(2020,320,'the Sallow draw',{font:'FellIt',size:11.5,anchor:'middle',fill:RED,opacity:0.85,halo:true});
-  P([[1950,330],[2020,336],[2090,330]],false,{fill:'none',stroke:RED,'stroke-width':1.2,opacity:0.55},gText);
-  P([[2086,324],[2096,330],[2086,336]],false,{fill:'none',stroke:RED,'stroke-width':1.2,opacity:0.65},gText);
+  T(930,520,'a salt galley, its oars out',{font:'FellIt',size:11,anchor:'middle',fill:'#445247',opacity:0.95,halo:true});
+  T(1560,362,'a brine-gull, carrying its coal',{font:'FellIt',size:10,anchor:'end',fill:'#445247',opacity:0.9,halo:true});
+  T(1440,346,'a salt-thing, by report',{font:'FellIt',size:10.5,anchor:'middle',fill:'#445247',opacity:0.88,halo:true});
+  T(1950,268,'beyond the pans the shore is entered by report',{font:'FellIt',size:10.5,anchor:'middle',fill:'#445247',opacity:0.9,halo:true});
+  T(2010,320,'the Sallow draw',{font:'FellIt',size:11.5,anchor:'middle',fill:RED,opacity:0.85,halo:true});
+  P([[2050,314],[2102,300]],false,{fill:'none',stroke:RED,'stroke-width':1.2,opacity:0.6},gText);
+  P([[2088,294],[2102,300],[2092,310]],false,{fill:'none',stroke:RED,'stroke-width':1.2,opacity:0.7},gText);
 
-  /* the lower panels */
-  T(826,1182,'CONVENTION OF SIGNS',{font:'FellSC',size:14,ls:2.2,fill:INK});
-  var lg=['a port city, or a town on the salt shore','a market town of the clay country',
+  /* the legend */
+  T(418,1180,'CONVENTION OF SIGNS',{font:'FellSC',size:14,ls:2.2,anchor:'middle',fill:INK});
+  var lg1=['a port city, or a town on the salt shore','a market town of the clay country',
     'a hamlet, and a boiling-house','the salt pans, and the heaps under cloth',
-    'a glass furnace','a cliff, with its adit','the coast pass, and the booth',
+    'a glass furnace'];
+  var lg2=['a cliff, with its adit','the coast pass, and the booth',
     'the Salt Road','the roads of the clay country','shoal-water and the tide-line'];
-  var ly=1208;
-  lg.forEach(function(s,idx){
-    T(168,ly+idx*25+4,s,{font:'FellIt',size:11.5,fill:'#4d3a22',halo:false});
+  lg1.forEach(function(s,idx){
+    T(170,1216+idx*26,s,{font:'FellIt',size:11.2,fill:'#4d3a22',halo:false});
   });
-  T(330,1456,'ten leagues',{font:'Fell',size:12.5,anchor:'middle',fill:'#4d3a22'});
-  T(330,1502,'the nearer reach measured; north-east of the pass the road is shortened',{font:'FellIt',size:10.5,anchor:'middle',fill:'#574226',opacity:0.9});
+  lg2.forEach(function(s,idx){
+    T(438,1216+idx*26,s,{font:'FellIt',size:11.2,fill:'#4d3a22',halo:false});
+  });
+  T(300,1382,'ten leagues',{font:'Fell',size:12.5,anchor:'middle',fill:'#4d3a22'});
+  T(300,1452,'the nearer reach measured; north-east of the pass',{font:'FellIt',size:10.2,anchor:'middle',fill:'#574226',opacity:0.9});
+  T(300,1470,'the road is shortened, and the shore is entered by report',{font:'FellIt',size:10.2,anchor:'middle',fill:'#574226',opacity:0.9});
 
-  T(1140,1180,'INSET: THE COAST PASS',{font:'FellSC',size:13.5,ls:2,anchor:'middle',fill:INK});
-  T(878,1218,'the pass at a pace\'s scale',{font:'FellIt',size:11,anchor:'middle',fill:'#574226'});
-  T(886,1362,'the cliff',{font:'FellIt',size:11,anchor:'start',fill:'#4d3a22',halo:true});
-  T(944,1400,'the sea',{font:'FellIt',size:11,anchor:'middle',fill:'#445247',halo:true});
-  T(862,1348,'the booth',{font:'FellIt',size:10.5,anchor:'end',fill:'#574226',halo:true});
-  T(900,1292,'sacks, and a slate',{font:'FellIt',size:10.5,fill:'#574226',halo:true});
-  T(970,1268,'the wind off the water',{font:'FellIt',size:10.5,fill:'#445247',halo:true});
-  T(1180,1440,'the same cut, across',{font:'FellIt',size:11,anchor:'middle',fill:'#4d3a22',halo:true});
-  T(1104,1420,'the ledge',{font:'FellIt',size:10.5,anchor:'end',fill:'#574226',halo:true});
-  T(1238,1408,'the fall',{font:'FellIt',size:10.5,fill:'#445247',halo:true});
-  T(1104,1392,'a boot\'s depth of ditch',{font:'FellIt',size:10,anchor:'end',fill:'#574226',halo:true});
+  /* inset A, the coast pass */
+  T(1140,1178,'THE COAST PASS',{font:'FellSC',size:14,ls:2,anchor:'middle',fill:INK});
+  T(1140,1196,'in plan, and the same cut across',{font:'FellIt',size:10.5,anchor:'middle',fill:'#574226'});
+  T(850,1222,'the Salt Road',{font:'FellIt',size:10.5,rot:-4,fill:'#3b2a16',halo:true});
+  T(1046,1214,'the notch',{font:'FellIt',size:10.5,anchor:'middle',fill:'#574226',halo:true});
+  LN(1046,1218,1046,1236,{stroke:INK,'stroke-width':0.8,opacity:0.4},gText);
+  T(1110,1330,'the booth and its slate',{font:'FellIt',size:10,anchor:'middle',fill:'#574226',halo:true});
+  T(1080,1400,'the sea',{font:'FellIt',size:11,anchor:'middle',fill:'#445247',halo:true});
+  T(1286,1258,'the cliff',{font:'FellIt',size:10.5,fill:'#574226',halo:true});
+  T(1402,1338,'the ledge',{font:'FellIt',size:10,anchor:'end',fill:'#574226',halo:true});
+  T(1372,1412,'the fall',{font:'FellIt',size:10,anchor:'end',fill:'#574226',halo:true});
+  T(1452,1390,'the sea',{font:'FellIt',size:10.5,anchor:'middle',fill:'#445247',halo:true});
+  T(1140,1450,'one road, one booth, and the water on the left hand all the way',{font:'FellIt',size:10.5,anchor:'middle',fill:'#574226',opacity:0.9});
 
-  T(1920,1180,'INSET: THE SALT PANS',{font:'FellSC',size:13.5,ls:2,anchor:'middle',fill:INK});
-  T(1830,1214,'the pans at a hand\'s scale, and the works about them',{font:'FellIt',size:11,anchor:'middle',fill:'#574226'});
-  T(1660,1424,'a pan, and its thin bank',{font:'FellIt',size:10.5,anchor:'end',fill:'#574226',halo:true});
-  T(1712,1360,'the channel to the sea',{font:'FellIt',size:10.5,anchor:'end',fill:'#445247',halo:true});
-  T(2188,1436,'nets on their poles, dried',{font:'FellIt',size:10.5,anchor:'end',fill:'#574226',halo:true});
-  T(2160,1462,'a dipper\'s bowl',{font:'FellIt',size:10.5,anchor:'start',fill:'#574226',halo:true});
-  T(1800,1352,'the draw runs seaward against the wind',{font:'FellIt',size:10.5,anchor:'middle',fill:RED,opacity:0.8,halo:true});
-  T(1902,1512,'a pan is read by the wind and the sun, and never by a figure',{font:'FellIt',size:10.5,anchor:'middle',fill:'#574226',opacity:0.92});
+  /* inset B, the salt pans */
+  T(1922,1178,'THE SALT PANS',{font:'FellSC',size:14,ls:2,anchor:'middle',fill:INK});
+  T(1922,1196,'the pans at a hand\'s scale, and the works about them',{font:'FellIt',size:10.5,anchor:'middle',fill:'#574226'});
+  T(2060,1246,'the Sallow',{font:'FellIt',size:11,anchor:'middle',fill:'#445247',halo:true});
+  T(1712,1312,'a channel to the sea',{font:'FellIt',size:10,anchor:'end',fill:'#445247',halo:true});
+  T(1612,1450,'the salt-house',{font:'FellIt',size:10,anchor:'start',fill:'#574226',halo:true});
+  T(1880,1456,'heaps under cloth',{font:'FellIt',size:10,anchor:'middle',fill:'#574226',halo:true});
+  T(2204,1446,'nets on their poles, dried',{font:'FellIt',size:10,anchor:'end',fill:'#574226',halo:true});
+  T(1938,1492,'a dipper\'s bowl',{font:'FellIt',size:10,anchor:'end',fill:'#574226',halo:true});
+  T(1810,1278,'the draw runs seaward against the wind',{font:'FellIt',size:10,anchor:'middle',fill:RED,opacity:0.8,halo:true});
+  T(1922,1514,'a pan is read by the wind and the sun, and never by a figure',{font:'FellIt',size:10.5,anchor:'middle',fill:'#574226',opacity:0.92});
 })();
 </script>
 </body>
