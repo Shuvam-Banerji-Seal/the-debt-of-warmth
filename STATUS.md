@@ -1,11 +1,11 @@
 # The Debt of Warmth: press status
 
-- Chapters complete: **249**
-- Words of story: **4,934,193**
-- Current chapter: 250 (step: plan, scene 1)
-- Last chapter: A Soft Foot (Days 799–801 · Silt 10–12, Y.H. 815)
-- Author calls so far: 2720 (tokens in 516,094,965, out 78,316,376)
-- Updated: 2026-12-16 18:02
+- Chapters complete: **250**
+- Words of story: **4,955,521**
+- Current chapter: 250 (step: publish, scene 7)
+- Last chapter: Whose Days (Days 802–804 · Silt 13–15, Y.H. 815)
+- Author calls so far: 2730 (tokens in 519,609,694, out 78,836,149)
+- Updated: 2026-12-17 00:34
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also
