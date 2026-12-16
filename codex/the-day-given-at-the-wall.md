@@ -107,7 +107,7 @@ Eight and one and one is ten, and the man who is not chalked at all has been cou
 
 *I fill every blank in this form but the last. In eleven years no College man has asked me why the last stands empty.*
 
-> Given this day, being the —— of ——, at the wall, the day to —— hands standing under the house of ————, not chosen, —— hands, of whom nothing is entered; standing on the board from ——, —— days, to be read at the lower end until paid or crossed; the blank beside the name of ———— kept; given in one word by ————, who gave no reason.
+> Given this day, being the —— of ——, at the wall, the day to —— hands standing under the house of ————; not chosen, —— hands, of whom nothing is entered; standing on the board from ——, —— days, to be read at the lower end until paid or crossed; the blank beside the name of ———— kept; given in one word by ————, who gave no reason.
 
 # What the borrowed hands did
 
