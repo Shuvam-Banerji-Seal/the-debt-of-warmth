@@ -381,20 +381,20 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
   }
   /* the barley strip */
   E('path',{d:D(jit([[1448,336],[1616,332],[1806,338],[1820,470],[1616,476],[1446,470]],2,22),true),
-    fill:'#c9c088',opacity:0.36},gTerr);
+    fill:'#cfc68d',opacity:0.5},gTerr);
   var bcid='barley'+(pidx++);
   var bcp=E('clipPath',{id:bcid},defs);
   E('path',{d:'M1448 336 L1820 340 L1820 472 L1448 468 Z'},bcp);
   var bg=E('g',{'clip-path':'url(#'+bcid+')'},gTerr);
   for(i=0;i<21;i++){
     var fy=346+i*6.2;
-    E('path',{d:'M1444 '+fy+' q188 '+rr(-2.5,2.5)+' 382 0',fill:'none',stroke:'#8a7f4f',
-      'stroke-width':1.4,opacity:0.3},bg);
-    for(j=0;j<18;j++){
-      if(rnd()<0.55){
-        var ex=1452+j*21+rr(-5,5);
+    E('path',{d:'M1444 '+fy+' q188 '+rr(-2.5,2.5)+' 382 0',fill:'none',stroke:'#8a7a45',
+      'stroke-width':1.4,opacity:0.34},bg);
+    for(j=0;j<14;j++){
+      if(rnd()<0.45){
+        var ex=1452+j*27+rr(-6,6);
         E('path',{d:'M'+ex+' '+(fy-4)+' l1.7 -4 M'+ex+' '+(fy-4)+' l-1.7 -4',fill:'none',
-          stroke:'#7c8a5e','stroke-width':0.7,opacity:0.36},bg);
+          stroke:'#7c8a5e','stroke-width':0.7,opacity:0.34},bg);
       }
     }
   }
@@ -1016,17 +1016,14 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
     halo:true,fill:FADE});
 
   /* the Cross */
-  T(392,1232,'the Cross',{font:'Fell',size:15,anchor:'start',halo:true,fill:INK});
-  T(392,1248,'the reading, the pigs and the bell',{font:'FellIt',size:9.5,anchor:'start',
+  T(340,1216,'the Cross',{font:'Fell',size:15,anchor:'end',halo:true,fill:INK});
+  T(340,1232,'the reading, the pigs and the bell',{font:'FellIt',size:9.5,anchor:'end',
     halo:true,fill:FADE});
-  T(446,1334,'the market well',{font:'FellIt',size:9,anchor:'middle',halo:true,fill:FADE});
-  T(526,1268,'the reading block',{font:'FellIt',size:9.5,anchor:'start',halo:true,fill:FADE});
-  T(500,1236,'the moot-post',{font:'FellIt',size:9.5,anchor:'start',halo:true,fill:FADE});
-  T(648,1268,'the weighing boards',{font:'FellIt',size:9.5,anchor:'start',halo:true,fill:FADE});
-  T(648,1282,'and the rail below them',{font:'FellIt',size:9,anchor:'start',halo:true,
+  T(526,1266,'the reading block',{font:'FellIt',size:9.5,anchor:'start',halo:true,fill:FADE});
+  T(452,1218,'the moot-post',{font:'FellIt',size:9.5,anchor:'end',halo:true,fill:FADE});
+  T(648,1266,'the weighing boards',{font:'FellIt',size:9.5,anchor:'start',halo:true,fill:FADE});
+  T(648,1280,'and the rail below them',{font:'FellIt',size:9,anchor:'start',halo:true,
     fill:FADE,opacity:0.9});
-  T(674,1200,'the bell',{font:'FellIt',size:9.5,anchor:'start',halo:true,fill:FADE});
-  T(718,1302,'the Court\'s table',{font:'FellIt',size:9.5,anchor:'start',halo:true,fill:FADE});
 
   /* the water and the ways */
   T(420,1394,'the Ilm',{font:'FellIt',size:13,anchor:'middle',fill:SEA,opacity:0.78});
