@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Empty Gate — the bound of Grath on the Hearth Road</title>
+<style>
+@font-face{font-family:Fell;src:url('../../fonts/IMFeENrm28P.otf');}
+@font-face{font-family:FellIt;src:url('../../fonts/IMFeENit28P.otf');}
+@font-face{font-family:FellSC;src:url('../../fonts/IMFeENsc28P.otf');}
+@font-face{font-family:Cinzel;src:url('../../fonts/Cinzel-Regular.ttf');}
+@font-face{font-family:CinzelDec;src:url('../../fonts/CinzelDecorative-Bold.ttf');}
+@font-face{font-family:Garamond;src:url('../../fonts/EBGaramond-Regular.otf');}
+html,body{margin:0;width:2400px;height:1600px;overflow:hidden;background:#c6b28c;}
+#paper{position:absolute;inset:0;
+  background-image:url('../../design/textures/parchment.jpg');
+  background-size:cover;background-position:center;
+  opacity:1;}
+#wash{position:absolute;inset:0;background:
+  radial-gradient(ellipse at 44% 42%, rgba(255,249,228,.42), rgba(125,90,50,.14) 62%, rgba(60,38,18,.40) 100%),
+  linear-gradient(112deg, rgba(150,110,62,.10), rgba(255,250,230,.06) 44%, rgba(118,78,38,.13));
+  box-shadow:inset 0 0 240px rgba(60,38,18,.32);}
+svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
+</style>
+</head>
+<body>
+<div id="paper"></div>
+<div id="wash"></div>
+<svg id="m" viewBox="0 0 2400 1600" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+(function(){
+'use strict';
+var NS='http://www.w3.org/2000/svg';
+var svg=document.getElementById('m');
+var INK='#2b1b0e', IRON='#3a2a18', FADE='#6b5331', RED='#7e1f14', SEA='#4d7269',
+    SEA2='#8d9a92', GOLD='#a9833c', MOSS='#5d6b46', PALE='#cbb58f', CREAM='#efe3c6',
+    STRAW='#d8c69c', CLAY='#cdb393', GRASS='#b4b78e', WET='#a9bfb2';
+
+function E(t,a,p){var e=document.createElementNS(NS,t);for(var k in a){if(a[k]!==null&&a[k]!==undefined)e.setAttribute(k,a[k]);}(p||svg).appendChild(e);return e;}
+function GG(id){return E('g',{id:id},svg);}
+var gPaper=GG('paper'), gGround=GG('ground'), gTerr=GG('terrain'), gWater=GG('water'),
+    gRoad=GG('road'), gStruct=GG('structs'), gFrame=GG('frame'), gText=GG('text');
+var defs=E('defs',{},svg);
+var filt=E('filter',{id:'softwash',x:'-8%',y:'-8%',width:'116%',height:'116%'},defs);
+E('feGaussianBlur',{stdDeviation:'30'},filt);
+gGround.setAttribute('filter','url(#softwash)');
+
+/* ---------- seeded chance ---------- */
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return ((t^t>>>14)>>>0)/4294967296;};}
+var rnd=mulberry32(8154601);
+function r(a,b){return a+(b-a)*rnd();}
+
+/* ---------- geometry ---------- */
+function jit(pts,step,amp){
+  var out=[];
+  for(var i=0;i<pts.length-1;i++){
+    var a=pts[i],b=pts[i+1];
+    var dist=Math.hypot(b[0]-a[0],b[1]-a[1]);
+    var n=Math.max(2,Math.round(dist/step));
+    for(var k=0;k<n;k++){
+      var t=k/n,x=a[0]+(b[0]-a[0])*t,y=a[1]+(b[1]-a[1])*t;
+      if(k>0){x+=r(-amp,amp);y+=r(-amp,amp);}
+      out.push([x,y]);
+    }
+  }
+  out.push([pts[pts.length-1][0],pts[pts.length-1][1]]);
+  return out;
+}
+function sm(pts,close){
+  if(pts.length<2)return'';
+  var d='M'+pts[0][0].toFixed(1)+' '+pts[0][1].toFixed(1);
+  for(var i=0;i<pts.length-1;i++){
+    var p0=pts[i-1]||pts[i],p1=pts[i],p2=pts[i+1],p3=pts[i+2]||p2;
+    var c1x=p1[0]+(p2[0]-p0[0])/6,c1y=p1[1]+(p2[1]-p0[1])/6;
+    var c2x=p2[0]-(p3[0]-p1[0])/6,c2y=p2[1]-(p3[1]-p1[1])/6;
+    d+=' C'+c1x.toFixed(1)+' '+c1y.toFixed(1)+' '+c2x.toFixed(1)+' '+c2y.toFixed(1)+' '+p2[0].toFixed(1)+' '+p2[1].toFixed(1);
+  }
+  if(close)d+=' Z';
+  return d;
+}
+var clipN=0;
+function D(pts,close){return sm(pts,close);}
+
+/* ---------- text ---------- */
+function T(x,y,s,o){
+  o=o||{};
+  var t=E('text',{x:x,y:y,'font-family':o.font||'Fell','font-size':o.size||18,fill:o.fill||INK},gText);
+  if(o.ls)t.setAttribute('letter-spacing',o.ls);
+  if(o.anchor)t.setAttribute('text-anchor',o.anchor);
+  if(o.rot)t.setAttribute('transform','rotate('+o.rot+' '+x+' '+y+')');
+  if(o.opacity!==undefined)t.setAttribute('opacity',o.opacity);
+  if(o.halo!==false){
+    t.setAttribute('stroke','#eddfbe');t.setAttribute('stroke-width',o.hw||4);
+    t.setAttribute('stroke-linejoin','round');t.setAttribute('paint-order','stroke');
+    t.setAttribute('stroke-opacity',o.ho||0.9);
+  }
+  t.textContent=s;
+  return t;
+}
+function TL(x,y,lines,o){
+  o=o||{};
+  var lh=o.lh||24;
+  lines.forEach(function(ln,k){var q={};for(var kk in o){q[kk]=o[kk];}delete q.lh;T(x,y+k*lh,ln,q);});
+}
+function TM(x,y,s,o){
+  o=o||{};
+  var t=E('text',{x:0,y:0,'font-family':o.font||'FellSC','font-size':o.size||12,fill:o.fill||'#8a7a5e',
+    transform:'translate('+x+' '+y+') scale(-1,1)','text-anchor':'middle'},gText);
+  if(o.ls)t.setAttribute('letter-spacing',o.ls);
+  if(o.opacity!==undefined)t.setAttribute('opacity',o.opacity);
+  t.textContent=s;
+  return t;
+}
+
+/* ---------- panels ---------- */
+function panel(x,y,w,h,o){
+  o=o||{};
+  E('rect',{x:x,y:y,width:w,height:h,fill:o.fill||'#f0e4c6',stroke:INK,'stroke-width':o.sw||2.2,opacity:o.op||0.96},gFrame);
+  E('rect',{x:x+6,y:y+6,width:w-12,height:h-12,fill:'none',stroke:INK,'stroke-width':0.9,opacity:0.65},gFrame);
+  if(o.title){
+    T(x+w/2,y+27,o.title,{font:'FellSC',size:o.ts||14,ls:o.tl||2,anchor:'middle',halo:false});
+    E('line',{x1:x+22,y1:y+38,x2:x+w-22,y2:y+38,stroke:INK,'stroke-width':0.9,opacity:0.5},gFrame);
+  }
+  return {x:x,y:y,w:w,h:h};
+}
+
+/* ---------- glyphs ---------- */
+function houseSym(x,y,s,p){
+  var g=E('g',{transform:'translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+s.toFixed(2)+')'},p||gStruct);
+  E('path',{d:'M-15 9 L-15 -9 L0 -20 L15 -9 L15 9 Z',fill:'#e2d3ad',stroke:INK,'stroke-width':1.4},g);
+  E('path',{d:'M-19 -9 L0 -22 L19 -9',fill:'none',stroke:INK,'stroke-width':1.6},g);
+  E('path',{d:'M-3 9 L-3 -2 L3 -2 L3 9 Z',fill:'#8a6a44',stroke:INK,'stroke-width':0.8},g);
+  E('path',{d:'M6 -4 l6 0 l0 5 l-6 0 z',fill:CREAM,stroke:INK,'stroke-width':0.7},g);
+}
+function tollHouseSym(x,y,s,p){
+  var g=E('g',{transform:'translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+s.toFixed(2)+')'},p||gStruct);
+  E('path',{d:'M-24 10 L-24 -8 L0 -17 L24 -8 L24 10 Z',fill:'#e4d5b2',stroke:INK,'stroke-width':1.5},g);
+  E('path',{d:'M-28 -8 L0 -19 L28 -8',fill:'none',stroke:INK,'stroke-width':1.6},g);
+  E('path',{d:'M-12 10 l0 -9 l8 0 l0 9 Z',fill:'#8a6a44',stroke:INK,'stroke-width':0.8},g);
+  E('rect',{x:6,y:-4,width:10,height:7,fill:CREAM,stroke:INK,'stroke-width':0.8},g);
+  E('line',{x1:11,y1:-4,x2:11,y2:3,stroke:INK,'stroke-width':0.6},g);
+  E('path',{d:'M2 6 l-2 0 l0 4 l2 0',fill:'none',stroke:INK,'stroke-width':1.1},g);
+  E('path',{d:'M18 -14 l0 -8',fill:'none',stroke:INK,'stroke-width':2.2},g);
+}
+function kilnSym(x,y,s,o){
+  o=o||{};
+  var g=E('g',{transform:'translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+s.toFixed(2)+')'},o.g||gStruct);
+  E('path',{d:'M-16 12 q-3 -26 16 -28 q19 2 16 28 Z',fill:'#c9a878',stroke:INK,'stroke-width':1.4},g);
+  E('path',{d:'M-5 12 q-1 -13 5 -14 q6 1 5 14 Z',fill:'#6b5331',stroke:INK,'stroke-width':1},g);
+  E('path',{d:'M-18 12 q18 -4 36 0',fill:'none',stroke:INK,'stroke-width':1.2},g);
+}
+function smokeWisp(x,y,len,o){
+  o=o||{};
+  var n=Math.max(2,Math.round(len/18)),p=[[x,y]];
+  for(var i=1;i<=n;i++)p.push([x+len*i/n, y-r(2,10)*i/n+Math.sin(i*1.7)*3]);
+  E('path',{d:D(jit(p,12,4)),fill:'none',stroke:o.c||INK,'stroke-width':o.w||1.5,
+    opacity:o.op||0.34,'stroke-linecap':'round'},o.g||gStruct);
+}
+function postSym(x,y,s,p){
+  var g=E('g',{transform:'translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+s.toFixed(2)+')'},p||gStruct);
+  E('path',{d:'M-7 0 L-6 -24 L-4 -28 L4 -28 L6 -24 L7 0 Z',fill:'#cfc0a0',stroke:INK,'stroke-width':1.4},g);
+  E('path',{d:'M-5 -24 l10 0',fill:'none',stroke:INK,'stroke-width':0.7,opacity:0.6},g);
+  E('path',{d:'M-7 0 l14 0',fill:'none',stroke:INK,'stroke-width':1.6},g);
+  for(var i=0;i<3;i++)E('line',{x1:-5+i*4,y1:-6,x2:-5+i*4,y2:-20,stroke:FADE,'stroke-width':0.5,opacity:0.35},g);
+}
+function stoneSym(x,y,s,p){
+  var g=E('g',{transform:'translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+s.toFixed(2)+')'},p||gStruct);
+  E('path',{d:'M-10 8 L-8 -13 L7 -16 L11 6 Z',fill:'#cbb68d',stroke:INK,'stroke-width':1.3},g);
+  E('path',{d:'M-2 -10 l2 6 M2 -11 l-1 6',fill:'none',stroke:INK,'stroke-width':0.7,opacity:0.7},g);
+}
+function handCut(cx,cy,s,p){
+  var g=E('g',{transform:'translate('+cx.toFixed(1)+' '+cy.toFixed(1)+') scale('+s.toFixed(2)+')'},p||gStruct);
+  E('path',{d:'M-6 6 q-1 -6 1 -9 l0 -6 M-2 -1 l0 -7 M2 -1 l0 -7 M5 0 l0 -5 q3 2 2 6 l-1 7 q-1 6 -7 7 q-6 1 -8 -4',
+    fill:'none',stroke:INK,'stroke-width':1.1,'stroke-linecap':'round',opacity:0.8},g);
+}
+function cartSym(x,y,s,o){
+  o=o||{};
+  var g=E('g',{transform:'translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+s.toFixed(2)+')'},o.g||gStruct);
+  E('path',{d:'M-26 -4 L22 -8 L28 9 L-22 12 Z',fill:'#c4a475',stroke:INK,'stroke-width':1.5},g);
+  for(var q=0;q<3;q++)E('line',{x1:-20+q*13,y1:-6,x2:-16+q*13,y2:10,stroke:FADE,'stroke-width':0.7,opacity:0.7},g);
+  E('circle',{cx:-14,cy:16,r:7,fill:'none',stroke:INK,'stroke-width':1.8},g);
+  E('circle',{cx:20,cy:14,r:7,fill:'none',stroke:INK,'stroke-width':1.8},g);
+  E('path',{d:'M-26 0 q-20 4 -30 16',fill:'none',stroke:INK,'stroke-width':1.4},g);
+  E('path',{d:'M-26 6 q-18 6 -28 18',fill:'none',stroke:INK,'stroke-width':1.2},g);
+}
+function sheepSym(x,y,s,p){
+  var g=E('g',{transform:'translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+s.toFixed(2)+')'},p||gTerr);
+  E('ellipse',{cx:0,cy:0,rx:7,ry:5,fill:'#e6dcc2',stroke:INK,'stroke-width':0.9},g);
+  E('path',{d:'M5 -3 q5 -1 6 2 q-1 3 -5 2',fill:'#d8cdb2',stroke:INK,'stroke-width':0.8},g);
+  E('line',{x1:-4,y1:4,x2:-4,y2:8,stroke:INK,'stroke-width':0.8},g);
+  E('line',{x1:3,y1:4,x2:3,y2:8,stroke:INK,'stroke-width':0.8},g);
+}
+function thornSym(x,y,s,p){
+  var g=E('g',{transform:'translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+s.toFixed(2)+')'},p||gTerr);
+  E('path',{d:'M0 0 q-4 -6 -2 -11 M0 0 q3 -7 0 -12 M0 0 q6 -5 6 -10',fill:'none',stroke:MOSS,'stroke-width':1.1,'stroke-linecap':'round',opacity:0.8},g);
+  E('path',{d:'M-3 -6 l-3 -2 M3 -6 l3 -2',fill:'none',stroke:MOSS,'stroke-width':0.8,opacity:0.6},g);
+}
+function tuftSym(x,y,s,p){
+  var g=E('g',{transform:'translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+s.toFixed(2)+')'},p||gTerr);
+  for(var i=-2;i<=2;i++)E('line',{x1:i*3,y1:3,x2:i*4,y2:-5-Math.abs(i)*1.2,stroke:'#8a7f52','stroke-width':0.9,opacity:0.7},g);
+}
+function crowSym(x,y,s,p){
+  var g=E('g',{transform:'translate('+x.toFixed(1)+' '+y.toFixed(1)+') scale('+s.toFixed(2)+')'},p||gTerr);
+  E('path',{d:'M-6 0 q6 -5 10 0 M4 0 q6 -5 10 0',fill:'none',stroke:INK,'stroke-width':1.1,opacity:0.7},g);
+}
+function furrows(clipId,cx,cy,ang,sp,col,op){
+  var g=E('g',{'clip-path':'url(#'+clipId+')'},gTerr);
+  var dx=Math.cos(ang),dy=Math.sin(ang),nx=-dy,ny=dx;
+  for(var k=-26;k<=26;k++){
+    var ox=cx+nx*k*sp, oy=cy+ny*k*sp;
+    E('line',{x1:ox-dx*800,y1:oy-dy*800,x2:ox+dx*800,y2:oy+dy*800,
+      stroke:col||FADE,'stroke-width':0.85,opacity:(op||0.26)*r(0.7,1.15)},g);
+  }
+  return g;
+}
+function parcel(pts,tone,ang,sp){
+  var p=jit(pts,26,5), d=D(p,true), id='clip'+(clipN++);
+  var cp=E('clipPath',{id:id},defs);
+  E('path',{d:d},cp);
+  E('path',{d:d,fill:tone,opacity:0.4},gGround);
+  var cx=0,cy=0;
+  for(var i=0;i<pts.length;i++){cx+=pts[i][0];cy+=pts[i][1];}
+  cx/=pts.length;cy/=pts.length;
+  furrows(id,cx,cy,ang,sp);
+  E('path',{d:d,fill:'none',stroke:'#7a6244','stroke-width':4.4,opacity:0.28},gTerr);
+  E('path',{d:d,fill:'none',stroke:INK,'stroke-width':1.2,opacity:0.5},gTerr);
+  for(var j=0;j<p.length;j+=Math.max(2,Math.round(26/26))){
+    var q=p[j];
+    if(rnd()<0.42)thornSym(q[0]+r(-5,5),q[1]+r(-5,5),r(0.42,0.8));
+  }
+  return d;
+}
+
+/* ================= GROUND ================= */
+E('rect',{x:0,y:0,width:2400,height:1600,fill:'#efe3c6',opacity:0.5},gGround);
+[[430,430,600,300,STRAW],[1180,520,560,330,GRASS],[1880,420,600,260,STRAW],
+ [420,900,520,300,CLAY],[980,960,520,300,GRASS],[1900,980,560,260,CLAY],
+ [300,1240,600,320,STRAW],[2150,1200,420,340,GRASS],[760,700,300,120,WET]]
+.forEach(function(b){E('ellipse',{cx:b[0],cy:b[1],rx:b[2],ry:b[3],fill:b[4],opacity:0.42},gGround);});
+/* the wet sheen of a mud month lying in the low ground */
+E('ellipse',{cx:760,cy:1010,rx:230,ry:70,fill:WET,opacity:0.2},gGround);
+E('ellipse',{cx:1660,cy:1030,rx:280,ry:60,fill:WET,opacity:0.16},gGround);
+
+/* ================= FIELDS ================= */
+var fields=[
+  [[70,300],[300,282],[520,300],[540,470],[470,560],[240,548],[120,470]],
+  [[560,252],[800,238],[930,300],[942,420],[860,500],[700,506],[582,442]],
+  [[580,560],[780,540],[942,556],[952,660],[880,702],[700,700],[600,660]],
+  [[1130,252],[1370,240],[1600,262],[1620,420],[1480,470],[1300,462],[1150,400]],
+  [[1660,272],[1796,262],[1804,470],[1680,500]],
+  [[1160,500],[1400,486],[1560,520],[1572,660],[1420,700],[1240,690],[1172,600]],
+  [[1600,540],[1794,530],[1800,690],[1640,700]],
+  [[100,860],[380,846],[560,880],[540,1040],[300,1060],[130,1010]],
+  [[600,880],[860,866],[1000,900],[992,1060],[760,1082],[620,1010]],
+  [[1160,850],[1350,836],[1560,870],[1570,1050],[1350,1082],[1180,1020]],
+  [[1700,880],[1980,866],[2180,900],[2200,1060],[1920,1082],[1720,1010]],
+  [[2244,884],[2360,874],[2364,1084],[2248,1060]]
+];
+fields.forEach(function(f,i){
+  var tones=[STRAW,CLAY,GRASS,CLAY,GRASS,STRAW,GRASS,STRAW,GRASS,CLAY,STRAW,CLAY];
+  parcel(f,tones[i%tones.length],(i%3)*0.5-0.6+(i%2?-0.25:0.2),11.5);
+});
+/* the same stones the plough turns up, on both sides of the bound */
+[[930,604],[900,624],[880,644],[1088,610],[1120,632],[1152,652]].forEach(function(c){
+  E('path',{d:'M'+(c[0]-5)+' '+(c[1]+4)+' q2 -7 6 -7 q5 1 5 7 z',fill:'#cbb68d',stroke:INK,'stroke-width':1,opacity:0.8},gTerr);
+});
+/* couch-grass along the bound, the same grass on both sides */
+for(var i=0;i<28;i++){
+  var bx=1005+r(-150,150), by=r(240,690);
+  tuftSym(bx,by,r(0.5,0.95));
+}
+for(i=0;i<26;i++)tuftSym(r(100,2360),r(280,700),r(0.35,0.7));
+for(i=0;i<18;i++)tuftSym(r(110,2350),r(880,1070),r(0.35,0.7));
+/* sheep, and crows over the stubble */
+[[300,930],[340,955],[292,986],[1960,960],[2004,982],[1948,1006],[700,966]].forEach(function(c){
+  sheepSym(c[0],c[1],r(0.8,1.05));
+});
+for(i=0;i<11;i++)crowSym(r(1050,2300),r(330,700),r(0.7,1.1));
+for(i=0;i<7;i++)crowSym(r(120,900),r(300,660),r(0.7,1.1));
+
+/* ================= THE ROAD ================= */
+var R=[[-40,816],[120,808],[280,798],[420,786],[560,776],[700,766],[840,757],[940,750],
+       [1010,746],[1100,744],[1220,748],[1360,754],[1500,760],[1640,766],[1780,773],
+       [1920,781],[2060,789],[2200,796],[2440,804]];
+var road=jit(R,2.4,7);
+E('path',{d:D(road),fill:'none',stroke:'#c9b085','stroke-width':36,'stroke-linecap':'round','stroke-linejoin':'round',opacity:0.78},gRoad);
+E('path',{d:D(road),fill:'none',stroke:'#8b7350','stroke-width':1.2,opacity:0.35},gRoad);
+/* the ditch on the north side and the ruts, full in Silt */
+for(i=1;i<road.length-2;i+=3){
+  var px=road[i][0],py=road[i][1];
+  var nx=-(road[i+1][1]-road[i][1]),ny=(road[i+1][0]-road[i][0]);
+  var nl=Math.hypot(nx,ny)||1;nx/=nl;ny/=nl;
+  E('path',{d:'M'+(px+nx*15).toFixed(1)+' '+(py+ny*15).toFixed(1)+' q'+(nx*5+3).toFixed(1)+' '+(ny*5).toFixed(1)+' '+(nx*10).toFixed(1)+' '+(ny*10+2).toFixed(1),
+    fill:'none',stroke:WET,'stroke-width':1.6,opacity:0.28},gRoad);
+  E('path',{d:'M'+(px-nx*7).toFixed(1)+' '+(py-ny*7).toFixed(1)+' q'+(nx*3).toFixed(1)+' '+(ny*3).toFixed(1)+' '+(nx*6-2).toFixed(1)+' '+(ny*6+1).toFixed(1),
+    fill:'none',stroke:'#7a6244','stroke-width':1.2,opacity:0.45},gRoad);
+  E('path',{d:'M'+(px-nx*3+nx*7).toFixed(1)+' '+(py-ny*3+ny*7).toFixed(1)+' q'+(nx*2+2).toFixed(1)+' '+(ny*2).toFixed(1)+' '+(nx*5).toFixed(1)+' '+(ny*5-1).toFixed(1),
+    fill:'none',stroke:'#6f8f88','stroke-width':1,opacity:0.22},gRoad);
+}
+for(i=0;i<70;i++){
+  var rp=road[Math.floor(r(2,road.length-3))];
+  E('path',{d:'M'+(rp[0]+r(-14,14)).toFixed(1)+' '+(rp[1]+r(-11,11)).toFixed(1)+' l'+r(2,6).toFixed(1)+' '+r(1,4).toFixed(1),
+    fill:'none',stroke:'#7a6244','stroke-width':0.9,opacity:0.32},gRoad);
+}
+
+/* ---------- THE BOUND OF GRATH, dash and dot, red ochre ---------- */
+var bound=jit([[1002,210],[1005,420],[1006,600],[1008,760],[1010,930],[1012,1120],[1013,1300],[1014,1560]],26,3.2);
+E('path',{d:D(bound),fill:'none',stroke:RED,'stroke-width':2.6,'stroke-dasharray':'18 6 2 6',opacity:0.82},gRoad);
+E('path',{d:D(bound),fill:'none',stroke:'#a83b2a','stroke-width':6,opacity:0.1},gRoad);
+
+/* ================= THE EMPTY GATE ================= */
+/* two stone posts and no gate between them */
+var postN=[1008,727], postS=[1009,767];
+postSym(postN[0],postN[1],1.05,gStruct);
+postSym(postS[0],postS[1],1.05,gStruct);
+E('path',{d:'M'+(postN[0]-16)+' '+(postN[1]+2)+' q16 -7 32 0',fill:'none',stroke:INK,'stroke-width':0.8,opacity:0.4},gStruct);
+E('path',{d:'M'+(postS[0]-16)+' '+(postS[1]+2)+' q16 -7 32 0',fill:'none',stroke:INK,'stroke-width':0.8,opacity:0.4},gStruct);
+/* the toll-house, north of the road, its window to the road */
+tollHouseSym(948,700,1.28,gStruct);
+E('path',{d:'M952 716 l0 26 l-9 6',fill:'none',stroke:'#8a6a44','stroke-width':1.1,'stroke-dasharray':'3 3',opacity:0.6},gStruct);
+/* the sill outside the window, and five sherds upon it */
+E('path',{d:'M962 713 l30 0 l0 4 l-30 0 z',fill:'#e4d5b2',stroke:INK,'stroke-width':1,opacity:0.95},gStruct);
+for(i=0;i<5;i++){
+  E('path',{d:'M'+(964+i*6)+' 712 l3 -3 l2 3 z',fill:'#d9c7a0',stroke:INK,'stroke-width':0.6,opacity:0.9},gStruct);
+}
+/* the oven behind, and the bread out of it */
+E('path',{d:'M972 676 q22 -18 44 0 z',fill:'#d6c4a0',stroke:INK,'stroke-width':1.2},gStruct);
+E('path',{d:'M988 676 q-3 -11 6 -12 q9 1 6 12 z',fill:'#6b5331',opacity:0.7,stroke:INK,'stroke-width':0.7},gStruct);
+E('path',{d:'M1026 674 l20 0 l-2 7 l-16 0 z',fill:'#e4d5b2',stroke:INK,'stroke-width':0.9},gStruct);
+for(i=0;i<3;i++)E('ellipse',{cx:1030+i*6,cy:677,rx:3,ry:1.7,fill:'#c9a878',stroke:INK,'stroke-width':0.5},gStruct);
+
+/* the year's last cart in the road, shafts down, and nobody with it */
+cartSym(858,764,0.94,gStruct);
+
+/* the gate kiln, the last smoke of Grath, south of the road */
+kilnSym(1372,796,1.22,gStruct);
+E('path',{d:'M1394 796 l0 -14',fill:'none',stroke:INK,'stroke-width':2.4},gStruct);
+smokeWisp(1395,780,150,{w:1.8,op:0.3});
+smokeWisp(1398,790,120,{w:1.2,op:0.22});
+smokeWisp(1390,800,96,{w:0.9,op:0.18});
+E('path',{d:'M1395 782 l0 12 l-2 6',fill:'none',stroke:INK,'stroke-width':0.8,opacity:0.4},gStruct);
+/* the kiln's shed, saggars, and its coarse ware set out on a board */
+houseSym(1322,812,0.72,gStruct);
+for(i=0;i<4;i++)E('ellipse',{cx:1348+i*10,cy:833,rx:4.2,ry:2.8,fill:'#d8c8a4',stroke:INK,'stroke-width':0.7},gStruct);
+E('path',{d:'M1404 818 l34 0 l-3 8 l-28 0 z',fill:'#e4d5b2',stroke:INK,'stroke-width':0.9},gStruct);
+for(i=0;i<4;i++){
+  E('path',{d:'M'+(1408+i*8)+' 816 q-3 -7 3 -7 q6 0 3 7 z',fill:'none',stroke:INK,'stroke-width':0.8,opacity:0.75},gStruct);
+}
+/* the barrow of clay dug on this side and carried over */
+E('path',{d:'M1300 838 q10 -8 22 0 l-3 5 l-16 0 z',fill:'#c9a878',stroke:INK,'stroke-width':0.9},gStruct);
+E('line',{x1:1296,y1:842,x2:1328,y2:842,stroke:INK,'stroke-width':1.1},gStruct);
+/* a track off the road to the kiln */
+E('path',{d:'M1330 770 q18 14 34 22 q10 5 14 6',fill:'none',stroke:'#8b7350','stroke-width':1.2,'stroke-dasharray':'3 4',opacity:0.5},gStruct);
+
+/* the Fourth Day, north of the road: a stone with a hand cut in its face */
+stoneSym(1610,716,1.5,gStruct);
+handCut(1610,712,1.25,gStruct);
+E('path',{d:'M1596 700 q6 -12 1 -22 M1606 696 q-5 -11 0 -20 M1618 698 q5 -11 1 -21 M1626 704 q7 -10 3 -19',
+  fill:'none',stroke:'#b9884a','stroke-width':1.1,opacity:0.5},gStruct);
+E('path',{d:'M1594 728 q16 -6 34 0',fill:'none',stroke:INK,'stroke-width':0.9,opacity:0.4},gStruct);
+
+/* field-edge stones and a hurdle at the kiln's yard */
+E('path',{d:'M1428 838 l26 0 M1428 838 l0 12 M1454 838 l0 12 M1438 838 l0 12 M1446 838 l0 12',
+  fill:'none',stroke:INK,'stroke-width':0.9,opacity:0.55},gStruct);
+
+/* ================= FRAME ================= */
+E('rect',{x:24,y:24,width:2352,height:1552,fill:'none',stroke:INK,'stroke-width':3},gFrame);
+E('rect',{x:38,y:38,width:2324,height:1524,fill:'none',stroke:INK,'stroke-width':1.1},gFrame);
+E('rect',{x:44,y:44,width:2312,height:1512,fill:'none',stroke:INK,'stroke-width':0.5,opacity:0.5},gFrame);
+function rosette(cx,cy){
+  E('circle',{cx:cx,cy:cy,r:14,fill:'#e9dbb8',stroke:INK,'stroke-width':1.3},gFrame);
+  E('circle',{cx:cx,cy:cy,r:7,fill:'none',stroke:INK,'stroke-width':0.8,opacity:0.7},gFrame);
+  for(var k=0;k<8;k++){
+    var a=k*Math.PI/4;
+    E('line',{x1:cx+Math.cos(a)*7,y1:cy+Math.sin(a)*7,x2:cx+Math.cos(a)*13,y2:cy+Math.sin(a)*13,stroke:INK,'stroke-width':0.8,opacity:0.6},gFrame);
+  }
+}
+rosette(52,52);rosette(2348,52);rosette(52,1548);rosette(2348,1548);
+
+/* cartouche */
+(function(){
+  var x=1150,y=52,w=800,h=150;
+  E('path',{d:'M'+(x+26)+' '+y+' L'+(x+w-26)+' '+y+' L'+(x+w)+' '+(y+26)+' L'+(x+w)+' '+(y+h-26)+' L'+(x+w-26)+' '+(y+h)+' L'+(x+26)+' '+(y+h)+' L'+x+' '+(y+h-26)+' L'+x+' '+(y+26)+' Z',
+    fill:'#f0e4c6',stroke:INK,'stroke-width':2.8,opacity:0.97},gFrame);
+  E('path',{d:'M'+(x+36)+' '+(y+9)+' L'+(x+w-36)+' '+(y+9)+' L'+(x+w-9)+' '+(y+36)+' L'+(x+w-9)+' '+(y+h-36)+' L'+(x+w-36)+' '+(y+h-9)+' L'+(x+36)+' '+(y+h-9)+' L'+(x+9)+' '+(y+h-36)+' L'+(x+9)+' '+(y+36)+' Z',
+    fill:'none',stroke:INK,'stroke-width':0.9,opacity:.7},gFrame);
+  E('line',{x1:x+110,y1:y+112,x2:x+w-110,y2:y+112,stroke:INK,'stroke-width':0.8,opacity:0.45},gFrame);
+  for(var s=-1;s<=1;s+=2){
+    var cx=x+w/2+s*(w/2-62),cy=y+72;
+    E('path',{d:'M'+(cx-6)+' '+(cy+12)+' L'+(cx-2)+' '+(cy-14)+' L'+(cx+2)+' '+(cy-14)+' L'+(cx+6)+' '+(cy+12)+' Z',
+      fill:'none',stroke:INK,'stroke-width':1.2,opacity:.8},gFrame);
+    E('path',{d:'M'+(cx-11)+' '+(cy+14)+' q11 -5 22 0',fill:'none',stroke:INK,'stroke-width':1,opacity:.55},gFrame);
+  }
+})();
+
+/* compass */
+(function(){
+  var rx=2208,ry=152,R=42;
+  E('circle',{cx:rx,cy:ry,r:R,fill:'#efe3c6',stroke:INK,'stroke-width':1.3,opacity:.9},gFrame);
+  E('circle',{cx:rx,cy:ry,r:R-9,fill:'none',stroke:INK,'stroke-width':0.8,opacity:.5},gFrame);
+  for(var k=0;k<16;k++){
+    var a=k*Math.PI/8,len=(k%2===0)?R-5:24;
+    E('line',{x1:rx,y1:ry,x2:rx+Math.sin(a)*len,y2:ry-Math.cos(a)*len,stroke:INK,'stroke-width':k%2===0?1.4:0.9,opacity:k%2===0?.85:.5},gFrame);
+  }
+  E('path',{d:'M'+rx+' '+(ry-R+4)+' L'+(rx-9)+' '+ry+' L'+rx+' '+(ry+R-4)+' L'+(rx+9)+' '+ry+' Z',fill:'#efe3c6',stroke:INK,'stroke-width':1.2},gFrame);
+  E('path',{d:'M'+rx+' '+(ry-R+4)+' L'+rx+' '+ry+' L'+(rx+9)+' '+ry+' Z',fill:RED,opacity:.85,transform:'rotate(9 '+rx+' '+ry+')'},gFrame);
+  E('circle',{cx:rx,cy:ry,r:4,fill:INK,opacity:.8},gFrame);
+})();
+
+/* convention of signs */
+(function(){
+  var x=96,y=196,w=396,h=348;
+  panel(x,y,w,h);
+  T(x+w/2,y-12,'',{});
+  var items=['post','toll','kiln','stone','bound','road','bank','plough','sheep','cart'];
+  var labels=['two posts, and no gate','a toll-house, sill and all','a kiln, breathing','a league-stone','the bound of Grath','the Hearth Road, rutted','a field bank and its thorn','plough-land in the mud month','sheep on the stubble','a cart standing, shafts down'];
+  var gy=y+58;
+  items.forEach(function(it,k){
+    var cy=gy+k*28, gx=x+40;
+    if(it==='post'){postSym(gx,cy+8,0.62,gFrame);postSym(gx+18,cy+8,0.62,gFrame);}
+    if(it==='toll'){tollHouseSym(gx+6,cy+2,0.5,gFrame);}
+    if(it==='kiln'){kilnSym(gx+2,cy+6,0.52,gFrame);}
+    if(it==='stone'){stoneSym(gx+2,cy+2,0.6,gFrame);}
+    if(it==='bound'){E('line',{x1:gx-6,y1:cy+2,x2:gx+30,y2:cy+2,stroke:RED,'stroke-width':1.4,'stroke-dasharray':'9 4 2 4',opacity:0.85},gFrame);}
+    if(it==='road'){E('line',{x1:gx-8,y1:cy+2,x2:gx+32,y2:cy+2,stroke:'#c9b085','stroke-width':9,opacity:0.85},gFrame);
+      E('line',{x1:gx-8,y1:cy+2,x2:gx+32,y2:cy+2,stroke:FADE,'stroke-width':1,'stroke-dasharray':'5 3',opacity:0.7},gFrame);}
+    if(it==='bank'){E('path',{d:'M'+(gx-8)+' '+(cy+4)+' q14 -6 30 0',fill:'none',stroke:INK,'stroke-width':1.2,opacity:0.6},gFrame);thornSym(gx+4,cy+3,0.7,gFrame);thornSym(gx+18,cy+3,0.7,gFrame);}
+    if(it==='plough'){for(var q=0;q<4;q++)E('line',{x1:gx-6,y1:cy-4+q*4,x2:gx+26,y2:cy-7+q*4,stroke:FADE,'stroke-width':1,opacity:0.55},gFrame);}
+    if(it==='sheep'){sheepSym(gx+8,cy+2,0.9,gFrame);sheepSym(gx+24,cy+5,0.8,gFrame);}
+    if(it==='cart'){cartSym(gx+8,cy+1,0.5,gFrame);}
+    T(x+86,cy+6,labels[k],{font:'Fell',size:12.5,halo:false});
+  });
+  E('line',{x1:x+16,y1:y+44,x2:x+w-16,y2:y+44,stroke:INK,'stroke-width':0.9,opacity:0.5},gFrame);
+})();
+
+/* surveyor's notes panel */
+var notes=panel(1810,250,510,436);
+T(2065,278,'THE SURVEYOR\u2019S NOTES',{font:'FellSC',size:13.5,ls:2,anchor:'middle',halo:false});
+E('line',{x1:1832,y1:290,x2:2298,y2:290,stroke:INK,'stroke-width':0.9,opacity:0.5},gFrame);
+
+/* verse panel */
+panel(96,578,364,404);
+T(278,606,'THE ROAD-SONG',{font:'FellSC',size:13.5,ls:2,anchor:'middle',halo:false});
+E('line',{x1:116,y1:618,x2:440,y2:618,stroke:INK,'stroke-width':0.9,opacity:0.5},gFrame);
+
+/* scale panel */
+panel(96,1358,464,166);
+T(328,1386,'THREE LEAGUES',{font:'FellSC',size:13,ls:2,anchor:'middle',halo:false});
+(function(){
+  var bx=136,by=1424;
+  for(var i=0;i<3;i++){
+    E('rect',{x:bx+i*116,y:by,width:116,height:12,fill:i%2?'#f0e4c6':INK,stroke:INK,'stroke-width':1.1},gFrame);
+    T(bx+i*116,by-8,''+i,{size:12.5,anchor:'middle',halo:false});
+  }
+  E('rect',{x:bx+348,y:by,width:116,height:12,fill:'none',stroke:INK,'stroke-width':1,opacity:.6},gFrame);
+  T(bx+348,by-8,'4',{size:12.5,anchor:'middle',halo:false,opacity:.6});
+})();
+
+/* ================= INSET A: the near post, and the ground at the bound ================= */
+(function(){
+  var x=1052,y=1118,w=506,h=424;
+  panel(x,y,w,h);
+  T(x+w/2,y+26,'THE NEAR POST, AND THE GROUND AT THE BOUND',{font:'FellSC',size:12.5,ls:1.2,anchor:'middle',halo:false});
+  E('line',{x1:x+18,y1:y+36,x2:x+w-18,y2:y+36,stroke:INK,'stroke-width':0.9,opacity:0.5},gFrame);
+  E('line',{x1:x+254,y1:y+50,x2:x+254,y2:y+h-54,stroke:INK,'stroke-width':0.7,opacity:0.35},gFrame);
+
+  /* the post, drawn large */
+  E('path',{d:'M'+(x+60)+' '+(y+330)+' q40 -16 82 0 l0 14 q-42 10 -82 0 z',fill:'#cbb68d',stroke:INK,'stroke-width':1.2},gFrame);
+  E('path',{d:'M'+(x+82)+' '+(y+332)+' L'+(x+86)+' '+(y+120)+' L'+(x+100)+' '+(y+112)+' L'+(x+114)+' '+(y+120)+' L'+(x+118)+' '+(y+332)+' Z',
+    fill:'#d6c8a8',stroke:INK,'stroke-width':1.8},gFrame);
+  for(var q=0;q<7;q++)E('line',{x1:x+86+q*0.8,y1:y+150+q*24,x2:x+118-q*0.8,y2:y+150+q*24,stroke:INK,'stroke-width':0.5,opacity:0.22},gFrame);
+  E('path',{d:'M'+(x+86)+' '+(y+120)+' l0 -8 l32 0 l0 8',fill:'none',stroke:INK,'stroke-width':1.4,opacity:0.8},gFrame);
+  E('path',{d:'M'+(x+88)+' '+(y+318)+' q14 -10 30 0 q-16 8 -30 0 z',fill:'#9aa07a',opacity:0.5,stroke:INK,'stroke-width':0.6},gFrame);
+  /* the height of a man's shoulder, cut at the side */
+  E('line',{x1:x+146,y1:y+180,x2:x+168,y2:y+180,stroke:FADE,'stroke-width':0.9,'stroke-dasharray':'3 4',opacity:0.7},gFrame);
+  E('line',{x1:x+146,y1:y+120,x2:x+168,y2:y+120,stroke:FADE,'stroke-width':0.9,'stroke-dasharray':'3 4',opacity:0.7},gFrame);
+  E('line',{x1:x+162,y1:y+124,x2:x+162,y2:y+176,stroke:INK,'stroke-width':0.9,opacity:0.6},gFrame);
+  T(x+172,y+156,'the height of',{font:'FellIt',size:9.5,fill:FADE,halo:false});
+  T(x+172,y+167,'a man\u2019s shoulder',{font:'FellIt',size:9.5,fill:FADE,halo:false});
+
+  /* the ground in section, the same either side */
+  E('rect',{x:x+268,y:y+96,width:220,height:246,fill:'#e8d9b6',stroke:INK,'stroke-width':1.2},gFrame);
+  E('rect',{x:x+268,y:y+96,width:220,height:16,fill:'#9aa07a',opacity:0.55},gFrame);
+  E('rect',{x:x+268,y:y+112,width:220,height:90,fill:'#c6b291',opacity:0.55},gFrame);
+  E('rect',{x:x+268,y:y+202,width:220,height:44,fill:'#b7a37e',opacity:0.5},gFrame);
+  E('rect',{x:x+268,y:y+246,width:220,height:96,fill:'#c0ab89',opacity:0.45},gFrame);
+  for(var i=0;i<10;i++){
+    E('path',{d:'M'+(x+276+i*21)+' '+(y+118+r(0,80)).toFixed(1)+' q6 -4 12 0',fill:'none',stroke:'#8b7350','stroke-width':0.8,opacity:0.35},gFrame);
+    E('path',{d:'M'+(x+276+i*21)+' '+(y+252+r(0,80)).toFixed(1)+' q6 -4 12 0',fill:'none',stroke:'#8b7350','stroke-width':0.8,opacity:0.3},gFrame);
+  }
+  for(i=0;i<7;i++){
+    E('ellipse',{cx:x+286+i*29,cy:y+214+r(-6,10),rx:4,ry:2.6,fill:'#a99b7d',stroke:INK,'stroke-width':0.5,opacity:0.7},gFrame);
+  }
+  E('line',{x1:x+378,y1:y+80,x2:x+378,y2:y+352,stroke:RED,'stroke-width':2.2,'stroke-dasharray':'14 5 2 5',opacity:0.85},gFrame);
+  E('path',{d:'M'+(x+350)+' '+(y+96)+' q-7 -10 0 -16 M'+(x+368)+' '+(y+96)+' q-6 -9 1 -15 M'+(x+386)+' '+(y+96)+' q6 -9 0 -16 M'+(x+404)+' '+(y+96)+' q5 -8 -1 -14',
+    fill:'none',stroke:'#8a7f52','stroke-width':0.9,opacity:0.6},gFrame);
+  T(x+378,y+376,'the same grey clay before and behind',{font:'FellIt',size:10,fill:FADE,anchor:'middle',halo:false});
+  T(x+378,y+392,'and the bound goes down through it',{font:'FellIt',size:10,fill:RED,anchor:'middle',halo:false});
+
+  T(x+118,y+372,'no iron, no hinge,',{font:'FellIt',size:10.5,fill:FADE,anchor:'middle',halo:false});
+  T(x+118,y+386,'no bright place',{font:'FellIt',size:10.5,fill:FADE,anchor:'middle',halo:false});
+  T(x+118,y+404,'the post is drawn six times its size',{font:'FellIt',size:9,fill:FADE,anchor:'middle',halo:false});
+  T(x+390,y+412,'the ground is drawn at a hand\u2019s depth',{font:'FellIt',size:9,fill:FADE,anchor:'middle',halo:false});
+})();
+
+/* ================= INSET B: the toll-house at three paces to the inch ================= */
+(function(){
+  var x=1578,y=1118,w=744,h=424;
+  panel(x,y,w,h);
+  T(x+250,y+26,'THE TOLL-HOUSE, AT THREE PACES TO THE INCH',{font:'FellSC',size:12.5,ls:1.1,anchor:'middle',halo:false});
+  E('line',{x1:x+18,y1:y+36,x2:x+492,y2:y+36,stroke:INK,'stroke-width':0.9,opacity:0.5},gFrame);
+  E('line',{x1:x+508,y1:y+50,x2:x+508,y2:y+h-52,stroke:INK,'stroke-width':0.7,opacity:0.4},gFrame);
+
+  /* the road, at the foot */
+  E('path',{d:'M'+(x+24)+' '+(y+352)+' l200 -4 l0 16 l-200 4 z',fill:'#cbb68d',stroke:INK,'stroke-width':1,opacity:0.75},gFrame);
+  E('line',{x1:x+36,y1:y+358,x2:x+214,y2:y+355,stroke:'#8b7350','stroke-width':0.9,'stroke-dasharray':'4 4',opacity:0.6},gFrame);
+  T(x+40,y+378,'the road',{font:'FellIt',size:10,fill:FADE,halo:false});
+
+  /* the house in section */
+  E('path',{d:'M'+(x+44)+' '+(y+348)+' L'+(x+44)+' '+(y+214)+' L'+(x+150)+' '+(y+150)+' L'+(x+300)+' '+(y+196)+' L'+(x+300)+' '+(y+348)+' Z',
+    fill:'#efe3c6',stroke:INK,'stroke-width':1.6},gFrame);
+  E('path',{d:'M'+(x+36)+' '+(y+216)+' L'+(x+150)+' '+(y+144)+' L'+(x+308)+' '+(y+194),fill:'none',stroke:INK,'stroke-width':2.2},gFrame);
+  for(var i=1;i<5;i++){
+    E('line',{x1:x+44+i*2,y1:y+214+i*2,x2:x+144+i*6,y2:y+152+i*2,stroke:INK,'stroke-width':0.6,opacity:0.4},gFrame);
+  }
+  /* the front wall and the window to the road */
+  E('rect',{x:x+150,y:y+240,width:44,height:56,fill:'#e4d5b2',stroke:INK,'stroke-width':1.2},gFrame);
+  E('rect',{x:x+158,y:y+248,width:28,height:40,fill:'#b9c6bd',stroke:INK,'stroke-width':1.1},gFrame);
+  E('line',{x1:x+172,y1:y+248,x2:x+172,y2:y+288,stroke:INK,'stroke-width':0.9},gFrame);
+  E('line',{x1:x+158,y1:y+268,x2:x+186,y2:y+268,stroke:INK,'stroke-width':0.9},gFrame);
+  /* the sill outside, with the sherds */
+  E('path',{d:'M'+(x+150)+' '+(y+298)+' l48 0 l-3 8 l-44 0 z',fill:'#d6c8a8',stroke:INK,'stroke-width':1.1},gFrame);
+  for(i=0;i<5;i++){
+    E('path',{d:'M'+(x+156+i*8)+' '+(y+297)+' l3 -5 l3 5 z',fill:'#d9c7a0',stroke:INK,'stroke-width':0.7},gFrame);
+  }
+  /* the bench under the window, the toll-book beneath it */
+  E('path',{d:'M'+(x+150)+' '+(y+288)+' l68 0 l0 9 l-68 0 z',fill:'#c4a475',stroke:INK,'stroke-width':1.2},gFrame);
+  E('line',{x1:x+158,y1:y+297,x2:x+158,y2:y+330,stroke:INK,'stroke-width':1.3},gFrame);
+  E('line',{x1:x+210,y1:y+297,x2:x+210,y2:y+330,stroke:INK,'stroke-width':1.3},gFrame);
+  E('path',{d:'M'+(x+164)+' '+(y+330)+' l40 0 l0 14 l-40 0 z',fill:'#7c5f3d',stroke:INK,'stroke-width':1.2},gFrame);
+  E('path',{d:'M'+(x+166)+' '+(y+332)+' l36 0 l0 2 l-36 0 z',fill:'#d9c7a0',opacity:0.8},gFrame);
+  /* the shelf on the back wall, and the jar */
+  E('line',{x1:x+262,y1:y+222,x2:x+300,y2:y+230,stroke:INK,'stroke-width':1.8},gFrame);
+  E('path',{d:'M'+(x+276)+' '+(y+222)+' q-2 -16 5 -18 q3 -2 3 2 l0 2 q4 4 2 14 z',fill:'#cdb393',stroke:INK,'stroke-width':1},gFrame);
+  /* the cup, and the ring of barley-water */
+  E('path',{d:'M'+(x+228)+' '+(y+276)+' q-3 -8 4 -8 q7 0 4 8 z',fill:'none',stroke:INK,'stroke-width':1},gFrame);
+  E('ellipse',{cx:x+246,cy:y+284,rx:9,ry:4,fill:'none',stroke:'#a08a5e','stroke-width':1,opacity:0.6},gFrame);
+  /* the clay-marking stick, standing in the corner */
+  E('line',{x1:x+54,y1:y+346,x2:x+74,y2:y+222,stroke:'#8a6a44','stroke-width':2},gFrame);
+  E('path',{d:'M'+(x+72)+' '+(y+228)+' l4 -8 l3 8 z',fill:RED,opacity:0.85},gFrame);
+  /* the oven at the back, and the bread out of it */
+  E('path',{d:'M'+(x+302)+' '+(y+348)+' l0 -44 q22 -22 44 0 l0 44',fill:'#d6c4a0',stroke:INK,'stroke-width':1.4},gFrame);
+  E('path',{d:'M'+(x+318)+' '+(y+348)+' l0 -22 q8 -10 16 0 l0 22',fill:'#6b5331',opacity:0.65,stroke:INK,'stroke-width':1},gFrame);
+  E('path',{d:'M'+(x+352)+' '+(y+330)+' l28 0 l-2 8 l-24 0 z',fill:'#e4d5b2',stroke:INK,'stroke-width':0.9},gFrame);
+  for(i=0;i<3;i++)E('ellipse',{cx:x+358+i*8,cy:y+334,rx:4,ry:2.2,fill:'#c9a878',stroke:INK,'stroke-width':0.5},gFrame);
+  E('line',{x1:x+300,y1:y+360,x2:x+330,y2:y+318,stroke:'#8a6a44','stroke-width':1.6},gFrame);
+
+  /* labels with leaders */
+  function leader(x1,y1,x2,y2){E('path',{d:'M'+x1+' '+y1+' L'+x2+' '+y2,fill:'none',stroke:INK,'stroke-width':0.7,opacity:0.55},gFrame);}
+  leader(x+172,y+242,x+118,y+204); T(x+64,y+200,'the window to the road',{font:'FellIt',size:10,fill:FADE,halo:false});
+  leader(x+174,y+306,x+118,y+328); T(x+58,y+332,'the sill, and the sherds',{font:'FellIt',size:10,fill:FADE,halo:false});
+  leader(x+186,y+292,x+246,y+318); T(x+210,y+330,'the bench',{font:'FellIt',size:10,fill:FADE,halo:false});
+  leader(x+184,y+340,x+262,y+362); T(x+244,y+374,'the toll-book, under the bench',{font:'FellIt',size:10,fill:FADE,halo:false});
+  leader(x+284,y+216,x+214,y+168); T(x+166,y+162,'the shelf and the jar',{font:'FellIt',size:10,fill:FADE,halo:false});
+  leader(x+330,y+300,x+404,y+282); T(x+344,y+278,'the oven, and the bread out of it',{font:'FellIt',size:10,fill:FADE,halo:false});
+  leader(x+62,y+300,x+40,y+244); T(x+40,y+238,'the marking stick',{font:'FellIt',size:10,fill:FADE,halo:false});
+  T(x+246,y+400,'the floor lies a step above the road; the sill is a hand\u2019s breadth out from the wall',{font:'FellIt',size:9,fill:FADE,anchor:'middle',halo:false});
+
+  /* the leaf, at a hand's scale */
+  var lx=x+520, ly=y+62;
+  E('path',{d:'M'+lx+' '+ly+' l250 0 l0 250 l-250 0 z',fill:'#f4e9cd',stroke:INK,'stroke-width':1.4,transform:'rotate(-1 '+(lx+125)+' '+(ly+125)+')'},gFrame);
+  E('line',{x1:lx+16,y1:ly+34,x2:lx+234,y2:ly+30,stroke:RED,'stroke-width':2,'stroke-dasharray':'12 4 2 4',opacity:0.8},gFrame);
+  E('line',{x1:lx+40,y1:ly+52,x2:lx+40,y2:ly+232,stroke:'#8a7a5e','stroke-width':0.7,opacity:0.55},gFrame);
+  E('line',{x1:lx+186,y1:ly+52,x2:lx+186,y2:ly+232,stroke:'#8a7a5e','stroke-width':0.7,opacity:0.55},gFrame);
+  for(i=0;i<9;i++)E('line',{x1:lx+40,y1:ly+64+i*19,x2:lx+186,y2:ly+64+i*19,stroke:'#a08a5e','stroke-width':0.6,opacity:0.4},gFrame);
+  E('line',{x1:lx+26,y1:ly+232,x2:lx+214,y2:ly+228,stroke:INK,'stroke-width':1.1,opacity:0.8},gFrame);
+  E('line',{x1:lx+64,y1:ly+246,x2:lx+150,y2:ly+244,stroke:RED,'stroke-width':1.1,opacity:0.6},gFrame);
+  for(i=0;i<4;i++)E('line',{x1:lx+70+i*19,y1:ly+252,x2:lx+74+i*19,y2:ly+240,stroke:'#8a7a5e','stroke-width':0.6,opacity:0.4},gFrame);
+  E('ellipse',{cx:lx+206,cy:ly+196,rx:16,ry:14,fill:'none',stroke:'#a08a5e','stroke-width':1.2,opacity:0.45},gFrame);
+  E('ellipse',{cx:lx+206,cy:ly+196,rx:11,ry:9,fill:'none',stroke:'#a08a5e','stroke-width':0.7,opacity:0.3},gFrame);
+  E('ellipse',{cx:lx+54,cy:ly+222,rx:9,ry:6,fill:'#c9b68e',opacity:0.4},gFrame);
+  E('path',{d:'M'+(lx+102)+' '+(ly+186)+' q8 -6 14 1 q-7 7 -14 -1 z',fill:'none',stroke:'#6b5331','stroke-width':1,opacity:0.7},gFrame);
+  T(lx+125,ly+286,'the leaf, at a hand\u2019s scale',{font:'FellIt',size:10.5,fill:FADE,anchor:'middle',halo:false});
+  T(lx+125,ly+300,'the clerk\u2019s heading stands on the face of it,',{font:'FellIt',size:9.5,fill:FADE,anchor:'middle',halo:false});
+  T(lx+125,ly+312,'and through it backwards, and the column is bare',{font:'FellIt',size:9.5,fill:FADE,anchor:'middle',halo:false});
+  T(lx+125,ly+330,'PERSONS PASSING THE BOUND \u2014 the heading',{font:'FellSC',size:8.5,fill:'#8a7a5e',anchor:'middle',halo:false});
+})();
+
+/* ================= MARGINAL ORNAMENTS ================= */
+/* the year's last cart, engraved, shafts down */
+(function(){
+  var x=240,y=1122;
+  E('path',{d:'M'+(x-58)+' '+(y+16)+' L'+(x+44)+' '+(y+6)+' L'+(x+58)+' '+(y+46)+' L'+(x-48)+' '+(y+56)+' Z',fill:'none',stroke:INK,'stroke-width':1.8,opacity:0.85},gFrame);
+  for(var i=0;i<5;i++)E('line',{x1:x-44+i*20,y1:y+14,x2:x-38+i*20,y2:y+52,stroke:INK,'stroke-width':0.8,opacity:0.4},gFrame);
+  E('circle',{cx:x-30,cy:y+66,r:16,fill:'none',stroke:INK,'stroke-width':2},gFrame);
+  E('circle',{cx:x+46,cy:y+60,r:16,fill:'none',stroke:INK,'stroke-width':2},gFrame);
+  E('circle',{cx:x-30,cy:y+66,r:5,fill:'none',stroke:INK,'stroke-width':1},gFrame);
+  E('circle',{cx:x+46,cy:y+60,r:5,fill:'none',stroke:INK,'stroke-width':1},gFrame);
+  E('path',{d:'M'+(x-58)+' '+(y+28)+' q-30 8 -48 34 M'+(x-58)+' '+(y+40)+' q-26 10 -42 32',fill:'none',stroke:INK,'stroke-width':1.6},gFrame);
+  E('path',{d:'M'+(x-106)+' '+(y+62)+' l-6 8',fill:'none',stroke:INK,'stroke-width':1.4},gFrame);
+  E('path',{d:'M'+(x+8)+' '+(y+14)+' q10 -14 26 -10',fill:'none',stroke:INK,'stroke-width':1.2,opacity:0.6},gFrame);
+  T(x-10,y+104,'the year\u2019s last cart, shafts down',{font:'FellIt',size:11,fill:FADE,anchor:'middle',halo:false});
+})();
+
+/* the jar, and a sherd for every one that went down and did not come back */
+(function(){
+  var x=806,y=1156;
+  E('path',{d:'M'+(x-24)+' '+(y+4)+' q-6 -30 4 -36 q-4 -6 2 -10 q4 -4 8 0 q6 4 2 10 q10 6 4 36 z',
+    fill:'#cdb393',stroke:INK,'stroke-width':1.5},gFrame);
+  E('path',{d:'M'+(x-20)+' '+(y-20)+' q18 -8 38 0',fill:'none',stroke:INK,'stroke-width':0.8,opacity:0.4},gFrame);
+  E('path',{d:'M'+(x-26)+' '+(y+4)+' l52 0',fill:'none',stroke:INK,'stroke-width':1.4},gFrame);
+  for(var i=0;i<5;i++){
+    E('path',{d:'M'+(x-40+i*18)+' '+(y+26)+' l7 -8 l9 5 l-5 8 l-9 -2 z',fill:'#d9c7a0',stroke:INK,'stroke-width':0.9},gFrame);
+  }
+  T(x,y+62,'the jar, and a sherd for every one',{font:'FellIt',size:10.5,fill:FADE,anchor:'middle',halo:false});
+  T(x,y+76,'that went down and did not come back',{font:'FellIt',size:10.5,fill:FADE,anchor:'middle',halo:false});
+})();
+
+/* ================= TEXT UPON THE MAP ================= */
+T(1200,116,'THE EMPTY GATE',{font:'CinzelDec',size:52,ls:4,anchor:'middle',fill:INK,halo:false});
+T(1200,152,'the bound of Grath on the Hearth Road, fifteen leagues out of Greybank',{font:'FellIt',size:21,anchor:'middle',fill:FADE,halo:false});
+T(1200,178,'surveyed and inked in Y.H. 815 \u2014 the month of Silt, walked when no cart made the high road',{font:'FellSC',size:13,ls:1.5,anchor:'middle',fill:RED,halo:false});
+
+/* the countries on either hand */
+T(424,432,'GRATH',{font:'FellSC',size:32,ls:14,anchor:'middle',fill:FADE,opacity:.9,hw:5});
+T(1660,600,'THE MIDDLE PLAIN',{font:'FellSC',size:21,ls:9,anchor:'middle',fill:FADE,opacity:.88,hw:4.6});
+T(2000,1116,'',{});
+T(2138,936,'sheep and plough-land, and no town',{font:'FellIt',size:12.5,anchor:'middle',fill:FADE});
+
+/* the bound, and its note */
+T(978,404,'THE BOUND OF GRATH',{font:'FellSC',size:13,ls:2.4,anchor:'middle',rot:-90,fill:RED,opacity:.9,halo:true,hw:4});
+T(1030,342,'red on the chart,',{font:'FellIt',size:11.5,fill:RED});
+T(1030,358,'and nothing on the ground',{font:'FellIt',size:11.5,fill:RED});
+
+/* the gate and its parts */
+T(1006,690,'the two posts',{font:'Fell',size:14,anchor:'middle'});
+T(944,652,'the toll-house',{font:'Fell',size:15,anchor:'middle'});
+T(978,726,'the sill',{font:'FellIt',size:10.5,anchor:'middle',fill:FADE});
+T(902,766,'the last cart of the year',{font:'FellIt',size:11,anchor:'end',fill:FADE});
+T(1392,824,'the gate kiln',{font:'Fell',size:15});
+T(1428,782,'the last smoke of Grath',{font:'FellIt',size:11.5,fill:FADE,rot:-4});
+T(1602,676,'the Fourth Day',{font:'Fell',size:15,anchor:'middle'});
+T(1630,742,'a hand cut in the face,',{font:'FellIt',size:11,fill:FADE});
+T(1630,756,'and no name and no figure under it',{font:'FellIt',size:11,fill:FADE});
+
+/* the road, named twice, and its ends */
+T(396,818,'THE HEARTH ROAD',{font:'FellSC',size:15,ls:6,anchor:'middle',rot:-3,fill:FADE,opacity:.9});
+T(1846,806,'THE HEARTH ROAD',{font:'FellSC',size:15,ls:6,anchor:'middle',rot:-2,fill:FADE,opacity:.9});
+T(102,796,'to Greybank \u2014 fifteen leagues',{font:'FellIt',size:12.5,fill:FADE});
+T(2332,752,'to the fifty-stone and the wayhouse \u2014 thirty leagues',{font:'FellIt',size:12,anchor:'end',fill:FADE});
+T(2332,768,'and the Keel beyond, where the road gives warmth back',{font:'FellIt',size:10.5,anchor:'end',fill:FADE,opacity:.9});
+
+/* the surveyor's notes, in the surveyor's voice */
+TL(1832,318,[
+  'There is no gate between the posts, and there has never been',
+  'one in the memory of the road. No iron is on them and no',
+  'bright place where a hook wore the stone; a gate is a thing',
+  'a man shuts, and nothing here has ever been shut.'
+],{size:12.5,lh:18,halo:false});
+TL(1832,398,[
+  'The keeper rules her column on the first morning of the year',
+  'and the year\u2019s line under it on the last, and between the two',
+  'writes nothing, because there is nothing to write. The clerk',
+  'rules the face of a leaf and leaves the back to her.'
+],{size:12.5,lh:18,halo:false});
+TL(1832,478,[
+  'The bound is set down here in red ochre, dash and dot, off the',
+  'marking stick. On the ground it is the same clay before and',
+  'behind, the same couch-grass, and the same stones the plough',
+  'turns up and leaves at the field edge.'
+],{size:12.5,lh:18,halo:false});
+TL(1832,558,[
+  'The Court takes nothing at this bound; it has taken at home,',
+  'at the Cross and at the slate. That is not a kindness. It is',
+  'how the taking is kept out of sight of the road. I asked for the',
+  'year\u2019s figure and was given the passings and no figures.'
+],{size:12.5,lh:18,halo:false});
+TL(1832,640,[
+  'The houses are drawn at the size a hand can see, and not at',
+  'their measure; the kiln is beyond the bound by three leagues',
+  'and the stone by five, and both are set down at the road\u2019s own',
+  'scale. No figure on this sheet was taken at the posts.'
+],{size:12.5,lh:18,halo:false});
+T(1832,678,'',{size:1});
+
+/* the road-song, with the last line held open */
+TL(120,648,[
+  'Two posts stand where a gate should stand,',
+  'and the ash in the corner is nobody\u2019s own;',
+  'my mother ruled it and I rule it after,',
+  'and the column is bare as a picked bone.'
+],{size:13,lh:18,font:'FellIt',halo:false});
+TL(120,738,[
+  'The clay on this side and the clay on that',
+  'is the same grey clay in the same wet weather;',
+  'the jug was fired past the end of Grath',
+  'and the jug came down with the bound together.'
+],{size:13,lh:18,font:'FellIt',halo:false});
+TL(120,828,[
+  'The smoke lies down on the north wind\u2019s back',
+  'as far as a kiln-woman\u2019s eye can follow;',
+  'it goes down the road past the end of Grath',
+  'and the road is a way and the way is hollow.'
+],{size:13,lh:18,font:'FellIt',halo:false});
+TL(120,918,[
+  'One for the pot and one for the road,',
+  'one for the hand that holds the rein,',
+  'one for the clerk who writes it down,',
+  'and [      ] for the man who pays again.'
+],{size:13,lh:18,font:'FellIt',fill:'#5e3a22',halo:false});
+T(278,978,'the space is held one breath long,',{font:'FellIt',size:10,anchor:'middle',fill:FADE,halo:false});
+T(278,990,'and no two carters hold it the same',{font:'FellIt',size:10,anchor:'middle',fill:FADE,halo:false});
+
+/* the legend panel's own line, under its rule */
+T(294,268,'',{});
+
+/* scale notes */
+T(112,1400,'A league is three thousand paces; the road keeps its own figure of a',{font:'FellIt',size:9.5,fill:FADE,halo:false});
+T(112,1412,'hundred and forty, and this sheet twenty of them. The ruts stand full.',{font:'FellIt',size:9.5,fill:FADE,halo:false});
+T(112,1526,'walked in Silt, when the high road is a rumour',{font:'FellIt',size:9.5,fill:FADE,halo:false});
+
+/* corner note */
+T(2334,1508,'the Atlas of Sarn \u2014 the sleeve of the Hearth Road',{font:'FellSC',size:10,ls:1.2,anchor:'end',fill:FADE,halo:false});
+
+/* the mirrored heading on the leaf, drawn last of all */
+TM(1578+520+125,1118+62+64,'PERSONS PASSING THE BOUND',{size:9,ls:1.4,fill:'#8a7a5e',opacity:0.55});
+
+})();
+</script>
+</body>
+</html>
