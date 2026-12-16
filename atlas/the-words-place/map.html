@@ -446,22 +446,40 @@ svg{display:block;position:absolute;inset:0;width:2400px;height:1600px;}
       P(jit([[cx0,cy0],[cx0+rr(16,40),cy0+rr(-8,10)],[cx0+rr(34,74),cy0+rr(-4,18)]],1.6,14),false,
         {fill:'none',stroke:'#4d4334','stroke-width':0.8,opacity:0.28},g);
     }
-    /* the worn hollow */
-    E('path',{d:'M1834 412 q30 -9 58 -3 q24 5 32 17 q7 15 -10 26 q-24 14 -58 12 q-32 -2 -44 -14 q-10 -21 22 -38 Z',
-      fill:'#b6ae9c',opacity:0.6,stroke:'#8f8370','stroke-width':1.2,'stroke-opacity':0.35},g);
-    E('path',{d:'M1846 420 q24 -6 44 -1 q18 4 24 13 q5 12 -8 20 q-18 10 -44 9 q-24 -2 -34 -11 q-7 -17 18 -30 Z',
-      fill:'#c3bba8',opacity:0.6,stroke:'none'},g);
-    /* the light lying on the stone from the upper left */
-    P(jit([[1562,346],[2244,360]],2,14),false,{fill:'none',stroke:'#f6f0da','stroke-width':3,opacity:0.45},gTerr);
-    P(jit([[1558,578],[2230,594]],2,14),false,{fill:'none',stroke:'#4d4334','stroke-width':5,opacity:0.28},gTerr);
-    stipple([[1834,412],[1950,406],[1968,436],[1926,462],[1842,456],[1816,432]],70,1.8,'#7c6d54',0.3,g);
+    /* the worn way across the stone: feet cross it and never stand in it */
+    E('path',{d:'M1600 548 q60 -52 130 -74 q80 -26 160 -30 q90 -4 150 12 q40 12 34 24 q-8 14 -60 14 q-96 2 -170 24 q-80 24 -142 54 q-54 26 -74 8 q-12 -14 -28 -32 Z',
+      fill:'#96907f',opacity:0.35,stroke:'none'},g);
+    E('path',{d:'M1612 540 q58 -48 124 -70 q78 -26 156 -30 q86 -4 146 10 q34 8 30 18 q-8 10 -56 10 q-92 2 -164 22 q-78 22 -138 50 q-50 24 -70 10 q-12 -10 -28 -10 Z',
+      fill:'#b0a794',opacity:0.42,stroke:'none'},g);
+    /* a broad worn patch, soft-edged, where the light lies heavier */
+    E('path',{d:'M1836 414 q30 -9 58 -3 q24 5 32 17 q7 15 -10 26 q-24 14 -58 12 q-32 -2 -44 -14 q-10 -21 22 -38 Z',
+      fill:'#b6ae9c',opacity:0.5,stroke:'#8f8370','stroke-width':1.2,'stroke-opacity':0.28},g);
+    E('path',{d:'M1848 422 q24 -6 44 -1 q18 4 24 13 q5 12 -8 20 q-18 10 -44 9 q-24 -2 -34 -11 q-7 -17 18 -30 Z',
+      fill:'#c3bba8',opacity:0.55,stroke:'none'},g);
+    stipple([[1836,414],[1948,408],[1966,436],[1924,462],[1840,456],[1814,432]],70,1.8,'#7c6d54',0.28,g);
+    /* chips taken out of the stone's edge and out of its face */
+    for(i=0;i<9;i++){
+      var chx=rr(1580,2225), chy=rr(350,585);
+      E('path',{d:'M'+chx+' '+chy+' l'+rr(3,8)+' '+rr(-3,3)+' l'+rr(-2,4)+' '+rr(3,7)+' Z',
+        fill:'#c9c1ad',opacity:0.6,stroke:'#6f6350','stroke-width':0.7},g);
+    }
+    /* the mason's tool marks, in a band where the stone was dressed */
+    for(i=0;i<26;i++){
+      var tmx=1600+i*17.5, tmy=392+Math.sin(i*0.9)*3;
+      LN(tmx,tmy,tmx+8,tmy+7,{stroke:'#6f6350','stroke-width':0.6,opacity:0.28},g);
+    }
+    /* the two old heel-holes, iced over */
     function hole(hx,hy,rx,ry,rot){
       var hg=E('g',{transform:'rotate('+rot+' '+hx+' '+hy+')'},g);
-      EL(hx+2,hy+2.5,rx,ry,{fill:'#6b5c40',opacity:0.3},hg);
-      EL(hx,hy,rx,ry,{fill:'#9f9785',stroke:'#4d4334','stroke-width':1.2},hg);
-      E('path',{d:'M'+(hx-rx*0.8)+' '+hy+' a'+(rx*0.8)+' '+(ry*0.7)+' 0 0 1 '+(rx*1.2)+' '+(-ry*0.2)+' q'+(-rx*0.4)+' '+(-ry*0.4)+' '+(-rx*1.2)+' '+(ry*0.2),
-        fill:'#ded6c1',opacity:0.7,stroke:'none'},hg);
-      for(var k=0;k<3;k++){ LN(hx-rx*0.5+k*rx*0.4,hy-ry*0.3,hx-rx*0.42+k*rx*0.4,hy+ry*0.25,{stroke:'#b9b09a','stroke-width':0.7,opacity:0.5},hg); }
+      EL(hx+2,hy+2.5,rx,ry,{fill:'#6b5c40',opacity:0.26},hg);
+      EL(hx,hy,rx,ry,{fill:'#a29a88',stroke:'#4d4334','stroke-width':1.2},hg);
+      E('path',{d:'M'+(hx-rx*0.86)+' '+(hy-ry*0.06)+' a'+rx*0.86+' '+ry*0.74+' 0 0 1 '+rx*1.66+' '+(-ry*0.02),
+        fill:'none',stroke:'#6b5c40','stroke-width':4,opacity:0.3},hg);
+      E('path',{d:'M'+(hx-rx*0.58)+' '+(hy+ry*0.36)+' a'+rx*0.58+' '+ry*0.5+' 0 0 0 '+rx*1.16+' '+(-ry*0.04),
+        fill:'none',stroke:'#f2ecd6','stroke-width':3.4,opacity:0.85},hg);
+      for(var k=0;k<3;k++){
+        LN(hx-rx*0.4+k*rx*0.34,hy-ry*0.2,hx-rx*0.34+k*rx*0.34,hy+ry*0.22,{stroke:'#bdb5a0','stroke-width':0.8,opacity:0.6},hg);
+      }
     }
     hole(1704,486,27,19,-8);
     hole(1952,470,25,18,6);
