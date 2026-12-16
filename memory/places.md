@@ -2383,12 +2383,65 @@ The improving road and worsening weather between Sill and the Rim, travelled wit
 The merchants' road to the Court, spoken of in Grath as if it were a fever. There is no barrier on it and no figure at any gate; the Court takes nothing here because it has taken it at home, and a man who asks what he has paid is read the figure twice, once for the moot and once for those who came late.
 **Relations:** Runs south-east from Greybank to the Hearthseat, 140 leagues; Greybank is 18 leagues east of Sill. The Nine Wells lie five leagues short of the city by it, and the bound of Grath is cut across it at the empty gate, fifteen leagues out.
 
-*The whole road drawn on `atlas/the-hearth-road`: the quay at Greybank with the Clay Road ending and the Salt Road going off north-east along the Ilm to the Sallow; the bound of Grath cut across the road at the empty gate, two posts and no gate and a toll-house with its column empty; the gate kiln, the last smoke of Grath; the Fourth Day, where the ground first gives warmth back into a hand; the hundred leagues of the middle plain with one wayhouse at the fifty-stone, a way-well, a dry cut, sheep and fields and no town; the road climbing onto the Keel between the warm villages, the fine-ware kilns and the Nine Wells, and ending at the Hearthseat, where the Weighing Hall, the Hearth-fire, Slate Row, the College of Assessors, the bank and the rooms of the Kept stand on the warm stone, with the Hearth beneath drawn as an inference and not a survey. A cart goes down with a warm-stone in its bed, a bundle of slates goes up unentered, and quiet ash goes up under bread. Surveyed and inked in Y.H. 814, the month of Grain. Direction is from Greybank; the figure of a hundred and forty is the road's own.*
+*The whole road drawn on `atlas/the-hearth-road`: the quay at Greybank with the Clay Road ending and the Salt Road going off north-east along the Ilm to the Sallow; the bound of Grath cut across the road at the empty gate, two posts and no gate and a toll-house with its column empty; the gate kiln, the last smoke of Grath; the Fourth Day, where the ground first gives warmth back into a hand; the hundred leagues of the middle plain with one wayhouse at the fifty-stone, a way-well, a dry cut, sheep and fields and no town; the road climbing onto the Keel between the warm villages, the fine-ware kilns and the Nine Wells, and ending at the Hearthseat, where the Weighing Hall, the Hearth-fire, Slate Row, the College of Assessors, the bank and the rooms of the Kept stand on the warm stone, with the Hearth beneath drawn as an inference and not a survey. A cart goes down with a warm-stone in its bed, a bundle of slates goes up unentered, and quiet ash goes up under bread. Surveyed and inked in Y.H. 814, the month of Grain. Direction is from Greybank; the figure of a hundred and forty is the road's own. The bound itself is drawn close on `atlas/the-empty-gate`.*
 
 ### The empty gate
 **Kind:** boundary gate, toll-house. **Region:** the Hearth Road, fifteen leagues south-east of Greybank.
 The place where the bound of Grath is cut across the road: two stone posts and no gate between them, and a low toll-house beside the road whose ledger column has never held a figure. The road takes nothing here and there is no barrier; carters touch the post as they pass, the way a man touches a door-frame he has never seen shut. The bound is drawn as a red dash-and-dot line and the posts are drawn open.
+The **near post** is the post on the Greybank side, which a man puts the flat of his hand on going out and the back of his hand on coming in; both posts are bare stone, with no iron on them and no bright place where a hook wore the stone.
 **Relations:** On the Hearth Road about fifteen leagues out of Greybank; the gate kiln stands just beyond it on the south side of the road.
+
+*The close ground of the bound drawn on `atlas/the-empty-gate`: the road and its full ruts, the two posts with the red dash-and-dot between them, the low toll-house with its window to the road, the sill of five sherds, the bench and the toll-book beneath it, the shelf and the jar, the bread oven, the clay-marking stick, the gate kiln and its lying smoke, the Fourth Day stone with the hand cut in its face, and the same plough-land, field banks, couch-grass and plough-turned stones carried the same on both sides of the bound. Surveyed and inked in Y.H. 815, the month of Silt, walked when no cart made the high road. Direction is from the posts; the buildings are drawn at a hand's size and not at their measure.*
+
+### The bound of Grath
+**Kind:** border, line. **Region:** the Hearth Road, at the empty gate.
+The line between Grath and the middle plain, cut across the road between the two posts and copied on every chart in red ochre, dash and dot, off the clay-marking stick kept in the toll-house. On the ground it is nothing at all: the same grey clay before it and behind it, the same couch-grass, the same stones the plough turns up and leaves at the field edge. A clerk showed the keeper the dash and the dot at the door and said *that is the bound*; she had walked it, and it was the same clay.
+**Relations:** Runs across the Hearth Road at the empty gate, fifteen leagues out of Greybank; the gate kiln stands three leagues past it and the Fourth Day five.
+
+### The toll-house
+**Kind:** house, office. **Region:** beside the empty gate, on the north verge of the Hearth Road.
+The low stone toll-house where the column is kept, its window to the road and its door a step above it. It has a bench under the window with the toll-book beneath it, a shelf on the back wall carrying the jar, a sill outside the window with a sherd on it for each of those who went down the road and did not come back, a bread oven behind, and a clay-marking stick standing in the corner with the red ochre on its tip. Tilla keeps it, as her mother kept it before her; she rules the column on the first morning of the year and the year's line under it on the last, and between the two writes nothing.
+**Relations:** On the north side of the Hearth Road at the empty gate, fifteen leagues out of Greybank; the near post stands across the road, the gate kiln three leagues beyond.
+
+### The sill of the toll-house
+**Kind:** sill, shelf of sherds. **Region:** the toll-house at the empty gate.
+The stone sill outside the toll-house window, a hand's breadth out from the wall, on which a sherd is set for every one who went down the road and did not come back. There is no name under any of them and no figure beside them; Mern of the Gate Kiln looked at the row a while and said the jar was the only account on that road with anything in it.
+**Relations:** Outside the window of the toll-house at the empty gate, over the road; the bench stands inside, under the same window.
+
+### The toll-book
+**Kind:** book, ledger. **Region:** the toll-house at the empty gate.
+The book kept under the toll-house bench, in which the year's column is ruled and left empty. The clerk from Greybank rules the face of a new leaf each year and leaves the back to the keeper; the heading **PERSONS PASSING THE BOUND** stands on the face and shows through the paper backwards, which is the nearest thing to a figure the column has ever held. Between the covers are kept the year's leaves, a barley-water ring, a thumb of tallow, an iron filing off a cart-tyre caught in the gutter, and a line struck through and written again underneath in a hand that has not come forward.
+**Relations:** Under the bench in the toll-house at the empty gate; the empty column is ruled on its leaves, and the leaf lies in it through the year.
+
+### The empty column
+**Kind:** column, ruled blank. **Region:** the toll-book, the toll-house at the empty gate.
+The column of the toll-book that has never held a figure. It is ruled on the first morning of the year and closed with the year's line on the last, and nothing is entered between, because the road takes nothing and there is nothing to write. The keeper calls the passings the passings and the figures the figures and keeps the two apart; the column is her mother's habit and hers, a thing a woman can do with her hands while her mind is on the bread.
+**Relations:** On every leaf of the toll-book at the empty gate; the heading stands above it and the year's rule beneath.
+
+### The jar on the shelf
+**Kind:** jar, account. **Region:** the shelf of the toll-house at the empty gate.
+The clay jar on the shelf of the toll-house, the only account on that road with anything in it. What stands in it is never counted, weighed or written and no one has asked the keeper twice; Mern of the Gate Kiln said it was the only account on the road with anything in it, and the keeper said nothing.
+**Relations:** On the shelf on the back wall of the toll-house at the empty gate, above the bench; the sherds of the sill lie outside under the window.
+
+### The bench of the toll-house
+**Kind:** bench, furniture. **Region:** the toll-house at the empty gate.
+The low bench under the window of the toll-house, with the toll-book beneath it and the cup set on it; the barley-water ring on the wood is the keeper's and was not drunk to the bottom, which is how a cup goes in that house when there is a thing to say and no one to say it to.
+**Relations:** Inside the toll-house at the empty gate, under the window to the road; the toll-book is kept beneath it.
+
+### The bread oven of the toll-house
+**Kind:** oven, works. **Region:** the toll-house at the empty gate.
+The small domed bread oven at the back of the toll-house, out of which the bread was taken on the Last Day of Y.H. 812 when the year's last cart stood with its shafts down in the road. The peel leans beside it and the bread is set on a board; the factor's clerk ate a piece of it and thanked the keeper and did not ask what it cost, and nobody ever does.
+**Relations:** At the back of the toll-house at the empty gate, beyond the door; the road lies in front.
+
+### The clay-marking stick
+**Kind:** stick, measure. **Region:** the toll-house at the empty gate.
+The stick kept in the corner of the toll-house, tipped with red ochre, with which the bound is copied off the road onto paper: a dash and a dot, so that the year would know where it stood. The ochre has run where a thumb went over it.
+**Relations:** In the toll-house at the empty gate; the bound it marks runs across the road at the posts.
+
+### The middle plain
+**Kind:** plain, region. **Region:** between the bound of Grath and the Keel.
+The hundred leagues of clay and old river gravel beyond the empty gate: sheep, plough-land, a way-well and a dry cut, one wayhouse at the fifty-stone, and no town. The chart calls it the middle plain and the gate kiln stands on the wrong side of the bound in it; the clay there is the same clay and the ground begins to give warmth back into a hand about five leagues past the posts.
+**Relations:** Beyond the empty gate, between Grath and the Keel; the Hearth Road runs through it for a hundred leagues to the warm villages.
 
 ### The gate kiln
 **Kind:** kiln, works. **Region:** the Hearth Road, just beyond the empty gate.
