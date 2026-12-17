@@ -1,13 +1,13 @@
 ---
 title: The Ash in the Twist, Being a Letter from Rona of Mud End to Her Sister Yenna, Who Sweeps the Lower Room of the Bank at Greybank, Concerning Their Mother's Second Life, the Nine Steps She Counts, the Grey That Went Downriver in Wool, and the Price the Fen Named; with the Answer in the Margin, the Gate-Clerk's Entry in His Flat Forward Hand, the Four Lines the Old Woman Sang, and a Line at the Foot in a Hand Nobody Will Own
-kind: A private letter in charcoal ground with a little tallow, gone over twice where the paper would not take, written on the back of the rubbing of a return-slate with the black of the rubbing in every crease; folded four times and tied with a twist of grey wool; carried downriver from Mud End to Greybank on the eel barge, opened at the bank gate, entered there by the gate-clerk, answered small and close along the margin, carried back upriver in a sweeper's apron, and kept since in the bundle of papers from the inquiry into a sweeper's absence of three days
-provenance: Written at Mud End, three leagues downriver of Sill, in the second tend of Ash, Y.H. 808, by Rona, third daughter of Marle, who was rekindled at nine years old in the year 767 and has carried another woman's life in her since. Sent by the eel-trader at the landing, opened at the gate of the bank at Greybank because a letter to a servant of the bank is a letter to the bank, entered by the gate-clerk, given to Yenna in the lower room, answered in the margin, and carried home in Yenna's apron when she came up at the Five. It survives with the rubbing's black worked into the folds until the paper shines, a smear of peat at the head, a fish scale caught in the second fold, a thumbprint in tallow at the third, the lower corner burnt and the burn not trimmed, the clerk's flat forward hand across the top, a figure in the corner with the embers worked small, the answer crowding the margin in a hand gone soft from wet work, four lines at the foot in the sister's hand set down at Mud End in Stone, and a line at the very foot that nobody will own
+kind: A private letter in charcoal ground with a little tallow, gone over twice where the paper would not take, written on the back of the rubbing of a return-slate with the black of the rubbing in every crease; folded four times and tied with a twist of grey wool; carried downriver from Mud End to Greybank on the eel barge, opened at the bank gate, entered there by the gate-clerk, answered small and close along the margin, sent back upriver by the same barge, and kept since in the bundle of papers from the inquiry into a sweeper's absence of three days
+provenance: Written at Mud End, three leagues downriver of Sill, in the second tend of Ash, Y.H. 808, by Rona, third daughter of Marle, who was rekindled at nine years old in the year 767 and has carried another woman's life in her since. Sent by the eel-trader at the landing, opened at the gate of the bank at Greybank because a letter to a servant of the bank is a letter to the bank, entered by the gate-clerk, given to Yenna in the lower room, answered in the margin and returned by the same barge; carried by Yenna to Mud End in Stone, where the four lines at the foot were set down in her hand; taken there in Ilmen by the clerk of the inquiry and kept since in its bundle. It survives with the rubbing's black worked into the folds until the paper shines, a smear of peat at the head, a fish scale caught in the second fold, a thumbprint in tallow at the third, the lower corner burnt and the burn not trimmed, the clerk's flat forward hand across the top, a figure in the corner with the embers worked small, the answer crowding the margin in a hand gone soft from wet work, four lines at the foot in the sister's hand set down at Mud End in Stone, and a line at the very foot that nobody will own
 relates_to: [Mud End, the nine houses, the byre, the landing, the mud ramp, the drove, the Ilm, Sill, the Cross, Greybank, the bank at Greybank, the lower room, the long room, the pressing, the gate, the eel barge, the eel-trader, Vhal, the Quay, the Sallow, the fen, the Fenmarch, ash-runners, quiet ash, grey Ash, the sweepings, the return-slate, the rubbing, the slate, rekindled, the second chill, the Second Want, the hearth-maids, the levy, the moot, the turn, the Five, bought breath, a term, the greyed hand, the phial, marks and bits, embers, the levy-man, grey wool, tallow, peat smoke, tar]
 ---
 
 To Yenna at the bank, the lower room, Greybank. From Rona at Mud End, the third house up from the landing.
 
-I am writing on the back of the rubbing of our mother's return, because it is the only paper in this house that has her on the front of it, and I want her on both sides of what I say. The maid took the rubbing the year the account was read, and our father hung it under the shelf and could not read it and would not say so. The black has come off on my hands. Where a word has gone grey, the word was written first, and where it is thick, I went over it because the paper would not take.
+I am writing on the back of the rubbing of our mother's return, because it is the only paper in this house that has her on the front of it, and I want her on both sides of what I say. The bank's man took the rubbing for us the year the account was read, for two bits, and our father hung it under the shelf and could not read it and would not say so. The black has come off on my hands. Where a word has gone grey, the word was written first, and where it is thick, I went over it because the paper would not take.
 
 Sister. The peat is in, the byre is mucked, and the nine houses have had their moot and settled nothing, which is what a moot is for. I am writing about a thing a moot cannot settle.
 
@@ -21,7 +21,7 @@ She puts her hand on the door where the ring should be. Our door has no ring. It
 
 She calls me Sesk. She called the levy-man Sesk at the turn, when he came with the leaf and the short date on it, and he wrote the house down and not the woman, and went on to the next. That is the whole of the law in one afternoon and no one in the nine houses thought it worth a word.
 
-She has never been past the Cross. She was rekindled at nine and has been out of Mud End twice in her life, both times to the bank at Greybank and both times asleep in a cart. But she knows a harbour. She knows the smell of tar, and the peat smoke makes her cry, and we cannot stop burning peat, and so the house weeps with her twice a day and calls it the smoke.
+She has never been up to the Cross. She was rekindled at nine and has been out of Mud End twice in her life, both times to the bank at Greybank and both times asleep in a cart. But she knows a harbour. She knows the smell of tar, and the peat smoke makes her cry, and we cannot stop burning peat, and so the house weeps with her twice a day and calls it the smoke.
 
 She asks after Isk. Is Isk down from the loft. There is no loft. There is a shelf and a cross-beam and a hole in the thatch where the rain comes in over the peat. The first time she asked I said he was down at the boats, because I did not know what else to say to a woman with her hands out for a rail. I have said it since. I say the boats are in. I have never seen a boat. I have seen the eel-trader's punt and a raft of reeds and the cart that takes the peat to Sill, and I stand in my own house and tell my mother that the boats are in, and she is comforted, and I go out and put my back against the byre wall.
 
@@ -33,7 +33,9 @@ I have been to the fen and I have asked, and I will set down what it cost me to 
 
 A woman came up the drove before the frost with peat on a hand-sledge and a creel at her back and a twist of grey wool at her neck, and she had a good coat and no boots, which is how you know what a woman sells. I asked her the price of the quiet sort, a phial of it. She said twenty marks, or a term. A term, she said, meaning a year, and the year to be served where she says, and she said it the way a woman says the weather. We have not twenty marks. The phial the Court sells is sixty and she named a third of it and she knew she was being generous and she was right.
 
-I have heard a thing and I am asking you to tell me whether it is true. I have heard that the bank is where lives are pressed and quieted, and that the ash of that room, a pinch of it sewn into a pillow, will quiet a woman who has another life in her. It is not the quiet sort and I know it is not licensed. I am asking for a thimble of it. Not a sack. A thimble, in a twist, in with the wool, and no word on the outside of the bundle.
+So I asked you instead, in Grain, and you have sent me six twists in with the wool and no word with any of them, and I have put one under her pillow at each turn and asked nothing, and the last is nearly gone. I have heard that the bank is where lives are pressed and quieted, and that the ash of that room, sewn into a pillow, quiets a woman who has another life in her. I have gone on believing it because it was the only thing I had to believe. She is worse. She has been worse since Smoke and worse again since the turn.
+
+I am asking for a thimble of it, in a twist, in with the wool, and no word on the outside of the bundle. And I am asking you to tell me, in your own hand and not a clerk's, whether I have been doing right, because I have come to think I have been doing something else.
 
 I am asking because I am tired.
 
@@ -72,15 +74,15 @@ Rona. I had the twist in the fire before I saw the knot was a Grath knot. Put th
 
 The ash is not quiet ash. I have swept the lower room two years and I know what I sweep. The long room is where they lay the drawn out before the pressing, and the broom goes over the boards after, and what comes up is grey and fine as flour and it is them. It remembers. That is not a thing the Court writes on a sack. It is why the sweepers are given a mask and are not called by a name in the room.
 
-I have been sending you a twist of it since Grain. Six twists. I put the first in with the buttons because you asked for buttons and I had no buttons, and after that I did not need you to ask.
+I have been sending you a twist of it since Grain. Six twists, and you put them under her, and I never wrote a word against it. I put the first in with the buttons because you asked for buttons and I had no buttons, and after that I did not need you to ask.
 
-I did not know. That is a poor sentence and I will leave it standing. I knew enough to keep it out of my own mouth and not enough to keep it out of my sister's pillow. Since Candlemas I have called two women by names that were not theirs, and one of them answered, and that is worse than the first.
+I did not know. That is a poor sentence and I will leave it standing. I knew enough to keep it out of my own mouth and not enough to keep it out of my sister's pillow. Since the turn of the year I have called two women by names that were not theirs, and one of them answered, and that is worse than the first.
 
-Take the twist out from under her tonight and burn it in the yard, downwind of the door, and do not stand in the smoke and do not let her stand in it. Or carry it to the landing and put it in the Ilm and do not watch it go down. Do not put it under her. Whatever she is now, she is not to be made louder.
+Take the twist out from under her the night you read this, and burn it in the yard, downwind of the door, and do not stand in the smoke and do not let her stand in it. Or carry it to the landing and put it in the Ilm and do not watch it go down. Do not put it under her. What she is now, she is not to be made louder.
 
-I cannot send the ash and I would not if I could. I cannot send the quiet sort either. What I have is a wage of four marks and a bed and the bed is in the room I sweep, and you know what that room is.
+I cannot send the ash and I would not if I could. I cannot send the quiet sort either. What I have is a wage of two marks and a bed, and the bed is in the room I sweep, and you know what that room is.
 
-I am coming at the tend. I have asked for three days and the room has said it will answer at the turn. If it answers no I will take them, and it will be entered, and I will not ask you to pay it. Do not take the fen's term. A term is a year of your hands and a phial is a season of quiet, and I will not have it said that the bank taught my sister arithmetic.
+I am coming at the tend. I have asked for three days and the room has not answered. If it answers no I will take them, and it will be entered, and I will not ask you to pay it. Do not take the fen's term. A term is a year of your hands and a phial is a season of quiet, and I will not have it said that the bank taught my sister arithmetic.
 
 Keep the knot. Do not untie it. If she knots another, keep that too, and put the two in the tin and do not call them anything.
 
@@ -92,11 +94,11 @@ At the gate the letter was opened, because a letter to a servant of the bank is 
 
 At the head of his column he wrote: **Request, sweepings, lower room. Quantity, a thimble. Tied, one twist, grey, wool.**
 
-Against the fen's price: **Twenty marks, unlicensed. Offered, no. Penalty, the hand of the buyer.**
+Against the fen's price: **Twenty marks, unlicensed. Offered, no. Penalty, the hand of the buyer, greyed.**
 
 Against the mother's return: **Thin, Y.H. 767. Entered.**
 
-Against the margin answer, when the sheet came back to him at the inquiry, he set: **Admitted, six twists, four months. Sweepings, unbooked.**
+Against the margin answer, when the sheet came back to him at the inquiry, he set: **Admitted, six twists, since Grain. Sweepings, unbooked.**
 
 In the corner, in a smaller hand, he set the sweepings of the lower room at four sacks in the year and gave them a value in embers, and the value came to eleven marks and four bits, and he ruled a line under it, and went to his dinner.
 
@@ -111,7 +113,7 @@ He did not enter the nine steps, the green door, the child Isk, or the knot. A c
 > the sea takes a boat and the bell takes the thunder,
 > and the harbour gives back what the sea has lent.
 
-She sang it twice. The second time she put her own name in the third line, and it was not her name, and she would not have it changed back.
+She sang it twice. The second time she put a name in the third line where the boat goes, and it was not her name in this life, and she would not have it changed back.
 
 # At the foot, in a hand nobody will own
 
