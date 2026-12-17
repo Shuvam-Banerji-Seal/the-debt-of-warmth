@@ -1,11 +1,11 @@
 # The Debt of Warmth: press status
 
-- Chapters complete: **252**
-- Words of story: **5,001,324**
-- Current chapter: 253 (step: plan, scene 1)
-- Last chapter: A Loan of Meal (Days 808–810 · Silt 19–21, Y.H. 815)
-- Author calls so far: 2752 (tokens in 525,047,923, out 80,097,106)
-- Updated: 2026-12-17 12:53
+- Chapters complete: **253**
+- Words of story: **5,023,707**
+- Current chapter: 253 (step: publish, scene 7)
+- Last chapter: A Dish With a Cloth Over It (Days 811–813 · Silt 22–24, Y.H. 815)
+- Author calls so far: 2762 (tokens in 528,291,544, out 80,518,148)
+- Updated: 2026-12-17 18:39
 
 **The complete book PDF** is at the repository root: `The-Debt-of-Warmth.pdf`
 (every chapter so far, the cast, atlas, lore and indices). It is rebuilt after every chapter and also
