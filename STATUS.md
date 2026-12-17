@@ -2,7 +2,7 @@
 
 - Chapters complete: **252**
 - Words of story: **5,001,324**
-- Current chapter: 252 (step: publish, scene 7)
+- Current chapter: 253 (step: plan, scene 1)
 - Last chapter: A Loan of Meal (Days 808–810 · Silt 19–21, Y.H. 815)
 - Author calls so far: 2752 (tokens in 525,047,923, out 80,097,106)
 - Updated: 2026-12-17 12:53
