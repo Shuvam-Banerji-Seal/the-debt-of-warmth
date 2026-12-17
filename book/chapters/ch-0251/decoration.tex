@@ -1,0 +1,340 @@
+\begin{tikzpicture}
+  % The chapter's heart: a cloth squared, and left.
+  %
+  % Not the bowl and not the hand, but the thing the hand left behind. Set low
+  % and raking at the door's width in the small hours, so the frame is a seam and
+  % not a still life: the stone near the eye is dark and dry and has taken
+  % nothing, the flags beyond it are pale with the cold standing in their joints,
+  % and one bright line of rime runs the whole width between them, from the
+  % trough toward the doorstone.
+  %
+  % The cloth lies three paces out and straddles that seam: folded twice one way
+  % and once across, squared along its left side with an edge no cloth was born
+  % with, its middle dark and wet through, its four corners standing up a little
+  % off the stone as small hard pale hearts inside soft grey rings --- the last of
+  % the bowl in that yard, and dry. The light of the door, standing two fingers
+  % open, lies along its left and goes out into the cold.
+  %
+  % No hand, no boot, no coin, no mouth. No print anywhere in the frost.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— the flags: pale beyond the seam, cold, and out to the dark ————
+    % ============================================================
+    \fill[vellum!96!white] (-5.25,-1.80) rectangle (5.25,1.80);
+    \fill[ash!26!vellum] (-5.25,-0.40) rectangle (5.25,1.02);
+    \shade[bottom color=ash!16!vellum, top color=night!26!ash, opacity=0.42]
+      (-5.25,-0.40) rectangle (5.25,1.02);
+    % out past the flags, the yard's mouth, and the night over it
+    \fill[night!36!ink, opacity=0.80] (-5.25,1.02) rectangle (5.25,1.80);
+    \shade[bottom color=night!24!ink, top color=night!66!ink, opacity=0.55]
+      (-5.25,1.02) rectangle (5.25,1.80);
+    % the white along the flags' far limit, level, out to the mouth
+    \draw[vellum!99!white, line width=1.10pt, opacity=0.50, line cap=round]
+      (-5.25,1.030) .. controls (-1.80,1.048) and (1.60,1.014) .. (5.25,1.040);
+
+    % ============================================================
+    % —— the courses beyond the seam, running away ————
+    % ============================================================
+    \begin{scope}
+      \clip (-5.25,-0.40) rectangle (5.25,1.02);
+      \foreach \xb/\xt/\jo/\wo in {
+        -5.06/-4.20/0.44/0.14, -3.94/-3.16/0.46/0.20, -2.80/-2.16/0.44/0.26,
+        -1.66/-1.15/0.42/0.24, -0.52/-0.10/0.42/0.32, 0.62/0.98/0.40/0.42,
+        1.76/1.90/0.38/0.50, 2.90/2.83/0.36/0.56, 4.04/3.74/0.36/0.56,
+        5.12/4.52/0.32/0.48}{
+        \draw[ink!54!faded, line width=0.58pt, opacity=\jo, line cap=round]
+          (\xb,-0.40) .. controls ({\xb+0.10*(\xt-\xb)},0.16)
+          and ({\xt-0.10*(\xt-\xb)},0.62) .. (\xt,1.02);
+        % the cold standing in the groove, brighter as it runs from the door
+        \draw[vellum!99!white, line width=1.00pt, opacity=\wo,
+          path fading=north, line cap=round]
+          ({\xb+0.026},-0.40) .. controls ({\xb+0.026+0.10*(\xt-\xb)},0.16)
+          and ({\xt+0.026-0.10*(\xt-\xb)},0.62) .. ({\xt+0.026},1.02);
+      }
+      % the courses across, bowed by the looking along them
+      \foreach \ya/\yb/\yo in {
+        0.16/0.24/0.20, 0.62/0.70/0.16}{
+        \draw[ink!54!faded, line width=0.50pt, opacity=\yo, line cap=round]
+          (-5.25,\ya) .. controls (-1.60,{\ya+0.05}) and (2.20,{\yb-0.05})
+          .. (5.25,\yb);
+        \draw[vellum!99!white, line width=0.28pt, opacity=0.10, line cap=round]
+          (-5.25,{\ya+0.040}) .. controls (-1.60,{\ya+0.09}) and (2.20,{\yb-0.01})
+          .. (5.25,{\yb+0.040});
+      }
+      % the frost lying level over it, and the wind's work in three places
+      \fill[vellum!99!white, opacity=0.26, path fading=west]
+        (1.10,-0.40) rectangle (5.25,1.02);
+      \foreach \fx/\fy/\fa/\fl/\fo in {
+        1.52/0.34/22/0.30/0.12, 2.86/0.62/-14/0.34/0.10,
+        3.72/0.18/8/0.26/0.10, 4.44/0.86/-6/0.30/0.08}{
+        \draw[vellum!99!white, line width=0.40pt, opacity=\fo, line cap=round,
+          rotate around={\fa:(\fx,\fy)}]
+          ({\fx-0.5*\fl},\fy) -- ({\fx+0.5*\fl},\fy);
+      }
+      % the first worn hollow, and no print in it
+      \shade[inner color=ink!38!faded, outer color=ash!26!vellum, opacity=0.28]
+        (3.60,0.02) ellipse [x radius=1.06, y radius=0.24];
+      \fill[vellum!99!white, opacity=0.22]
+        (3.60,0.00) ellipse [x radius=0.90, y radius=0.18];
+      \draw[vellum!99!white, line width=0.50pt, opacity=0.30, line cap=round]
+        (2.76,0.10) .. controls (3.30,0.12) and (4.00,0.12) .. (4.42,0.08);
+    \end{scope}
+
+    % ============================================================
+    % —— the stone this side of the seam: dark, dry, and walked ————
+    % ============================================================
+    \fill[ash!34!faded]
+      (-5.25,-0.500) .. controls (-4.30,-0.430) and (-3.92,-0.606) .. (-3.10,-0.548)
+      .. controls (-2.36,-0.492) and (-1.84,-0.352) .. (-1.06,-0.420)
+      .. controls (-0.34,-0.486) and (0.34,-0.360) .. (1.22,-0.444)
+      .. controls (2.24,-0.548) and (3.16,-0.336) .. (4.18,-0.428)
+      .. controls (4.80,-0.482) and (5.06,-0.376) .. (5.25,-0.420)
+      -- (5.25,-1.80) -- (-5.25,-1.80) -- cycle;
+    \shade[bottom color=ink!54!faded, top color=ash!30!faded, opacity=0.55]
+      (-5.25,-1.80) rectangle (5.25,-0.36);
+    % the low light out of the door, dying two paces from it
+    \shade[inner color=vellum!96!white, outer color=ash!30!faded, opacity=0.17]
+      (-4.62,-0.92) ellipse [x radius=1.90, y radius=0.56];
+    % its own joints, gone down out of the seam and darkening with it
+    \foreach \xt/\xb/\jo/\wo in {
+      -4.24/-4.66/0.30/0.22, -3.24/-3.68/0.32/0.26, -2.22/-2.70/0.30/0.22,
+      -1.10/-1.44/0.28/0.18, 0.92/1.18/0.28/0.26, 2.82/3.14/0.26/0.26,
+      4.42/4.84/0.26/0.24}{
+      \draw[ink!58!faded, line width=0.55pt, opacity=\jo, line cap=round]
+        (\xt,-0.44) .. controls ({\xt+0.10*(\xb-\xt)},-0.94)
+        and ({\xb-0.16*(\xb-\xt)},-1.44) .. (\xb,-1.80);
+      \draw[vellum!99!white, line width=0.78pt, opacity=\wo,
+        path fading=south, line cap=round]
+        ({\xt+0.024},-0.44) .. controls ({\xt+0.024+0.10*(\xb-\xt)},-0.94)
+        and ({\xb+0.024-0.16*(\xb-\xt)},-1.44) .. ({\xb+0.024},-1.80);
+    }
+    % grit, and nobody stooping for it
+    \foreach \px/\py/\pr/\po in {
+      -4.28/-1.22/0.016/0.30, -2.94/-0.86/0.014/0.24, -1.36/-1.44/0.015/0.26,
+      0.44/-1.02/0.013/0.22, 2.62/-1.44/0.015/0.24, 3.94/-0.72/0.013/0.20,
+      1.44/-1.58/0.013/0.20, 4.66/-1.28/0.012/0.18, -3.86/-1.60/0.013/0.20}{
+      \fill[ink!40!faded, opacity=\po] (\px,\py) circle (\pr);
+    }
+
+    % ============================================================
+    % —— the seam: one joint bright with rime, the whole width ————
+    % ============================================================
+    \draw[ink!56!faded, line width=2.10pt, opacity=0.34, line cap=round]
+      (-5.25,-0.500) .. controls (-4.30,-0.430) and (-3.92,-0.606) .. (-3.10,-0.548)
+      .. controls (-2.36,-0.492) and (-1.84,-0.352) .. (-1.06,-0.420)
+      .. controls (-0.34,-0.486) and (0.34,-0.360) .. (1.22,-0.444)
+      .. controls (2.24,-0.548) and (3.16,-0.336) .. (4.18,-0.428)
+      .. controls (4.80,-0.482) and (5.06,-0.376) .. (5.25,-0.420);
+    % the cold standing in it, and the pale it throws up onto the far flags
+    \draw[vellum!99!white, line width=5.20pt, opacity=0.14, line cap=round]
+      (-5.25,-0.494) .. controls (-4.30,-0.424) and (-3.92,-0.600) .. (-3.10,-0.542)
+      .. controls (-2.36,-0.486) and (-1.84,-0.346) .. (-1.06,-0.414)
+      .. controls (-0.34,-0.480) and (0.34,-0.354) .. (1.22,-0.438)
+      .. controls (2.24,-0.542) and (3.16,-0.330) .. (4.18,-0.422)
+      .. controls (4.80,-0.476) and (5.06,-0.370) .. (5.25,-0.414);
+    \draw[vellum!99!white, line width=1.80pt, opacity=0.30, line cap=round]
+      (-5.25,-0.512) .. controls (-4.30,-0.442) and (-3.92,-0.618) .. (-3.10,-0.560)
+      .. controls (-2.36,-0.504) and (-1.84,-0.364) .. (-1.06,-0.432)
+      .. controls (-0.34,-0.498) and (0.34,-0.372) .. (1.22,-0.456)
+      .. controls (2.24,-0.560) and (3.16,-0.348) .. (4.18,-0.440)
+      .. controls (4.80,-0.494) and (5.06,-0.388) .. (5.25,-0.432);
+    \draw[vellum!99!white, line width=0.85pt, opacity=0.92, line cap=round]
+      (-5.25,-0.492) .. controls (-4.30,-0.422) and (-3.92,-0.598) .. (-3.10,-0.540)
+      .. controls (-2.36,-0.484) and (-1.84,-0.344) .. (-1.06,-0.412)
+      .. controls (-0.34,-0.478) and (0.34,-0.352) .. (1.22,-0.436)
+      .. controls (2.24,-0.540) and (3.16,-0.328) .. (4.18,-0.420)
+      .. controls (4.80,-0.474) and (5.06,-0.368) .. (5.25,-0.412);
+
+    % ============================================================
+    % —— the cloth: folded twice one way and once across ————
+    % ============================================================
+    \begin{scope}[shift={(-2.70,-0.70)}, rotate=-4.6, scale=1.07, shift={(2.70,0.70)}]
+    % the shade it keeps under it, and the stone keeping it
+    \fill[ink!74!faded, opacity=0.28]
+      (-4.20,-1.28) -- (-1.30,-1.36) -- (-1.14,0.04) -- (-4.02,0.16) -- cycle;
+    \fill[ink!74!faded, opacity=0.16]
+      (-4.10,-1.38) -- (-1.24,-1.46) -- (-1.08,0.00) -- (-3.94,0.10) -- cycle;
+
+    \fill[rubric!30!faded]
+      (-4.24,-1.22)
+      -- (-3.36,-1.28) -- (-2.34,-1.30) -- (-1.34,-1.30)
+      -- (-1.24,-0.94) -- (-1.15,-0.44) -- (-1.18,0.10)
+      -- (-2.16,0.14) -- (-3.14,0.19) -- (-4.06,0.22)
+      -- cycle;
+
+    \begin{scope}
+      \clip
+        (-4.24,-1.22)
+        -- (-3.36,-1.28) -- (-2.34,-1.30) -- (-1.34,-1.30)
+        -- (-1.24,-0.94) -- (-1.15,-0.44) -- (-1.18,0.10)
+        -- (-2.16,0.14) -- (-3.14,0.19) -- (-4.06,0.22)
+        -- cycle;
+
+      % the day along its left side, and the cold taking its right
+      \shade[left color=rubric!60!faded, right color=rubric!20!faded, opacity=0.94]
+        (-4.32,-1.44) rectangle (-1.10,0.28);
+      \shade[top color=ink!46!faded, bottom color=rubric!66!faded, opacity=0.28]
+        (-4.32,-1.44) rectangle (-1.10,0.28);
+
+      % --- the wet through the middle of it, closed to the frost ---
+      \fill[rubric!16!ink, opacity=0.62]
+        (-3.855,-1.050)
+        .. controls (-3.220,-1.240) and (-2.340,-1.262) .. (-1.712,-1.096)
+        .. controls (-1.492,-0.780) and (-1.442,-0.340) .. (-1.566,-0.068)
+        .. controls (-2.340,0.062) and (-3.100,0.092) .. (-3.700,0.020)
+        .. controls (-3.900,-0.290) and (-3.940,-0.720) .. (-3.855,-1.050) -- cycle;
+      % the deeper of it, in three places and no pattern
+      \shade[inner color=ink!48!faded, outer color=rubric!18!ink, opacity=0.30]
+        (-2.95,-0.98) ellipse [x radius=0.66, y radius=0.14];
+      \shade[inner color=ink!44!faded, outer color=rubric!18!ink, opacity=0.20]
+        (-1.93,-0.62) ellipse [x radius=0.40, y radius=0.18];
+      \shade[inner color=ink!44!faded, outer color=rubric!18!ink, opacity=0.16]
+        (-3.55,-0.52) ellipse [x radius=0.26, y radius=0.20];
+      % the wet's edge catching what light there is
+      \draw[vellum!96!white, line width=0.42pt, opacity=0.14, line cap=round]
+        (-3.845,-1.058)
+        .. controls (-3.220,-1.248) and (-2.340,-1.270) .. (-1.722,-1.104);
+      \draw[vellum!96!white, line width=0.42pt, opacity=0.10, line cap=round]
+        (-3.690,0.014) .. controls (-3.100,0.084) and (-2.340,0.054) .. (-1.576,-0.074);
+      % the terrace's pale dust, fallen on the wet and not gone into it
+      \fill[ash!42!vellum, opacity=0.15]
+        (-3.55,-0.92)
+        .. controls (-3.05,-1.06) and (-2.10,-1.06) .. (-1.62,-0.90)
+        .. controls (-1.56,-0.68) and (-1.72,-0.50) .. (-2.04,-0.44)
+        .. controls (-2.66,-0.36) and (-3.30,-0.46) .. (-3.48,-0.62)
+        .. controls (-3.56,-0.74) and (-3.58,-0.86) .. (-3.55,-0.92) -- cycle;
+      \foreach \dx/\dy/\dr/\do in {
+        -3.34/-0.84/0.018/0.30, -2.92/-0.66/0.015/0.26,
+        -2.50/-0.74/0.014/0.24, -2.06/-0.90/0.016/0.26,
+        -1.80/-0.76/0.013/0.20, -3.10/-1.00/0.014/0.22,
+        -2.32/-1.00/0.013/0.22, -1.68/-0.90/0.012/0.18,
+        -2.72/-0.56/0.012/0.18, -1.98/-0.62/0.011/0.16,
+        -3.42/-0.70/0.012/0.18}{
+        \fill[ash!30!faded, opacity=\do] (\dx,\dy) circle (\dr);
+      }
+
+      % --- the folds break the whole surface: the panel between the two
+      %     standing up, the panels beyond them turning away ---
+      \fill[vellum!96!white, opacity=0.17]
+        (-3.098,-1.250) -- (-2.210,-1.276) -- (-2.044,0.136) -- (-2.966,0.174) -- cycle;
+      \fill[ink!52!faded, opacity=0.18]
+        (-2.210,-1.276) -- (-1.34,-1.30) -- (-1.18,0.10) -- (-2.044,0.136) -- cycle;
+      \fill[ink!52!faded, opacity=0.13]
+        (-4.132,-0.356) -- (-1.244,-0.460) -- (-1.34,-1.30) -- (-4.24,-1.22) -- cycle;
+      \fill[vellum!96!white, opacity=0.06]
+        (-4.24,-1.22) -- (-4.132,-0.356) -- (-3.06,-0.40) -- (-3.05,-1.24) -- cycle;
+
+      % the weave, in the dry part along the squared side
+      \foreach \ax/\ay/\bx/\by/\wo in {
+        -4.02/-0.96/-3.86/-0.48/0.16, -3.94/-0.30/-3.42/-0.24/0.13,
+        -3.20/-1.16/-2.86/-0.86/0.12, -1.62/-0.30/-1.30/-0.06/0.10}{
+        \draw[vellum!96!white, line width=0.30pt, opacity=\wo, line cap=round]
+          (\ax,\ay) .. controls ({0.5*(\ax+\bx)},{0.5*(\ay+\by)+0.03}) .. (\bx,\by);
+      }
+
+      % and the creases themselves: a dark line, and a pale lip beside it
+      \foreach \ax/\ay/\bx/\by/\cc in {
+        -3.098/-1.250/-2.966/0.174/0.54, -2.210/-1.276/-2.044/0.136/0.46,
+        -4.132/-0.356/-1.244/-0.460/0.38}{
+        \draw[rubric!18!ink, line width=0.50pt, opacity=\cc, line cap=round]
+          (\ax,\ay) .. controls ({0.5*(\ax+\bx)-0.02},{0.5*(\ay+\by)+0.03})
+          .. (\bx,\by);
+        \draw[vellum!96!white, line width=0.50pt, opacity=0.36, line cap=round]
+          ({\ax-0.052},{\ay-0.016}) .. controls ({0.5*(\ax+\bx)-0.074},{0.5*(\ay+\by)+0.02})
+          .. ({\bx-0.052},{\by-0.016});
+      }
+    \end{scope}
+
+    % ============================================================
+    % —— the four corners: dry, and a soft grey ring where the wet
+    %    stopped short of them ————
+    % ============================================================
+    \begin{scope}
+      \clip
+        (-4.24,-1.22)
+        -- (-3.36,-1.28) -- (-2.34,-1.30) -- (-1.34,-1.30)
+        -- (-1.24,-0.94) -- (-1.15,-0.44) -- (-1.18,0.10)
+        -- (-2.16,0.14) -- (-3.14,0.19) -- (-4.06,0.22)
+        -- cycle;
+      % the dry running out to each corner, and the cloth's own colour
+      % taking it back again toward the middle
+      \shade[inner color=faded!52!vellum, outer color=rubric!26!faded, opacity=0.34]
+        (-4.17,-1.15) ellipse [x radius=0.34, y radius=0.24];
+      \shade[inner color=faded!50!vellum, outer color=rubric!26!faded, opacity=0.30]
+        (-1.42,-1.23) ellipse [x radius=0.28, y radius=0.20];
+      \shade[inner color=faded!50!vellum, outer color=rubric!26!faded, opacity=0.28]
+        (-1.24,0.04) ellipse [x radius=0.26, y radius=0.19];
+      \shade[inner color=faded!52!vellum, outer color=rubric!26!faded, opacity=0.32]
+        (-4.03,0.14) ellipse [x radius=0.30, y radius=0.21];
+      % the hard pale heart at each of them, and the ring the wet left
+      \foreach \cx/\cy/\rx/\ry in {
+        -4.19/-1.17/0.130/0.082, -1.40/-1.25/0.104/0.070,
+        -1.25/0.05/0.092/0.064, -4.04/0.15/0.108/0.072}{
+        \fill[faded!26!vellum, opacity=0.34] (\cx,\cy) ellipse [x radius=\rx, y radius=\ry];
+        \draw[ash!54!vellum, line width=1.00pt, opacity=0.16]
+          (\cx,\cy) ellipse [x radius={1.75*\rx}, y radius={1.75*\ry}];
+      }
+    \end{scope}
+    % the near two corners stand a little up, and keep a little shade
+    \draw[ink!56!faded, line width=0.55pt, opacity=0.34, line cap=round]
+      (-4.26,-1.24) -- (-4.02,-1.27);
+    \draw[ink!56!faded, line width=0.55pt, opacity=0.30, line cap=round]
+      (-1.32,-1.33) -- (-1.60,-1.36);
+    \draw[vellum!94!white, line width=0.60pt, opacity=0.24, line cap=round]
+      (-4.22,-1.20) -- (-4.00,-1.22);
+    % ============================================================
+    % —— its edges: the left squared with the side of a boot,
+    %    the other three let fall where the cloth wanted them ————
+    % ============================================================
+    \draw[rubric!18!ink, line width=1.30pt, opacity=0.76, line cap=round]
+      (-4.24,-1.22) -- (-4.06,0.22);
+    \draw[vellum!98!white, line width=1.05pt, opacity=0.46, line cap=round]
+      (-4.276,-1.22) -- (-4.096,0.21);
+    \draw[vellum!98!white, line width=3.40pt, opacity=0.14, line cap=round]
+      (-4.276,-1.21) -- (-4.096,0.20);
+    % the other three, let fall where the cloth wanted them
+    \draw[rubric!20!ink, line width=0.90pt, opacity=0.54, line cap=round,
+      decorate, decoration={random steps, segment length=2.6pt, amplitude=0.26pt}]
+      (-4.24,-1.22) -- (-3.36,-1.28) -- (-2.34,-1.30) -- (-1.34,-1.30);
+    \draw[rubric!20!ink, line width=0.90pt, opacity=0.52, line cap=round,
+      decorate, decoration={random steps, segment length=2.6pt, amplitude=0.26pt}]
+      (-1.34,-1.30) -- (-1.24,-0.94) -- (-1.15,-0.44) -- (-1.18,0.10);
+    \draw[rubric!20!ink, line width=0.84pt, opacity=0.46, line cap=round,
+      decorate, decoration={random steps, segment length=2.6pt, amplitude=0.24pt}]
+      (-1.18,0.10) -- (-2.16,0.14) -- (-3.14,0.19) -- (-4.06,0.22);
+
+    \end{scope}
+
+    % ============================================================
+    % —— the door, standing two fingers open at the frame's edge ————
+    % ============================================================
+    \fill[vellum!99!white, opacity=0.40, path fading=east]
+      (-5.25,-0.64) rectangle (-4.98,0.94);
+    \shade[inner color=vellum!98!white, outer color=ash!32!faded, opacity=0.22]
+      (-4.92,-0.86) ellipse [x radius=0.56, y radius=0.26];
+    % the pale the door lays on the flags, and nothing standing in it
+    \draw[vellum!99!white, line width=0.70pt, opacity=0.30, line cap=round]
+      (-5.25,-0.74) -- (-4.96,-0.70);
+
+    % ============================================================
+    % —— the cold closing in at the edges of the frame ————
+    % ============================================================
+    \fill[ink!76!faded, opacity=0.30, path fading=east]
+      (-5.25,-1.80) rectangle (-4.74,1.80);
+    \fill[ink!76!faded, opacity=0.20, path fading=west]
+      (4.94,-1.80) rectangle (5.25,1.80);
+    \fill[ink!78!faded, opacity=0.30, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.56);
+    \fill[night!58!ink, opacity=0.24, path fading=south]
+      (-5.25,1.80) rectangle (5.25,1.34);
+
+    % ============================================================
+    % —— and what leaving a thing is, said flatly, in the frost ————
+    % ============================================================
+    \node[font=\CinzelFont\scriptsize, text=rubric!86!ink, opacity=0.94,
+      anchor=center] at (3.30,0.560) {a thing left is not yet answered};
+  \end{scope}
+\end{tikzpicture}
