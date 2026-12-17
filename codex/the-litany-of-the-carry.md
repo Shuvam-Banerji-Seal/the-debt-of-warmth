@@ -41,16 +41,7 @@ A carry is four bits the league for four shoulders, and the house that sends him
 
 *Answer:* Two.
 
-## III. At the ninth-league stone
-
-> Turn him once at the stone and turn him back.
-> A body turned is a body cooled, and none of us is a fool.
-> Turn him anyway. The house will look at the face before it looks at the figure,
-> and a face brought in against the shoulder is a face the house will remember wrong.
-
-*Answer:* Three.
-
-## IV. Of the water side
+## III. Of the water side
 
 > Keep his feet to the water. Not for his sake; he is past his own sake.
 > Because the water is where a man is going and it is not far,
@@ -58,11 +49,20 @@ A carry is four bits the league for four shoulders, and the house that sends him
 > has been given a man and not a parcel.
 > The water-side bearer walks in the ruts and does not complain in the hearing of the carry.
 
-*Answer:* Four.
+*Answer:* Three.
 
-## V. At the fifth league
+## IV. At the fifth league
 
-*Here one verse is left unsung. It is the verse that names the house aloud, and it is left unsung whether the carry is early or late, in frost or in thaw, and whether the man was liked. The lead bearer counts five to himself. The shoulders answer Five, softer than the others, and no bearer has ever asked why and none of us will be told.*
+*Here one verse is left unsung. It is the verse that names the house aloud, and it is left unsung whether the carry is early or late, in frost or in thaw, and whether the man was liked. The lead bearer counts four to himself. The shoulders answer Four, softer than the others, and no bearer has ever asked why and none of us will be told.*
+
+## V. At the ninth-league stone
+
+> Turn him once at the stone and turn him back.
+> A body turned is a body cooled, and none of us is a fool.
+> Turn him anyway. The house will look at the face before it looks at the figure,
+> and a face brought in against the shoulder is a face the house will remember wrong.
+
+*Answer:* Five.
 
 ## VI. Of the last league
 
@@ -103,7 +103,7 @@ A clerk of the factor borrowed the leaf at the table in Greybank while the cloth
 
 - At *the two readings will not be the same* he wrote: **the measure is taken once, at the death-house; distance is not a deduction.** Both stand. I have carried a man eighteen leagues and felt him go lighter under my hand at every stone, and the road has never once sent up a tally to say so.
 - At *we have carried the one and will not sell the other* he wrote: **the name is entered from the household slate; no further entry required.** True, and it is why we give the name at the yard's mouth and not at the gate.
-- At the fifth station he counted the lines, found six where there should be seven, and wrote **one station wanting: supply.** It has been wanting since before my mother kept the pegs.
+- Where one station stands without a verse, he counted the lines, found six where there should be seven, and wrote **one station wanting: supply.** It has been wanting since before my mother kept the pegs.
 - At the boy of the mills, against the dashed column, he wrote **no figure: house not opened.** I have not struck it out. A clerk's true line is worth keeping, and that one has cost me more sleep than any false one.
 
 # What the bearer put in charcoal
