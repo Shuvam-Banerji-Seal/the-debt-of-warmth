@@ -5,7 +5,7 @@ provenance: "Copied at Sill in the Court's room in Slate Row in Silt of Y.H. 815
 relates_to: [the Warm Court, the Keeping, the Ordinances of the Keeping, Title the Tenth, the exemption-slate, the grounds-knife, the row-book, Slate Row, Sill, the Cross, the block, the calling, Account-day, the levy, the collector, the cold iron tube, the draw, the measure, embers, the deduction, one in twelve, the row, the door, the hearth-maid, the birth-flower, the muster, the wells, the Return, the seal, the Kept, the Vorr, the saint, the bound, quiet ash, the licence, the College of Assessors, the factor at Greybank, the Thin Year, Ledgerhand]
 ---
 
-I keep the exemption-slate at Sill. It is a slab of the levy bed, with names chalked on its face and cuts along its edge, and the cuts are the whole of it. A name may be chalk and go out with the year; a ground cut in the stone stays after the name has gone. It lies in a long box with the grounds-knife and the row-book, and goes down to the Cross on Account-day under a coat.
+I keep the exemption-slate at Sill. It is a slab of the levy bed, with names chalked on its face and cuts along its edge, and the cuts are the whole of it. A name may be chalk and go out with the year; a ground cut in the stone stays after the name has gone. It lies in a long box with the grounds-knife and the row-book, and on Account-day it goes down to the Cross under a coat.
 
 The ordinance is in Ledgerhand, where no measure is taken and nobody is not taken. I have put the persons back in the margin. A slate that says a figure was not drawn has told nobody anything; the question at the Cross is who was standing there when the tube went past.
 
@@ -25,7 +25,7 @@ I am a hearth-maid's son and have kept this slate eleven years, and I will set d
 
 3. A ground once cut shall not be taken out. Where a ground has ended, the clerk shall cut across it, and the crossing shall be entered in the row-book with the day.
 
-> *Margin:* Stone does not give a cut back. A child turns seven, a woman is delivered, a hand comes off the muster, and the cut is still in the edge and will be in it when the slate is broken for a doorstone. A ground ended is a ground crossed. At a birth the clerk crosses the woman and cuts the child at one sitting, one hand, one day, so that the row is never without a figure. I can find all eleven of mine with my thumb, and so can the collector.
+> *Margin:* Stone does not give a cut back. A child turns seven, a woman is delivered, a hand comes off the muster, and the cut is still in the edge and will be in it when the slate is broken for a doorstone. A ground ended is a ground crossed. At a birth the clerk crosses the woman and cuts the child at one sitting, one hand, one day, so that the row is never without a figure. I can find all eleven of mine with my thumb.
 
 4. A slate shall be turned face down and not cut where the person is not to be read at all.
 
@@ -79,7 +79,7 @@ I am a hearth-maid's son and have kept this slate eleven years, and I will set d
 | A face-down slate charged to a row | The figure lifted and carried on the Court's account, which has one row and no doors |
 | A row-book read at the block | The reader stands a calling at the table and says nothing at the block for a year |
 
-> *Margin:* I have been answered for once. It was a child whose ground I crossed on the seventh birthday rather than at the calling after it, because the calling fell in the Five and I would not leave a name in the column through a Long Night. The figure went to a row of nine doors, and the ninth was a widow's. At the next drawing the collector set the tube against my own arm, took a figure and a half, and I have never been so exactly paid for anything in my life.
+> *Margin:* I have been answered for once. It was a child whose ground I crossed on the seventh birthday rather than at the calling that followed, because that calling lay beyond the Five, and I would not carry the name in the column through a Long Night. The figure went to a row of nine doors, and the ninth was a widow's. At the next drawing the collector set the tube against my own arm, took a figure and a half, and I have never been so exactly paid for anything in my life.
 
 # The form of an exemption, left blank
 
