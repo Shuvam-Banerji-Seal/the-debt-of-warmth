@@ -2,7 +2,7 @@
 
 - Chapters complete: **255**
 - Words of story: **5,065,265**
-- Current chapter: 255 (step: publish, scene 8)
+- Current chapter: 256 (step: plan, scene 1)
 - Last chapter: Two Bits at a Day's Rate (Days 817–819 · Silt 28–30, Y.H. 815)
 - Author calls so far: 2784 (tokens in 535,132,924, out 81,397,269)
 - Updated: 2026-12-18 05:59
