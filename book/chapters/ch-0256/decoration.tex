@@ -1,0 +1,246 @@
+\begin{tikzpicture}
+  % The chapter's heart: a trough holding water to the height of its own crack.
+  %
+  % The last three headpieces were a slab seen from above, a strip lying on
+  % stone and a purse hung on a wall. This one is a vessel, and it is drawn
+  % the way a vessel is drawn in a yard book: side on, laid the wide way of
+  % the frame, sitting in the wet flags with its belly sunk a little into them.
+  %
+  % It is a trough, and it is nearly empty. Down in the bottom of the hollow
+  % a sliver of water lies, catching the pale cold air, and it stands at
+  % exactly one height and no higher --- the height of the crack, which is a
+  % hairline low in the near face with a long dark stain run out of it and one
+  % thread of water going down over the belly to the stone. That is the whole
+  % of the chapter: the ground gives, and the thing that holds it keeps only
+  % what its wound will let it keep. Nothing was mended. Nobody is at it.
+  %
+  % The flags below stand full in their joints --- bright water in dark seams,
+  % laid along the whole width --- and there is no print in any of them: the
+  % ground has gone soft enough to take one and the yard has stopped making
+  % them. Above, nothing but cold air and two flat bands of haze; no sun, no
+  % smoke, no wall, no hand, no boot, no coin, no mouth.
+
+  \begin{scope}
+    \clip (-5.25,-1.80) rectangle (5.25,1.80);
+
+    % ============================================================
+    % —— the page, and the cold air standing over the yard ————
+    % ============================================================
+    \fill[vellum!97!white] (-5.25,-1.80) rectangle (5.25,1.80);
+    \shade[bottom color=ash!28!vellum, top color=vellum!96!white, opacity=0.52]
+      (-5.25,0.32) rectangle (5.25,1.80);
+    % the day leaning in at the left, going no further than the rim
+    \shade[inner color=vellum!99!white, outer color=ash!26!vellum, opacity=0.34]
+      (-3.50,1.00) ellipse [x radius=2.30, y radius=0.86];
+    % two bands of haze lying flat, and neither of them weather
+    \draw[vellum!99!white, line width=3.40pt, opacity=0.30, line cap=round]
+      (-5.25,1.02) .. controls (-2.40,0.98) and (1.40,1.06) .. (5.25,1.00);
+    \draw[ash!36!vellum, line width=0.50pt, opacity=0.16, line cap=round]
+      (-5.25,1.30) .. controls (-1.80,1.24) and (2.40,1.34) .. (5.25,1.28);
+    \draw[vellum!99!white, line width=2.20pt, opacity=0.20, line cap=round]
+      (-5.25,0.86) .. controls (-2.90,0.82) and (0.90,0.90) .. (5.25,0.84);
+
+    % ============================================================
+    % —— the flags: one course of stone, jointed, and standing wet ————
+    % ============================================================
+    \fill[ash!44!faded] (-5.25,-1.80) rectangle (5.25,-0.62);
+    \shade[top color=night!30!ash, bottom color=ash!50!vellum, opacity=0.44]
+      (-5.25,-1.80) rectangle (5.25,-0.62);
+    % the run of the one long joint, and the pale lip of water in it
+    \draw[faded!20!ink, line width=1.60pt, opacity=0.30, line cap=round]
+      (-5.25,-1.18) .. controls (-2.30,-1.24) and (2.00,-1.12) .. (5.25,-1.20);
+    \draw[vellum!99!white, line width=0.70pt, opacity=0.46, line cap=round]
+      (-5.25,-1.196) .. controls (-2.30,-1.256) and (2.00,-1.136) .. (5.25,-1.216);
+    % the short joint, coming up out of the frame's foot to meet it
+    \draw[faded!20!ink, line width=1.30pt, opacity=0.26, line cap=round]
+      (-3.34,-1.80) .. controls (-3.30,-1.50) and (-3.26,-1.30) .. (-3.22,-1.22);
+    \draw[vellum!99!white, line width=0.55pt, opacity=0.34, line cap=round]
+      (-3.42,-1.80) .. controls (-3.38,-1.50) and (-3.34,-1.30) .. (-3.30,-1.22);
+    % water lying in the seams, bright, and unbroken by any boot
+    \foreach \wx/\wy/\wl/\wo in {
+      -4.30/-1.212/0.54/0.62, -2.72/-1.232/0.44/0.52,
+      -0.94/-1.198/0.64/0.66, 0.88/-1.176/0.40/0.48,
+      2.92/-1.170/0.56/0.60, 4.42/-1.208/0.46/0.50}{
+      \draw[vellum!99!white, line width=0.66pt, opacity=\wo, line cap=round]
+        ({\wx-0.5*\wl},\wy) -- ({\wx+0.5*\wl},{\wy-0.02});
+    }
+    % the faces of the stone, taking a grey again where the water has gone off
+    \shade[inner color=vellum!98!ash, outer color=ash!44!faded, opacity=0.22]
+      (-1.90,-1.50) ellipse [x radius=1.30, y radius=0.34];
+    \shade[inner color=vellum!98!ash, outer color=ash!44!faded, opacity=0.18]
+      (3.30,-1.46) ellipse [x radius=1.05, y radius=0.28];
+    % grit, and the shine the wet leaves on it
+    \foreach \px/\py/\pr/\po in {
+      -4.62/-1.42/0.016/0.22, -3.60/-1.64/0.014/0.18, -1.20/-1.70/0.015/0.20,
+      0.20/-1.38/0.013/0.16, 1.60/-1.66/0.016/0.20, 3.90/-1.44/0.014/0.18,
+      4.70/-1.68/0.013/0.16, -2.40/-1.10/0.014/0.16}{
+      \fill[faded!20!ink, opacity=\po] (\px,\py) circle (\pr);
+    }
+    \foreach \px/\py/\pr/\po in {
+      -3.90/-1.02/0.014/0.26, -1.60/-1.04/0.012/0.22, 1.10/-1.02/0.013/0.24,
+      3.70/-1.04/0.012/0.22, 0.40/-0.72/0.014/0.18, -4.80/-0.74/0.012/0.16}{
+      \fill[vellum!99!white, opacity=\po] (\px,\py) circle (\pr);
+    }
+
+    % ============================================================
+    % —— the trough: the shadow it throws, and the wood of it ————
+    % ============================================================
+    \fill[night!56!ink, opacity=0.18]
+      (-3.90,-0.84) .. controls (-1.60,-0.90) and (1.60,-0.90) .. (3.90,-0.84)
+      .. controls (1.60,-0.74) and (-1.60,-0.74) .. (-3.90,-0.84) -- cycle;
+
+    \fill[ink!46!faded]
+      (4.35,0.20) arc [start angle=0, end angle=180, x radius=4.35, y radius=0.30]
+      -- (-4.35,-0.58)
+      arc [start angle=180, end angle=360, x radius=4.35, y radius=0.22]
+      -- cycle;
+
+    \begin{scope}
+      \clip
+        (4.35,0.20) arc [start angle=0, end angle=180, x radius=4.35, y radius=0.30]
+        -- (-4.35,-0.58)
+        arc [start angle=180, end angle=360, x radius=4.35, y radius=0.22]
+        -- cycle;
+      % its own colour: the door's side of it pale, the far end in the room's dark
+      \shade[left color=faded!46!ink, right color=ink!52!night, opacity=0.58]
+        (-5.00,-0.90) rectangle (5.00,0.60);
+      \shade[top color=vellum!24!faded, bottom color=ink!56!night, opacity=0.28]
+        (-5.00,-0.90) rectangle (5.00,0.60);
+      % the grain, running the whole length of it and never true
+      \foreach \gy/\go/\gw in {
+        0.06/0.18/0.44, -0.08/0.20/0.50, -0.22/0.19/0.46,
+        -0.36/0.17/0.42, -0.50/0.15/0.36, -0.64/0.13/0.32}{
+        \draw[vellum!34!faded, line width=\gw, opacity=\go, line cap=round]
+          (-4.20,\gy) .. controls (-1.60,{\gy-0.05}) and (1.60,{\gy+0.04})
+          .. (4.20,\gy);
+      }
+      % the adze's short strokes, left to stand
+      \foreach \ax/\ay/\aa/\al/\ao in {
+        -3.30/0.10/14/0.30/0.20, -2.10/-0.14/-10/0.34/0.18,
+        -0.40/0.02/8/0.26/0.16, 1.30/-0.26/-16/0.30/0.18,
+        2.90/0.08/12/0.28/0.16, 3.70/-0.40/-8/0.24/0.14}{
+        \draw[faded!22!ink, line width=0.42pt, opacity=\ao, line cap=round,
+          rotate around={\aa:(\ax,\ay)}]
+          ({\ax-0.5*\al},\ay) -- ({\ax+0.5*\al},\ay);
+      }
+      % the end grain of it, cut flat, and the peg that holds the head
+      \draw[faded!20!ink, line width=0.60pt, opacity=0.30, line cap=round]
+        (-4.24,-0.52) .. controls (-4.12,-0.20) and (-4.12,0.02) .. (-4.24,0.16);
+      \draw[faded!20!ink, line width=0.50pt, opacity=0.24, line cap=round]
+        (4.24,-0.52) .. controls (4.12,-0.20) and (4.12,0.02) .. (4.24,0.16);
+      \fill[night!50!ink, opacity=0.34]
+        (-4.30,-0.12) ellipse [x radius=0.045, y radius=0.030];
+      \fill[night!50!ink, opacity=0.30]
+        (4.30,-0.12) ellipse [x radius=0.045, y radius=0.030];
+      % and the damp coming up into the belly from the stone it sits in
+      \fill[night!60!ink, opacity=0.22, path fading=north]
+        (-4.60,-0.86) rectangle (4.60,-0.50);
+    \end{scope}
+
+    % ============================================================
+    % —— the rim, and the hollow: water down in the bottom of it ————
+    % ============================================================
+    % the rim's top face, worn pale where hands have had it
+    \fill[faded!54!vellum] (0,0.20) ellipse [x radius=4.35, y radius=0.30];
+    \begin{scope}
+      \clip (0,0.20) ellipse [x radius=4.35, y radius=0.30];
+      \shade[left color=vellum!84!faded, right color=ink!26!faded, opacity=0.44]
+        (-4.60,-0.20) rectangle (4.60,0.60);
+    \end{scope}
+    % the hollow in it, and the dark of it going down
+    \fill[night!62!ink] (0,0.205) ellipse [x radius=4.02, y radius=0.243];
+    \begin{scope}
+      \clip (0,0.205) ellipse [x radius=4.02, y radius=0.243];
+      \shade[top color=night!18!faded, bottom color=night!78!ink, opacity=0.62]
+        (-4.10,-0.10) rectangle (4.10,0.50);
+      % old water-marks ringing the inner wall, left there by other days
+      \foreach \ya/\yb/\wo in {
+        0.34/0.31/0.14, 0.26/0.23/0.12, 0.17/0.14/0.10}{
+        \draw[faded!40!ash, line width=0.34pt, opacity=\wo, line cap=round]
+          (-3.96,\ya) .. controls (-1.30,{\ya+0.02}) and (1.30,{\ya-0.02})
+          .. (3.96,\yb);
+      }
+      % the shadow the near wall lays across the bottom
+      \fill[night!70!ink, opacity=0.46]
+        (0,0.00) ellipse [x radius=3.90, y radius=0.062];
+      % and the water: a sliver of it, lying at the crack's height and no higher
+      \fill[ash!34!vellum, opacity=0.88]
+        (0,0.058) ellipse [x radius=3.84, y radius=0.092];
+      \fill[vellum!92!white, opacity=0.26]
+        (0,0.030) ellipse [x radius=3.56, y radius=0.052];
+      \draw[vellum!99!white, line width=0.70pt, opacity=0.60, line cap=round]
+        (3.84,0.058) arc [start angle=0, end angle=180, x radius=3.84, y radius=0.092];
+      % one glint in it, and nothing standing in it
+      \fill[vellum!99!white, opacity=0.42]
+        (-1.10,0.052) ellipse [x radius=0.46, y radius=0.020];
+    \end{scope}
+    % the two edges of the rim, drawn out
+    \draw[vellum!64!faded, line width=0.70pt, opacity=0.38]
+      (0,0.20) ellipse [x radius=4.35, y radius=0.30];
+    \draw[faded!18!ink, line width=0.70pt, opacity=0.52]
+      (0,0.205) ellipse [x radius=4.02, y radius=0.243];
+    % the near lip of it, catching the day along its whole length
+    \draw[vellum!92!white, line width=1.10pt, opacity=0.26, line cap=round]
+      (4.35,0.20) arc [start angle=0, end angle=-180, x radius=4.35, y radius=0.30];
+    \draw[vellum!99!white, line width=0.45pt, opacity=0.54, line cap=round]
+      (4.35,0.176) arc [start angle=0, end angle=-180, x radius=4.33, y radius=0.292];
+
+    % ============================================================
+    % —— the crack, and the long stain of what has gone out of it ————
+    % ============================================================
+    \begin{scope}
+      \clip
+        (4.35,0.20) arc [start angle=0, end angle=180, x radius=4.35, y radius=0.30]
+        -- (-4.35,-0.58)
+        arc [start angle=180, end angle=360, x radius=4.35, y radius=0.22]
+        -- cycle;
+      % the damp that has run down out of it and dried hard again
+      \fill[faded!16!ink, opacity=0.14]
+        (2.24,-0.40) ellipse [x radius=0.26, y radius=0.14];
+      \fill[faded!14!ink, opacity=0.13]
+        (2.22,-0.54) ellipse [x radius=0.21, y radius=0.14];
+      \fill[faded!14!ink, opacity=0.10]
+        (2.24,-0.68) ellipse [x radius=0.15, y radius=0.10];
+      % the crack itself: a hairline, low in the near face
+      \draw[night!72!ink, line width=0.90pt, opacity=0.60, line cap=round,
+        decorate, decoration={random steps, segment length=2.4pt, amplitude=0.26pt}]
+        (2.36,-0.10) .. controls (2.44,-0.20) and (2.26,-0.26) .. (2.22,-0.34);
+      \draw[vellum!92!white, line width=0.45pt, opacity=0.30, line cap=round]
+        (2.29,-0.115) .. controls (2.37,-0.20) and (2.20,-0.25) .. (2.16,-0.33);
+      % and the thread of it, going down over the belly to the stone
+      \draw[night!62!ink, line width=0.55pt, opacity=0.32, line cap=round]
+        (2.22,-0.34) .. controls (2.26,-0.50) and (2.28,-0.66) .. (2.32,-0.78)
+        .. controls (2.33,-0.81) and (2.34,-0.82) .. (2.36,-0.83);
+      \draw[vellum!96!white, line width=0.34pt, opacity=0.44, line cap=round]
+        (2.25,-0.36) .. controls (2.29,-0.52) and (2.31,-0.68) .. (2.35,-0.80);
+    \end{scope}
+
+    % ============================================================
+    % —— what has come through it, standing on the flags ————
+    % ============================================================
+    \fill[ash!38!faded, opacity=0.34]
+      (2.42,-0.86) ellipse [x radius=0.30, y radius=0.055];
+    \fill[vellum!99!white, opacity=0.30]
+      (2.36,-0.876) ellipse [x radius=0.19, y radius=0.024];
+    \draw[vellum!99!white, line width=0.45pt, opacity=0.34, line cap=round]
+      (2.12,-0.860) .. controls (2.40,-0.888) and (2.62,-0.882) .. (2.72,-0.862);
+
+    % ============================================================
+    % —— the cold closing in at the edges of the frame ————
+    % ============================================================
+    \fill[faded!42!ink, opacity=0.20, path fading=east]
+      (-5.25,-1.80) rectangle (-4.86,1.80);
+    \fill[faded!42!ink, opacity=0.18, path fading=west]
+      (4.92,-1.80) rectangle (5.25,1.80);
+    \fill[ink!70!faded, opacity=0.22, path fading=north]
+      (-5.25,-1.80) rectangle (5.25,-1.50);
+    \fill[ash!28!faded, opacity=0.14, path fading=south]
+      (-5.25,1.80) rectangle (5.25,1.56);
+
+    % ============================================================
+    % —— and what it is, said flatly, in the stone ————
+    % ============================================================
+    \node[font=\FellFont\itshape\scriptsize, text=faded!90!ink, opacity=0.92,
+      anchor=center] at (-2.60,-1.420) {no higher than the crack};
+  \end{scope}
+\end{tikzpicture}
